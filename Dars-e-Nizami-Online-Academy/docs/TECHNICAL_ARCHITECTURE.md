@@ -248,7 +248,7 @@ three themes are data files, not component forks.
 | # | Decision | Why |
 |---|---|---|
 | ADR-1 | Greenfield Next.js stack per PDF recommendation | Empty repo; no existing stack to preserve |
-| ADR-2 | SQLite dev / PostgreSQL production, portable schema | Sandbox has no Postgres; production requires Postgres; portability rule §3 keeps them compatible |
+| ADR-2 | PostgreSQL production; **real embedded PostgreSQL 19 in the sandbox** (Prompt 3 round amendment — originally SQLite dev) | Unprivileged embedded PG binaries (`scripts/pg-ctl.sh`, port 5433) give the sandbox the SAME engine as production; portability rule §3 (String status + Zod boundaries) retained |
 | ADR-3 | Lesson content as structured JSON blocks | Per-block direction/fonts, safe rendering, subject-specific presentations, translation pairing |
 | ADR-4 | String status fields + app-level allowed values (not DB enums) | Cross-provider portability with a single validated source of truth |
 | ADR-5 | Database-backed RBAC permissions | Role changes without code changes (CMS-editable) |

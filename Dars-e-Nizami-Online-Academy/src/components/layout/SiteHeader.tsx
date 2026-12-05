@@ -1,10 +1,15 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { usePathname, useRouter } from "next/navigation";
+import { useEffect, useState } from "react";
 import { NAV_ITEMS } from "@/data/site";
 import { ThemeSwitcher } from "@/components/theme/ThemeSwitcher";
+
+interface Me {
+  displayName: string;
+  roles: string[];
+}
 
 function LogoMark() {
   return (
@@ -19,7 +24,30 @@ function LogoMark() {
 
 export function SiteHeader() {
   const pathname = usePathname();
+  const router = useRouter();
   const [open, setOpen] = useState(false);
+  const [me, setMe] = useState<Me | null>(null);
+
+  // Session state from the server session cookie (no client-side storage).
+  useEffect(() => {
+    let cancelled = false;
+    fetch("/api/auth/me")
+      .then((r) => r.json())
+      .then((d) => {
+        if (!cancelled && d?.ok && d?.data?.user) setMe(d.data.user);
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, [pathname]);
+
+  const logout = async () => {
+    await fetch("/api/auth/logout", { method: "POST" });
+    setMe(null);
+    router.push("/");
+    router.refresh();
+  };
 
   // Close the drawer when the route changes (derived during render — the
   // documented pattern for adjusting state on prop change, no effect needed).
@@ -81,6 +109,27 @@ export function SiteHeader() {
             <span aria-hidden>⌕</span>
           </Link>
           <ThemeSwitcher compact />
+          {me ? (
+            <div className="hidden items-center gap-2 lg:flex">
+              <span className="max-w-32 truncate text-sm" title={me.displayName}>
+                {me.displayName}
+              </span>
+              <button
+                type="button"
+                onClick={logout}
+                className="rounded-md border border-white/20 px-3 py-1.5 text-sm hover:bg-white/10"
+              >
+                برآمد
+              </button>
+            </div>
+          ) : (
+            <Link
+              href="/login"
+              className="hidden rounded-md bg-accent px-4 py-1.5 text-base font-bold text-white hover:bg-accent-strong md:block"
+            >
+              داخل ہوں
+            </Link>
+          )}
         </div>
       </div>
 
@@ -104,6 +153,24 @@ export function SiteHeader() {
             <Link href="/admin" className="rounded-md px-3 py-2.5 text-base hover:bg-white/10">
               انتظامی ڈیش بورڈ
             </Link>
+            {me ? (
+              <button
+                type="button"
+                onClick={logout}
+                className="rounded-md bg-white/10 px-3 py-2.5 text-start text-base"
+              >
+                برآمد ({me.displayName})
+              </button>
+            ) : (
+              <>
+                <Link href="/login" className="rounded-md bg-accent px-3 py-2.5 text-base font-bold text-white">
+                  داخل ہوں
+                </Link>
+                <Link href="/register" className="rounded-md px-3 py-2.5 text-base hover:bg-white/10">
+                  رجسٹریشن
+                </Link>
+              </>
+            )}
             <form action="/search" className="mt-2 flex gap-2">
               <input
                 name="q"

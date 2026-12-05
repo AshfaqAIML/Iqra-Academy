@@ -1,0 +1,1 @@
+/home/z/my-project/pgenv/node_modules/@embedded-postgres/linux-x64/native/bin/postgres "-D" "/home/z/my-project/pgenv/data" "-p" "5433" "-k" "/home/z/my-project/pgenv/sock" "-h" "127.0.0.1"

@@ -2,7 +2,14 @@
 
 Date: 2026-12-05 · Build: `next build` passed (124 routes) · Playwright + Chromium (headless)
 
-**110 checks — 110 passed, 0 failed.**
+**112 checks — 112 passed, 0 failed.**
+
+## auth-ui
+
+| نتیجہ | Check | Detail |
+|---|---|---|
+| ✅ | anonymous /admin → proxy redirect to /login | status=307 |
+| ✅ | seeded admin login via API | status=200 |
 
 ## screens
 

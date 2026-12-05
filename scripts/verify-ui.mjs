@@ -16,6 +16,8 @@ const BASE = `http://localhost:${PORT}`;
 const APP = "/home/z/my-project/Dars-e-Nizami-Online-Academy";
 const OUT = "/home/z/my-project/download/prompt-2-screenshots";
 const REPORT = "/home/z/my-project/download/prompt-2-verification-report.md";
+/** Seeded dev admin on the MAIN database (see docs/MIGRATIONS_AND_BACKUPS.md). */
+const ADMIN = { email: "dev-admin@dars-e-nizami.local", password: "DevAdmin-2026" };
 
 const SCREENS = [
   { name: "home", url: "/", expect: "درسِ نظامی آن لائن اکیڈمی" },
@@ -117,6 +119,20 @@ async function main() {
   const page = await ctx.newPage();
   const pageErrors = [];
   page.on("pageerror", (err) => pageErrors.push(String(err)));
+
+  /* ---------- 0. Protected routes (M2 auth) ---------- */
+  console.log("0) Protected routes");
+  {
+    // anonymous /admin is redirected to /login by the proxy (src/proxy.ts)
+    const anon = await ctx.request.get(BASE + "/admin", { maxRedirects: 0 });
+    const redirected =
+      anon.status() >= 300 && anon.status() < 400 && (anon.headers()["location"] ?? "").includes("/login");
+    record("auth-ui", "anonymous /admin → proxy redirect to /login", redirected, `status=${anon.status()}`);
+
+    // staff session opens the admin dashboard (server-side permission check)
+    const login = await page.request.post(BASE + "/api/auth/login", { data: ADMIN });
+    record("auth-ui", "seeded admin login via API", login.ok(), `status=${login.status()}`);
+  }
 
   /* ---------- 1. Screens: 200 + RTL + expected text ---------- */
   console.log("1) Screens: status, RTL root, expected content");

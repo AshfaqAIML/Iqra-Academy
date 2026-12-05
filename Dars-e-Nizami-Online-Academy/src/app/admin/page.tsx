@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import Link from "next/link";
 import { PROGRAMMES } from "@/data/programmes";
 import { SUBJECTS } from "@/data/subjects";
@@ -11,6 +12,8 @@ import { DataTable } from "@/components/ui/DataTable";
 import { Card, CardBody, CardHeader } from "@/components/ui/Card";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { ProgressBar } from "@/components/ui/ProgressBar";
+import { currentUser } from "@/server/auth/session";
+import { hasPermission } from "@/server/auth/guards";
 
 export const metadata: Metadata = {
   title: "انتظامی ڈیش بورڈ",
@@ -25,6 +28,49 @@ const STATUS_LABELS: Record<string, string> = {
 };
 
 export default function AdminPage() {
+  // The session check reads cookies() — a request-time value — so it renders
+  // inside a Suspense boundary (Cache Components).
+  return (
+    <Suspense
+      fallback={
+        <div dir="rtl" lang="ur" className="mx-auto max-w-6xl px-4 py-24 text-center text-base text-ink-muted">
+          …ڈیش بورڈ لوڈ ہو رہا ہے
+        </div>
+      }
+    >
+      <AdminDashboard />
+    </Suspense>
+  );
+}
+
+async function AdminDashboard() {
+  // Server-side authorization (defense in depth — the proxy only checks the
+  // cookie; the page itself verifies the session and a staff permission).
+  const user = await currentUser();
+  const staffPermissions = ["users.view", "curriculum.create", "lesson.update", "exam.create"] as const;
+  const authorized = user !== null && staffPermissions.some((p) => hasPermission(user, p));
+
+  if (!authorized) {
+    return (
+      <div dir="rtl" lang="ur" className="mx-auto grid max-w-2xl flex-1 place-items-center px-4 py-24 text-center">
+        <div className="rounded-lg border border-line bg-surface-raised px-8 py-10 shadow-card">
+          <p className="text-5xl text-accent">🔐</p>
+          <h1 className="mt-4 text-2xl font-bold text-primary">رسائی محدود ہے</h1>
+          <p className="mt-2 text-base leading-8 text-ink-muted">
+            یہ حصہ صرف مجاز عملے کے لیے ہے۔ داخل ہو کر دوبارہ کوشش کیجیے — اجازت کی
+            تصدیق سرور پر ہی ہوتی ہے، صرف صفحے پر نہیں۔
+          </p>
+          <Link
+            href="/login?next=/admin"
+            className="mt-6 inline-block rounded-md bg-primary px-6 py-2.5 text-base font-bold text-on-primary hover:bg-primary-soft"
+          >
+            داخل ہوں
+          </Link>
+        </div>
+      </div>
+    );
+  }
+
   const totalPlanned = Object.values(chaptersOfBook("mizan-as-sarf")).reduce(
     (n, c) => n + c.plannedLessons,
     0,

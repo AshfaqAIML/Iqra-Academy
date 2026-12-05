@@ -17,9 +17,22 @@ translation immediately underneath.
 | Framework | Next.js 16 (App Router) + React 19 + TypeScript |
 | Styling | Tailwind CSS 4 (CSS-first tokens) |
 | Fonts | Noto Nastaliq Urdu · Noto Naskh Arabic · Inter — self-hosted via `next/font` |
-| Testing | Playwright (RTL × responsive × 3-theme verification) |
+| Database | **PostgreSQL** (real embedded PostgreSQL 19 in the sandbox — `scripts/pg-ctl.sh`) |
+| ORM | Prisma 7.10.1 (`@prisma/adapter-pg`), 61-model schema, versioned migrations |
+| Auth | Session-based (Argon2id, SHA-256-hashed DB session tokens, single-use reset tokens) |
+| RBAC | 9 roles × 26 permissions, server-side enforced |
+| Validation | Zod at every boundary (shared schemas) |
+| Testing | Playwright (UI, 110 checks) + integration suite (65 checks, disposable test DB) |
 
 (Dependency discipline: `TECHNICAL_ARCHITECTURE.md` §2 — nothing beyond the stack table without a recorded reason.)
+
+## Backend (M2)
+
+- Schema: `prisma/schema.prisma` — docs: `docs/BACKEND_SCHEMA.md`
+- Migrations & backups: `docs/MIGRATIONS_AND_BACKUPS.md`
+- API (30 route files, 11 domains): `docs/API.md`
+- Sandbox database: `/home/z/my-project/scripts/pg-ctl.sh start` → postgres on 127.0.0.1:5433
+- Admin APIs need a seeded admin: `DEV_SUPERADMIN_EMAIL=… DEV_SUPERADMIN_PASSWORD=… npx tsx prisma/seed.ts`
 
 ## One design system, three selectable themes
 
@@ -66,3 +79,10 @@ the CMS; backend, database and authentication arrive in Prompt 3.
   three themes; 110/110 verification checks pass (RTL, responsive 360–1280px,
   theme switching/persistence, fonts, reader controls, exam flow). See the
   verification report and `docs/DEVELOPMENT_ROADMAP.md`.
+- **M2 — Database, backend, auth: implemented.** Real PostgreSQL 19 (embedded)
+  + Prisma 7.10.1 with a 61-model schema and versioned migrations; session
+  auth (Argon2id); 9-role RBAC enforced server-side; 30 API route files with
+  Zod validation, rate limiting, audit logs; shared-book mapping rule and the
+  publication state machine implemented and tested — 65/65 integration checks
+  on a disposable test database. See `download/prompt-3-verification-report.md`
+  and `docs/DEVELOPMENT_ROADMAP.md` §2a.
