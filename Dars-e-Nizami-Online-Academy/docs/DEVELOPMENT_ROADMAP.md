@@ -47,6 +47,17 @@ courses — with all four programme options, verified curriculum structures, ful
 Arabic-to-Urdu translation, student dashboard, examinations, admin CMS and optional YouTube
 resources. Remaining subjects continue through M11 iterations.
 
+## 2a. Progress log
+
+| Milestone | Status | Evidence |
+|---|---|---|
+| M1 — Architecture & design system | ✅ **Implemented (Prompt 2 round)** | `next build` passes (124 routes); 16 screens live in all three themes; 110/110 Playwright checks pass — RTL root, zero horizontal overflow at 360/375/768/1024/1280px on every screen, theme switching + persistence + token swap + night mode in all three themes, self-hosted Nastaliq/Naskh/Inter fonts verified, reader controls (size/line-height/distraction-free/bookmark), exam flow (timer, palette, scored result), no page errors. Report: `download/prompt-2-verification-report.md`; screenshots: `download/prompt-2-screenshots/` |
+
+M1 scope intentionally deferred to their own milestones: database persistence (M2 — study state is
+client-local in this round and says so in the UI), server-side accounts (M2/M7), CMS workflows
+(M5), verified curriculum records (M10) — the year structures on the programme pages are visibly
+labelled as proposed outlines until then.
+
 ## 3. Checkpoint report (after every prompt/milestone)
 
 | Checkpoint | What must be verified |
