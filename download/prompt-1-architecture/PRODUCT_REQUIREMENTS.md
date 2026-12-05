@@ -114,9 +114,11 @@ written lessons. Urdu is the primary language; English is supplementary terminol
 
 ### 3.9 Visual themes (FR-THEME)
 
-- **FR-THEME-1** Theme 1 — Classic Emerald Green and Gold: traditional Islamic scholarly identity, deep emerald backgrounds, antique gold accents, cream reading surfaces, elegant geometric Islamic ornamentation. **Default theme.**
-- **FR-THEME-2** Theme 3 — Modern Ivory and Blue: light ivory backgrounds, scholarly navy and blue accents, clean layouts, minimal ornamentation, excellent long-form reading. **Selectable alternate theme.**
-- **FR-THEME-3** Both themes are one shared design system: same content, navigation, functionality and responsive behaviour; theme is a student/visitor preference (persisted per user/profile); no feature exists in only one theme.
+- **FR-THEME-1** Theme 1 — Navy & Cream, Modern Scholarly: navy blue navigation and headers, cream and white reading surfaces, teal highlights, clean academic interface.
+- **FR-THEME-2** Theme 2 — Parchment & Brown, Heritage Library: warm parchment backgrounds, dark brown surfaces, antique gold details, classical manuscript-inspired decoration.
+- **FR-THEME-3** Theme 3 — Emerald Green & Gold, Traditional Islamic: deep emerald green, antique gold accents, cream content surfaces, Islamic geometric patterns. **Default theme.**
+- **FR-THEME-4** All three themes are one shared design system using shared design tokens and CSS variables: identical content, navigation, functionality and responsive behaviour — never three separate websites. Themes are switchable from the website navigation and the student profile, and the selected preference is saved and applied to every page; no feature exists in only one theme; Urdu Nastaliq/Arabic Naskh typography, RTL/LTR behaviour, long-form readability and full responsiveness are preserved in all three.
+- **FR-THEME-5** Reference images (`docs/design-references/theme-*`) are visual design references only — never static backgrounds; all interface text is recreated as editable Unicode content.
 
 ## 4. Non-functional requirements
 

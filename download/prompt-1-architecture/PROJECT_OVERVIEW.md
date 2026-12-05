@@ -149,7 +149,7 @@ platform certificates clearly distinguished from institutional sanads/degrees/Ij
 | Area | Requirement |
 |---|---|
 | Typography & RTL | Urdu Nastaliq + Arabic Naskh + modern Latin with fallbacks; correct shaping, diacritics, ligatures; block-level direction; no reversed text; no horizontal overflow on mobile |
-| Visual themes | **Theme 1 — Classic Emerald Green and Gold (default)** and **Theme 3 — Modern Ivory and Blue (alternate)** as one shared design system: identical content, navigation, functionality and responsive behaviour (`UI_UX_DESIGN_SYSTEM.md`) |
+| Visual themes | **Three selectable themes on one shared design system**: Theme 1 — Navy & Cream (Modern Scholarly), Theme 2 — Parchment & Brown (Heritage Library), Theme 3 — Emerald Green & Gold (Traditional Islamic, **default**); identical content, navigation, functionality and responsive behaviour; switchable from navigation and profile, preference saved (`UI_UX_DESIGN_SYSTEM.md`) |
 | Responsiveness | Excellent mobile reading; desktop, laptop, tablet, phone optimised |
 | Performance | Long lessons load smoothly; pagination/lazy loading without breaking text order or typography |
 | Security | Server-side authorisation, secure password handling, input validation, rate limiting, protection against common vulnerabilities, secrets never committed |

@@ -98,23 +98,28 @@ component pairing, subject-specific presentations, and safe rendering without ra
 
 ## 5. Frontend architecture
 
-**Theming architecture — one design system, two selectable themes.** The platform ships two
-visual themes over a single shared component library (full specification:
-`UI_UX_DESIGN_SYSTEM.md`):
+**Theming architecture — one design system, three selectable themes.** The platform ships
+three visual themes over a single shared component library (full specification:
+`UI_UX_DESIGN_SYSTEM.md`) — **not three separate websites**:
 
-- **Theme 1 — Classic Emerald Green and Gold (default):** deep emerald backgrounds, antique
-  gold accents, cream reading surfaces, subtle geometric Islamic ornamentation.
-- **Theme 3 — Modern Ivory and Blue (alternate):** light ivory backgrounds, scholarly navy and
-  blue accents, clean layouts, minimal ornamentation, excellent long-form reading.
+- **Theme 1 — Navy & Cream, Modern Scholarly:** navy blue navigation and headers, cream and
+  white reading surfaces, teal highlights, clean academic interface.
+- **Theme 2 — Parchment & Brown, Heritage Library:** warm parchment backgrounds, dark brown
+  surfaces, antique gold details, classical manuscript-inspired decoration.
+- **Theme 3 — Emerald Green & Gold, Traditional Islamic (default):** deep emerald green,
+  antique gold accents, cream content surfaces, Islamic geometric patterns.
 
 Implementation: every colour, ornament density and surface value is a **CSS custom property**
-defined per theme; `<html data-theme="emerald" | "ivory">` swaps the token set. Components
-consume tokens only — never raw colour values — so both themes render identical content,
-navigation, functionality and responsive behaviour. The choice is a persisted user preference
-(`UserProfiles.theme`, Theme 1 default for visitors) applied server-side from the profile or a
-signed cookie; a blocking inline script prevents a flash of the wrong theme. Night reading mode
-is a reading-surface token overlay available in both themes, not a third theme. Reference
-mockups live in `docs/design-references/`.
+defined per theme; `<html data-theme="navy" | "parchment" | "emerald">` swaps the token set.
+Components consume tokens only — never raw colour values — so all three themes render identical
+content, navigation, functionality and responsive behaviour. The choice is a persisted user
+preference (`UserProfiles.theme`, Theme 3 default for visitors), switchable from the website
+navigation and the student profile, applied server-side from the profile or a signed cookie; a
+blocking inline script prevents a flash of the wrong theme. Night reading mode is a
+reading-surface token overlay available in all three themes, not a fourth theme. Reference
+images live in `docs/design-references/theme-01-navy-cream-modern/`,
+`theme-02-parchment-brown-antique-gold/` and `theme-03-emerald-green-gold/`; they are visual
+guidance only — no lettering is baked into images, all text is editable Unicode.
 
 **Typography.**
 
@@ -198,7 +203,9 @@ while critical tests fail (checkpoint rule).
 
 ```
 docs/                         architecture documents (this folder, 8 files)
-docs/design-references/       UI mockups (emerald theme, dashboards, ivory/blue theme)
+docs/design-references/       theme folders: theme-01-navy-cream-modern/,
+                              theme-02-parchment-brown-antique-gold/,
+                              theme-03-emerald-green-gold/ (webp + mockup images)
 prisma/                       schema.prisma + migrations/ + seed scripts
 public/
   fonts/                      Nastaliq, Naskh, Latin fonts (self-hosted woff2 subsets)
@@ -234,7 +241,7 @@ uploads/                      dev file-storage fallback (gitignored)
 ```
 
 Theme tokens live in `src/app/[theme].css` token files consumed through the Tailwind theme; the
-two themes are data files, not component forks.
+three themes are data files, not component forks.
 
 ## 12. Key decisions (ADR summary)
 
@@ -247,5 +254,5 @@ two themes are data files, not component forks.
 | ADR-5 | Database-backed RBAC permissions | Role changes without code changes (CMS-editable) |
 | ADR-6 | Search behind a provider-abstracted service | Postgres FTS in production, portable dev fallback |
 | ADR-7 | Self-hosted fonts | Correct Nastaliq/Naskh rendering independent of third-party CDNs |
-| ADR-8 | Two themes as CSS-token sets over one component library | Emerald/Gold (default) and Ivory/Blue (alternate) share content, navigation and behaviour by construction; theming is a palette concern, never a component fork |
+| ADR-8 | Three themes as CSS-token sets over one component library | Navy & Cream (Theme 1), Parchment & Brown (Theme 2) and Emerald & Gold (Theme 3, default) share content, navigation and behaviour by construction; theming is a palette concern, never a component fork |
 | ADR-9 | No dependency beyond the §2 table without a recorded reason | Prompt 1 rule: do not install unnecessary dependencies or overcomplicate the initial architecture |
