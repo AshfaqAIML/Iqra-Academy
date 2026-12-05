@@ -1,8 +1,9 @@
 # TECHNICAL_ARCHITECTURE — Dars-e-Nizami Online Academy
 
 > Technology, application, security and deployment architecture.
-> Companion documents: `PROJECT_OVERVIEW.md` · `DATABASE_ARCHITECTURE.md` ·
-> `CURRICULUM_ARCHITECTURE.md` · `DEVELOPMENT_ROADMAP.md` · `ACADEMIC_INTEGRITY.md`.
+> Companion documents: `PROJECT_OVERVIEW.md` · `PRODUCT_REQUIREMENTS.md` ·
+> `DATABASE_ARCHITECTURE.md` · `CURRICULUM_ARCHITECTURE.md` · `UI_UX_DESIGN_SYSTEM.md` ·
+> `DEVELOPMENT_ROADMAP.md` · `ACADEMIC_INTEGRITY.md`.
 
 ---
 
@@ -27,25 +28,33 @@ scheme (local file database). **Conclusion:** greenfield implementation with no 
 migration-safety obligations start now — every schema change from Milestone M2 onward must be
 reversible where practical and must never drop student progress or content data.
 
-## 2. Technology stack (decision)
+## 2. Technology stack (decision) — purpose of each technology
 
-| Layer | Choice | Rationale |
+| Layer | Choice | Purpose |
 |---|---|---|
-| Framework | **Next.js (App Router) + React + TypeScript** | PDF-recommended; SSR/SSG for SEO and fast lesson pages; server components for protected data; single deployable |
-| Styling | **Tailwind CSS + shadcn/ui** | PDF-recommended; token-driven design system; RTL-safe utilities with logical properties |
-| Database | **PostgreSQL (production target)** via **Prisma ORM** | PDF-recommended; managed Postgres at deployment |
-| Dev database | **SQLite via the same Prisma schema** | No Postgres server in sandbox; `DATABASE_URL` already `file:`; see portability rule §3 |
-| Auth | Session-based authentication with Argon2/bcrypt password hashing (Auth.js or hand-rolled credentials provider with database sessions) | Role-based server-side authorization; 9 roles; no third-party identity dependency |
-| Validation | Zod schemas shared by API routes, server actions and forms | Same rules on client and server |
-| Editor | Tiptap (structured educational editor) | Block-level RTL/LTR control, tables, footnotes; content stored as structured JSON blocks (not raw HTML) |
-| Search | PostgreSQL full-text search with Arabic/Urdu normalisation layer; dev fallback to LIKE/FTS5 | Same query interface over both providers |
-| Video | YouTube privacy-conscious embeds (youtube-nocookie) | Per PDF; videos optional, admin-managed |
-| File storage | S3-compatible object storage (attachments/images) | PDF-recommended; local disk fallback for dev |
-| Testing | Vitest (unit), Playwright (E2E incl. RTL visual), Prisma DB tests | Required by Prompt 13 audit |
+| Framework | **Next.js (App Router) + React + TypeScript** | One framework for public, student and admin areas; server rendering for SEO and fast lesson pages; server components keep protected data server-side; TypeScript catches contract errors across the large curriculum domain |
+| Styling | **Tailwind CSS** | Token-driven styling from one source of truth; logical properties (`margin-inline-start`, `text-align: start`) make RTL mirroring systematic |
+| UI components | **shadcn/ui** | Accessible primitives owned in-repo and restyled to the Academy's scholarly identity; consistent components across the 16 screens |
+| Database | **PostgreSQL** (production target) | Reliable relational store for ~55 entities; referential integrity for curriculum mappings; full-text search for Urdu/Arabic search |
+| ORM | **Prisma** | Typed data access generated from one schema; reversible migrations with history; portable across PostgreSQL/SQLite (§3) |
+| Dev database | SQLite via the same Prisma schema | No Postgres server in the sandbox; `DATABASE_URL` is already `file:`; portability rule §3 keeps dev and production compatible |
+| Auth | Session-based authentication (Argon2/bcrypt hashing, database sessions) | Secure role-based authentication for 9 roles with no third-party identity dependency |
+| Validation | Zod schemas shared by API routes, server actions and forms | One rule set on client and server — invalid curriculum data never reaches the database |
+| Editor | Tiptap (structured educational editor) | Per-block RTL/LTR control, Arabic/Urdu blocks, tables, footnotes; content stored as structured JSON blocks, not raw HTML |
+| Search | PostgreSQL full-text search with Arabic/Urdu normalisation layer (normalised LIKE/FTS5 fallback in dev) | Global search across subjects, books, lessons, passages, glossary and references with Arabic normalisation behind one interface |
+| File storage | S3-compatible object storage (local disk fallback in dev) | Attachments and images kept outside the deployable with licensing metadata |
+| Video | YouTube privacy-conscious embeds (`youtube-nocookie`) | Optional supplementary videos without hosting or reproducing copyrighted content |
+| Testing | Vitest (unit), Playwright (E2E incl. RTL visual regression), Prisma DB tests | Milestone gates: services, per-role authorization, reader journeys, RTL rendering |
+
+Dependency discipline (per Prompt 1): **do not install unnecessary dependencies or overcomplicate
+the initial architecture.** The table above is the complete intended dependency surface; any
+addition requires a recorded reason (ADR-8+). No second UI kit, no state-management library
+until a measured need, no generic CMS package — the Academy CMS is domain logic, not a generic
+content store.
 
 Stability rule: use **stable, mutually compatible versions**; pin exact versions in `package.json`;
 upgrade deliberately. Since the repo is empty, no migration from an existing stack is needed —
-the stack above is adopted as-is (the PDF's "preserve existing stack" clause does not apply to an
+the stack above is adopted as-is (the "preserve existing stack" clause does not apply to an
 empty repository).
 
 ## 3. Database portability rule (SQLite dev → PostgreSQL production)
@@ -89,10 +98,23 @@ component pairing, subject-specific presentations, and safe rendering without ra
 
 ## 5. Frontend architecture
 
-**Design tokens** (CSS variables via Tailwind theme): deep emerald (primary), warm ivory /
-parchment (backgrounds), muted gold (accents), dark scholarly navy (secondary/night mode),
-neutral reading surfaces. Restrained manuscript-inspired details and subtle geometric patterns;
-content over decoration; no cartoon style, no loud gradients.
+**Theming architecture — one design system, two selectable themes.** The platform ships two
+visual themes over a single shared component library (full specification:
+`UI_UX_DESIGN_SYSTEM.md`):
+
+- **Theme 1 — Classic Emerald Green and Gold (default):** deep emerald backgrounds, antique
+  gold accents, cream reading surfaces, subtle geometric Islamic ornamentation.
+- **Theme 3 — Modern Ivory and Blue (alternate):** light ivory backgrounds, scholarly navy and
+  blue accents, clean layouts, minimal ornamentation, excellent long-form reading.
+
+Implementation: every colour, ornament density and surface value is a **CSS custom property**
+defined per theme; `<html data-theme="emerald" | "ivory">` swaps the token set. Components
+consume tokens only — never raw colour values — so both themes render identical content,
+navigation, functionality and responsive behaviour. The choice is a persisted user preference
+(`UserProfiles.theme`, Theme 1 default for visitors) applied server-side from the profile or a
+signed cookie; a blocking inline script prevents a flash of the wrong theme. Night reading mode
+is a reading-surface token overlay available in both themes, not a third theme. Reference
+mockups live in `docs/design-references/`.
 
 **Typography.**
 
@@ -172,21 +194,47 @@ while critical tests fail (checkpoint rule).
 - **Environment:** `DATABASE_URL`, `SESSION_SECRET`, storage credentials via environment variables only; a `.env.example` documents required keys without real values. Secrets are never committed.
 - **Operations:** error logging; health checks; DB backup procedures; search indexing step after content publication.
 
-## 11. Project structure
+## 11. Project structure (complete)
 
 ```
-docs/                     architecture documents (this folder)
-prisma/                   schema.prisma + migrations/
-public/fonts/             Nastaliq, Naskh, Latin fonts (self-hosted)
-src/app/(public)/         home, about, curricula, subjects, books, teachers, resources, contact, legal
-src/app/(student)/        dashboard, enrolment, lesson reader, library, examinations, planner
-src/app/(admin)/          dashboard, curriculum, books, lessons editor, review queues, questions, reports
-src/components/           design system (buttons, cards, callouts, arabic-block, urdu-block, reader, …)
-src/lib/                  constants, zod schemas, permissions, i18n, fonts
-src/server/              services + repositories + auth
-scripts/                  seed, bulk-import validation, verification reports
-tests/                    unit / integration / e2e
+docs/                         architecture documents (this folder, 8 files)
+docs/design-references/       UI mockups (emerald theme, dashboards, ivory/blue theme)
+prisma/                       schema.prisma + migrations/ + seed scripts
+public/
+  fonts/                      Nastaliq, Naskh, Latin fonts (self-hosted woff2 subsets)
+  images/                     ornaments, patterns, static imagery
+src/
+  app/
+    layout.tsx                RTL root (lang="ur" dir="rtl"), theme + font providers
+    (public)/                 home, about, curricula, programmes, subjects, books,
+                              teachers, resources, contact, legal pages
+    (student)/                dashboard, enrolment, reader/, library, examinations,
+                              planner, notes, vocabulary
+    (admin)/                  dashboard, curriculum/, books/, lessons editor/,
+                              review queues/, questions/, reports/, import/
+    api/                      route handlers where needed alongside server actions
+  components/
+    ui/                       design-system primitives (button, card, table, modal, …)
+    theme/                    ThemeProvider, ThemeSwitcher, ornament components
+    reader/                   arabic-block, urdu-block, explanation, exercises, reader chrome
+    admin/                    admin tables, workflow chips, review threads
+  lib/
+    constants/                allowed status values, roles, permissions (single source of truth)
+    validation/               Zod schemas
+    i18n/                     language/direction utilities, mixed-run isolation helpers
+    fonts.ts
+  server/
+    auth/                     session, password hashing, RBAC checks
+    services/                 curriculum, content, enrolment, progress, assessment,
+                              review, library, search, audit
+    repositories/             Prisma wrappers, typed queries
+scripts/                      seed, bulk-import validation, verification reports
+tests/                        unit / integration / e2e / visual
+uploads/                      dev file-storage fallback (gitignored)
 ```
+
+Theme tokens live in `src/app/[theme].css` token files consumed through the Tailwind theme; the
+two themes are data files, not component forks.
 
 ## 12. Key decisions (ADR summary)
 
@@ -199,3 +247,5 @@ tests/                    unit / integration / e2e
 | ADR-5 | Database-backed RBAC permissions | Role changes without code changes (CMS-editable) |
 | ADR-6 | Search behind a provider-abstracted service | Postgres FTS in production, portable dev fallback |
 | ADR-7 | Self-hosted fonts | Correct Nastaliq/Naskh rendering independent of third-party CDNs |
+| ADR-8 | Two themes as CSS-token sets over one component library | Emerald/Gold (default) and Ivory/Blue (alternate) share content, navigation and behaviour by construction; theming is a palette concern, never a component fork |
+| ADR-9 | No dependency beyond the §2 table without a recorded reason | Prompt 1 rule: do not install unnecessary dependencies or overcomplicate the initial architecture |

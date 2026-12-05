@@ -28,7 +28,7 @@ features.
 
 | Milestone | Phase / Prompt | Scope | Gate to pass (checkpoint) |
 |---|---|---|---|
-| **M1 — Architecture & design system** | Phase 1 · Prompts 1–2 | This document set; design tokens, fonts, component library, all 16 screens as working pages, RTL/responsive verification | Implementation + Frontend rows of checkpoint table |
+| **M1 — Architecture & design system** | Phase 1 · Prompts 1–2 | The eight initiation documents (overview, product requirements, technical/database/curriculum architecture, UI/UX design system, roadmap, academic integrity); shared design system with **both selectable themes** (Emerald & Gold default, Ivory & Blue alternate), fonts, component library, all 16 screens as working pages, RTL/responsive verification in both themes | Implementation + Frontend rows of checkpoint table |
 | **M2 — Database, backend, auth** | Phase 1 · Prompt 3 | Full Prisma schema (all entity groups), migrations, auth + 9-role RBAC, services/APIs, validation, audit logs, tests | Database + Backend + Testing |
 | **M3 — Public website** | Phase 2 · Prompt 4 | Urdu RTL navigation, homepage, all public pages, dynamic backend data, SEO/sitemap, mobile verification | Implementation + Frontend + Preservation |
 | **M4 — Curricula structures** | Phase 2 · Prompt 5 | All five programmes, stages, years, subjects, mappings, comparison system, validation records | Database + Documentation |
@@ -95,7 +95,8 @@ next phase.
 1. **Technical:** all pages, APIs, auth flows, security headers, backups, logging, production
    build and deployment verified; no secrets in the repo.
 2. **Website:** every public/student/admin page functional and responsive at mobile/tablet/
-   desktop; RTL rendering correct; zero horizontal overflow.
+   desktop; RTL rendering correct; zero horizontal overflow; **both themes selectable with
+   identical content, navigation, functionality and responsive behaviour** (Theme 1 default).
 3. **Programmes:** each of the five programmes independently verified — year counts, stages,
    subjects, books, chapters, prerequisites, examinations; no programme's curriculum displayed
    inside another; institutional vs Academy-designed labels correct.
