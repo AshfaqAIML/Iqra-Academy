@@ -175,10 +175,16 @@ model Institution {
 }
 
 model CurriculumAuthority {
-  id            String  @id @default(cuid())
+  id            String    @id @default(cuid())
   authorityType String // INSTITUTIONAL | ACADEMY_DESIGNED (constants/curriculum)
   institutionId String?
-  evidenceUr    String?
+  /// Source of every institutional syllabus (Prompt 5 §Validation)
+  evidenceUr           String?
+  sourcePublicationUr String? // publication / document reference
+  sourceUrl           String? // official URL of the syllabus
+  sourceAcademicYear  String? // academic year of the source document
+  verificationStatus  String    @default("PENDING") // PENDING | VERIFIED | RESEARCHING
+  verifiedAt          DateTime?
 
   institution Institution?      @relation(fields: [institutionId], references: [id], onDelete: SetNull)
   versions    CurriculumVersion[]
@@ -197,6 +203,10 @@ model CurriculumProgram {
   recognitionStatusUr String?
   targetLearnerUr     String? // public programme card (Prompt 4 §2)
   academicLevelUr     String? // public programme card (Prompt 4 §2)
+  /// Prompt 5 §Curriculum comparison rows
+  entryRequirementsUr    String?
+  depthOfStudyUr         String?
+  completionRequirementsUr String?
   descriptionUr       String
   structureStatusUr   String?
   createdAt           DateTime  @default(now())
@@ -276,6 +286,10 @@ model AcademicYear {
   focusUr              String?
   objectivesUr         String?
   completionCriteriaUr String?
+  /// Prompt 5 §Year-by-year — revision units, exam structure, planned hours
+  revisionUnitsUr      String?
+  examinationsUr       String? // internal + annual examination structure
+  totalLearningHours   Int? // planned hours (sum of subject hours when null)
 
   program  CurriculumProgram     @relation(fields: [programId], references: [id], onDelete: Cascade)
   stage    AcademicStage?        @relation(fields: [stageId], references: [id], onDelete: SetNull)

@@ -1,7 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getProgramme, booksForSubjects, staticParams } from "@/server/queries/catalog";
+import {
+  getProgramme,
+  getProgrammeValidation,
+  booksForSubjects,
+  staticParams,
+} from "@/server/queries/catalog";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { Callout } from "@/components/ui/Callout";
 
@@ -33,6 +38,9 @@ export default async function ProgrammePage({ params }: Props) {
   // Catalogue books of the subjects this programme teaches (the detailed
   // year-by-year prescribed-book tables arrive with the verified curriculum).
   const programmeBooks = subjectIds.length ? await booksForSubjects(subjectIds) : [];
+  const validation = await getProgrammeValidation(slug);
+  const activeVersion = validation?.versions.find((v) => v.status === "ACTIVE");
+  const authority = activeVersion?.authority;
 
   return (
     <div dir="rtl" lang="ur">
@@ -82,6 +90,103 @@ export default async function ProgrammePage({ params }: Props) {
           <Callout variant="important" title="نصابی ڈھانچے کی موجودہ حالت">
             {programme.structureStatusUr}
           </Callout>
+        )}
+
+        {/* Prompt 5 — entry, depth, completion + source validation card */}
+        <div className="mt-8 grid gap-4 lg:grid-cols-3">
+          {programme.entryRequirementsUr && (
+            <section className="rounded-lg border border-line bg-surface-raised p-5 shadow-card">
+              <h2 className="text-base font-bold text-primary">شرائطِ داخلہ</h2>
+              <p className="mt-2 text-sm leading-7 text-ink-muted">{programme.entryRequirementsUr}</p>
+            </section>
+          )}
+          {programme.depthOfStudyUr && (
+            <section className="rounded-lg border border-line bg-surface-raised p-5 shadow-card">
+              <h2 className="text-base font-bold text-primary">مطالعے کی گہرائی اور حدود</h2>
+              <p className="mt-2 text-sm leading-7 text-ink-muted">{programme.depthOfStudyUr}</p>
+            </section>
+          )}
+          {programme.completionRequirementsUr && (
+            <section className="rounded-lg border border-line bg-surface-raised p-5 shadow-card">
+              <h2 className="text-base font-bold text-primary">تکمیلی تقاضے</h2>
+              <p className="mt-2 text-sm leading-7 text-ink-muted">{programme.completionRequirementsUr}</p>
+            </section>
+          )}
+        </div>
+
+        <div className="mt-4 flex flex-wrap gap-3">
+          <Link
+            href={`/programmes/${slug}/curriculum`}
+            className="rounded-md bg-accent px-5 py-2 text-base font-bold text-white hover:bg-accent-strong"
+          >
+            مکمل نصابی دستاویز دیکھیں
+          </Link>
+          <Link
+            href="/curricula/compare"
+            className="rounded-md border border-primary/40 px-5 py-2 text-base font-bold text-primary hover:bg-primary/5"
+          >
+            تمام پروگراموں کا موازنہ
+          </Link>
+        </div>
+
+        {/* Source validation record */}
+        {authority && (
+          <section className="mt-8 rounded-lg border border-line bg-surface-alt/60 px-5 py-4">
+            <h2 className="text-base font-bold text-primary">
+              نصاب کا ماخذ و تصدیق
+            </h2>
+            <dl className="mt-2 grid gap-2 text-sm leading-7 md:grid-cols-2">
+              <div>
+                <dt className="font-bold text-ink">نصابی نوعیت:</dt>
+                <dd className="text-ink-muted">
+                  {authority.authorityType === "INSTITUTIONAL"
+                    ? "ادارہ جاتی تصدیق شدہ نصاب"
+                    : "اکیڈمی کا مرتب کردہ نقشہ"}
+                </dd>
+              </div>
+              <div>
+                <dt className="font-bold text-ink">تصدیقی حالت:</dt>
+                <dd className="text-ink-muted">
+                  {authority.verificationStatus === "VERIFIED"
+                    ? "تصدیق شدہ"
+                    : authority.verificationStatus === "RESEARCHING"
+                      ? "تحقیق جاری"
+                      : "زیرِ جائزہ"}
+                </dd>
+              </div>
+              {authority.sourcePublicationUr && (
+                <div className="md:col-span-2">
+                  <dt className="font-bold text-ink">سورس دستاویز:</dt>
+                  <dd className="text-ink-muted">{authority.sourcePublicationUr}</dd>
+                </div>
+              )}
+              {authority.evidenceUr && (
+                <div className="md:col-span-2">
+                  <dt className="font-bold text-ink">وضاحت:</dt>
+                  <dd className="text-ink-muted">{authority.evidenceUr}</dd>
+                </div>
+              )}
+              {authority.sourceUrl && (
+                <div className="md:col-span-2">
+                  <dt className="font-bold text-ink">ماخذ:</dt>
+                  <dd>
+                    <a
+                      href={authority.sourceUrl}
+                      dir="ltr"
+                      className="font-latin break-all text-accent hover:underline"
+                      rel="noopener noreferrer"
+                      target="_blank"
+                    >
+                      {authority.sourceUrl}
+                    </a>
+                  </dd>
+                </div>
+              )}
+            </dl>
+            {activeVersion?.notesUr && (
+              <p className="mt-2 text-xs leading-6 text-ink-muted">{activeVersion.notesUr}</p>
+            )}
+          </section>
         )}
       </div>
 

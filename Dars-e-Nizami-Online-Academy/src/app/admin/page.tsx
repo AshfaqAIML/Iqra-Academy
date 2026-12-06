@@ -124,6 +124,9 @@ async function AdminDashboard() {
             <Link href="/admin/editor" className="rounded-lg border border-primary/40 bg-primary/5 px-4 py-3 text-center text-base font-bold text-primary hover:bg-primary/10">
               سبق ترتیب دیجیے
             </Link>
+            <Link href="/admin/curriculum" className="rounded-lg border border-primary/40 bg-primary/5 px-4 py-3 text-center text-base font-bold text-primary hover:bg-primary/10">
+              نصابی انتظام
+            </Link>
             <Link href="/library" className="rounded-lg border border-line bg-surface-raised px-4 py-3 text-center text-base hover:border-primary/40">
               کتب کا انتظام
             </Link>

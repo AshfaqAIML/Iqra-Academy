@@ -1,8 +1,8 @@
 import { prisma } from "@/server/db";
-import { handle, ok, readJson } from "@/server/http";
+import { handle, ok, readJson, ApiError } from "@/server/http";
 import { requirePermission } from "@/server/auth/guards";
 import { currentUser } from "@/server/auth/session";
-import { programCreateSchema } from "@/lib/validation/curriculum";
+import { programCreateSchema, programUpdateSchema } from "@/lib/validation/curriculum";
 import { audit } from "@/server/audit";
 import { clientIp } from "@/server/rate-limit";
 
@@ -61,5 +61,38 @@ export async function POST(request: Request) {
     });
 
     return ok({ program }, { status: 201 });
+  });
+}
+
+/**
+ * PUT /api/admin/curriculum/programs — update programme comparison fields
+ * (Prompt 5: entry requirements, depth of study, completion requirements).
+ */
+export async function PUT(request: Request) {
+  return handle(async () => {
+    const user = await requirePermission(await currentUser(), "curriculum.update");
+    const body = programUpdateSchema.parse(await readJson(request));
+
+    const existing = await prisma.curriculumProgram.findFirst({
+      where: { id: body.id, deletedAt: null },
+    });
+    if (!existing) throw new ApiError(404, "NOT_FOUND", "پروگرام موجود نہیں");
+
+    const { id, ...fields } = body;
+    const program = await prisma.curriculumProgram.update({
+      where: { id },
+      data: Object.fromEntries(Object.entries(fields).filter(([, v]) => v !== undefined)),
+    });
+
+    await audit({
+      actorId: user.id,
+      action: "curriculum.program.update",
+      entityType: "CurriculumProgram",
+      entityId: program.id,
+      detail: { fields: Object.keys(fields) },
+      ip: clientIp(request.headers),
+    });
+
+    return ok({ program });
   });
 }

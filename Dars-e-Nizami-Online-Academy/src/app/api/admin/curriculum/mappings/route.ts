@@ -2,7 +2,7 @@ import { prisma } from "@/server/db";
 import { handle, ok, readJson, ApiError } from "@/server/http";
 import { requirePermission } from "@/server/auth/guards";
 import { currentUser } from "@/server/auth/session";
-import { mappingCreateSchema, prerequisiteCreateSchema } from "@/lib/validation/curriculum";
+import { mappingCreateSchema, prerequisiteCreateSchema, mappingUpdateSchema } from "@/lib/validation/curriculum";
 import { audit } from "@/server/audit";
 import { clientIp } from "@/server/rate-limit";
 
@@ -68,5 +68,39 @@ export async function PUT(request: Request) {
       ip: clientIp(request.headers),
     });
     return ok({ prerequisite }, { status: 201 });
+  });
+}
+
+/**
+ * PATCH /api/admin/curriculum/mappings — update a subject mapping's
+ * objectives, learning hours or assessment requirements (Prompt 5).
+ */
+export async function PATCH(request: Request) {
+  return handle(async () => {
+    const user = await requirePermission(await currentUser(), "curriculum.update");
+    const body = mappingUpdateSchema.parse(await readJson(request));
+
+    const existing = await prisma.programSubjectMapping.findUnique({
+      where: { id: body.id },
+      include: { academicYear: { select: { yearNumber: true } } },
+    });
+    if (!existing) throw new ApiError(404, "NOT_FOUND", "مضمون کا نقشہ موجود نہیں");
+
+    const { id, ...fields } = body;
+    const mapping = await prisma.programSubjectMapping.update({
+      where: { id },
+      data: Object.fromEntries(Object.entries(fields).filter(([, v]) => v !== undefined)),
+    });
+
+    await audit({
+      actorId: user.id,
+      action: "curriculum.mapping.update",
+      entityType: "ProgramSubjectMapping",
+      entityId: mapping.id,
+      detail: { fields: Object.keys(fields) },
+      ip: clientIp(request.headers),
+    });
+
+    return ok({ mapping });
   });
 }

@@ -349,6 +349,85 @@ async function main() {
     record("shared-book", "chapters from another book → 400", badChapters.status === 400 && badChapters.json?.code === "CHAPTER_BOOK_MISMATCH");
   }
 
+  /* ---------- 6c. curriculum management endpoints (Prompt 5) ---------- */
+  console.log("6c) Curriculum management — year/mapping/program/authority updates");
+  {
+    // a fresh year inside the test programme (section 6's year ids are block-scoped)
+    const year6c = await api("POST", "/api/admin/curriculum/years", {
+      cookie: adminCookie,
+      body: { programId: programSeven, yearNumber: 2, titleUr: "دوسرا سال (انتظامی جانچ)" },
+    });
+    const yearId = year6c.json?.data?.year?.id;
+    record("curriculum-mgmt", "test year created for management checks", year6c.status === 201 && Boolean(yearId));
+    // PUT years — auth, validation and update
+    const yearAnon = await api("PUT", "/api/admin/curriculum/years", {
+      body: { id: yearId, objectivesUr: "غلط کوشش" },
+    });
+    record("curriculum-mgmt", "unauthenticated PUT years → 401", yearAnon.status === 401);
+    const yearStudent = await api("PUT", "/api/admin/curriculum/years", {
+      cookie: cookieA,
+      body: { id: yearId, objectivesUr: "طالب علم کی کوشش" },
+    });
+    record("curriculum-mgmt", "student PUT years → 403", yearStudent.status === 403 && yearStudent.json?.code === "FORBIDDEN");
+    const yearUpdate = await api("PUT", "/api/admin/curriculum/years", {
+      cookie: adminCookie,
+      body: { id: yearId, objectivesUr: "سات سالہ کا پہلا سال — ترمیم شدہ مقاصد", revisionUnitsUr: "مراجعہ یونٹ (ترمیم)", examinationsUr: "داخلی و سالانہ امتحانات (ترمیم)", completionCriteriaUr: "تکمیلی معیار (ترمیم)", totalLearningHours: 500 },
+    });
+    record(
+      "curriculum-mgmt",
+      "admin PUT years → 200 with all curriculum fields",
+      yearUpdate.status === 200 && yearUpdate.json?.data?.year?.objectivesUr?.includes("ترمیم شدہ"),
+    );
+    const yearInvalid = await api("PUT", "/api/admin/curriculum/years", {
+      cookie: adminCookie,
+      body: { id: yearId, totalLearningHours: 99999 },
+    });
+    record("curriculum-mgmt", "PUT years out-of-range hours → 400", yearInvalid.status === 400);
+
+    // PATCH mappings
+    const mapUpdate = await api("PATCH", "/api/admin/curriculum/mappings", {
+      cookie: adminCookie,
+      body: { id: mappingSeven, objectivesUr: "ترمیم شدہ مضمونی مقاصد", learningHours: 120, assessmentRequirementsUr: "ترمیم شدہ جانچ" },
+    });
+    record(
+      "curriculum-mgmt",
+      "admin PATCH mappings → 200 (objectives/hours/assessment)",
+      mapUpdate.status === 200 && mapUpdate.json?.data?.mapping?.learningHours === 120,
+    );
+    const mapBad = await api("PATCH", "/api/admin/curriculum/mappings", {
+      cookie: adminCookie,
+      body: { id: mappingSeven, learningHours: 0 },
+    });
+    record("curriculum-mgmt", "PATCH mappings zero hours → 400", mapBad.status === 400);
+
+    // PUT programs (comparison fields)
+    const progUpdate = await api("PUT", "/api/admin/curriculum/programs", {
+      cookie: adminCookie,
+      body: { id: programSeven, entryRequirementsUr: "ترمیم شدہ شرائطِ داخلہ", depthOfStudyUr: "ترمیم شدہ گہرائی", completionRequirementsUr: "ترمیم شدہ تکمیل" },
+    });
+    record(
+      "curriculum-mgmt",
+      "admin PUT programs → 200 (entry/depth/completion)",
+      progUpdate.status === 200 && progUpdate.json?.data?.program?.entryRequirementsUr?.includes("ترمیم شدہ"),
+    );
+
+    // Authorities — GET list + PUT validation (fake id → 404; anon → 401)
+    const authAnon = await api("GET", "/api/admin/curriculum/authorities");
+    record("curriculum-mgmt", "unauthenticated GET authorities → 401", authAnon.status === 401);
+    const authList = await api("GET", "/api/admin/curriculum/authorities", { cookie: adminCookie });
+    record("curriculum-mgmt", "admin GET authorities → 200 list", authList.status === 200 && Array.isArray(authList.json?.data?.authorities));
+    const authFake = await api("PUT", "/api/admin/curriculum/authorities", {
+      cookie: adminCookie,
+      body: { id: "nonexistent-id", verificationStatus: "VERIFIED" },
+    });
+    record("curriculum-mgmt", "PUT authorities unknown id → 404", authFake.status === 404 && authFake.json?.code === "NOT_FOUND");
+    const authBad = await api("PUT", "/api/admin/curriculum/authorities", {
+      cookie: adminCookie,
+      body: { id: "x", verificationStatus: "NOT_A_STATUS" },
+    });
+    record("curriculum-mgmt", "PUT authorities invalid status → 400", authBad.status === 400);
+  }
+
   /* ---------- 7. lesson lifecycle & publication ---------- */
   console.log("7) Lesson lifecycle (state machine)");
   let publishedLessonId;

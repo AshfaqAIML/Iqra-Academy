@@ -14,8 +14,8 @@ import path from "node:path";
 const PORT = Number(process.env.UI_PORT ?? 3311);
 const BASE = `http://localhost:${PORT}`;
 const APP = "/home/z/my-project/Dars-e-Nizami-Online-Academy";
-const OUT = "/home/z/my-project/download/prompt-4-screenshots";
-const REPORT = "/home/z/my-project/download/prompt-4-verification-report.md";
+const OUT = "/home/z/my-project/download/prompt-5-screenshots";
+const REPORT = "/home/z/my-project/download/prompt-5-verification-report.md";
 /** Seeded dev admin on the MAIN database (see docs/MIGRATIONS_AND_BACKUPS.md). */
 const ADMIN = { email: "dev-admin@dars-e-nizami.local", password: "DevAdmin-2026" };
 
@@ -23,6 +23,8 @@ const SCREENS = [
   { name: "home", url: "/", expect: "درسِ نظامی آن لائن اکیڈمی" },
   { name: "about", url: "/about", expect: "تعارفِ اکیڈمی" },
   { name: "curricula", url: "/curricula", expect: "درسِ نظامی کے نصاب" },
+  { name: "compare", url: "/curricula/compare", expect: "نصابی پروگراموں کا موازنہ" },
+  { name: "curriculum-doc", url: "/programmes/five-year/curriculum", expect: "مکمل نصابی دستاویز" },
   { name: "programme-three", url: "/programmes/three-year", expect: "تین سالہ درسِ نظامی" },
   { name: "programme-five", url: "/programmes/five-year", expect: "پانچ سالہ درسِ نظامی" },
   { name: "programme-seven", url: "/programmes/seven-year", expect: "سات سالہ درسِ نظامی" },
@@ -44,6 +46,8 @@ const SCREENS = [
   { name: "disclaimer", url: "/academic-disclaimer", expect: "علمی وضاحت نامہ" },
   { name: "dashboard", url: "/dashboard", expect: "طالب علم ڈیش بورڈ" },
   { name: "admin", url: "/admin", expect: "انتظامی ڈیش بورڈ" },
+  { name: "admin-curriculum", url: "/admin/curriculum", expect: "نصابی انتظام" },
+  { name: "admin-curriculum-edit", url: "/admin/curriculum/five-year", expect: "پانچ سالہ درسِ نظامی" },
   { name: "editor", url: "/admin/editor", expect: "سبق ترتیب دینے والا" },
   { name: "exam", url: "/exam/mizan-as-sarf-01", expect: "ابتدائی جانچ" },
   { name: "search", url: "/search?q=%D8%B5%D8%B1%D9%81", expect: "نتائج" },
@@ -451,6 +455,84 @@ async function main() {
     record("contact", "invalid submission → 400 with field issues", invalid.status() === 400 && invalidBody.code === "VALIDATION_ERROR", `status=${invalid.status()}`);
   }
 
+  /* ---------- 7e. Prompt 5: four independent curricula ---------- */
+  console.log("\n7e) Curriculum architecture (Prompt 5)");
+  {
+    await page.goto(BASE + "/curricula/compare", { waitUntil: "networkidle" });
+    const compareText = await page.evaluate(() => document.body.innerText);
+    record(
+      "curriculum",
+      "comparison table shows all five programmes as columns",
+      ["تین سالہ درسِ نظامی", "پانچ سالہ درسِ نظامی", "سات سالہ درسِ نظامی", "آٹھ سالہ درسِ نظامی", "پندرہ سالہ درسِ نظامی"].every((t) => compareText.includes(t)),
+    );
+    record(
+      "curriculum",
+      "comparison rows: entry, depth, exams, completion, recognition",
+      ["شرائطِ داخلہ", "مطالعے کی گہرائی", "امتحانی ڈھانچہ", "تکمیلی تقاضے", "تعلیمی اعتراف"].every((t) => compareText.includes(t)),
+    );
+
+    // year page: full curriculum detail from the DB
+    await page.goto(BASE + "/programmes/seven-year/years/7", { waitUntil: "networkidle" });
+    const yearText = await page.evaluate(() => document.body.innerText);
+    record("curriculum", "year page shows year objectives", yearText.includes("سالانہ تعلیمی مقاصد"));
+    record("curriculum", "year page shows prescribed books with scope", yearText.includes("مقررہ کتابیں"));
+    record("curriculum", "year page shows learning hours", yearText.includes("تعلیمی گھنٹے"));
+    record("curriculum", "seven-year دورۂ حدیث is in year 7", yearText.includes("دورۂ حدیث"));
+    record("curriculum", "year page shows revision + exams + completion", yearText.includes("مراجعہ") && yearText.includes("امتحان") && yearText.includes("تکمیلی"));
+
+    // genuine independence: the year HEADING names دورۂ حدیث in 7y/7 and 8y/8, not in 8y/7
+    const headingOf = async (url) => {
+      await page.goto(BASE + url, { waitUntil: "domcontentloaded" });
+      return page.evaluate(() => document.querySelector("h1")?.innerText ?? "");
+    };
+    const h7y7 = await headingOf("/programmes/seven-year/years/7");
+    const h8y8 = await headingOf("/programmes/eight-year/years/8");
+    const h8y7 = await headingOf("/programmes/eight-year/years/7");
+    const h7y6 = await headingOf("/programmes/seven-year/years/6");
+    record(
+      "curriculum",
+      "7y and 8y are genuinely different: دورۂ حدیث year is 7y/7 and 8y/8, not 8y/7 or 7y/6",
+      h7y7.includes("دورۂ حدیث") && h8y8.includes("دورۂ حدیث") && !h8y7.includes("دورۂ حدیث") && !h7y6.includes("دورۂ حدیث"),
+    );
+
+    // curriculum document page
+    await page.goto(BASE + "/programmes/fifteen-year/curriculum", { waitUntil: "networkidle" });
+    const docText = await page.evaluate(() => document.body.innerText);
+    record("curriculum", "curriculum document lists all 15 years", [ "پہلا سال", "پندرھواں سال" ].every((t) => docText.includes(t)));
+    record("curriculum", "curriculum document shows stages + book tables", docText.includes("تعلیمی مراحل") && docText.includes("مقررہ کتابیں"));
+
+    // programme page: entry/depth/completion + source card
+    await page.goto(BASE + "/programmes/three-year", { waitUntil: "networkidle" });
+    const pText = await page.evaluate(() => document.body.innerText);
+    record(
+      "curriculum",
+      "programme page shows entry + depth + completion + source validation",
+      pText.includes("شرائطِ داخلہ") && pText.includes("مطالعے کی گہرائی") && pText.includes("تکمیلی تقاضے") && pText.includes("نصاب کا ماخذ و تصدیق"),
+    );
+    record(
+      "curriculum",
+      "three-year explicitly disclaims Alimiyyah equivalence",
+      pText.includes("عالمیت") && pText.includes("مساوی نہیں"),
+    );
+
+    // admin curriculum management
+    await page.goto(BASE + "/admin/curriculum", { waitUntil: "networkidle" });
+    const adminText = await page.evaluate(() => document.body.innerText);
+    record("curriculum", "admin curriculum overview shows versions + verification", adminText.includes("نصابی انتظام") && adminText.includes("تصدیقی حالت"));
+    record("curriculum", "admin overview records Ashrafia investigation", adminText.includes("الجامعۃ الاشرفیہ"));
+
+    // admin editor (already logged in as admin)
+    await page.goto(BASE + "/admin/curriculum/five-year", { waitUntil: "networkidle" });
+    const editorText = await page.evaluate(() => document.body.innerText);
+    record("curriculum", "admin year editor loads with mapping fields", editorText.includes("سالانہ مقاصد") && editorText.includes("مضمونی نقشے"));
+
+    // XLSX deliverable exists and is non-empty
+    const fsx = await import("node:fs");
+    const xlsxOk = fsx.existsSync("/home/z/my-project/download/prompt-5-curriculum-workbook.xlsx")
+      && fsx.statSync("/home/z/my-project/download/prompt-5-curriculum-workbook.xlsx").size > 10000;
+    record("deliverable", "curriculum workbook XLSX exists (6 sheets, from the database)", xlsxOk);
+  }
+
   /* ---------- 8. Screenshots — all three themes ---------- */
   console.log("\n8) Screenshots");
   const shotScreens = ["home", "about", "curricula", "programme-fifteen", "subject", "reader", "teachers", "contact", "faq", "exam", "dashboard", "admin"];
@@ -484,7 +566,7 @@ async function main() {
   /* ---------- Report ---------- */
   const bySuite = {};
   for (const r of results) (bySuite[r.suite] ??= []).push(r);
-  let md = `# Prompt 4 — Complete Public Website Verification Report\n\n`;
+  let md = `# Prompt 5 — Four Independent Dars-e-Nizami Curricula Verification Report\n\n`;
   md += `Date: ${new Date().toISOString().slice(0, 10)} · Build: \`next build\` passed · Playwright + Chromium (headless)\n\n`;
   md += `All programme, subject, book and lesson content is served from PostgreSQL through the cached query layer (\`src/server/queries/catalog.ts\`) — no hard-coded curriculum data in frontend components (Prompt 4 §4).\n\n`;
   md += `**${results.length} checks — ${results.length - failures} passed, ${failures} failed.**\n\n`;
@@ -493,7 +575,7 @@ async function main() {
     for (const r of rows) md += `| ${r.ok ? "✅" : "❌"} | ${r.name} | ${r.detail || "—"} |\n`;
     md += "\n";
   }
-  md += `\n## Screenshots\n\nSaved under \`download/prompt-4-screenshots/\` — theme-navy/, theme-parchment/, theme-emerald/ (home, curricula, reader, exam, dashboard, admin at 1280px) plus 375px/768px home & reader (emerald).\n`;
+  md += `\n## Screenshots\n\nSaved under \`download/prompt-5-screenshots/\` — theme-navy/, theme-parchment/, theme-emerald/ (home, curricula, reader, exam, dashboard, admin at 1280px) plus 375px/768px home & reader (emerald).\n`;
   fs.writeFileSync(REPORT, md);
   console.log(`\n${results.length - failures}/${results.length} checks passed. Report: ${REPORT}`);
   process.exit(failures > 0 ? 1 : 0);

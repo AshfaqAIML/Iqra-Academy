@@ -1,8 +1,8 @@
 # Prompt 3 — Backend, Database & Authentication Verification Report
 
-Database: **real embedded PostgreSQL 19** (disposable test DB `darsacademy_test`) · Prisma 7.10.1 · 65 checks
+Database: **real embedded PostgreSQL 19** (disposable test DB `darsacademy_test`) · Prisma 7.10.1 · 77 checks
 
-**65/65 checks passed.**
+**77/77 checks passed.**
 
 ## health
 
@@ -70,14 +70,31 @@ Database: **real embedded PostgreSQL 19** (disposable test DB `darsacademy_test`
 | ✅ | global book created once | — |
 | ✅ | 3 canonical chapters on the shared book | — |
 | ✅ | translation without its Arabic block → 400 | — |
-| ✅ | lesson created with paired Arabic+translation blocks | 201 {"ok":true,"data":{"lesson":{"id":"cmxbymv2j001yroqauvt4ynnw","uniqueLessonCode":"SARF-TEST-01","bookId":"cmxbymuyr001froqao3gut7kn","chapterId":null,"moduleId":null,"subjectId":"cmxbymtlh0032qoqa3s0oy1bp","orderIndex":1,"titleUr":"تعریفِ علمِ صرف — ٹیسٹ","est |
+| ✅ | lesson created with paired Arabic+translation blocks | 201 {"ok":true,"data":{"lesson":{"id":"cmxc1d0hn00232rqaq6mi5r1y","uniqueLessonCode":"SARF-TEST-01","bookId":"cmxc1d0aa001f2rqaoyk6duuk","chapterId":null,"moduleId":null,"subjectId":"cmxc1cysv00321xqaf61j7k4x","orderIndex":1,"titleUr":"تعریفِ علمِ صرف — ٹیسٹ","est |
 
 ## shared-book
 
 | نتیجہ | Check | Detail |
 |---|---|---|
-| ✅ | same book mapped to both programmes — no duplication, own chapters (3 vs 2) | bookId=gut7kn, ch7=3, ch8=2 |
+| ✅ | same book mapped to both programmes — no duplication, own chapters (3 vs 2) | bookId=k6duuk, ch7=3, ch8=2 |
 | ✅ | chapters from another book → 400 | — |
+
+## curriculum-mgmt
+
+| نتیجہ | Check | Detail |
+|---|---|---|
+| ✅ | test year created for management checks | — |
+| ✅ | unauthenticated PUT years → 401 | — |
+| ✅ | student PUT years → 403 | — |
+| ✅ | admin PUT years → 200 with all curriculum fields | — |
+| ✅ | PUT years out-of-range hours → 400 | — |
+| ✅ | admin PATCH mappings → 200 (objectives/hours/assessment) | — |
+| ✅ | PATCH mappings zero hours → 400 | — |
+| ✅ | admin PUT programs → 200 (entry/depth/completion) | — |
+| ✅ | unauthenticated GET authorities → 401 | — |
+| ✅ | admin GET authorities → 200 list | — |
+| ✅ | PUT authorities unknown id → 404 | — |
+| ✅ | PUT authorities invalid status → 400 | — |
 
 ## workflow
 

@@ -195,3 +195,39 @@
 2026-12-06 14:52:09.297 UTC [3606] DETAIL:  Signal sent by PID 3609, UID 1001.
 2026-12-06 14:52:09.398 UTC [1466] LOG:  checkpoint starting: fast force wait
 2026-12-06 14:52:09.399 UTC [1466] LOG:  checkpoint complete: fast force wait: wrote 12 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.001 s; sync files=13, longest=0.001 s, average=0.000 s; distance=6863 kB, estimate=6863 kB; lsn=0/077B1408, redo lsn=0/077B13B0
+2026-12-06 14:57:09.481 UTC [1466] LOG:  checkpoint starting: time
+2026-12-06 14:57:09.582 UTC [1466] LOG:  checkpoint complete: time: wrote 1 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.101 s, sync=0.001 s, total=0.102 s; sync files=2, longest=0.001 s, average=0.001 s; distance=3 kB, estimate=6177 kB; lsn=0/077B2098, redo lsn=0/077B2040
+2026-12-06 15:41:39.563 UTC [1466] LOG:  checkpoint starting: fast force wait
+2026-12-06 15:41:39.563 UTC [1466] LOG:  checkpoint complete: fast force wait: wrote 4 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.001 s; sync files=5, longest=0.001 s, average=0.000 s; distance=6647 kB, estimate=6647 kB; lsn=0/07E2FE78, redo lsn=0/07E2FE20
+2026-12-06 15:41:39.884 UTC [1466] LOG:  checkpoint starting: fast force wait
+2026-12-06 15:41:39.885 UTC [1466] LOG:  checkpoint complete: fast force wait: wrote 3 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 1 recycled; write=0.001 s, sync=0.001 s, total=0.001 s; sync files=4, longest=0.001 s, average=0.000 s; distance=6646 kB, estimate=6647 kB; lsn=0/084AD698, redo lsn=0/084AD640
+2026-12-06 15:46:39.978 UTC [1466] LOG:  checkpoint starting: time
+2026-12-06 15:46:43.286 UTC [1466] LOG:  checkpoint complete: time: wrote 33 buffers (0.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=3.308 s, sync=0.001 s, total=3.309 s; sync files=25, longest=0.001 s, average=0.001 s; distance=201 kB, estimate=6002 kB; lsn=0/084DFDC0, redo lsn=0/084DFD68
+2026-12-06 16:01:39.573 UTC [1466] LOG:  checkpoint starting: time
+2026-12-06 16:01:55.808 UTC [1466] LOG:  checkpoint complete: time: wrote 162 buffers (1.0%), wrote 2 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=16.235 s, sync=0.001 s, total=16.235 s; sync files=94, longest=0.001 s, average=0.000 s; distance=1156 kB, estimate=5518 kB; lsn=0/08601050, redo lsn=0/08600FC0
+2026-12-06 16:06:39.903 UTC [1466] LOG:  checkpoint starting: time
+2026-12-06 16:06:42.208 UTC [1466] LOG:  checkpoint complete: time: wrote 23 buffers (0.1%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=2.305 s, sync=0.001 s, total=2.306 s; sync files=10, longest=0.001 s, average=0.000 s; distance=138 kB, estimate=4980 kB; lsn=0/08623AC8, redo lsn=0/08623A70
+2026-12-06 16:08:27.706 UTC [5297] ERROR:  duplicate key value violates unique constraint "CurriculumProgram_familyKey_variantKey_key"
+2026-12-06 16:08:27.706 UTC [5297] DETAIL:  Key ("familyKey", "variantKey")=(C, SEVEN_YEAR) already exists.
+2026-12-06 16:08:27.706 UTC [5297] STATEMENT:  INSERT INTO "public"."CurriculumProgram" ("id","familyKey","variantKey","titleUr","titleEn","durationYears","classification","descriptionUr","createdAt","updatedAt") VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10) RETURNING "public"."CurriculumProgram"."id"
+2026-12-06 16:08:27.787 UTC [5297] ERROR:  duplicate key value violates unique constraint "ProgramSubjectMapping_academicYearId_subjectId_key"
+2026-12-06 16:08:27.787 UTC [5297] DETAIL:  Key ("academicYearId", "subjectId")=(cmxc1d07m00142rqa9bod5uxp, cmxc1cysv00321xqaf61j7k4x) already exists.
+2026-12-06 16:08:27.787 UTC [5297] STATEMENT:  INSERT INTO "public"."ProgramSubjectMapping" ("id","academicYearId","subjectId","sortOrder") VALUES ($1,$2,$3,$4) RETURNING "public"."ProgramSubjectMapping"."id", "public"."ProgramSubjectMapping"."academicYearId", "public"."ProgramSubjectMapping"."subjectId", "public"."ProgramSubjectMapping"."objectivesUr", "public"."ProgramSubjectMapping"."learningHours", "public"."ProgramSubjectMapping"."assessmentRequirementsUr", "public"."ProgramSubjectMapping"."sortOrder"
+2026-12-06 16:08:28.682 UTC [5299] FATAL:  terminating connection due to administrator command
+2026-12-06 16:08:28.682 UTC [5299] DETAIL:  Signal sent by PID 5304, UID 1001.
+2026-12-06 16:08:28.682 UTC [5298] FATAL:  terminating connection due to administrator command
+2026-12-06 16:08:28.682 UTC [5298] DETAIL:  Signal sent by PID 5304, UID 1001.
+2026-12-06 16:08:28.684 UTC [5300] FATAL:  terminating connection due to administrator command
+2026-12-06 16:08:28.684 UTC [5300] DETAIL:  Signal sent by PID 5304, UID 1001.
+2026-12-06 16:08:28.685 UTC [5303] FATAL:  terminating connection due to administrator command
+2026-12-06 16:08:28.685 UTC [5303] DETAIL:  Signal sent by PID 5304, UID 1001.
+2026-12-06 16:08:28.686 UTC [5301] FATAL:  terminating connection due to administrator command
+2026-12-06 16:08:28.686 UTC [5301] DETAIL:  Signal sent by PID 5304, UID 1001.
+2026-12-06 16:08:28.688 UTC [1466] LOG:  checkpoint starting: fast force wait
+2026-12-06 16:08:28.690 UTC [1466] LOG:  checkpoint complete: fast force wait: wrote 3 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=4, longest=0.001 s, average=0.001 s; distance=6880 kB, estimate=6880 kB; lsn=0/08CDBE08, redo lsn=0/08CDBDB0
+2026-12-06 16:13:28.789 UTC [1466] LOG:  checkpoint starting: time
+2026-12-06 16:13:30.298 UTC [1466] LOG:  checkpoint complete: time: wrote 15 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.506 s, sync=0.001 s, total=1.509 s; sync files=16, longest=0.001 s, average=0.001 s; distance=13 kB, estimate=6194 kB; lsn=0/08CDF458, redo lsn=0/08CDF400
+2026-12-06 16:18:28.393 UTC [1466] LOG:  checkpoint starting: time
+2026-12-06 16:18:29.396 UTC [1466] LOG:  checkpoint complete: time: wrote 10 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.003 s, sync=0.001 s, total=1.004 s; sync files=11, longest=0.001 s, average=0.001 s; distance=9 kB, estimate=5575 kB; lsn=0/08CE1A18, redo lsn=0/08CE19C0
+2026-12-06 16:23:28.450 UTC [1466] LOG:  checkpoint starting: time
+2026-12-06 16:23:29.355 UTC [1466] LOG:  checkpoint complete: time: wrote 9 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.904 s, sync=0.001 s, total=0.905 s; sync files=10, longest=0.001 s, average=0.001 s; distance=7 kB, estimate=5018 kB; lsn=0/08CE3660, redo lsn=0/08CE3608

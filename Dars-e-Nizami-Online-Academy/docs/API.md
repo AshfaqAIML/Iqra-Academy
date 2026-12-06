@@ -30,10 +30,14 @@ messages, machine-readable codes). Validation errors return 400 with
 | Method & path | Permission | Purpose |
 |---|---|---|
 | GET/POST `/api/admin/curriculum/programs` | `curriculum.create` | list / create programmes (unique family+variant) |
+| PUT `/api/admin/curriculum/programs` | `curriculum.update` | update comparison fields (entry / depth / completion, Prompt 5) |
 | POST `/api/admin/curriculum/years` | `curriculum.create` | academic year (yearNumber ≤ durationYears) |
+| PUT `/api/admin/curriculum/years` | `curriculum.update` | year curriculum fields (objectives, revision units, exam structure, hours, completion) |
 | POST `/api/admin/curriculum/mappings` | `curriculum.create` | programme-year ↔ subject mapping |
+| PATCH `/api/admin/curriculum/mappings` | `curriculum.update` | update mapping objectives / learning hours / assessment |
 | PUT `/api/admin/curriculum/mappings` | `curriculum.create` | prerequisite between mappings |
 | GET/POST `/api/admin/curriculum/mappings/book` | `curriculum.update` | **shared-book rule**: prescribe a global book with mapping-owned chapter coverage |
+| GET/PUT `/api/admin/curriculum/authorities` | `curriculum.create` / `curriculum.update` | source/verification records per programme syllabus (institution, publication, URL, academic year, verification status — Prompt 5 §Validation) |
 
 ## Admin — catalogue & content
 

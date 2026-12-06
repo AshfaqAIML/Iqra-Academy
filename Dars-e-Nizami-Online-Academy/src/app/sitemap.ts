@@ -13,6 +13,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "",
     "/about",
     "/curricula",
+    "/curricula/compare",
     "/subjects",
     "/library",
     "/teachers",
@@ -32,12 +33,20 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   return [
     ...staticPages,
-    ...programs.map((p) => ({
-      url: `${base}/programmes/${programmeSlug(p.familyKey, p.variantKey)}`,
-      lastModified: p.updatedAt,
-      changeFrequency: "monthly" as const,
-      priority: 0.9,
-    })),
+    ...programs.flatMap((p) => [
+      {
+        url: `${base}/programmes/${programmeSlug(p.familyKey, p.variantKey)}`,
+        lastModified: p.updatedAt,
+        changeFrequency: "monthly" as const,
+        priority: 0.9,
+      },
+      {
+        url: `${base}/programmes/${programmeSlug(p.familyKey, p.variantKey)}/curriculum`,
+        lastModified: p.updatedAt,
+        changeFrequency: "monthly" as const,
+        priority: 0.8,
+      },
+    ]),
     ...subjects.map((s) => ({
       url: `${base}/subjects/${s.slug}`,
       lastModified: s.updatedAt,

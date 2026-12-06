@@ -95,3 +95,21 @@ the CMS; backend, database and authentication arrive in Prompt 3.
   legacy URL redirects. 212/212 UI checks (30 screens × 5 widths, 3 themes,
   link crawl, SEO assertions, DB-content assertions) + 65/65 backend
   regression. See `download/prompt-4-verification-report.md`.
+- **M4 — Curricula structures: implemented.** All five programmes carry
+  complete year-by-year structures in the database: 173 subject mappings
+  (objectives, learning hours, assessment), 160 prescribed-book mappings with
+  study scope (49-book catalogue — only works with certain authorship, no
+  edition claims), 41 prerequisite mappings, and per-year objectives,
+  revision units, exam structure, completion criteria and hours. The 7-year
+  and 8-year variants are genuinely independent (different sequencing and
+  دورۂ حدیث placement — verified by test); 3y/5y are coherent condensed
+  pathways with explicit not-covered lists. Ashrafia's published 15-year
+  syllabus announcement is recorded (institution + source URL + RESEARCHING
+  authority); the stage structure remains a clearly-labelled proposed Academy
+  curriculum until the official document is verified — nothing is attributed
+  or fabricated. Dynamic comparison (`/curricula/compare`), per-programme
+  curriculum documents (`/programmes/[slug]/curriculum`), source-validation
+  cards, and an admin curriculum management interface. Deliverables:
+  `download/prompt-5-curriculum-workbook.xlsx` (6 sheets) and
+  `download/prompt-5-verification-report.md` — 252/252 UI checks, 77/77
+  backend checks.

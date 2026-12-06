@@ -25,6 +25,14 @@ export default async function CurriculaPage() {
           ہیں — سات سالہ اور آٹھ سالہ نصاب باہم مکمل طور پر مستقل اور الگ منتخب کیے
           جاتے ہیں۔
         </p>
+        <div className="mt-4 flex flex-wrap gap-3">
+          <Link
+            href="/curricula/compare"
+            className="rounded-md bg-accent px-5 py-2 text-base font-bold text-white hover:bg-accent-strong"
+          >
+            تمام پروگراموں کا موازنہ دیکھیں
+          </Link>
+        </div>
       </header>
 
       <div className="grid gap-5 md:grid-cols-2">

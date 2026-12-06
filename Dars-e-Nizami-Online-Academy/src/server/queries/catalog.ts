@@ -312,3 +312,115 @@ export async function staticParams() {
     lessonCodes: lessons.map((l) => l.uniqueLessonCode),
   };
 }
+
+/** Programme-year detail: mappings with objectives, hours, prerequisites,
+ *  prescribed books, revision/exam structure and completion criteria. */
+export async function getYearDetail(slug: string, yearNumber: number) {
+  "use cache";
+  cacheLife("hours");
+  const programme = await getProgramme(slug);
+  if (!programme) return null;
+  const year = programme.years.find((y) => y.yearNumber === yearNumber);
+  if (!year) return null;
+
+  const mappings = await prisma.programSubjectMapping.findMany({
+    where: { academicYearId: year.id },
+    include: {
+      subject: true,
+      prerequisites: {
+        include: {
+          prerequisiteMapping: {
+            include: {
+              subject: { select: { nameUr: true, slug: true } },
+              academicYear: { select: { yearNumber: true, titleUr: true } },
+            },
+          },
+        },
+      },
+      bookMappings: {
+        include: { book: { include: { author: { select: { nameUr: true } } } } },
+        orderBy: { orderIndex: "asc" },
+      },
+    },
+    orderBy: { sortOrder: "asc" },
+  });
+
+  return { programme, year, mappings };
+}
+
+/** Programme validation: active versions + authority source records. */
+export async function getProgrammeValidation(slug: string) {
+  "use cache";
+  cacheLife("hours");
+  const fam = programmeFamilyOf(slug);
+  if (!fam) return null;
+  const programme = await prisma.curriculumProgram.findFirst({
+    where: { familyKey: fam.familyKey, variantKey: fam.variantKey, deletedAt: null },
+    include: {
+      versions: {
+        include: {
+          authority: { include: { institution: true } },
+        },
+        orderBy: { createdAt: "desc" },
+      },
+    },
+  });
+  return programme ?? null;
+}
+
+/** Comparison rows for all programmes (Prompt 5 §Curriculum comparison). */
+export async function listProgrammeComparison() {
+  "use cache";
+  cacheLife("hours");
+  const programmes = await prisma.curriculumProgram.findMany({
+    where: { deletedAt: null },
+    include: {
+      variant: true,
+      years: {
+        include: {
+          mappings: {
+            include: {
+              subject: { select: { nameUr: true, slug: true } },
+              bookMappings: { include: { book: { select: { slug: true, titleUr: true } } } },
+            },
+          },
+        },
+        orderBy: { yearNumber: "asc" },
+      },
+    },
+    orderBy: [{ familyKey: "asc" }, { variantKey: "asc" }],
+  });
+  return programmes.map((p) => {
+    const allBooks = [
+      ...new Map(
+        p.years.flatMap((y) => y.mappings.flatMap((m) => m.bookMappings.map((b) => [b.book.slug, b.book.titleUr]))),
+      ).entries(),
+    ];
+    return {
+      id: p.id,
+      slug: programmeSlug(p.familyKey, p.variantKey),
+      titleUr: p.titleUr,
+      titleEn: p.titleEn,
+      durationYears: p.durationYears,
+      recognitionStatusUr: p.recognitionStatusUr,
+      entryRequirementsUr: p.entryRequirementsUr,
+      depthOfStudyUr: p.depthOfStudyUr,
+      completionRequirementsUr: p.completionRequirementsUr,
+      yearsCount: p.years.length,
+      subjectCount: new Set(p.years.flatMap((y) => y.mappings.map((m) => m.subject.slug))).size,
+      bookCount: allBooks.length,
+      books: allBooks,
+      subjects: [...new Set(p.years.flatMap((y) => y.mappings.map((m) => m.subject.nameUr)))],
+      totalHours: p.years.reduce((n, y) => n + (y.totalLearningHours ?? 0), 0),
+      dauraYears: p.years.filter((y) => (y.objectivesUr ?? "").includes("دورۂ حدیث")).map((y) => y.yearNumber),
+      hasStages: p.years.some((y) => y.stageId) ? true : false,
+    };
+  });
+}
+
+/** Institution record by English name (admin validation panels). */
+export async function institutionByName(nameEn: string) {
+  "use cache";
+  cacheLife("hours");
+  return prisma.institution.findFirst({ where: { nameEn, deletedAt: null } });
+}

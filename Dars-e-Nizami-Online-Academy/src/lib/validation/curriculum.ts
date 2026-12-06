@@ -9,6 +9,7 @@ import {
   CURRICULUM_VERSION_STATUSES,
   PREREQUISITE_TYPES,
 } from "@/lib/constants/curriculum";
+import { VERIFICATION_STATUSES } from "@/lib/constants/content";
 
 export const programCreateSchema = z.object({
   familyKey: z.enum(
@@ -93,4 +94,52 @@ export const authorityCreateSchema = z.object({
   authorityType: z.enum(AUTHORITY_TYPES),
   institutionId: z.string().optional(),
   evidenceUr: z.string().optional(),
+});
+
+/* ---------- Prompt 5 — management extensions ---------- */
+
+/** PUT /api/admin/curriculum/years — year curriculum fields. */
+export const yearUpdateSchema = z.object({
+  id: z.string().min(1),
+  titleUr: z.string().trim().min(2, "عنوان کم از کم ۲ حروف").optional(),
+  focusUr: z.string().optional(),
+  objectivesUr: z.string().optional(),
+  revisionUnitsUr: z.string().optional(),
+  examinationsUr: z.string().optional(),
+  completionCriteriaUr: z.string().optional(),
+  totalLearningHours: z.number().int().min(1).max(5000).optional(),
+});
+
+/** PUT /api/admin/curriculum/programs — programme comparison fields. */
+export const programUpdateSchema = z.object({
+  id: z.string().min(1),
+  titleUr: z.string().trim().min(2).optional(),
+  titleEn: z.string().trim().min(2).optional(),
+  descriptionUr: z.string().optional(),
+  targetLearnerUr: z.string().optional(),
+  academicLevelUr: z.string().optional(),
+  entryRequirementsUr: z.string().optional(),
+  depthOfStudyUr: z.string().optional(),
+  completionRequirementsUr: z.string().optional(),
+  recognitionStatusUr: z.string().optional(),
+  structureStatusUr: z.string().optional(),
+});
+
+/** PATCH /api/admin/curriculum/mappings — subject mapping fields. */
+export const mappingUpdateSchema = z.object({
+  id: z.string().min(1),
+  objectivesUr: z.string().optional(),
+  learningHours: z.number().int().min(1).max(2000).optional(),
+  assessmentRequirementsUr: z.string().optional(),
+});
+
+/** PUT /api/admin/curriculum/authorities — source validation record. */
+export const authorityUpdateSchema = z.object({
+  id: z.string().min(1),
+  authorityType: z.enum(AUTHORITY_TYPES).optional(),
+  evidenceUr: z.string().optional(),
+  sourcePublicationUr: z.string().optional(),
+  sourceUrl: z.url("درست لنک").optional().or(z.literal("")),
+  sourceAcademicYear: z.string().optional(),
+  verificationStatus: z.enum(VERIFICATION_STATUSES).optional(),
 });
