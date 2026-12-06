@@ -155,6 +155,27 @@ export const lessonBlockSchema = z.discriminatedUnion("type", [
   z.object({ type: z.literal("REFERENCE"), data: z.object({ citationUr: z.string().trim().min(1), sourceUrl: z.url().optional() }) }),
   z.object({ type: z.literal("EDITOR_NOTE"), data: z.object({ text: z.string().trim().min(1) }) }),
   z.object({ type: z.literal("VIDEO"), data: z.object({ videoId: z.string().trim().min(5) }) }),
+  z.object({
+    type: z.literal("IMAGE"),
+    data: z.object({
+      url: z.url("درست تصویری لنک"),
+      altUr: z.string().trim().min(3, "متبادل متن کم از کم ۳ حروف"),
+      captionUr: z.string().optional(),
+      licenseUr: z.string().optional(),
+    }),
+  }),
+  z.object({
+    type: z.literal("ATTACHMENT"),
+    data: z.object({
+      url: z.url("درست فائل لنک"),
+      labelUr: z.string().trim().min(3),
+      licenseStatus: z.enum(["PUBLIC_DOMAIN", "LICENSED", "RESEARCHING"]).default("RESEARCHING"),
+    }),
+  }),
+  z.object({
+    type: z.literal("MATH"),
+    data: z.object({ notation: z.string().trim().min(1), noteUr: z.string().optional() }),
+  }),
 ]);
 
 export const lessonCreateSchema = z.object({

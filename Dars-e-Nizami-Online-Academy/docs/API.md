@@ -38,6 +38,10 @@ messages, machine-readable codes). Validation errors return 400 with
 | PUT `/api/admin/curriculum/mappings` | `curriculum.create` | prerequisite between mappings |
 | GET/POST `/api/admin/curriculum/mappings/book` | `curriculum.update` | **shared-book rule**: prescribe a global book with mapping-owned chapter coverage |
 | GET/PUT `/api/admin/curriculum/authorities` | `curriculum.create` / `curriculum.update` | source/verification records per programme syllabus (institution, publication, URL, academic year, verification status — Prompt 5 §Validation) |
+| GET/POST/PUT `/api/admin/curriculum/stages` | `curriculum.create` / `curriculum.update` | academic stages (unique stageKey per programme; Prompt 6 §2) |
+| GET/POST `/api/admin/curriculum/classes` | `curriculum.create` | classes inside an academic year (teacher must hold the TEACHER role) |
+| GET `/api/admin/stats` | `users.view` | dashboard aggregates: 12 totals, exam statistics, lessons-by-subject, recent lessons (Prompt 6 §1) |
+| POST `/api/admin/import` | per-kind (`subject.create` / `book.create` / `chapter.create`) | bulk JSON import, two-phase: `dry-run` reports row-level errors, `commit` writes valid rows only; existing records skipped, never overwritten (Prompt 6 §7) |
 
 ## Admin — catalogue & content
 
@@ -47,9 +51,11 @@ messages, machine-readable codes). Validation errors return 400 with
 | POST `/api/admin/authors` | `book.create` | verified author records (no invented dates) |
 | GET/POST `/api/admin/books` | `book.update` / `book.create` | global book catalogue |
 | PUT `/api/admin/books` | `chapter.create` | canonical chapter list |
-| GET/POST `/api/admin/lessons` | `lesson.update` / `lesson.create` | lessons with typed blocks (pairs validated pre-write) |
+| POST `/api/admin/books/editions` | `book.create` | book editions (publisher, volumes, license, source reference — Prompt 6 §3) |
+| GET/POST `/api/admin/lessons` | `lesson.update` / `lesson.create` | lessons with typed blocks (pairs validated pre-write; 17 block types incl. IMAGE/ATTACHMENT/MATH) |
 | PUT `/api/admin/lessons/[id]` | `lesson.update` | re-write blocks (versions every save; PUBLISHED immutable) |
 | POST `/api/admin/lessons/[id]/transition` | `lesson.update` (→ `lesson.publish` for PUBLISHED) | publication state machine |
+| POST `/api/admin/lessons/[id]/restore` | `lesson.update` | restore a previous version (writes a NEW version with restore summary; PUBLISHED lessons must go through the correction cycle) |
 | GET/POST/DELETE `/api/admin/videos` | `video.create` / `video.delete` | optional YouTube resources |
 
 ## Admin — review, users, assessments, audit

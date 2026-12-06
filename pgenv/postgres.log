@@ -231,3 +231,159 @@
 2026-12-06 16:18:29.396 UTC [1466] LOG:  checkpoint complete: time: wrote 10 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.003 s, sync=0.001 s, total=1.004 s; sync files=11, longest=0.001 s, average=0.001 s; distance=9 kB, estimate=5575 kB; lsn=0/08CE1A18, redo lsn=0/08CE19C0
 2026-12-06 16:23:28.450 UTC [1466] LOG:  checkpoint starting: time
 2026-12-06 16:23:29.355 UTC [1466] LOG:  checkpoint complete: time: wrote 9 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.904 s, sync=0.001 s, total=0.905 s; sync files=10, longest=0.001 s, average=0.001 s; distance=7 kB, estimate=5018 kB; lsn=0/08CE3660, redo lsn=0/08CE3608
+2026-12-06 16:28:28.437 UTC [1466] LOG:  checkpoint starting: time
+2026-12-06 16:28:33.448 UTC [1466] LOG:  checkpoint complete: time: wrote 50 buffers (0.3%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=5.012 s, sync=0.001 s, total=5.012 s; sync files=29, longest=0.001 s, average=0.001 s; distance=384 kB, estimate=4555 kB; lsn=0/08D43958, redo lsn=0/08D43900
+2026-12-06 16:47:31.479 UTC [7290] ERROR:  duplicate key value violates unique constraint "CurriculumProgram_familyKey_variantKey_key"
+2026-12-06 16:47:31.479 UTC [7290] DETAIL:  Key ("familyKey", "variantKey")=(C, SEVEN_YEAR) already exists.
+2026-12-06 16:47:31.479 UTC [7290] STATEMENT:  INSERT INTO "public"."CurriculumProgram" ("id","familyKey","variantKey","titleUr","titleEn","durationYears","classification","descriptionUr","createdAt","updatedAt") VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10) RETURNING "public"."CurriculumProgram"."id"
+2026-12-06 16:47:31.542 UTC [7290] ERROR:  duplicate key value violates unique constraint "ProgramSubjectMapping_academicYearId_subjectId_key"
+2026-12-06 16:47:31.542 UTC [7290] DETAIL:  Key ("academicYearId", "subjectId")=(cmxc2r8o6004r2rqasd3h9cid, cmxc2r80p0032luqaqm800hob) already exists.
+2026-12-06 16:47:31.542 UTC [7290] STATEMENT:  INSERT INTO "public"."ProgramSubjectMapping" ("id","academicYearId","subjectId","sortOrder") VALUES ($1,$2,$3,$4) RETURNING "public"."ProgramSubjectMapping"."id", "public"."ProgramSubjectMapping"."academicYearId", "public"."ProgramSubjectMapping"."subjectId", "public"."ProgramSubjectMapping"."objectivesUr", "public"."ProgramSubjectMapping"."learningHours", "public"."ProgramSubjectMapping"."assessmentRequirementsUr", "public"."ProgramSubjectMapping"."sortOrder"
+2026-12-06 16:47:37.087 UTC [7296] FATAL:  terminating connection due to administrator command
+2026-12-06 16:47:37.087 UTC [7296] DETAIL:  Signal sent by PID 7323, UID 1001.
+2026-12-06 16:47:37.087 UTC [7306] FATAL:  terminating connection due to administrator command
+2026-12-06 16:47:37.087 UTC [7306] DETAIL:  Signal sent by PID 7323, UID 1001.
+2026-12-06 16:47:37.090 UTC [1466] LOG:  checkpoint starting: fast force wait
+2026-12-06 16:47:37.091 UTC [1466] LOG:  checkpoint complete: fast force wait: wrote 33 buffers (0.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 1 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=19, longest=0.001 s, average=0.000 s; distance=7118 kB, estimate=7118 kB; lsn=0/094371A8, redo lsn=0/09437150
+2026-12-06 16:47:39.987 UTC [7426] ERROR:  duplicate key value violates unique constraint "CurriculumProgram_familyKey_variantKey_key"
+2026-12-06 16:47:39.987 UTC [7426] DETAIL:  Key ("familyKey", "variantKey")=(C, SEVEN_YEAR) already exists.
+2026-12-06 16:47:39.987 UTC [7426] STATEMENT:  INSERT INTO "public"."CurriculumProgram" ("id","familyKey","variantKey","titleUr","titleEn","durationYears","classification","descriptionUr","createdAt","updatedAt") VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10) RETURNING "public"."CurriculumProgram"."id"
+2026-12-06 16:47:40.234 UTC [7426] ERROR:  duplicate key value violates unique constraint "ProgramSubjectMapping_academicYearId_subjectId_key"
+2026-12-06 16:47:40.234 UTC [7426] DETAIL:  Key ("academicYearId", "subjectId")=(cmxc2rf9q00642rqa2nmcvdgv, cmxc2retw0032phqadbspsa8h) already exists.
+2026-12-06 16:47:40.234 UTC [7426] STATEMENT:  INSERT INTO "public"."ProgramSubjectMapping" ("id","academicYearId","subjectId","sortOrder") VALUES ($1,$2,$3,$4) RETURNING "public"."ProgramSubjectMapping"."id", "public"."ProgramSubjectMapping"."academicYearId", "public"."ProgramSubjectMapping"."subjectId", "public"."ProgramSubjectMapping"."objectivesUr", "public"."ProgramSubjectMapping"."learningHours", "public"."ProgramSubjectMapping"."assessmentRequirementsUr", "public"."ProgramSubjectMapping"."sortOrder"
+2026-12-06 16:48:25.602 UTC [1466] LOG:  checkpoint starting: fast force wait
+2026-12-06 16:48:25.603 UTC [1466] LOG:  checkpoint complete: fast force wait: wrote 3 buffers (0.0%), wrote 2 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.001 s; sync files=4, longest=0.001 s, average=0.000 s; distance=6913 kB, estimate=7097 kB; lsn=0/09AF7610, redo lsn=0/09AF75B8
+2026-12-06 16:48:29.849 UTC [7685] ERROR:  duplicate key value violates unique constraint "CurriculumProgram_familyKey_variantKey_key"
+2026-12-06 16:48:29.849 UTC [7685] DETAIL:  Key ("familyKey", "variantKey")=(C, SEVEN_YEAR) already exists.
+2026-12-06 16:48:29.849 UTC [7685] STATEMENT:  INSERT INTO "public"."CurriculumProgram" ("id","familyKey","variantKey","titleUr","titleEn","durationYears","classification","descriptionUr","createdAt","updatedAt") VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10) RETURNING "public"."CurriculumProgram"."id"
+2026-12-06 16:48:29.930 UTC [7685] ERROR:  duplicate key value violates unique constraint "ProgramSubjectMapping_academicYearId_subjectId_key"
+2026-12-06 16:48:29.930 UTC [7685] DETAIL:  Key ("academicYearId", "subjectId")=(cmxc2shps0014x3qapfxbcwjw, cmxc2sgbv0032w9qaq4b391lx) already exists.
+2026-12-06 16:48:29.930 UTC [7685] STATEMENT:  INSERT INTO "public"."ProgramSubjectMapping" ("id","academicYearId","subjectId","sortOrder") VALUES ($1,$2,$3,$4) RETURNING "public"."ProgramSubjectMapping"."id", "public"."ProgramSubjectMapping"."academicYearId", "public"."ProgramSubjectMapping"."subjectId", "public"."ProgramSubjectMapping"."objectivesUr", "public"."ProgramSubjectMapping"."learningHours", "public"."ProgramSubjectMapping"."assessmentRequirementsUr", "public"."ProgramSubjectMapping"."sortOrder"
+2026-12-06 16:48:34.004 UTC [7693] FATAL:  terminating connection due to administrator command
+2026-12-06 16:48:34.004 UTC [7693] DETAIL:  Signal sent by PID 7710, UID 1001.
+2026-12-06 16:48:34.004 UTC [7688] FATAL:  terminating connection due to administrator command
+2026-12-06 16:48:34.004 UTC [7688] DETAIL:  Signal sent by PID 7710, UID 1001.
+2026-12-06 16:48:34.005 UTC [7692] FATAL:  terminating connection due to administrator command
+2026-12-06 16:48:34.005 UTC [7692] DETAIL:  Signal sent by PID 7710, UID 1001.
+2026-12-06 16:48:34.005 UTC [7690] FATAL:  terminating connection due to administrator command
+2026-12-06 16:48:34.005 UTC [7690] DETAIL:  Signal sent by PID 7710, UID 1001.
+2026-12-06 16:48:34.006 UTC [7691] FATAL:  terminating connection due to administrator command
+2026-12-06 16:48:34.006 UTC [7691] DETAIL:  Signal sent by PID 7710, UID 1001.
+2026-12-06 16:48:34.007 UTC [7694] FATAL:  terminating connection due to administrator command
+2026-12-06 16:48:34.007 UTC [7694] DETAIL:  Signal sent by PID 7710, UID 1001.
+2026-12-06 16:48:34.007 UTC [7689] FATAL:  terminating connection due to administrator command
+2026-12-06 16:48:34.007 UTC [7689] DETAIL:  Signal sent by PID 7710, UID 1001.
+2026-12-06 16:48:34.007 UTC [7687] FATAL:  terminating connection due to administrator command
+2026-12-06 16:48:34.007 UTC [7687] DETAIL:  Signal sent by PID 7710, UID 1001.
+2026-12-06 16:48:34.008 UTC [7695] FATAL:  terminating connection due to administrator command
+2026-12-06 16:48:34.008 UTC [7695] DETAIL:  Signal sent by PID 7710, UID 1001.
+2026-12-06 16:48:34.008 UTC [7686] FATAL:  terminating connection due to administrator command
+2026-12-06 16:48:34.008 UTC [7686] DETAIL:  Signal sent by PID 7710, UID 1001.
+2026-12-06 16:48:34.107 UTC [1466] LOG:  checkpoint starting: fast force wait
+2026-12-06 16:48:34.107 UTC [1466] LOG:  checkpoint complete: fast force wait: wrote 3 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 1 recycled; write=0.001 s, sync=0.001 s, total=0.001 s; sync files=4, longest=0.001 s, average=0.000 s; distance=6821 kB, estimate=7069 kB; lsn=0/0A1A0A20, redo lsn=0/0A1A09C8
+2026-12-06 16:48:36.891 UTC [7809] ERROR:  duplicate key value violates unique constraint "CurriculumProgram_familyKey_variantKey_key"
+2026-12-06 16:48:36.891 UTC [7809] DETAIL:  Key ("familyKey", "variantKey")=(C, SEVEN_YEAR) already exists.
+2026-12-06 16:48:36.891 UTC [7809] STATEMENT:  INSERT INTO "public"."CurriculumProgram" ("id","familyKey","variantKey","titleUr","titleEn","durationYears","classification","descriptionUr","createdAt","updatedAt") VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10) RETURNING "public"."CurriculumProgram"."id"
+2026-12-06 16:48:37.008 UTC [7815] ERROR:  duplicate key value violates unique constraint "ProgramSubjectMapping_academicYearId_subjectId_key"
+2026-12-06 16:48:37.008 UTC [7815] DETAIL:  Key ("academicYearId", "subjectId")=(cmxc2sn65002jx3qav19ysf5g, cmxc2smqj003209qav5bcvdmp) already exists.
+2026-12-06 16:48:37.008 UTC [7815] STATEMENT:  INSERT INTO "public"."ProgramSubjectMapping" ("id","academicYearId","subjectId","sortOrder") VALUES ($1,$2,$3,$4) RETURNING "public"."ProgramSubjectMapping"."id", "public"."ProgramSubjectMapping"."academicYearId", "public"."ProgramSubjectMapping"."subjectId", "public"."ProgramSubjectMapping"."objectivesUr", "public"."ProgramSubjectMapping"."learningHours", "public"."ProgramSubjectMapping"."assessmentRequirementsUr", "public"."ProgramSubjectMapping"."sortOrder"
+2026-12-06 16:48:40.252 UTC [7829] FATAL:  terminating connection due to administrator command
+2026-12-06 16:48:40.252 UTC [7829] DETAIL:  Signal sent by PID 7849, UID 1001.
+2026-12-06 16:48:40.252 UTC [7833] FATAL:  terminating connection due to administrator command
+2026-12-06 16:48:40.252 UTC [7833] DETAIL:  Signal sent by PID 7849, UID 1001.
+2026-12-06 16:48:40.253 UTC [7830] FATAL:  terminating connection due to administrator command
+2026-12-06 16:48:40.253 UTC [7830] DETAIL:  Signal sent by PID 7849, UID 1001.
+2026-12-06 16:48:40.253 UTC [7828] FATAL:  terminating connection due to administrator command
+2026-12-06 16:48:40.253 UTC [7828] DETAIL:  Signal sent by PID 7849, UID 1001.
+2026-12-06 16:48:40.253 UTC [7824] FATAL:  terminating connection due to administrator command
+2026-12-06 16:48:40.253 UTC [7824] DETAIL:  Signal sent by PID 7849, UID 1001.
+2026-12-06 16:48:40.255 UTC [7831] FATAL:  terminating connection due to administrator command
+2026-12-06 16:48:40.255 UTC [7831] DETAIL:  Signal sent by PID 7849, UID 1001.
+2026-12-06 16:48:40.255 UTC [7832] FATAL:  terminating connection due to administrator command
+2026-12-06 16:48:40.255 UTC [7832] DETAIL:  Signal sent by PID 7849, UID 1001.
+2026-12-06 16:48:40.256 UTC [7809] FATAL:  terminating connection due to administrator command
+2026-12-06 16:48:40.256 UTC [7809] DETAIL:  Signal sent by PID 7849, UID 1001.
+2026-12-06 16:48:40.258 UTC [7826] FATAL:  terminating connection due to administrator command
+2026-12-06 16:48:40.258 UTC [7826] DETAIL:  Signal sent by PID 7849, UID 1001.
+2026-12-06 16:48:40.258 UTC [7827] FATAL:  terminating connection due to administrator command
+2026-12-06 16:48:40.258 UTC [7827] DETAIL:  Signal sent by PID 7849, UID 1001.
+2026-12-06 16:48:40.359 UTC [1466] LOG:  checkpoint starting: fast force wait
+2026-12-06 16:48:40.360 UTC [1466] LOG:  checkpoint complete: fast force wait: wrote 3 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.001 s; sync files=4, longest=0.001 s, average=0.001 s; distance=6909 kB, estimate=7053 kB; lsn=0/0A8600B8, redo lsn=0/0A860060
+2026-12-06 16:48:49.699 UTC [1466] LOG:  checkpoint starting: fast force wait
+2026-12-06 16:48:49.700 UTC [1466] LOG:  checkpoint complete: fast force wait: wrote 3 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.001 s; sync files=4, longest=0.001 s, average=0.000 s; distance=6759 kB, estimate=7024 kB; lsn=0/0AEF9F40, redo lsn=0/0AEF9EE8
+2026-12-06 16:48:54.046 UTC [8098] ERROR:  duplicate key value violates unique constraint "CurriculumProgram_familyKey_variantKey_key"
+2026-12-06 16:48:54.046 UTC [8098] DETAIL:  Key ("familyKey", "variantKey")=(C, SEVEN_YEAR) already exists.
+2026-12-06 16:48:54.046 UTC [8098] STATEMENT:  INSERT INTO "public"."CurriculumProgram" ("id","familyKey","variantKey","titleUr","titleEn","durationYears","classification","descriptionUr","createdAt","updatedAt") VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10) RETURNING "public"."CurriculumProgram"."id"
+2026-12-06 16:48:54.127 UTC [8098] ERROR:  duplicate key value violates unique constraint "ProgramSubjectMapping_academicYearId_subjectId_key"
+2026-12-06 16:48:54.127 UTC [8098] DETAIL:  Key ("academicYearId", "subjectId")=(cmxc2t0dy00148kqaegkjbwh2, cmxc2sz0100327qqan5b7dqrk) already exists.
+2026-12-06 16:48:54.127 UTC [8098] STATEMENT:  INSERT INTO "public"."ProgramSubjectMapping" ("id","academicYearId","subjectId","sortOrder") VALUES ($1,$2,$3,$4) RETURNING "public"."ProgramSubjectMapping"."id", "public"."ProgramSubjectMapping"."academicYearId", "public"."ProgramSubjectMapping"."subjectId", "public"."ProgramSubjectMapping"."objectivesUr", "public"."ProgramSubjectMapping"."learningHours", "public"."ProgramSubjectMapping"."assessmentRequirementsUr", "public"."ProgramSubjectMapping"."sortOrder"
+2026-12-06 16:48:57.877 UTC [8106] FATAL:  terminating connection due to administrator command
+2026-12-06 16:48:57.877 UTC [8106] DETAIL:  Signal sent by PID 8122, UID 1001.
+2026-12-06 16:48:57.877 UTC [8100] FATAL:  terminating connection due to administrator command
+2026-12-06 16:48:57.877 UTC [8100] DETAIL:  Signal sent by PID 8122, UID 1001.
+2026-12-06 16:48:57.880 UTC [8099] FATAL:  terminating connection due to administrator command
+2026-12-06 16:48:57.880 UTC [8099] DETAIL:  Signal sent by PID 8122, UID 1001.
+2026-12-06 16:48:57.880 UTC [8105] FATAL:  terminating connection due to administrator command
+2026-12-06 16:48:57.880 UTC [8105] DETAIL:  Signal sent by PID 8122, UID 1001.
+2026-12-06 16:48:57.880 UTC [8107] FATAL:  terminating connection due to administrator command
+2026-12-06 16:48:57.880 UTC [8107] DETAIL:  Signal sent by PID 8122, UID 1001.
+2026-12-06 16:48:57.881 UTC [8108] FATAL:  terminating connection due to administrator command
+2026-12-06 16:48:57.881 UTC [8108] DETAIL:  Signal sent by PID 8122, UID 1001.
+2026-12-06 16:48:57.883 UTC [8104] FATAL:  terminating connection due to administrator command
+2026-12-06 16:48:57.883 UTC [8104] DETAIL:  Signal sent by PID 8122, UID 1001.
+2026-12-06 16:48:57.883 UTC [8102] FATAL:  terminating connection due to administrator command
+2026-12-06 16:48:57.883 UTC [8102] DETAIL:  Signal sent by PID 8122, UID 1001.
+2026-12-06 16:48:57.884 UTC [8103] FATAL:  terminating connection due to administrator command
+2026-12-06 16:48:57.884 UTC [8103] DETAIL:  Signal sent by PID 8122, UID 1001.
+2026-12-06 16:48:57.884 UTC [8101] FATAL:  terminating connection due to administrator command
+2026-12-06 16:48:57.884 UTC [8101] DETAIL:  Signal sent by PID 8122, UID 1001.
+2026-12-06 16:48:57.985 UTC [1466] LOG:  checkpoint starting: fast force wait
+2026-12-06 16:48:57.986 UTC [1466] LOG:  checkpoint complete: fast force wait: wrote 3 buffers (0.0%), wrote 2 SLRU buffers; 0 WAL file(s) added, 0 removed, 1 recycled; write=0.001 s, sync=0.001 s, total=0.001 s; sync files=4, longest=0.001 s, average=0.000 s; distance=6821 kB, estimate=7004 kB; lsn=0/0B5A3540, redo lsn=0/0B5A34E8
+2026-12-06 16:49:00.802 UTC [8220] ERROR:  duplicate key value violates unique constraint "CurriculumProgram_familyKey_variantKey_key"
+2026-12-06 16:49:00.802 UTC [8220] DETAIL:  Key ("familyKey", "variantKey")=(C, SEVEN_YEAR) already exists.
+2026-12-06 16:49:00.802 UTC [8220] STATEMENT:  INSERT INTO "public"."CurriculumProgram" ("id","familyKey","variantKey","titleUr","titleEn","durationYears","classification","descriptionUr","createdAt","updatedAt") VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10) RETURNING "public"."CurriculumProgram"."id"
+2026-12-06 16:49:00.894 UTC [8220] ERROR:  duplicate key value violates unique constraint "ProgramSubjectMapping_academicYearId_subjectId_key"
+2026-12-06 16:49:00.894 UTC [8220] DETAIL:  Key ("academicYearId", "subjectId")=(cmxc2t5m5002j8kqamvso96hr, cmxc2t5750032boqaqksirpvx) already exists.
+2026-12-06 16:49:00.894 UTC [8220] STATEMENT:  INSERT INTO "public"."ProgramSubjectMapping" ("id","academicYearId","subjectId","sortOrder") VALUES ($1,$2,$3,$4) RETURNING "public"."ProgramSubjectMapping"."id", "public"."ProgramSubjectMapping"."academicYearId", "public"."ProgramSubjectMapping"."subjectId", "public"."ProgramSubjectMapping"."objectivesUr", "public"."ProgramSubjectMapping"."learningHours", "public"."ProgramSubjectMapping"."assessmentRequirementsUr", "public"."ProgramSubjectMapping"."sortOrder"
+2026-12-06 16:49:28.740 UTC [1466] LOG:  checkpoint starting: fast force wait
+2026-12-06 16:49:28.741 UTC [1466] LOG:  checkpoint complete: fast force wait: wrote 3 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.001 s; sync files=4, longest=0.001 s, average=0.000 s; distance=6916 kB, estimate=6995 kB; lsn=0/0BC64560, redo lsn=0/0BC64508
+2026-12-06 16:49:33.004 UTC [8398] ERROR:  duplicate key value violates unique constraint "CurriculumProgram_familyKey_variantKey_key"
+2026-12-06 16:49:33.004 UTC [8398] DETAIL:  Key ("familyKey", "variantKey")=(C, SEVEN_YEAR) already exists.
+2026-12-06 16:49:33.004 UTC [8398] STATEMENT:  INSERT INTO "public"."CurriculumProgram" ("id","familyKey","variantKey","titleUr","titleEn","durationYears","classification","descriptionUr","createdAt","updatedAt") VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10) RETURNING "public"."CurriculumProgram"."id"
+2026-12-06 16:49:33.082 UTC [8398] ERROR:  duplicate key value violates unique constraint "ProgramSubjectMapping_academicYearId_subjectId_key"
+2026-12-06 16:49:33.082 UTC [8398] DETAIL:  Key ("academicYearId", "subjectId")=(cmxc2tug30014gwqa3ci0vgc2, cmxc2tt320032g2qabuyzj1ce) already exists.
+2026-12-06 16:49:33.082 UTC [8398] STATEMENT:  INSERT INTO "public"."ProgramSubjectMapping" ("id","academicYearId","subjectId","sortOrder") VALUES ($1,$2,$3,$4) RETURNING "public"."ProgramSubjectMapping"."id", "public"."ProgramSubjectMapping"."academicYearId", "public"."ProgramSubjectMapping"."subjectId", "public"."ProgramSubjectMapping"."objectivesUr", "public"."ProgramSubjectMapping"."learningHours", "public"."ProgramSubjectMapping"."assessmentRequirementsUr", "public"."ProgramSubjectMapping"."sortOrder"
+2026-12-06 16:49:34.181 UTC [8399] FATAL:  terminating connection due to administrator command
+2026-12-06 16:49:34.181 UTC [8399] DETAIL:  Signal sent by PID 8410, UID 1001.
+2026-12-06 16:49:34.181 UTC [8405] FATAL:  terminating connection due to administrator command
+2026-12-06 16:49:34.181 UTC [8405] DETAIL:  Signal sent by PID 8410, UID 1001.
+2026-12-06 16:49:34.183 UTC [8400] FATAL:  terminating connection due to administrator command
+2026-12-06 16:49:34.183 UTC [8400] DETAIL:  Signal sent by PID 8410, UID 1001.
+2026-12-06 16:49:34.184 UTC [8408] FATAL:  terminating connection due to administrator command
+2026-12-06 16:49:34.184 UTC [8408] DETAIL:  Signal sent by PID 8410, UID 1001.
+2026-12-06 16:49:34.184 UTC [8403] FATAL:  terminating connection due to administrator command
+2026-12-06 16:49:34.184 UTC [8403] DETAIL:  Signal sent by PID 8410, UID 1001.
+2026-12-06 16:49:34.185 UTC [8407] FATAL:  terminating connection due to administrator command
+2026-12-06 16:49:34.185 UTC [8407] DETAIL:  Signal sent by PID 8410, UID 1001.
+2026-12-06 16:49:34.185 UTC [8406] FATAL:  terminating connection due to administrator command
+2026-12-06 16:49:34.185 UTC [8406] DETAIL:  Signal sent by PID 8410, UID 1001.
+2026-12-06 16:49:34.186 UTC [8402] FATAL:  terminating connection due to administrator command
+2026-12-06 16:49:34.186 UTC [8402] DETAIL:  Signal sent by PID 8410, UID 1001.
+2026-12-06 16:49:34.188 UTC [8404] FATAL:  terminating connection due to administrator command
+2026-12-06 16:49:34.188 UTC [8404] DETAIL:  Signal sent by PID 8410, UID 1001.
+2026-12-06 16:49:34.189 UTC [8401] FATAL:  terminating connection due to administrator command
+2026-12-06 16:49:34.189 UTC [8401] DETAIL:  Signal sent by PID 8410, UID 1001.
+2026-12-06 16:49:34.290 UTC [1466] LOG:  checkpoint starting: fast force wait
+2026-12-06 16:49:34.291 UTC [1466] LOG:  checkpoint complete: fast force wait: wrote 3 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 1 recycled; write=0.001 s, sync=0.001 s, total=0.001 s; sync files=4, longest=0.001 s, average=0.001 s; distance=6902 kB, estimate=6986 kB; lsn=0/0C321FB8, redo lsn=0/0C321F60
+2026-12-06 16:54:34.382 UTC [1466] LOG:  checkpoint starting: time
+2026-12-06 16:54:35.586 UTC [1466] LOG:  checkpoint complete: time: wrote 12 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.204 s, sync=0.001 s, total=1.204 s; sync files=13, longest=0.001 s, average=0.001 s; distance=15 kB, estimate=6288 kB; lsn=0/0C325C88, redo lsn=0/0C325C30
+2026-12-06 16:59:34.683 UTC [1466] LOG:  checkpoint starting: time
+2026-12-06 16:59:35.586 UTC [1466] LOG:  checkpoint complete: time: wrote 9 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.903 s, sync=0.001 s, total=0.903 s; sync files=10, longest=0.001 s, average=0.001 s; distance=8 kB, estimate=5660 kB; lsn=0/0C327CC8, redo lsn=0/0C327C70
+2026-12-06 17:04:34.683 UTC [1466] LOG:  checkpoint starting: time
+2026-12-06 17:04:35.685 UTC [1466] LOG:  checkpoint complete: time: wrote 10 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.003 s, sync=0.001 s, total=1.003 s; sync files=11, longest=0.001 s, average=0.001 s; distance=11 kB, estimate=5095 kB; lsn=0/0C32AB60, redo lsn=0/0C32AB08
+2026-12-06 17:09:34.778 UTC [1466] LOG:  checkpoint starting: time
+2026-12-06 17:09:35.681 UTC [1466] LOG:  checkpoint complete: time: wrote 9 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.903 s, sync=0.001 s, total=0.903 s; sync files=10, longest=0.001 s, average=0.001 s; distance=9 kB, estimate=4587 kB; lsn=0/0C32CF78, redo lsn=0/0C32CF20
+2026-12-06 17:14:34.774 UTC [1466] LOG:  checkpoint starting: time
+2026-12-06 17:14:35.776 UTC [1466] LOG:  checkpoint complete: time: wrote 10 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.003 s, sync=0.001 s, total=1.003 s; sync files=11, longest=0.001 s, average=0.001 s; distance=15 kB, estimate=4130 kB; lsn=0/0C330D60, redo lsn=0/0C330D08
+2026-12-06 17:19:34.874 UTC [1466] LOG:  checkpoint starting: time
+2026-12-06 17:19:35.777 UTC [1466] LOG:  checkpoint complete: time: wrote 9 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.903 s, sync=0.001 s, total=0.903 s; sync files=10, longest=0.001 s, average=0.001 s; distance=10 kB, estimate=3718 kB; lsn=0/0C3337E8, redo lsn=0/0C333790

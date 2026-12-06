@@ -113,3 +113,33 @@ the CMS; backend, database and authentication arrive in Prompt 3.
   `download/prompt-5-curriculum-workbook.xlsx` (6 sheets) and
   `download/prompt-5-verification-report.md` — 252/252 UI checks, 77/77
   backend checks.
+- **M5 — Academic administration & content CMS: implemented.** The whole
+  institution is managed without touching source code. Admin dashboard
+  (`/admin`) with the 12 real statistics from PostgreSQL (programmes, years,
+  subjects, books, chapters, lessons by state, enrolled students, active
+  teachers, exam statistics), the publication funnel and a lessons-by-subject
+  chart. Curriculum administration (`/admin/curriculum/[slug]`): create
+  programmes with duration, stages, years and classes; assign subjects to
+  years and books to subject mappings; add prerequisites — plus per-year
+  editors for objectives, revision units, exam structure and completion
+  criteria. Book management (`/admin/library`): full records (Arabic/Urdu/
+  English titles, author, subject, period, language, copyright, review
+  status), chapters and editions (publisher, volumes, license, source
+  reference). Lesson manager (`/admin/lessons`) and a professional block
+  editor (`/admin/lessons/[id]`) with all 17 typed blocks (Arabic passages,
+  Urdu translations, explanations, tables, definitions, examples, exercises,
+  glossaries, summaries, callouts, footnotes, references, videos, images,
+  attachments, math notation), add/remove/reorder, version-every-save and
+  submit-for-review. Review desk (`/admin/reviews`): approve/reject/request
+  corrections with the four-way verification checklist (Arabic quotations,
+  Urdu translations, citations, copyright) and block-anchored comments;
+  version history with restore (restore writes a NEW version; PUBLISHED
+  lessons go through the correction cycle). Bulk import (`/admin/import`):
+  JSON imports for subjects/authors/books/chapters with a mandatory-style
+  dry-run report — row-level errors before anything is written, existing
+  records skipped, never silently overwritten. Every endpoint is RBAC-guarded
+  (per-kind permissions for imports) and audit-logged. New APIs: `/api/admin/
+  stats`, curriculum `stages`/`classes`, `books/editions`,
+  `lessons/[id]/restore`, `lessons/[id]` block types IMAGE/ATTACHMENT/MATH,
+  `import` (dry-run/commit). 97/97 backend checks (+20 CMS) and the UI suite
+  with five new admin screens.

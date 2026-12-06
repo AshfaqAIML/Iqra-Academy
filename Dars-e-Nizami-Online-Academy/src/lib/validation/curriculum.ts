@@ -113,6 +113,7 @@ export const yearUpdateSchema = z.object({
 /** PUT /api/admin/curriculum/programs — programme comparison fields. */
 export const programUpdateSchema = z.object({
   id: z.string().min(1),
+  durationYears: z.number().int().min(1).max(20).optional(),
   titleUr: z.string().trim().min(2).optional(),
   titleEn: z.string().trim().min(2).optional(),
   descriptionUr: z.string().optional(),
@@ -143,3 +144,30 @@ export const authorityUpdateSchema = z.object({
   sourceAcademicYear: z.string().optional(),
   verificationStatus: z.enum(VERIFICATION_STATUSES).optional(),
 });
+
+/* ---------- Prompt 6 — CMS management extensions ---------- */
+
+/** PUT /api/admin/curriculum/stages — reorder/renumber academic stages. */
+export const stageUpdateSchema = z.object({
+  id: z.string().min(1),
+  titleUr: z.string().trim().min(2).optional(),
+  descriptionUr: z.string().optional(),
+  orderIndex: z.number().int().min(0).optional(),
+});
+
+/** POST /api/admin/curriculum/classes — a class inside an academic year. */
+export const classCreateSchema = z.object({
+  academicYearId: z.string().min(1),
+  nameUr: z.string().trim().min(2, "نام کم از کم ۲ حروف"),
+  sectionLabel: z.string().optional(),
+  teacherId: z.string().optional(),
+});
+
+/** POST /api/admin/import — bulk metadata import (dry-run or commit). */
+export const importSchema = z.object({
+  mode: z.enum(["dry-run", "commit"]),
+  kind: z.enum(["subjects", "authors", "books", "chapters"]),
+  records: z.array(z.record(z.string(), z.unknown())).min(1).max(500),
+});
+
+/** GET /api/admin/stats — dashboard aggregates (no body needed). */

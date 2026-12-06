@@ -18,6 +18,9 @@ export const LESSON_BLOCK_TYPES = [
   "REFERENCE",
   "EDITOR_NOTE",
   "VIDEO",
+  "IMAGE",
+  "ATTACHMENT",
+  "MATH",
 ] as const;
 
 /**

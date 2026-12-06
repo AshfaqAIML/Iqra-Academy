@@ -1,12 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import Link from "next/link";
-import { PROGRAMMES } from "@/data/programmes";
-import { SUBJECTS } from "@/data/subjects";
-import { BOOKS } from "@/data/books";
-import { LESSONS } from "@/data/lessons";
-import { EXAMS } from "@/data/exam";
-import { chaptersOfBook } from "@/data/chapters";
+import { prisma } from "@/server/db";
 import { StatCard } from "@/components/ui/StatCard";
 import { DataTable } from "@/components/ui/DataTable";
 import { Card, CardBody, CardHeader } from "@/components/ui/Card";
@@ -17,14 +12,17 @@ import { hasPermission } from "@/server/auth/guards";
 
 export const metadata: Metadata = {
   title: "انتظامی ڈیش بورڈ",
-  description: "تعمیراتی اعداد و شمار، جائزے کی قطار اور فوری اقدامات۔",
+  description: "درسگاہ کے حقیقی اعداد و شمار، مواد کی حالتیں، جائزے کی قطار اور فوری اقدامات۔",
 };
 
 const STATUS_LABELS: Record<string, string> = {
-  demo: "ڈیمانسٹریشن",
-  draft: "مسودہ",
-  "in-review": "زیرِ جائزہ",
-  published: "شائع شدہ",
+  DRAFT: "مسودہ",
+  SUBMITTED_FOR_REVIEW: "جائزے کے لیے پیش",
+  ACADEMIC_REVIEW: "علمی جائزہ",
+  LANGUAGE_REVIEW: "لسانی جائزہ",
+  APPROVED: "منظور",
+  PUBLISHED: "شائع شدہ",
+  RETIRED: "ریٹائرڈ",
 };
 
 export default function AdminPage() {
@@ -71,11 +69,52 @@ async function AdminDashboard() {
     );
   }
 
-  const totalPlanned = Object.values(chaptersOfBook("mizan-as-sarf")).reduce(
-    (n, c) => n + c.plannedLessons,
-    0,
-  );
-  const byStatus = (status: string) => LESSONS.filter((l) => l.status === status).length;
+  const notDeleted = { deletedAt: null } as const;
+  const [
+    programmes, years, subjects, books, chapters, lessons,
+    published, draft, submitted, inReview, approved,
+    enrolledStudents, activeTeachers, attempts, avgScoreAgg, bySubjectGroup, recentLessons,
+  ] = await Promise.all([
+    prisma.curriculumProgram.count({ where: notDeleted }),
+    prisma.academicYear.count(),
+    prisma.subject.count({ where: notDeleted }),
+    prisma.book.count({ where: notDeleted }),
+    prisma.bookChapter.count({ where: notDeleted }),
+    prisma.lesson.count({ where: notDeleted }),
+    prisma.lesson.count({ where: { ...notDeleted, publicationStatus: "PUBLISHED" } }),
+    prisma.lesson.count({ where: { ...notDeleted, publicationStatus: "DRAFT" } }),
+    prisma.lesson.count({ where: { ...notDeleted, publicationStatus: "SUBMITTED_FOR_REVIEW" } }),
+    prisma.lesson.count({
+      where: { ...notDeleted, OR: [{ publicationStatus: "ACADEMIC_REVIEW" }, { publicationStatus: "LANGUAGE_REVIEW" }] },
+    }),
+    prisma.lesson.count({ where: { ...notDeleted, publicationStatus: "APPROVED" } }),
+    prisma.enrollment.count({ where: { status: "ACTIVE" } }),
+    prisma.userRole.count({ where: { role: { key: "TEACHER" } } }),
+    prisma.studentAttempt.count(),
+    prisma.studentAttempt.aggregate({ _avg: { score: true } }),
+    prisma.lesson.groupBy({ by: ["subjectId"], where: notDeleted, _count: { _all: true } }),
+    prisma.lesson.findMany({
+      where: notDeleted,
+      orderBy: { updatedAt: "desc" },
+      take: 8,
+      select: {
+        id: true, titleUr: true, uniqueLessonCode: true, publicationStatus: true, updatedAt: true,
+        book: { select: { titleUr: true } },
+      },
+    }),
+  ]);
+  const subjectRows = await prisma.subject.findMany({
+    where: notDeleted,
+    select: { id: true, nameUr: true },
+  });
+  const nameById = new Map(subjectRows.map((s) => [s.id, s.nameUr]));
+  const lessonsBySubject = bySubjectGroup
+    .map((g) => ({ name: nameById.get(g.subjectId) ?? "—", count: g._count._all }))
+    .sort((a, b) => b.count - a.count)
+    .slice(0, 8);
+
+  const awaitingReview = submitted + inReview;
+  const totalLessons = lessons;
 
   return (
     <div dir="rtl" lang="ur" className="mx-auto max-w-6xl px-4 py-10">
@@ -84,116 +123,159 @@ async function AdminDashboard() {
       <header className="mb-8">
         <h1 className="text-3xl font-bold text-primary">انتظامی ڈیش بورڈ</h1>
         <p className="mt-2 max-w-3xl text-base leading-8 text-ink-muted">
-          یہ اعداد و شمار اکیڈمی کے موجودہ ڈیٹا کیٹلاگ کے حقیقی سیٹ سے ہیں — بڑھا چڑھا کر پیش
-          نہیں کیے گئے۔ مواد کی «مکمل» حالت صرف جائزے کے بعد ہی ممکن ہے۔
+          یہ اعداد و شمار براہِ راست درسگاہ کے ڈیٹا بیس سے ہیں۔ مواد کی «مکمل» حالت صرف
+          علمی و لسانی جائزے کے بعد ہی ممکن ہے۔
         </p>
       </header>
 
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
-        <StatCard label="نصابی پروگرام" value={PROGRAMMES.length} hint="چار خاندان، سات/آٹھ مستقل" />
-        <StatCard label="علوم" value={SUBJECTS.length} hint="عالمی کیٹلاگ" />
-        <StatCard label="کتابیں" value={BOOKS.length} hint="تصدیق شدہ مصنفین" />
-        <StatCard label="اسباق" value={`${LESSONS.length} / ${totalPlanned}`} hint="تیار / منصوبہ بند (میزان الصرف)" />
-        <StatCard label="طلبہ" value="۰" hint="اکاؤنٹ سسٹم — مرحلۂ ۳" />
+      {/* 12 prompt §1 statistics */}
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-6">
+        <StatCard label="نصابی پروگرام" value={programmes} hint="چار خاندان — پانچ مستقل" />
+        <StatCard label="تعلیمی سال" value={years} hint="سبھی پروگراموں میں" />
+        <StatCard label="علوم" value={subjects} hint="عالمی کیٹلاگ" />
+        <StatCard label="کتابیں" value={books} hint="تصدیق شدہ مصنفین" />
+        <StatCard label="ابیات" value={chapters} hint="نصابی کتابوں میں" />
+        <StatCard label="اسباق" value={totalLessons} hint="کل ریکارڈز" />
+        <StatCard label="شائع شدہ اسباق" value={published} hint="مکمل جائزے کے بعد" />
+        <StatCard label="مسودہ اسباق" value={draft} hint="تحریر کے تحت" />
+        <StatCard label="جائزے کے منتظر" value={awaitingReview} hint="علمی/لسانی جائزہ" />
+        <StatCard label="داخل شدہ طلبہ" value={enrolledStudents} hint="فعال داخلے" />
+        <StatCard label="فعال اساتذہ" value={activeTeachers} hint="کردارِ تدریس" />
+        <StatCard
+          label="امتحانی شماریات"
+          value={attempts > 0 && avgScoreAgg._avg.score !== null ? `${Math.round(avgScoreAgg._avg.score ?? 0)}٪` : "—"}
+          hint={`${attempts} کوششیں (اوسط اسکور)`}
+        />
       </div>
 
       <div className="mt-8 grid gap-6 lg:grid-cols-2">
+        {/* publication funnel */}
         <Card>
-          <CardHeader title="مواد کی حیثیت" description="تصدیق اور جائزے کے بغیر کچھ بھی «شائع شدہ» نہیں" />
+          <CardHeader title="مواد کی حالتیں" description="تصدیق اور جائزے کے بغیر کچھ بھی «شائع شدہ» نہیں" />
           <CardBody className="space-y-4">
-            {(["published", "in-review", "draft", "demo"] as const).map((status) => {
-              const count = byStatus(status);
-              return (
-                <ProgressBar
-                  key={status}
-                  value={totalPlanned ? (count / totalPlanned) * 100 : 0}
-                  label={`${STATUS_LABELS[status]} (${count})`}
-                />
-              );
-            })}
+            {(
+              [
+                ["PUBLISHED", published],
+                ["APPROVED", approved],
+                ["SUBMITTED_FOR_REVIEW", submitted],
+                ["ACADEMIC_REVIEW + LANGUAGE_REVIEW", inReview],
+                ["DRAFT", draft],
+              ] as const
+            ).map(([label, count]) => (
+              <ProgressBar
+                key={label}
+                value={totalLessons ? (count / totalLessons) * 100 : 0}
+                label={`${STATUS_LABELS[label.split(" ")[0]] ?? label} (${count})`}
+              />
+            ))}
             <p className="text-xs leading-6 text-ink-muted">
-              فی الحال صرف ڈیمانسٹریشن سبق موجود ہے — حقیقی نصابی مواد علمی جائزے کے مرحلے
-              (مرحلۂ ۵ اور ۱۱–۱۲) میں شامل ہوگا۔
+              مواد کا سلسلہ: مسودہ → جائزے کے لیے پیش → علمی جائزہ → لسانی جائزہ → منظور →
+              شائع۔ شائع شدہ سبق تبدیل نہیں ہو سکتا — تصحیح نیا ورژن بناتی ہے۔
             </p>
           </CardBody>
         </Card>
 
+        {/* lessons by subject — SVG bar chart */}
         <Card>
-          <CardHeader title="فوری اقدامات" />
-          <CardBody className="grid gap-3 sm:grid-cols-2">
-            <Link href="/admin/editor" className="rounded-lg border border-primary/40 bg-primary/5 px-4 py-3 text-center text-base font-bold text-primary hover:bg-primary/10">
-              سبق ترتیب دیجیے
-            </Link>
-            <Link href="/admin/curriculum" className="rounded-lg border border-primary/40 bg-primary/5 px-4 py-3 text-center text-base font-bold text-primary hover:bg-primary/10">
-              نصابی انتظام
-            </Link>
-            <Link href="/library" className="rounded-lg border border-line bg-surface-raised px-4 py-3 text-center text-base hover:border-primary/40">
-              کتب کا انتظام
-            </Link>
-            <Link href="/curricula" className="rounded-lg border border-line bg-surface-raised px-4 py-3 text-center text-base hover:border-primary/40">
-              نصاب کا جائزہ
-            </Link>
-            <Link href="/exam/mizan-as-sarf-01" className="rounded-lg border border-line bg-surface-raised px-4 py-3 text-center text-base hover:border-primary/40">
-              نمونہ امتحان دیکھیے
-            </Link>
+          <CardHeader title="مضامین کے مطابق اسباق" description="سب سے زیادہ مواد والے علوم" />
+          <CardBody>
+            <LessonsBarChart data={lessonsBySubject} />
           </CardBody>
         </Card>
       </div>
 
+      {/* quick actions */}
+      <Card className="mt-8">
+        <CardHeader title="فوری اقدامات" />
+        <CardBody className="grid gap-3 sm:grid-cols-3">
+          <Link href="/admin/lessons" className="rounded-lg border border-primary/40 bg-primary/5 px-4 py-3 text-center text-base font-bold text-primary hover:bg-primary/10">
+            اسباق کا انتظام
+          </Link>
+          <Link href="/admin/editor" className="rounded-lg border border-primary/40 bg-primary/5 px-4 py-3 text-center text-base font-bold text-primary hover:bg-primary/10">
+            سبق ترتیب دیجیے
+          </Link>
+          <Link href="/admin/curriculum" className="rounded-lg border border-primary/40 bg-primary/5 px-4 py-3 text-center text-base font-bold text-primary hover:bg-primary/10">
+            نصابی انتظام
+          </Link>
+          <Link href="/admin/library" className="rounded-lg border border-line bg-surface-raised px-4 py-3 text-center text-base hover:border-primary/40">
+            کتب کا انتظام
+          </Link>
+          <Link href="/admin/reviews" className="rounded-lg border border-line bg-surface-raised px-4 py-3 text-center text-base hover:border-primary/40">
+            جائزہ ڈیسک
+          </Link>
+          <Link href="/admin/import" className="rounded-lg border border-line bg-surface-raised px-4 py-3 text-center text-base hover:border-primary/40">
+            بلک درآمد
+          </Link>
+        </CardBody>
+      </Card>
+
+      {/* recent lessons table */}
       <section className="mt-8">
         <h2 className="mb-4 flex items-center gap-3 text-xl font-bold text-primary">
           <span aria-hidden className="gold-rule inline-block w-8" />
-          جائزے کی قطار
+          حالیہ اسباق
         </h2>
         <DataTable
-          caption="ڈیمو اسباق ابھی مکمل علمی و لسانی جائزے سے نہیں گزرے۔"
+          caption="ڈیٹا بیس کی تازہ ترین تحریریں — ہر تبدیلی ورژن بنتا ہے۔"
           columns={[
             { key: "title", header: "سبق" },
             { key: "book", header: "کتاب" },
             { key: "status", header: "حالت" },
             { key: "action", header: "اقدام" },
           ]}
-          rows={LESSONS.map((l) => ({
-            title: l.titleUr,
-            book: "میزان الصرف",
+          rows={recentLessons.map((l) => ({
+            title: `${l.titleUr} (${l.uniqueLessonCode})`,
+            book: l.book.titleUr,
             status: (
-              <span className="rounded-full bg-warning/10 px-2.5 py-1 text-xs font-bold text-warning">
-                {STATUS_LABELS[l.status]}
+              <span
+                className={`rounded-full px-2.5 py-1 text-xs font-bold ${
+                  l.publicationStatus === "PUBLISHED"
+                    ? "bg-success/10 text-success"
+                    : l.publicationStatus === "DRAFT"
+                      ? "bg-surface-alt text-ink-muted"
+                      : "bg-warning/10 text-warning"
+                }`}
+              >
+                {STATUS_LABELS[l.publicationStatus] ?? l.publicationStatus}
               </span>
             ),
             action: (
-              <Link href={`/read/${l.slug}`} className="text-primary hover:underline">
-                کھولیں
+              <Link href={`/admin/lessons/${l.id}`} className="text-primary hover:underline">
+                ترمیم
               </Link>
             ),
           }))}
         />
       </section>
+    </div>
+  );
+}
 
-      <section className="mt-8">
-        <h2 className="mb-4 flex items-center gap-3 text-xl font-bold text-primary">
-          <span aria-hidden className="gold-rule inline-block w-8" />
-          امتحانات
-        </h2>
-        <DataTable
-          columns={[
-            { key: "title", header: "امتحان" },
-            { key: "lesson", header: "متصل سبق" },
-            { key: "q", header: "سوالات" },
-            { key: "time", header: "وقت" },
-          ]}
-          rows={EXAMS.map((e) => ({
-            title: (
-              <Link href={`/exam/${e.slug}`} className="text-primary hover:underline">
-                {e.titleUr}
-              </Link>
-            ),
-            lesson: e.lessonSlug,
-            q: e.questions.length,
-            time: `${e.durationMinutes} منٹ`,
-          }))}
-        />
-      </section>
+/** RTL-friendly horizontal SVG bar chart (no external chart dependency). */
+function LessonsBarChart({ data }: { data: { name: string; count: number }[] }) {
+  if (data.length === 0) {
+    return <p className="py-6 text-center text-sm text-ink-muted">ابھی کوئی سبق ریکارڈ نہیں ہے۔</p>;
+  }
+  const max = Math.max(...data.map((d) => d.count));
+  const width = 100;
+  return (
+    <div className="space-y-2.5" dir="rtl">
+      {data.map((d) => (
+        <div key={d.name} className="flex items-center gap-3">
+          <span className="w-28 shrink-0 truncate text-sm text-ink-muted">{d.name}</span>
+          <div className="relative h-6 flex-1 overflow-hidden rounded-md bg-surface-alt">
+            <div
+              className="absolute inset-y-0 right-0 rounded-md bg-primary/80"
+              style={{ width: `${max ? (d.count / max) * width : 0}%` }}
+              aria-label={`${d.name}: ${d.count}`}
+            />
+            <span className="absolute inset-y-0 right-2 flex items-center text-xs font-bold text-ink">
+              {d.count}
+            </span>
+          </div>
+        </div>
+      ))}
+      <p className="text-xs text-ink-muted">حسبِ مضمون اسباق کی تعداد (سب سے زیادہ ۸ علوم)۔</p>
     </div>
   );
 }

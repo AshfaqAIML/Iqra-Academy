@@ -1,8 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getProgramme, getYearDetail, staticParams } from "@/server/queries/catalog";
+import {
+  getProgramme,
+  getYearDetail,
+  listSubjects,
+  listBooks,
+  staticParams,
+} from "@/server/queries/catalog";
 import { YearEditor } from "@/components/admin/YearEditor";
+import { CurriculumForms } from "@/components/admin/CurriculumForms";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 
 interface Props {
@@ -57,6 +64,8 @@ export default async function AdminProgrammeCurriculumPage({ params }: Props) {
     }),
   );
 
+  const [subjects, books] = await Promise.all([listSubjects(), listBooks()]);
+
   return (
     <div dir="rtl" lang="ur" className="mx-auto max-w-5xl px-4 py-10">
       <Breadcrumbs
@@ -91,6 +100,32 @@ export default async function AdminProgrammeCurriculumPage({ params }: Props) {
           </Link>
         </div>
       </header>
+
+      {/* Prompt 6 §2 — creation forms: stage, year, class, subject, book, prerequisite */}
+      <div className="mb-6">
+        <CurriculumForms
+          programId={programme.id}
+          durationYears={programme.durationYears}
+          stages={programme.stages.map((s) => ({
+            id: s.id,
+            stageKey: s.stageKey,
+            titleUr: s.titleUr,
+          }))}
+          years={years.map((y) => ({
+            id: y!.year.id,
+            yearNumber: y!.year.yearNumber,
+            titleUr: y!.year.titleUr,
+            stageId: null,
+            mappings: y!.mappings.map((m) => ({
+              id: m.id,
+              subjectId: "",
+              subjectNameUr: m.subjectNameUr,
+            })),
+          }))}
+          subjects={subjects.map((s) => ({ id: s.id, nameUr: s.nameUr }))}
+          books={books.map((b) => ({ id: b.id, titleUr: b.titleUr }))}
+        />
+      </div>
 
       <div className="space-y-6">
         {years.map((y) =>

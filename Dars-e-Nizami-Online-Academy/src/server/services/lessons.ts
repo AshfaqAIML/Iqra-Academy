@@ -88,6 +88,7 @@ export async function writeLessonBlocks(
   lessonId: string,
   blocks: BlockInput[],
   editorId: string,
+  options?: { changeSummaryUr?: string },
 ): Promise<{ lessonVersion: number }> {
   const lesson = await prisma.lesson.findUnique({ where: { id: lessonId } });
   if (!lesson) throw new ApiError(404, "NOT_FOUND", "سبق موجود نہیں");
@@ -191,7 +192,11 @@ export async function writeLessonBlocks(
 
   // version every save — no silent overwrites
   const { snapshotLessonVersion } = await import("./publish");
-  const version = await snapshotLessonVersion(lessonId, editorId, "بلاکس کی تحریر");
+  const version = await snapshotLessonVersion(
+    lessonId,
+    editorId,
+    options?.changeSummaryUr ?? "بلاکس کی تحریر",
+  );
   return { lessonVersion: version };
 }
 

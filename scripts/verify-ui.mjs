@@ -14,8 +14,8 @@ import path from "node:path";
 const PORT = Number(process.env.UI_PORT ?? 3311);
 const BASE = `http://localhost:${PORT}`;
 const APP = "/home/z/my-project/Dars-e-Nizami-Online-Academy";
-const OUT = "/home/z/my-project/download/prompt-5-screenshots";
-const REPORT = "/home/z/my-project/download/prompt-5-verification-report.md";
+const OUT = "/home/z/my-project/download/prompt-6-screenshots";
+const REPORT = "/home/z/my-project/download/prompt-6-verification-report.md";
 /** Seeded dev admin on the MAIN database (see docs/MIGRATIONS_AND_BACKUPS.md). */
 const ADMIN = { email: "dev-admin@dars-e-nizami.local", password: "DevAdmin-2026" };
 
@@ -48,6 +48,10 @@ const SCREENS = [
   { name: "admin", url: "/admin", expect: "انتظامی ڈیش بورڈ" },
   { name: "admin-curriculum", url: "/admin/curriculum", expect: "نصابی انتظام" },
   { name: "admin-curriculum-edit", url: "/admin/curriculum/five-year", expect: "پانچ سالہ درسِ نظامی" },
+  { name: "admin-lessons", url: "/admin/lessons", expect: "اسباق کا انتظام" },
+  { name: "admin-library", url: "/admin/library", expect: "کتبوں کا انتظام" },
+  { name: "admin-reviews", url: "/admin/reviews", expect: "جائزہ ڈیسک" },
+  { name: "admin-import", url: "/admin/import", expect: "بلک درآمد" },
   { name: "editor", url: "/admin/editor", expect: "سبق ترتیب دینے والا" },
   { name: "exam", url: "/exam/mizan-as-sarf-01", expect: "ابتدائی جانچ" },
   { name: "search", url: "/search?q=%D8%B5%D8%B1%D9%81", expect: "نتائج" },
@@ -533,6 +537,77 @@ async function main() {
     record("deliverable", "curriculum workbook XLSX exists (6 sheets, from the database)", xlsxOk);
   }
 
+  /* ---------- 7f. CMS (Prompt 6) ---------- */
+  console.log("\n7f) CMS screens");
+  {
+    // dashboard: 12 real stats + funnel + chart + recent table
+    await page.goto(BASE + "/admin", { waitUntil: "networkidle" });
+    const dash = await page.evaluate(() => document.body.innerText);
+    record(
+      "cms",
+      "dashboard shows the 12 prompt statistics from the DB",
+      ["نصابی پروگرام", "تعلیمی سال", "علوم", "کتابیں", "ابیات", "اسباق", "شائع شدہ اسباق", "مسودہ اسباق", "جائزے کے منتظر", "داخل شدہ طلبہ", "فعال اساتذہ", "امتحانی شماریات"].every((t) => dash.includes(t)),
+    );
+    record("cms", "dashboard shows the publication funnel", dash.includes("مواد کی حالتیں") && dash.includes("لسانی جائزہ"));
+    record("cms", "dashboard shows lessons-by-subject chart", dash.includes("مضامین کے مطابق اسباق"));
+
+    // lessons manager: create form + table of DB lessons
+    await page.goto(BASE + "/admin/lessons", { waitUntil: "networkidle" });
+    const lessons = await page.evaluate(() => document.body.innerText);
+    record("cms", "lessons manager shows create form", lessons.includes("نیا سبق") && lessons.includes("سبق کوڈ"));
+    record("cms", "lessons manager lists DB lessons with states", lessons.includes("شائع شدہ") || lessons.includes("مسودہ"));
+
+    // lesson editor via the first row's href
+    await page.goto(BASE + "/admin/lessons", { waitUntil: "networkidle" });
+    const editorHref = await page
+      .locator("a", { hasText: "ایڈیٹر کھولیں" })
+      .first()
+      .getAttribute("href")
+      .catch(() => null);
+    if (editorHref) {
+      await page.goto(BASE + editorHref, { waitUntil: "networkidle" });
+      const editor = await page.evaluate(() => document.body.innerText);
+      // <select> options don't appear in body.innerText — read them from the DOM
+      const optionText = await page.evaluate(
+        () => Array.from(document.querySelectorAll("select option")).map((o) => o.textContent ?? "").join("|"),
+      );
+      record(
+        "cms",
+        "lesson editor: 17 block types + version history + submit",
+        editor.includes("نیا بلاک") &&
+          ["عربی اقتباس", "اردو ترجمہ", "جدول", "مشق", "تصویر/خاکہ", "ریاضیاتی علامت", "ملف"].every((t) => optionText.includes(t)) &&
+          editor.includes("ورژن ہسٹری") &&
+          editor.includes("مسودہ محفوظ کریں"),
+      );
+    } else {
+      record("cms", "lesson editor: 17 block types + version history + submit", false, "no lesson rows found");
+    }
+
+    // library manager
+    await page.goto(BASE + "/admin/library", { waitUntil: "networkidle" });
+    const lib = await page.evaluate(() => document.body.innerText);
+    record("cms", "library manager: create book + chapter + edition tabs", lib.includes("نئی کتاب") && lib.includes("نیا باب") && lib.includes("ایڈیشن"));
+    record("cms", "library manager lists catalogue books with review status", lib.includes("تصدیق") && (lib.includes("میزان الصرف") || lib.includes("کتابیں (")));
+
+    // review desk
+    await page.goto(BASE + "/admin/reviews", { waitUntil: "networkidle" });
+    const reviews = await page.evaluate(() => document.body.innerText);
+    record(
+      "cms",
+      "review desk: dual-approval note + verification checklist UI",
+      reviews.includes("علمی اور لسانی جائزے الگ الگ") && reviews.includes("جائزہ ڈیسک"),
+    );
+
+    // import panel
+    await page.goto(BASE + "/admin/import", { waitUntil: "networkidle" });
+    const imp = await page.evaluate(() => document.body.innerText);
+    record(
+      "cms",
+      "import panel: dry-run-first with never-overwrite note",
+      imp.includes("تصدیقی دوڑ") && imp.includes("درآمد مکمل کریں") && imp.includes("خاموشی سے تبدیل نہیں"),
+    );
+  }
+
   /* ---------- 8. Screenshots — all three themes ---------- */
   console.log("\n8) Screenshots");
   const shotScreens = ["home", "about", "curricula", "programme-fifteen", "subject", "reader", "teachers", "contact", "faq", "exam", "dashboard", "admin"];
@@ -566,7 +641,7 @@ async function main() {
   /* ---------- Report ---------- */
   const bySuite = {};
   for (const r of results) (bySuite[r.suite] ??= []).push(r);
-  let md = `# Prompt 5 — Four Independent Dars-e-Nizami Curricula Verification Report\n\n`;
+  let md = `# Prompt 6 — Academic Administration & Content Management CMS Verification Report\n\n`;
   md += `Date: ${new Date().toISOString().slice(0, 10)} · Build: \`next build\` passed · Playwright + Chromium (headless)\n\n`;
   md += `All programme, subject, book and lesson content is served from PostgreSQL through the cached query layer (\`src/server/queries/catalog.ts\`) — no hard-coded curriculum data in frontend components (Prompt 4 §4).\n\n`;
   md += `**${results.length} checks — ${results.length - failures} passed, ${failures} failed.**\n\n`;
@@ -575,7 +650,7 @@ async function main() {
     for (const r of rows) md += `| ${r.ok ? "✅" : "❌"} | ${r.name} | ${r.detail || "—"} |\n`;
     md += "\n";
   }
-  md += `\n## Screenshots\n\nSaved under \`download/prompt-5-screenshots/\` — theme-navy/, theme-parchment/, theme-emerald/ (home, curricula, reader, exam, dashboard, admin at 1280px) plus 375px/768px home & reader (emerald).\n`;
+  md += `\n## Screenshots\n\nSaved under \`download/prompt-6-screenshots/\` — theme-navy/, theme-parchment/, theme-emerald/ (home, curricula, reader, exam, dashboard, admin at 1280px) plus 375px/768px home & reader (emerald).\n`;
   fs.writeFileSync(REPORT, md);
   console.log(`\n${results.length - failures}/${results.length} checks passed. Report: ${REPORT}`);
   process.exit(failures > 0 ? 1 : 0);

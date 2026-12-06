@@ -428,6 +428,186 @@ async function main() {
     record("curriculum-mgmt", "PUT authorities invalid status → 400", authBad.status === 400);
   }
 
+  /* ---------- 6d. CMS management (Prompt 6) ---------- */
+  console.log("6d) CMS — stats, stages, classes, versions, import, new blocks");
+  {
+    // section-scoped references (earlier section locals are not in scope here)
+    const subjectsList = (await api("GET", "/api/admin/subjects", { cookie: adminCookie })).json?.data?.subjects ?? [];
+    const sarfRef = subjectsList.find((s) => s.slug === "ilm-us-sarf") ?? subjectsList[0];
+    const booksList = (await api("GET", "/api/admin/books", { cookie: adminCookie })).json?.data?.books ?? [];
+    const bookRef = booksList[0];
+    // stats endpoint
+    const statsAnon = await api("GET", "/api/admin/stats");
+    record("cms", "unauthenticated GET stats → 401", statsAnon.status === 401);
+    const stats = await api("GET", "/api/admin/stats", { cookie: adminCookie });
+    record(
+      "cms",
+      "admin GET stats → 12 totals + exam stats",
+      stats.status === 200 &&
+        stats.json?.data?.totals?.programmes >= 1 &&
+        typeof stats.json?.data?.totals?.publishedLessons === "number" &&
+        typeof stats.json?.data?.exams?.attempts === "number" &&
+        Array.isArray(stats.json?.data?.lessonsBySubject),
+    );
+
+    // stages
+    const stageAnon = await api("POST", "/api/admin/curriculum/stages", {
+      body: { programId: programSeven, stageKey: "PREPARATORY", titleUr: "مرحلۂ تعدیب" },
+    });
+    record("cms", "unauthenticated POST stages → 401", stageAnon.status === 401);
+    const stage = await api("POST", "/api/admin/curriculum/stages", {
+      cookie: adminCookie,
+      body: { programId: programSeven, stageKey: "PREPARATORY", titleUr: "مرحلۂ تعدیب (ٹیسٹ)", orderIndex: 1 },
+    });
+    record("cms", "admin POST stages → 201", stage.status === 201);
+    const stageDup = await api("POST", "/api/admin/curriculum/stages", {
+      cookie: adminCookie,
+      body: { programId: programSeven, stageKey: "PREPARATORY", titleUr: "دوبارہ", orderIndex: 2 },
+    });
+    record("cms", "duplicate stage key per programme → 409", stageDup.status === 409);
+    const stagePut = await api("PUT", "/api/admin/curriculum/stages", {
+      cookie: adminCookie,
+      body: { id: stage.json?.data?.stage?.id, orderIndex: 1 },
+    });
+    record("cms", "admin PUT stages reorder → 200", stagePut.status === 200);
+
+    // classes
+    const clsAnon = await api("POST", "/api/admin/curriculum/classes", {
+      body: { academicYearId: "x", nameUr: "کلاس" },
+    });
+    record("cms", "unauthenticated POST classes → 401", clsAnon.status === 401);
+    const clsStudent = await api("POST", "/api/admin/curriculum/classes", {
+      cookie: cookieA,
+      body: { academicYearId: "x", nameUr: "کلاس" },
+    });
+    record("cms", "student POST classes → 403", clsStudent.status === 403);
+    const yearForClass = await api("POST", "/api/admin/curriculum/years", {
+      cookie: adminCookie,
+      body: { programId: programSeven, yearNumber: 3, titleUr: "تیسرا سال (کلاس ٹیسٹ)" },
+    });
+    const cls = await api("POST", "/api/admin/curriculum/classes", {
+      cookie: adminCookie,
+      body: { academicYearId: yearForClass.json?.data?.year?.id, nameUr: "کلاسِ الفا" },
+    });
+    record("cms", "admin POST classes → 201", cls.status === 201);
+    const clsBadTeacher = await api("POST", "/api/admin/curriculum/classes", {
+      cookie: adminCookie,
+      body: { academicYearId: yearForClass.json?.data?.year?.id, nameUr: "کلاسِ ب", teacherId: "not-a-teacher" },
+    });
+    record("cms", "class with non-teacher → 400 NOT_A_TEACHER", clsBadTeacher.status === 400 && clsBadTeacher.json?.code === "NOT_A_TEACHER");
+
+    // program duration configuration
+    const dur = await api("PUT", "/api/admin/curriculum/programs", {
+      cookie: adminCookie,
+      body: { id: programSeven, durationYears: 8 },
+    });
+    record("cms", "PUT programs durationYears → 200", dur.status === 200 && dur.json?.data?.program?.durationYears === 8);
+
+    // new block types: IMAGE (invalid URL → 400), valid IMAGE+MATH+ATTACHMENT → 201
+    const badImage = await api("POST", "/api/admin/lessons", {
+      cookie: adminCookie,
+      body: {
+        uniqueLessonCode: "SARF-TEST-IMG-BAD",
+        bookId: bookRef?.id,
+        subjectId: sarfRef?.id,
+        orderIndex: 90,
+        titleUr: "غلط تصویری بلاک — ٹیسٹ",
+        blocks: [{ type: "IMAGE", data: { url: "not-a-url", altUr: "غلط لنک" } }],
+      },
+    });
+    record("cms", "IMAGE block with invalid URL → 400", badImage.status === 400);
+    const richLesson = await api("POST", "/api/admin/lessons", {
+      cookie: adminCookie,
+      body: {
+        uniqueLessonCode: "SARF-TEST-RICH",
+        bookId: bookRef?.id,
+        subjectId: sarfRef?.id,
+        orderIndex: 91,
+        titleUr: "مکمل بلاک اقسام — ٹیسٹ",
+        blocks: [
+          { type: "ARABIC_PASSAGE", data: { textAr: "مِثَالٌ" } },
+          { type: "URDU_TRANSLATION", data: { textUr: "مثال", arabicBlockOrder: 1 } },
+          { type: "IMAGE", data: { url: "https://example.com/diagram.png", altUr: "خاکہ" } },
+          { type: "MATH", data: { notation: "a + b = c" } },
+          { type: "ATTACHMENT", data: { url: "https://example.com/file.pdf", labelUr: "ملفِ معاون" } },
+        ],
+      },
+    });
+    record(
+      "cms",
+      "IMAGE + MATH + ATTACHMENT blocks accepted",
+      richLesson.status === 201 && richLesson.json?.data?.lessonVersion >= 1,
+    );
+
+    // version restore: save twice, restore v1
+    const rl = richLesson.json?.data?.lesson?.id;
+    const save2 = await api("PUT", `/api/admin/lessons/${rl}`, {
+      cookie: adminCookie,
+      body: {
+        blocks: [{ type: "EXPLANATION_UR", data: { text: "دوسرا ورژن — صرف تشریح" } }],
+      },
+    });
+    record("cms", "second save creates version 2", save2.status === 200 && save2.json?.data?.lessonVersion === 2);
+    const restore = await api("POST", `/api/admin/lessons/${rl}/restore`, {
+      cookie: adminCookie,
+      body: { versionNumber: 1 },
+    });
+    record("cms", "restore version 1 → new version 3", restore.status === 200 && restore.json?.data?.lessonVersion === 3);
+    const restoreMissing = await api("POST", `/api/admin/lessons/${rl}/restore`, {
+      cookie: adminCookie,
+      body: { versionNumber: 99 },
+    });
+    record("cms", "restore missing version → 404", restoreMissing.status === 404);
+
+    // bulk import: dry-run reports without writing, commit imports valid rows only
+    const importAnon = await api("POST", "/api/admin/import", {
+      body: { mode: "dry-run", kind: "subjects", records: [] },
+    });
+    record("cms", "unauthenticated import → 401", importAnon.status === 401);
+    const dryRun = await api("POST", "/api/admin/import", {
+      cookie: adminCookie,
+      body: {
+        mode: "dry-run",
+        kind: "subjects",
+        records: [
+          { slug: "import-test-subject", nameUr: "امپورٹ ٹیسٹ علم", nameEn: "Import Test", groupKey: "FIQH", descriptionUr: "درآمد کی آزمائشی سطر۔" },
+          { slug: "ilm-us-sarf", nameUr: "موجودہ علم", nameEn: "Exists", groupKey: "ARABIC", descriptionUr: "پہلے سے موجود slug۔" },
+          { slug: "bad", nameUr: "غلط", groupKey: "NOT_A_GROUP", descriptionUr: "غلط groupKey۔" },
+        ],
+      },
+    });
+    record(
+      "cms",
+      "dry-run: 1 ok + 1 skipped-existing + 1 error",
+      dryRun.status === 200 &&
+        dryRun.json?.data?.imported === 1 &&
+        dryRun.json?.data?.skipped === 1 &&
+        dryRun.json?.data?.failed === 1,
+    );
+    const commit1 = await api("POST", "/api/admin/import", {
+      cookie: adminCookie,
+      body: {
+        mode: "commit",
+        kind: "subjects",
+        records: [{ slug: "import-test-subject", nameUr: "امپورٹ ٹیسٹ علم", nameEn: "Import Test", groupKey: "FIQH", descriptionUr: "درآمد کی آزمائشی سطر۔" }],
+      },
+    });
+    record("cms", "commit imports the valid row", commit1.status === 200 && commit1.json?.data?.imported === 1);
+    const commit2 = await api("POST", "/api/admin/import", {
+      cookie: adminCookie,
+      body: {
+        mode: "commit",
+        kind: "subjects",
+        records: [{ slug: "import-test-subject", nameUr: "امپورٹ ٹیسٹ علم", nameEn: "Import Test", groupKey: "FIQH", descriptionUr: "درآمد کی آزمائشی سطر۔" }],
+      },
+    });
+    record(
+      "cms",
+      "re-commit never overwrites: existing slug skipped",
+      commit2.status === 200 && commit2.json?.data?.skipped === 1 && commit2.json?.data?.imported === 0,
+    );
+  }
+
   /* ---------- 7. lesson lifecycle & publication ---------- */
   console.log("7) Lesson lifecycle (state machine)");
   let publishedLessonId;
