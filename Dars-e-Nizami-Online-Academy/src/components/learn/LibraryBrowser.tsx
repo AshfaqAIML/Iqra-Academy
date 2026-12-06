@@ -1,40 +1,61 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { BOOKS } from "@/data/books";
-import { SUBJECTS, SUBJECT_GROUPS } from "@/data/subjects";
-import { normalizeUrduArabic } from "@/data";
+import { normalizeUrduArabic } from "@/lib/arabic";
+import { SUBJECT_GROUPS, SUBJECT_GROUP_LABELS_UR } from "@/lib/constants/curriculum";
 import { BookCard } from "@/components/learn/Cards";
 import { EmptyState } from "@/components/ui/EmptyState";
 
-export function LibraryBrowser() {
+/** A catalogue book row prepared by the server page (from the database). */
+export interface BrowserBook {
+  slug: string;
+  titleAr: string;
+  titleUr: string;
+  authorNameUr: string;
+  descriptionUr: string;
+  languageLabelUr: string;
+  levelLabelUr: string;
+  eraLabelUr: string;
+  verified: boolean;
+  subjectSlug: string;
+  subjectNameUr: string;
+  subjectGroupKey: string;
+  searchText: string; // pre-normalised search column
+}
+
+export interface BrowserSubject {
+  slug: string;
+  nameUr: string;
+}
+
+export function LibraryBrowser({
+  books,
+  subjects,
+}: {
+  books: readonly BrowserBook[];
+  subjects: readonly BrowserSubject[];
+}) {
   const [subject, setSubject] = useState("all");
   const [level, setLevel] = useState("all");
   const [query, setQuery] = useState("");
 
-  const levels = useMemo(() => [...new Set(BOOKS.map((b) => b.levelUr))], []);
+  const levels = useMemo(() => [...new Set(books.map((b) => b.levelLabelUr))], [books]);
 
   const filtered = useMemo(() => {
     const q = normalizeUrduArabic(query);
-    return BOOKS.filter((b) => {
+    return books.filter((b) => {
       if (subject !== "all" && b.subjectSlug !== subject) return false;
-      if (level !== "all" && b.levelUr !== level) return false;
-      if (q) {
-        const hay = normalizeUrduArabic(
-          `${b.titleAr} ${b.titleUr} ${b.authorUr} ${b.descriptionUr}`,
-        );
-        if (!hay.includes(q)) return false;
-      }
+      if (level !== "all" && b.levelLabelUr !== level) return false;
+      if (q && !b.searchText.includes(q)) return false;
       return true;
     });
-  }, [subject, level, query]);
+  }, [books, subject, level, query]);
 
   const grouped = useMemo(() => {
     const map = new Map<string, typeof filtered>();
     for (const b of filtered) {
-      const group = SUBJECTS.find((s) => s.slug === b.subjectSlug)?.group ?? "fiqh";
-      if (!map.has(group)) map.set(group, []);
-      map.get(group)!.push(b);
+      if (!map.has(b.subjectGroupKey)) map.set(b.subjectGroupKey, []);
+      map.get(b.subjectGroupKey)!.push(b);
     }
     return [...map.entries()];
   }, [filtered]);
@@ -63,7 +84,7 @@ export function LibraryBrowser() {
             className="w-full rounded-md border border-line bg-surface-raised px-3 py-2 text-base focus:border-primary focus:outline-none"
           >
             <option value="all">تمام علوم</option>
-            {SUBJECTS.map((s) => (
+            {subjects.map((s) => (
               <option key={s.slug} value={s.slug}>
                 {s.nameUr}
               </option>
@@ -99,14 +120,14 @@ export function LibraryBrowser() {
         />
       ) : (
         <div className="space-y-10">
-          {grouped.map(([groupId, books]) => (
-            <section key={groupId}>
+          {grouped.map(([groupKey, booksInGroup]) => (
+            <section key={groupKey}>
               <h2 className="mb-4 flex items-center gap-3 text-xl font-bold text-primary">
                 <span aria-hidden className="gold-rule inline-block w-8" />
-                {SUBJECT_GROUPS[groupId as keyof typeof SUBJECT_GROUPS] ?? "دیگر"}
+                {SUBJECT_GROUP_LABELS_UR[groupKey as (typeof SUBJECT_GROUPS)[number]] ?? "دیگر"}
               </h2>
               <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-                {books.map((b) => (
+                {booksInGroup.map((b) => (
                   <BookCard key={b.slug} book={b} />
                 ))}
               </div>

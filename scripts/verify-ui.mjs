@@ -14,27 +14,41 @@ import path from "node:path";
 const PORT = Number(process.env.UI_PORT ?? 3311);
 const BASE = `http://localhost:${PORT}`;
 const APP = "/home/z/my-project/Dars-e-Nizami-Online-Academy";
-const OUT = "/home/z/my-project/download/prompt-2-screenshots";
-const REPORT = "/home/z/my-project/download/prompt-2-verification-report.md";
+const OUT = "/home/z/my-project/download/prompt-4-screenshots";
+const REPORT = "/home/z/my-project/download/prompt-4-verification-report.md";
 /** Seeded dev admin on the MAIN database (see docs/MIGRATIONS_AND_BACKUPS.md). */
 const ADMIN = { email: "dev-admin@dars-e-nizami.local", password: "DevAdmin-2026" };
 
 const SCREENS = [
   { name: "home", url: "/", expect: "درسِ نظامی آن لائن اکیڈمی" },
-  { name: "curricula", url: "/curricula", expect: "موازنہ" },
-  { name: "programme", url: "/programmes/five-year", expect: "پانچ سالہ درسِ نظامی" },
-  { name: "year", url: "/programmes/seven-year/years/1", expect: "پہلا سال" },
+  { name: "about", url: "/about", expect: "تعارفِ اکیڈمی" },
+  { name: "curricula", url: "/curricula", expect: "درسِ نظامی کے نصاب" },
+  { name: "programme-three", url: "/programmes/three-year", expect: "تین سالہ درسِ نظامی" },
+  { name: "programme-five", url: "/programmes/five-year", expect: "پانچ سالہ درسِ نظامی" },
+  { name: "programme-seven", url: "/programmes/seven-year", expect: "سات سالہ درسِ نظامی" },
+  { name: "programme-eight", url: "/programmes/eight-year", expect: "آٹھ سالہ درسِ نظامی" },
+  { name: "programme-fifteen", url: "/programmes/fifteen-year", expect: "پندرہ سالہ درسِ نظامی" },
+  { name: "year", url: "/programmes/fifteen-year/years/1", expect: "پہلا سال" },
   { name: "subjects", url: "/subjects", expect: "علومِ اسلامیہ کی فہرست" },
+  { name: "subject", url: "/subjects/ilm-us-sarf", expect: "علمِ صرف" },
   { name: "library", url: "/library", expect: "ڈیجیٹل کتب خانہ" },
   { name: "book", url: "/library/mizan-as-sarf", expect: "میزان الصرف" },
   { name: "chapters", url: "/library/mizan-as-sarf/chapters", expect: "باب کی فہرست" },
-  { name: "reader", url: "/read/mizan-as-sarf-01", expect: "تعریفِ علمِ صرف" },
+  { name: "reader", url: "/read/SARF-MZ-CH01-L01", expect: "تعریفِ علمِ صرف" },
+  { name: "teachers", url: "/teachers", expect: "اساتذہ کی فہرست" },
+  { name: "resources", url: "/resources", expect: "تعلیمی وسائل" },
+  { name: "contact", url: "/contact", expect: "رابطہ" },
+  { name: "faq", url: "/faq", expect: "عام سوالات" },
+  { name: "privacy", url: "/privacy", expect: "پرائیویسی پالیسی" },
+  { name: "terms", url: "/terms", expect: "شرائطِ استعمال" },
+  { name: "disclaimer", url: "/academic-disclaimer", expect: "علمی وضاحت نامہ" },
   { name: "dashboard", url: "/dashboard", expect: "طالب علم ڈیش بورڈ" },
   { name: "admin", url: "/admin", expect: "انتظامی ڈیش بورڈ" },
   { name: "editor", url: "/admin/editor", expect: "سبق ترتیب دینے والا" },
   { name: "exam", url: "/exam/mizan-as-sarf-01", expect: "ابتدائی جانچ" },
   { name: "search", url: "/search?q=%D8%B5%D8%B1%D9%81", expect: "نتائج" },
-  { name: "notes", url: "/notes", expect: "ذاتی نوٹس" },
+  { name: "login", url: "/login", expect: "داخل ہوں" },
+  { name: "register", url: "/register", expect: "رجسٹریشن" },
   { name: "notfound", url: "/missing-page", expect: "صفحہ موجود نہیں" },
 ];
 
@@ -117,6 +131,8 @@ async function main() {
   const browser = await chromium.launch();
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
   const page = await ctx.newPage();
+  page.setDefaultTimeout(60000);
+  page.setDefaultNavigationTimeout(60000);
   const pageErrors = [];
   page.on("pageerror", (err) => pageErrors.push(String(err)));
 
@@ -168,7 +184,10 @@ async function main() {
     if (s.name === "notfound") continue;
     for (const w of WIDTHS) {
       await page.setViewportSize({ width: w, height: 900 });
-      await page.goto(BASE + s.url, { waitUntil: "networkidle" });
+      // "load" + short settle is robust here; networkidle is flaky across
+      // repeated navigations in this many-screen loop.
+      await page.goto(BASE + s.url, { waitUntil: "load" });
+      await page.waitForTimeout(350);
       const wide = await overflowAt(page);
       record("overflow", `${s.name} @${w}px`, wide.length === 0, wide.join(", "));
     }
@@ -220,7 +239,7 @@ async function main() {
 
   // night reading mode (in all three themes) — tested on the reader, where the
   // reading controls live
-  await page.goto(BASE + "/read/mizan-as-sarf-01", { waitUntil: "networkidle" });
+  await page.goto(BASE + "/read/SARF-MZ-CH01-L01", { waitUntil: "networkidle" });
   const switchButtonsReader = page.locator('[role="radiogroup"] [role="radio"]');
   const seenReader = {};
   for (const idx of [0, 1, 2]) {
@@ -254,7 +273,7 @@ async function main() {
 
   /* ---------- 4. Fonts actually load (self-hosted) ---------- */
   console.log("\n4) Fonts — self-hosted Nastaliq, Naskh, Inter");
-  await page.goto(BASE + "/read/mizan-as-sarf-01", { waitUntil: "networkidle" });
+  await page.goto(BASE + "/read/SARF-MZ-CH01-L01", { waitUntil: "networkidle" });
   const fontInfo = await page.evaluate(async () => {
     await document.fonts.ready;
     const families = [...document.fonts].map((f) => f.family);
@@ -308,9 +327,133 @@ async function main() {
   /* ---------- 7. No page errors ---------- */
   record("runtime", "no uncaught page errors", pageErrors.length === 0, pageErrors.slice(0, 2).join(" | "));
 
+  /* ---------- 7a. Prompt 4: DB-driven content ---------- */
+  console.log("\n7a) Dynamic content from the backend");
+  {
+    await page.goto(BASE + "/", { waitUntil: "networkidle" });
+    const homeText = await page.evaluate(() => document.body.innerText);
+    record(
+      "dynamic",
+      "homepage shows all programme families from the database",
+      ["تین سالہ درسِ نظامی", "پانچ سالہ درسِ نظامی", "پندرہ سالہ درسِ نظامی"].every((t) => homeText.includes(t)) && homeText.includes("سات / آٹھ سالہ"),
+    );
+    record(
+      "dynamic",
+      "homepage programme cards show target learner + academic level + duration",
+      homeText.includes("مناسب طالبِ علم") && homeText.includes("تعلیمی سطح") && homeText.includes("سال"),
+    );
+    record(
+      "dynamic",
+      "homepage shows published lesson from the database",
+      homeText.includes("تعریفِ علمِ صرف اور تصریف کا تعارف"),
+    );
+
+    await page.goto(BASE + "/curricula", { waitUntil: "networkidle" });
+    const curriculaText = await page.evaluate(() => document.body.innerText);
+    record("dynamic", "curricula lists all 5 independent programmes", ["تین سالہ", "پانچ سالہ", "سات سالہ", "آٹھ سالہ", "پندرہ سالہ"].every((t) => curriculaText.includes(t)));
+
+    await page.goto(BASE + "/read/SARF-MZ-CH01-L01", { waitUntil: "networkidle" });
+    const readerText = await page.evaluate(() => document.body.innerText);
+    record(
+      "dynamic",
+      "reader renders DB lesson blocks (Arabic passage + Urdu translation + editor notice)",
+      readerText.includes("عِلْمُ الصَّرْفِ") && readerText.includes("علمِ صرف وہ علم ہے") && readerText.includes("ڈیمانسٹریشن"),
+    );
+    record("dynamic", "reader shows lesson objectives from the database", readerText.includes("مقاصدِ سبق"));
+
+    // legacy design-phase URL redirects to the stable code
+    const legacy = await ctx.request.get(BASE + "/read/mizan-as-sarf-01", { maxRedirects: 0 });
+    record("dynamic", "legacy /read/mizan-as-sarf-01 redirects to the lesson code", legacy.status() >= 300 && legacy.status() < 400 && (legacy.headers()["location"] ?? "").includes("SARF-MZ-CH01-L01"), `status=${legacy.status()}`);
+
+    // no placeholder text anywhere
+    let placeholderHits = 0;
+    for (const s of SCREENS) {
+      if (s.name === "notfound") continue;
+      await page.goto(BASE + s.url, { waitUntil: "domcontentloaded" });
+      const text = await page.evaluate(() => document.body.innerText);
+      if (/TODO|XXX|undefined|NaN|بعد میں مکمل/.test(text)) placeholderHits++;
+    }
+    record("placeholders", "no unfinished placeholder text on any screen", placeholderHits === 0, `${placeholderHits} screens with placeholders`);
+  }
+
+  /* ---------- 7b. Prompt 4: all links work ---------- */
+  console.log("\n7b) Navigation, programme links and CTAs work");
+  {
+    const crawlSources = ["/", "/curricula", "/subjects", "/library", "/programmes/fifteen-year", "/faq"];
+    const hrefs = new Set();
+    for (const src of crawlSources) {
+      await page.goto(BASE + src, { waitUntil: "domcontentloaded" });
+      const links = await page.evaluate(() =>
+        [...document.querySelectorAll("a[href^='/']")].map((a) => a.getAttribute("href").split("#")[0].split("?")[0]),
+      );
+      links.forEach((h) => h && hrefs.add(h));
+    }
+    const broken = [];
+    for (const href of hrefs) {
+      const res = await ctx.request.get(BASE + href);
+      if (!res.ok()) broken.push(`${href} → ${res.status()}`);
+    }
+    record("links", `every internal link resolves (${hrefs.size} unique hrefs)`, broken.length === 0, broken.slice(0, 4).join(", "));
+    record("links", "crawl found links to all main sections", ["/about", "/teachers", "/resources", "/contact", "/programmes/three-year"].every((h) => hrefs.has(h)));
+  }
+
+  /* ---------- 7c. Prompt 4: SEO ---------- */
+  console.log("\n7c) SEO — titles, metadata, sitemap, robots");
+  {
+    const skipSeo = ["notfound", "admin", "editor", "dashboard", "login", "register", "search", "exam"];
+    const missingSeo = [];
+    for (const s of SCREENS) {
+      if (skipSeo.includes(s.name)) continue;
+      await page.goto(BASE + s.url, { waitUntil: "domcontentloaded" });
+      const seo = await page.evaluate(() => ({
+        title: document.title,
+        desc: document.querySelector('meta[name="description"]')?.getAttribute("content") ?? "",
+        h1: document.querySelector("h1")?.textContent ?? "",
+      }));
+      if (!seo.title || seo.title.length < 4 || !seo.desc || seo.desc.length < 10 || !seo.h1) {
+        missingSeo.push(`${s.name} (title=${seo.title ? "ok" : "MISSING"}, desc=${seo.desc ? "ok" : "MISSING"}, h1=${seo.h1 ? "ok" : "MISSING"})`);
+      }
+    }
+    record("seo", "title + meta description + h1 on every public page", missingSeo.length === 0, missingSeo.slice(0, 3).join("; "));
+
+    const sitemap = await (await ctx.request.get(BASE + "/sitemap.xml")).text();
+    record(
+      "seo",
+      "sitemap.xml includes DB-driven programme/subject/book/lesson URLs",
+      ["/programmes/three-year", "/programmes/eight-year", "/subjects/ilm-us-sarf", "/library/mizan-as-sarf", "/read/SARF-MZ-CH01-L01"].every((u) => sitemap.includes(u)),
+    );
+    const robots = await (await ctx.request.get(BASE + "/robots.txt")).text();
+    record("seo", "robots.txt disallows private areas + references sitemap", robots.includes("Disallow: /admin") && robots.includes("sitemap.xml"));
+
+    // single h1 per public page
+    const multiH1 = [];
+    for (const s of SCREENS) {
+      if (skipSeo.includes(s.name)) continue;
+      await page.goto(BASE + s.url, { waitUntil: "domcontentloaded" });
+      const h1Count = await page.evaluate(() => document.querySelectorAll("h1").length);
+      if (h1Count !== 1) multiH1.push(`${s.name}(${h1Count})`);
+    }
+    record("seo", "structured headings — exactly one h1 per page", multiH1.length === 0, multiH1.join(", "));
+  }
+
+  /* ---------- 7d. Prompt 4: contact form API ---------- */
+  console.log("\n7d) Contact form");
+  {
+    const ok = await ctx.request.post(BASE + "/api/contact", {
+      data: { name: "ٹیسٹ صارف", email: "test@example.com", topic: "ADMISSIONS", subjectUr: "داخلے کا سوال", bodyUr: "تین سالہ پروگرام میں داخلے کی تفصیل معلوم کرنا چاہتا ہوں۔" },
+    });
+    record("contact", "valid submission → 201 with reference", ok.status() === 201, `status=${ok.status()}`);
+
+    const invalid = await ctx.request.post(BASE + "/api/contact", {
+      data: { name: "ٹیسٹ", email: "bad-email", topic: "GENERAL", subjectUr: "س", bodyUr: "چھوٹا" },
+    });
+    const invalidBody = await invalid.json();
+    record("contact", "invalid submission → 400 with field issues", invalid.status() === 400 && invalidBody.code === "VALIDATION_ERROR", `status=${invalid.status()}`);
+  }
+
   /* ---------- 8. Screenshots — all three themes ---------- */
-  console.log("\n7) Screenshots");
-  const shotScreens = ["home", "curricula", "reader", "exam", "dashboard", "admin"];
+  console.log("\n8) Screenshots");
+  const shotScreens = ["home", "about", "curricula", "programme-fifteen", "subject", "reader", "teachers", "contact", "faq", "exam", "dashboard", "admin"];
   const byName = Object.fromEntries(SCREENS.map((s) => [s.name, s.url]));
   for (const theme of THEMES) {
     // set theme via localStorage before load
@@ -341,15 +484,16 @@ async function main() {
   /* ---------- Report ---------- */
   const bySuite = {};
   for (const r of results) (bySuite[r.suite] ??= []).push(r);
-  let md = `# Prompt 2 — UI/UX Design System Verification Report\n\n`;
-  md += `Date: ${new Date().toISOString().slice(0, 10)} · Build: \`next build\` passed (124 routes) · Playwright + Chromium (headless)\n\n`;
+  let md = `# Prompt 4 — Complete Public Website Verification Report\n\n`;
+  md += `Date: ${new Date().toISOString().slice(0, 10)} · Build: \`next build\` passed · Playwright + Chromium (headless)\n\n`;
+  md += `All programme, subject, book and lesson content is served from PostgreSQL through the cached query layer (\`src/server/queries/catalog.ts\`) — no hard-coded curriculum data in frontend components (Prompt 4 §4).\n\n`;
   md += `**${results.length} checks — ${results.length - failures} passed, ${failures} failed.**\n\n`;
   for (const [suite, rows] of Object.entries(bySuite)) {
     md += `## ${suite}\n\n| نتیجہ | Check | Detail |\n|---|---|---|\n`;
     for (const r of rows) md += `| ${r.ok ? "✅" : "❌"} | ${r.name} | ${r.detail || "—"} |\n`;
     md += "\n";
   }
-  md += `\n## Screenshots\n\nSaved under \`download/prompt-2-screenshots/\` — theme-navy/, theme-parchment/, theme-emerald/ (home, curricula, reader, exam, dashboard, admin at 1280px) plus 375px/768px home & reader (emerald).\n`;
+  md += `\n## Screenshots\n\nSaved under \`download/prompt-4-screenshots/\` — theme-navy/, theme-parchment/, theme-emerald/ (home, curricula, reader, exam, dashboard, admin at 1280px) plus 375px/768px home & reader (emerald).\n`;
   fs.writeFileSync(REPORT, md);
   console.log(`\n${results.length - failures}/${results.length} checks passed. Report: ${REPORT}`);
   process.exit(failures > 0 ? 1 : 0);

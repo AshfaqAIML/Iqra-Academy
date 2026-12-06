@@ -195,6 +195,8 @@ model CurriculumProgram {
   durationYears       Int
   classification      String // INSTITUTIONAL_VERIFIED | BOARD_PRESCRIBED | ACADEMY_DESIGNED
   recognitionStatusUr String?
+  targetLearnerUr     String? // public programme card (Prompt 4 §2)
+  academicLevelUr     String? // public programme card (Prompt 4 §2)
   descriptionUr       String
   structureStatusUr   String?
   createdAt           DateTime  @default(now())
@@ -1176,4 +1178,21 @@ model AuditLog {
   @@index([actorId, createdAt])
   @@index([entityType, entityId])
   @@index([action, createdAt])
+}
+
+/// Public contact form (Prompt 4 §3 — contact page). Stored for staff review;
+/// no personal data is exposed by any public endpoint.
+model ContactMessage {
+  id        String   @id @default(cuid())
+  name      String
+  email     String
+  topic     String // ADMISSIONS | CURRICULUM | TECHNICAL | GENERAL (constants/site)
+  subjectUr String
+  bodyUr    String
+  status    String   @default("NEW") // NEW | READ | ARCHIVED
+  ip        String?
+  createdAt DateTime @default(now())
+
+  @@index([status, createdAt])
+  @@index([createdAt])
 }

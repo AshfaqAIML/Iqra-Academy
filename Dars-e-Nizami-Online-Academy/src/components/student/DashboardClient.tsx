@@ -5,12 +5,16 @@ import { useEffect, useState } from "react";
 import { LESSONS } from "@/data/lessons";
 import { EXAMS } from "@/data/exam";
 import { getBookmarks, getCompleted, getLastLesson, getNotes } from "@/lib/progress";
-import { CourseSelector } from "@/components/learn/CourseSelector";
+import { CourseSelector, type SelectorProgramme } from "@/components/learn/CourseSelector";
 import { ThemeSwitcher, ReadingModeToggle } from "@/components/theme/ThemeSwitcher";
 import { ProgressBar, ProgressRing } from "@/components/ui/ProgressBar";
 import { Card, CardBody, CardHeader } from "@/components/ui/Card";
 
-export function DashboardClient() {
+export function DashboardClient({
+  programmes,
+}: {
+  programmes: readonly SelectorProgramme[];
+}) {
   const [ready, setReady] = useState(false);
   const [last, setLast] = useState<{ slug: string; titleUr: string } | null>(null);
   const [completed, setCompleted] = useState<string[]>([]);
@@ -124,7 +128,7 @@ export function DashboardClient() {
           description="پروگرام اور تعلیمی سال منتخب کیجیے — داخلے کا مکمل سسٹم اکاؤنٹ مرحلے میں آئے گا۔"
         />
         <CardBody>
-          <CourseSelector />
+          <CourseSelector programmes={programmes} />
         </CardBody>
       </Card>
 

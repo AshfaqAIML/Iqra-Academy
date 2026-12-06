@@ -1,9 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { PROGRAMMES, programmeBySlug } from "@/data/programmes";
-import { subjectBySlug } from "@/data/subjects";
-import { booksOfSubject } from "@/data/books";
+import { getProgramme, booksForSubjects, staticParams } from "@/server/queries/catalog";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { Callout } from "@/components/ui/Callout";
 
@@ -11,30 +9,30 @@ interface Props {
   params: Promise<{ slug: string }>;
 }
 
-export function generateStaticParams() {
-  return PROGRAMMES.map((p) => ({ slug: p.slug }));
+export async function generateStaticParams() {
+  const { programmeSlugs } = await staticParams();
+  return programmeSlugs.map((slug) => ({ slug }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  const programme = programmeBySlug(slug);
-  return {
-    title: programme?.nameUr ?? "نصابی پروگرام",
-    description: programme?.descriptionUr,
-  };
+  const programme = await getProgramme(slug);
+  if (!programme) return { title: "پروگرام موجود نہیں" };
+  return { title: programme.titleUr, description: programme.descriptionUr };
 }
 
 export default async function ProgrammePage({ params }: Props) {
   const { slug } = await params;
-  const programme = programmeBySlug(slug);
+  const programme = await getProgramme(slug);
   if (!programme) notFound();
 
-  const subjectSlugs = [...new Set(programme.years.flatMap((y) => y.subjectSlugs))];
-  const programmeBooks = [
-    ...new Map(
-      subjectSlugs.flatMap((s) => booksOfSubject(s)).map((b) => [b.slug, b]),
-    ).values(),
+  const subjectIds = [
+    ...new Set(programme.years.flatMap((y) => y.mappings.map((m) => m.subjectId))),
   ];
+
+  // Catalogue books of the subjects this programme teaches (the detailed
+  // year-by-year prescribed-book tables arrive with the verified curriculum).
+  const programmeBooks = subjectIds.length ? await booksForSubjects(subjectIds) : [];
 
   return (
     <div dir="rtl" lang="ur">
@@ -43,7 +41,7 @@ export default async function ProgrammePage({ params }: Props) {
           items={[
             { label: "ہوم", href: "/" },
             { label: "نصاب", href: "/curricula" },
-            { label: programme.nameUr },
+            { label: programme.titleUr },
           ]}
         />
 
@@ -52,28 +50,39 @@ export default async function ProgrammePage({ params }: Props) {
             <span className="rounded-full bg-primary/10 px-3 py-1 text-sm font-bold text-primary">
               {programme.durationYears} سالہ پروگرام
             </span>
-            <span className="rounded-full border border-accent/50 px-3 py-1 text-xs text-accent">
-              {programme.classificationLabelUr}
-            </span>
+            {programme.recognitionStatusUr && (
+              <span className="rounded-full border border-accent/50 px-3 py-1 text-xs text-accent">
+                {programme.recognitionStatusUr}
+              </span>
+            )}
+            {programme.academicLevelUr && (
+              <span className="rounded-full border border-line px-3 py-1 text-xs text-ink-muted">
+                {programme.academicLevelUr}
+              </span>
+            )}
           </div>
-          <h1 className="mt-4 text-3xl font-bold text-primary">{programme.nameUr}</h1>
-          <p className="font-latin text-sm text-ink-muted">{programme.nameEn}</p>
+          <h1 className="mt-4 text-3xl font-bold text-primary">{programme.titleUr}</h1>
+          <p className="font-latin text-sm text-ink-muted">{programme.titleEn}</p>
           <p className="mt-4 max-w-3xl text-base leading-8">{programme.descriptionUr}</p>
-          <p className="mt-3 text-sm leading-7 text-ink-muted">
-            <strong className="text-ink">مطلوبہ طالب علم: </strong>
-            {programme.targetLearnerUr}
-          </p>
+          {programme.targetLearnerUr && (
+            <p className="mt-3 text-sm leading-7 text-ink-muted">
+              <strong className="text-ink">مطلوبہ طالب علم: </strong>
+              {programme.targetLearnerUr}
+            </p>
+          )}
           <Link
-            href={`/programmes/${programme.slug}/years/1`}
+            href={`/programmes/${slug}/years/1`}
             className="mt-6 inline-block rounded-md bg-accent px-6 py-2.5 text-base font-bold text-white hover:bg-accent-strong"
           >
             پہلے سال سے آغاز کیجیے
           </Link>
         </header>
 
-        <Callout variant="important" title="نصابی ڈھانچے کی موجودہ حالت">
-          {programme.structureStatusUr}
-        </Callout>
+        {programme.structureStatusUr && (
+          <Callout variant="important" title="نصابی ڈھانچے کی موجودہ حالت">
+            {programme.structureStatusUr}
+          </Callout>
+        )}
       </div>
 
       {/* Year selection */}
@@ -85,22 +94,44 @@ export default async function ProgrammePage({ params }: Props) {
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {programme.years.map((y) => (
             <Link
-              key={y.order}
-              href={`/programmes/${programme.slug}/years/${y.order}`}
+              key={y.id}
+              href={`/programmes/${slug}/years/${y.yearNumber}`}
               className="rounded-lg border border-line bg-surface-raised p-5 shadow-card transition-all hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-raised"
             >
-              {y.stageUr && (
+              {y.stage && (
                 <span className="rounded-full bg-accent/10 px-2.5 py-1 text-xs font-bold text-accent">
-                  {y.stageUr}
+                  {y.stage.titleUr}
                 </span>
               )}
               <h3 className="mt-2 text-lg font-bold text-primary">{y.titleUr}</h3>
-              <p className="mt-1.5 text-sm leading-7 text-ink-muted">{y.focusUr}</p>
-              <p className="mt-3 text-xs text-ink-muted">{y.subjectSlugs.length} مضامین (مجوزہ)</p>
+              {y.focusUr && <p className="mt-1.5 text-sm leading-7 text-ink-muted">{y.focusUr}</p>}
+              <p className="mt-3 text-xs text-ink-muted">
+                {y.mappings.length} مضامین (مجوزہ)
+              </p>
             </Link>
           ))}
         </div>
       </section>
+
+      {/* Programme stages (fifteen-year family) */}
+      {programme.stages.length > 0 && (
+        <section className="mx-auto max-w-6xl px-4 py-10">
+          <h2 className="mb-5 flex items-center gap-3 text-2xl font-bold text-primary">
+            <span aria-hidden className="gold-rule inline-block w-10" />
+            تعلیمی مراحل
+          </h2>
+          <ol className="flex flex-wrap gap-3">
+            {programme.stages.map((s) => (
+              <li
+                key={s.id}
+                className="rounded-lg border border-line bg-surface-raised px-5 py-3 text-base font-bold text-ink shadow-card"
+              >
+                {s.titleUr}
+              </li>
+            ))}
+          </ol>
+        </section>
+      )}
 
       {/* Subjects */}
       <section className="mx-auto max-w-6xl px-4 py-10">
@@ -109,27 +140,23 @@ export default async function ProgrammePage({ params }: Props) {
           شامل علوم (مجوزہ خاکہ)
         </h2>
         <div className="flex flex-wrap gap-2">
-          {subjectSlugs.map((s) => {
-            const subject = subjectBySlug(s);
-            if (!subject) return null;
-            return (
-              <Link
-                key={s}
-                href={`/subjects/${s}`}
-                className="rounded-full border border-line bg-surface-raised px-4 py-1.5 text-base text-ink transition-colors hover:border-primary/40 hover:text-primary"
-              >
-                {subject.nameUr}
-              </Link>
-            );
-          })}
+          {[...new Map(programme.years.flatMap((y) => y.mappings.map((m) => m.subject)).map((s) => [s.id, s])).values()].map((s) => (
+            <Link
+              key={s.id}
+              href={`/subjects/${s.slug}`}
+              className="rounded-full border border-line bg-surface-raised px-4 py-1.5 text-base text-ink transition-colors hover:border-primary/40 hover:text-primary"
+            >
+              {s.nameUr}
+            </Link>
+          ))}
         </div>
       </section>
 
-      {/* Prescribed books */}
+      {/* Catalogue books of these subjects */}
       <section className="mx-auto max-w-6xl px-4 pb-14">
         <h2 className="mb-5 flex items-center gap-3 text-2xl font-bold text-primary">
           <span aria-hidden className="gold-rule inline-block w-10" />
-          نصابی کتابیں
+          متعلقہ نصابی کتابیں
         </h2>
         {programmeBooks.length > 0 ? (
           <div className="overflow-x-auto rounded-lg border border-line bg-surface-raised shadow-card">
@@ -144,19 +171,19 @@ export default async function ProgrammePage({ params }: Props) {
               </thead>
               <tbody>
                 {programmeBooks.map((b) => (
-                  <tr key={b.slug} className="border-t border-line/80 hover:bg-surface-alt/50">
+                  <tr key={b.id} className="border-t border-line/80 hover:bg-surface-alt/50">
                     <td className="px-4 py-2.5">
                       <Link href={`/library/${b.slug}`} className="font-bold text-primary hover:underline">
                         {b.titleUr}
                       </Link>
                     </td>
-                    <td className="px-4 py-2.5">{b.authorUr}</td>
+                    <td className="px-4 py-2.5">{b.author.nameUr}</td>
                     <td className="px-4 py-2.5">
-                      <Link href={`/subjects/${b.subjectSlug}`} className="hover:text-primary">
-                        {subjectBySlug(b.subjectSlug)?.nameUr}
+                      <Link href={`/subjects/${b.subject.slug}`} className="hover:text-primary">
+                        {b.subject.nameUr}
                       </Link>
                     </td>
-                    <td className="px-4 py-2.5">{b.levelUr}</td>
+                    <td className="px-4 py-2.5">{b.academicImportanceUr}</td>
                   </tr>
                 ))}
               </tbody>

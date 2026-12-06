@@ -12,6 +12,8 @@ export const LESSON_BLOCK_TYPES = [
   "DEFINITION",
   "EXERCISE",
   "GLOSSARY",
+  "SUMMARY",
+  "CALLOUT",
   "FOOTNOTE",
   "REFERENCE",
   "EDITOR_NOTE",

@@ -1,13 +1,12 @@
 import Link from "next/link";
-import type { Lesson } from "@/lib/types";
 
 /** Previous / next lesson navigation (RTL: previous points to the start side). */
 export function LessonNavigation({
   prev,
   next,
 }: {
-  prev?: Lesson;
-  next?: Lesson;
+  prev?: { slug: string; titleUr: string };
+  next?: { slug: string; titleUr: string };
 }) {
   return (
     <nav

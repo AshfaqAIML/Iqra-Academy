@@ -1,0 +1,314 @@
+import "server-only";
+import { cacheLife } from "next/cache";
+import { prisma } from "@/server/db";
+
+/**
+ * Public catalog queries (Prompt 4 §4 — all programme, subject, book and
+ * lesson information comes from the backend; no hard-coded curriculum data
+ * in frontend components). Every query filters deletedAt and exposes only
+ * PUBLISHED lessons to public pages.
+ *
+ * All data functions are `"use cache"` (Next 16 Cache Components): they
+ * prerender at build time and revalidate on the cacheLife profile — the
+ * ONLY data access for public pages lives in this file.
+ */
+
+/** Programme URL slugs are derived from family+variant (routing, not data). */
+const PROGRAMME_SLUGS: Record<string, string> = {
+  "A|STANDARD": "three-year",
+  "B|STANDARD": "five-year",
+  "C|SEVEN_YEAR": "seven-year",
+  "C|EIGHT_YEAR": "eight-year",
+  "D|STANDARD": "fifteen-year",
+};
+
+export function programmeSlug(familyKey: string, variantKey: string): string {
+  return PROGRAMME_SLUGS[`${familyKey}|${variantKey}`] ?? `${familyKey}-${variantKey}`.toLowerCase();
+}
+
+export function programmeFamilyOf(slug: string): { familyKey: string; variantKey: string } | null {
+  const entry = Object.entries(PROGRAMME_SLUGS).find(([, s]) => s === slug);
+  if (!entry) return null;
+  const [familyKey, variantKey] = entry[0].split("|");
+  return { familyKey, variantKey };
+}
+
+export async function listProgrammes() {
+  "use cache";
+  cacheLife("hours");
+  return prisma.curriculumProgram.findMany({
+    where: { deletedAt: null },
+    include: {
+      variant: true,
+      _count: { select: { years: true, enrollments: true } },
+    },
+    orderBy: [{ familyKey: "asc" }, { variantKey: "asc" }],
+  });
+}
+
+export async function getProgramme(slug: string) {
+  "use cache";
+  cacheLife("hours");
+  const fam = programmeFamilyOf(slug);
+  if (!fam) return null;
+  const program = await prisma.curriculumProgram.findFirst({
+    where: {
+      familyKey: fam.familyKey,
+      variantKey: fam.variantKey,
+      deletedAt: null,
+    },
+    include: {
+      variant: true,
+      stages: { orderBy: { orderIndex: "asc" } },
+      years: {
+        include: {
+          stage: true,
+          mappings: {
+            include: { subject: true },
+            orderBy: { sortOrder: "asc" },
+          },
+        },
+        orderBy: { yearNumber: "asc" },
+      },
+      _count: { select: { enrollments: true } },
+    },
+  });
+  return program;
+}
+
+/** Minimal programme list for the client-side CourseSelector. */
+export async function selectorProgrammes() {
+  "use cache";
+  cacheLife("hours");
+  const programs = await prisma.curriculumProgram.findMany({
+    where: { deletedAt: null },
+    include: { years: { orderBy: { yearNumber: "asc" }, include: { stage: true } } },
+    orderBy: [{ familyKey: "asc" }, { variantKey: "asc" }],
+  });
+  return programs.map((p) => ({
+    slug: programmeSlug(p.familyKey, p.variantKey),
+    titleUr: p.titleUr,
+    years: p.years.map((y) => ({
+      number: y.yearNumber,
+      titleUr: y.titleUr,
+      stageLabelUr: y.stage?.titleUr ?? null,
+    })),
+  }));
+}
+
+export async function listSubjects() {
+  "use cache";
+  cacheLife("hours");
+  return prisma.subject.findMany({
+    where: { deletedAt: null },
+    include: {
+      _count: {
+        select: {
+          primaryBooks: { where: { deletedAt: null } },
+          lessons: { where: { deletedAt: null, publicationStatus: "PUBLISHED" } },
+        },
+      },
+    },
+    orderBy: { sortOrder: "asc" },
+  });
+}
+
+export async function getSubject(slug: string) {
+  "use cache";
+  cacheLife("hours");
+  return prisma.subject.findFirst({
+    where: { slug, deletedAt: null },
+    include: {
+      primaryBooks: {
+        where: { deletedAt: null },
+        include: { author: true },
+        orderBy: { titleUr: "asc" },
+      },
+      lessons: {
+        where: { deletedAt: null, publicationStatus: "PUBLISHED" },
+        include: { book: { select: { titleUr: true, slug: true } } },
+        orderBy: { orderIndex: "asc" },
+      },
+      programMappings: {
+        include: {
+          academicYear: {
+            include: { program: { select: { familyKey: true, variantKey: true, titleUr: true } } },
+          },
+        },
+        take: 24,
+        orderBy: { academicYear: { yearNumber: "asc" } },
+      },
+    },
+  });
+}
+
+export async function listBooks() {
+  "use cache";
+  cacheLife("hours");
+  return prisma.book.findMany({
+    where: { deletedAt: null },
+    include: {
+      author: true,
+      subject: { select: { nameUr: true, slug: true, groupKey: true, sortOrder: true } },
+      _count: { select: { chapters: { where: { deletedAt: null } } } },
+    },
+    orderBy: [{ subject: { sortOrder: "asc" } }, { titleUr: "asc" }],
+  });
+}
+
+export async function getBook(slug: string) {
+  "use cache";
+  cacheLife("hours");
+  return prisma.book.findFirst({
+    where: { slug, deletedAt: null },
+    include: {
+      author: true,
+      subject: true,
+      chapters: {
+        where: { deletedAt: null },
+        include: {
+          _count: { select: { lessons: { where: { publicationStatus: "PUBLISHED", deletedAt: null } } } },
+        },
+        orderBy: { orderIndex: "asc" },
+      },
+      lessons: {
+        where: { publicationStatus: "PUBLISHED", deletedAt: null },
+        orderBy: { orderIndex: "asc" },
+      },
+      videos: true,
+    },
+  });
+}
+
+export async function listPublishedLessons(take = 12) {
+  "use cache";
+  cacheLife("hours");
+  return prisma.lesson.findMany({
+    where: { publicationStatus: "PUBLISHED", deletedAt: null },
+    include: {
+      book: { include: { author: true } },
+      subject: { select: { nameUr: true, slug: true } },
+    },
+    orderBy: { updatedAt: "desc" },
+    take,
+  });
+}
+
+export async function getPublishedLesson(code: string) {
+  "use cache";
+  cacheLife("hours");
+  return prisma.lesson.findFirst({
+    where: {
+      AND: [{ OR: [{ uniqueLessonCode: code.toUpperCase() }, { uniqueLessonCode: code }] }],
+      publicationStatus: "PUBLISHED",
+      deletedAt: null,
+    },
+    include: {
+      blocks: { orderBy: { orderIndex: "asc" } },
+      book: { include: { author: true, chapters: { where: { deletedAt: null }, orderBy: { orderIndex: "asc" }, select: { orderIndex: true, titleUr: true } } } },
+      subject: true,
+      chapter: true,
+      references: true,
+      videos: true,
+    },
+  });
+}
+
+export async function listTeachers() {
+  "use cache";
+  cacheLife("hours");
+  return prisma.teacherProfile.findMany({
+    where: { visibility: "PUBLIC" },
+    include: {
+      user: {
+        include: {
+          profile: { select: { displayName: true } },
+          roles: { include: { role: true } },
+        },
+      },
+    },
+    orderBy: { createdAt: "asc" },
+  });
+}
+
+export async function listVideos(take = 50) {
+  "use cache";
+  cacheLife("hours");
+  return prisma.videoResource.findMany({
+    include: {
+      subject: { select: { nameUr: true, slug: true } },
+      lesson: { select: { titleUr: true, uniqueLessonCode: true } },
+    },
+    orderBy: { createdAt: "desc" },
+    take,
+  });
+}
+
+/** Sitemap URL list (SEO). */
+export async function sitemapEntries() {
+  "use cache";
+  cacheLife("hours");
+  const [programs, subjects, books, lessons] = await Promise.all([
+    prisma.curriculumProgram.findMany({ where: { deletedAt: null }, select: { familyKey: true, variantKey: true, updatedAt: true } }),
+    prisma.subject.findMany({ where: { deletedAt: null }, select: { slug: true, updatedAt: true } }),
+    prisma.book.findMany({ where: { deletedAt: null }, select: { slug: true, updatedAt: true } }),
+    prisma.lesson.findMany({ where: { deletedAt: null, publicationStatus: "PUBLISHED" }, select: { uniqueLessonCode: true, updatedAt: true } }),
+  ]);
+  return { programs, subjects, books, lessons };
+}
+
+/** Catalogue books of a set of subjects (used on programme/year pages). */
+export async function booksForSubjects(subjectIds: readonly string[]) {
+  "use cache";
+  cacheLife("hours");
+  return prisma.book.findMany({
+    where: { deletedAt: null, subjectId: { in: [...subjectIds] } },
+    include: { author: true, subject: true },
+    orderBy: [{ subject: { sortOrder: "asc" } }, { titleUr: "asc" }],
+  });
+}
+
+/** Published prev/next lessons around an order index within one book. */
+export async function lessonNeighbours(bookId: string, orderIndex: number) {
+  "use cache";
+  cacheLife("hours");
+  const [prev, next] = await Promise.all([
+    prisma.lesson.findFirst({
+      where: { bookId, orderIndex: orderIndex - 1, publicationStatus: "PUBLISHED", deletedAt: null },
+      select: { uniqueLessonCode: true, titleUr: true },
+    }),
+    prisma.lesson.findFirst({
+      where: { bookId, orderIndex: orderIndex + 1, publicationStatus: "PUBLISHED", deletedAt: null },
+      select: { uniqueLessonCode: true, titleUr: true },
+    }),
+  ]);
+  return { prev, next };
+}
+
+/** Static-route params (generateStaticParams) — all public detail pages. */
+export async function staticParams() {
+  "use cache";
+  cacheLife("hours");
+  const [programs, subjects, books, lessons] = await Promise.all([
+    prisma.curriculumProgram.findMany({
+      where: { deletedAt: null },
+      select: { familyKey: true, variantKey: true, years: { select: { yearNumber: true } } },
+    }),
+    prisma.subject.findMany({ where: { deletedAt: null }, select: { slug: true } }),
+    prisma.book.findMany({ where: { deletedAt: null }, select: { slug: true } }),
+    prisma.lesson.findMany({
+      where: { deletedAt: null, publicationStatus: "PUBLISHED" },
+      select: { uniqueLessonCode: true },
+    }),
+  ]);
+  return {
+    programmeSlugs: programs.map((p) => programmeSlug(p.familyKey, p.variantKey)),
+    programmeYearParams: programs.flatMap((p) => {
+      const slug = programmeSlug(p.familyKey, p.variantKey);
+      return p.years.map((y) => ({ slug, year: String(y.yearNumber) }));
+    }),
+    subjectSlugs: subjects.map((s) => s.slug),
+    bookSlugs: books.map((b) => b.slug),
+    lessonCodes: lessons.map((l) => l.uniqueLessonCode),
+  };
+}

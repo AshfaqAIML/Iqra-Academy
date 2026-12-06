@@ -70,13 +70,13 @@ Database: **real embedded PostgreSQL 19** (disposable test DB `darsacademy_test`
 | ✅ | global book created once | — |
 | ✅ | 3 canonical chapters on the shared book | — |
 | ✅ | translation without its Arabic block → 400 | — |
-| ✅ | lesson created with paired Arabic+translation blocks | 201 {"ok":true,"data":{"lesson":{"id":"cmxa21mvt001yrqnup0kpzz0x","uniqueLessonCode":"SARF-TEST-01","bookId":"cmxa21mro001frqnuyforbq8t","chapterId":null,"moduleId":null,"subjectId":"cmxa21ldv0032qwnupe4bgzlf","orderIndex":1,"titleUr":"تعریفِ علمِ صرف — ٹیسٹ","est |
+| ✅ | lesson created with paired Arabic+translation blocks | 201 {"ok":true,"data":{"lesson":{"id":"cmxbymv2j001yroqauvt4ynnw","uniqueLessonCode":"SARF-TEST-01","bookId":"cmxbymuyr001froqao3gut7kn","chapterId":null,"moduleId":null,"subjectId":"cmxbymtlh0032qoqa3s0oy1bp","orderIndex":1,"titleUr":"تعریفِ علمِ صرف — ٹیسٹ","est |
 
 ## shared-book
 
 | نتیجہ | Check | Detail |
 |---|---|---|
-| ✅ | same book mapped to both programmes — no duplication, own chapters (3 vs 2) | bookId=orbq8t, ch7=3, ch8=2 |
+| ✅ | same book mapped to both programmes — no duplication, own chapters (3 vs 2) | bookId=gut7kn, ch7=3, ch8=2 |
 | ✅ | chapters from another book → 400 | — |
 
 ## workflow

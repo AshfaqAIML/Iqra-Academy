@@ -3,13 +3,16 @@ export interface NavItem {
   href: string;
 }
 
-/** Primary navigation — every item points to an implemented route. */
+/** Primary navigation — the eight required items (Prompt 4 §1). */
 export const NAV_ITEMS: readonly NavItem[] = [
-  { label: "ہوم", href: "/" },
-  { label: "نصاب", href: "/curricula" },
-  { label: "علوم", href: "/subjects" },
+  { label: "صفحۂ اول", href: "/" },
+  { label: "تعارفِ اکیڈمی", href: "/about" },
+  { label: "درسِ نظامی کے نصاب", href: "/curricula" },
+  { label: "علومِ اسلامیہ", href: "/subjects" },
   { label: "کتب خانہ", href: "/library" },
-  { label: "میرا مطالعہ", href: "/dashboard" },
+  { label: "اساتذہ", href: "/teachers" },
+  { label: "تعلیمی وسائل", href: "/resources" },
+  { label: "رابطہ", href: "/contact" },
 ];
 
 export const FOOTER_SECTIONS: readonly { title: string; links: readonly NavItem[] }[] = [
@@ -19,6 +22,7 @@ export const FOOTER_SECTIONS: readonly { title: string; links: readonly NavItem[
       { label: "نصابی پروگرام", href: "/curricula" },
       { label: "علومِ اسلامیہ", href: "/subjects" },
       { label: "کتب خانہ", href: "/library" },
+      { label: "عام سوالات", href: "/faq" },
       { label: "تلاش", href: "/search" },
     ],
   },
@@ -27,15 +31,24 @@ export const FOOTER_SECTIONS: readonly { title: string; links: readonly NavItem[
     links: [
       { label: "طالب علم ڈیش بورڈ", href: "/dashboard" },
       { label: "ذاتی نوٹس و نشانیاں", href: "/notes" },
-      { label: "امتحان (نمونہ)", href: "/exam/mizan-as-sarf-01" },
+      { label: "داخل ہوں / رجسٹریشن", href: "/login" },
     ],
   },
   {
     title: "ادارہ",
     links: [
-      { label: "اسباق کا مطالعہ", href: "/read/mizan-as-sarf-01" },
-      { label: "انتظامی سیکشن (ڈیمو)", href: "/admin" },
-      { label: "سبق ترتیب دینے والا (ڈیمو)", href: "/admin/editor" },
+      { label: "تعارفِ اکیڈمی", href: "/about" },
+      { label: "اساتذہ", href: "/teachers" },
+      { label: "تعلیمی وسائل", href: "/resources" },
+      { label: "رابطہ", href: "/contact" },
+    ],
+  },
+  {
+    title: "قوانین و ضوابط",
+    links: [
+      { label: "پرائیویسی پالیسی", href: "/privacy" },
+      { label: "شرائطِ استعمال", href: "/terms" },
+      { label: "علمی وضاحت نامہ", href: "/academic-disclaimer" },
     ],
   },
 ];
@@ -43,22 +56,39 @@ export const FOOTER_SECTIONS: readonly { title: string; links: readonly NavItem[
 export const ACADEMIC_DISCLAIMER =
   "یہ اکیڈمی اہلِ سنت وجماعت (بریلوی) مسلک پر قائم ہے۔ تمام دینی و نصابی مواد باقاعدہ علمی جائزے کے بعد شائع کیا جاتا ہے۔";
 
+/** Contact form topics (labels, not curriculum data). */
+export const CONTACT_TOPICS: readonly { key: string; labelUr: string }[] = [
+  { key: "ADMISSIONS", labelUr: "داخلے اور پروگرام" },
+  { key: "CURRICULUM", labelUr: "نصاب اور علوم" },
+  { key: "TEACHING", labelUr: "تدریس میں حصہ داری" },
+  { key: "TECHNICAL", labelUr: "تکنیکی مسئلہ" },
+  { key: "GENERAL", labelUr: "عمومی رابطہ" },
+];
+
 export const HOW_IT_WORKS: readonly { title: string; body: string }[] = [
   {
-    title: "پروگرام کا انتخاب",
-    body: "چار نصابی خاندانوں میں سے اپنے وقت اور سطح کے مطابق پروگرام منتخب کیجیے — تین، پانچ، سات/آٹھ اور پندرہ سالہ درسِ نظامی۔",
+    title: "۱۔ تحریری اسباق کا مطالعہ",
+    body: "ہر سبق ایک مکمل تحریری درس ہے — مختصر خلاصہ نہیں۔ اپنی رفتار سے پڑھیے، دوبارہ آئیے اور نشانی لگا کر جاری رکھیے۔",
   },
   {
-    title: "سال اور علم کا تعین",
-    body: "ہر پروگرام میں داخلہ کے بعد اپنا تعلیمی سال اور مخصوص علوم منتخب کیجیے — نصاب کی ترتیب مقررہ کلاسوں سے رہتی ہے۔",
+    title: "۲۔ عربی متن کا مطالعہ",
+    body: "کلاسیکی کتابوں کا اصل عربی متن اصل صورت میں — حرکات اور تجویدِ الفاظ کے ساتھ — سبق کا بنیادی حصہ ہے۔",
   },
   {
-    title: "تحریری اسباق کا مطالعہ",
-    body: "ہر سبق میں اصل عربی متن، فوراً نیچے اردو ترجمہ، پھر تفصیلی تشریح، مثالیں، جداول اور مشقیں موجود ہوتی ہیں۔",
+    title: "۳۔ اردو ترجمہ کی سمجھ",
+    body: "ہر عربی عبارت کے فوراً نیچے اس کا اردو ترجمہ درج ہوتا ہے، پھر تفصیلی تشریح — ترجمہ اور متن کبھی الگ نہیں ہوتے۔",
   },
   {
-    title: "امتحان اور ترقی",
-    body: "سبق، باب، سالانہ اور آخری امتحانات کے ذریعے تصدیق ہوتی ہے — مکمل ہونے کی حقیقی نشانی صرف جائزہ شدہ نتائج سے ہے۔",
+    title: "۴۔ مشقیں مکمل کیجیے",
+    body: "ہر سبق کے آخر میں سوال و جواب کی مشقیں ہیں — ان کے بغیر اگلے مرحلے پر جانا مکمل تعلیم نہیں سمجھا جاتا۔",
+  },
+  {
+    title: "۵۔ امتحان دیجیے",
+    body: "سبق، باب اور سالانہ امتحانات سے تصدیق ہوتی ہے — ہر سوال کی وضاحت اور نتیجے کے ساتھ۔",
+  },
+  {
+    title: "۶۔ پیش رفت دیکھیے",
+    body: "ڈیش بورڈ پر ہر کتاب، باب اور سبق کی حقیقی پیش رفت ریکارڈ ہوتی ہے — مکمل صرف جائزہ شدہ نتائج سے۔",
   },
 ];
 

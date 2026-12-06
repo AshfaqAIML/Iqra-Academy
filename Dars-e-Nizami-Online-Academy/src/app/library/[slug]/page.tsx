@@ -1,10 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { BOOKS, bookBySlug } from "@/data/books";
-import { subjectBySlug } from "@/data/subjects";
-import { chaptersOfBook } from "@/data/chapters";
-import { lessonsOfBook } from "@/data/lessons";
+import { getBook, staticParams } from "@/server/queries/catalog";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { Callout } from "@/components/ui/Callout";
 
@@ -12,25 +9,25 @@ interface Props {
   params: Promise<{ slug: string }>;
 }
 
-export function generateStaticParams() {
-  return BOOKS.map((b) => ({ slug: b.slug }));
+export async function generateStaticParams() {
+  const { bookSlugs } = await staticParams();
+  return bookSlugs.map((slug) => ({ slug }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  const book = bookBySlug(slug);
+  const book = await getBook(slug);
   return { title: book?.titleUr ?? "کتاب", description: book?.descriptionUr };
 }
 
 export default async function BookPage({ params }: Props) {
   const { slug } = await params;
-  const book = bookBySlug(slug);
+  const book = await getBook(slug);
   if (!book) notFound();
 
-  const subject = subjectBySlug(book.subjectSlug);
-  const chapters = chaptersOfBook(book.slug);
-  const lessons = lessonsOfBook(book.slug);
-  const implementedCount = chapters.reduce((n, c) => n + c.implementedLessonSlugs.length, 0);
+  const languageLabelUr =
+    book.originalLanguage === "ARABIC" ? "عربی" : book.originalLanguage === "PERSIAN" ? "فارسی" : "اردو";
+  const publishedCount = book.lessons.length;
 
   return (
     <div dir="rtl" lang="ur" className="mx-auto max-w-6xl px-4 py-10">
@@ -47,17 +44,22 @@ export default async function BookPage({ params }: Props) {
           {book.titleAr}
         </p>
         <h1 className="mt-2 text-2xl font-bold">{book.titleUr}</h1>
-        <p className="mt-1 text-base text-ink-muted">{book.authorUr}</p>
+        <p className="mt-1 text-base text-ink-muted">{book.author.nameUr}</p>
         <div className="mt-4 flex flex-wrap gap-2 text-sm">
-          {subject && (
-            <Link href={`/subjects/${subject.slug}`} className="rounded-full bg-primary/10 px-3 py-1 font-bold text-primary">
-              {subject.nameUr}
-            </Link>
+          <Link
+            href={`/subjects/${book.subject.slug}`}
+            className="rounded-full bg-primary/10 px-3 py-1 font-bold text-primary"
+          >
+            {book.subject.nameUr}
+          </Link>
+          <span className="rounded-full bg-surface-alt px-3 py-1">{languageLabelUr}</span>
+          {book.academicImportanceUr && (
+            <span className="rounded-full bg-surface-alt px-3 py-1">{book.academicImportanceUr}</span>
           )}
-          <span className="rounded-full bg-surface-alt px-3 py-1">{book.languageUr}</span>
-          <span className="rounded-full bg-surface-alt px-3 py-1">{book.levelUr}</span>
-          <span className="rounded-full bg-surface-alt px-3 py-1">{book.eraUr}</span>
-          {book.verification === "verified" && (
+          {book.historicalPeriodUr && (
+            <span className="rounded-full bg-surface-alt px-3 py-1">{book.historicalPeriodUr}</span>
+          )}
+          {book.verificationStatus === "VERIFIED" && (
             <span className="rounded-full bg-success/10 px-3 py-1 text-success">معلومات تصدیق شدہ</span>
           )}
         </div>
@@ -73,38 +75,33 @@ export default async function BookPage({ params }: Props) {
             <span aria-hidden className="gold-rule inline-block w-8" />
             فہرستِ ابواب
           </h2>
-          {chapters.length > 0 ? (
+          {book.chapters.length > 0 ? (
             <ol className="space-y-3">
-              {chapters.map((c) => (
-                <li key={c.order} className="rounded-lg border border-line bg-surface-raised px-5 py-4 shadow-card">
+              {book.chapters.map((c) => (
+                <li
+                  key={c.id}
+                  className="rounded-lg border border-line bg-surface-raised px-5 py-4 shadow-card"
+                >
                   <div className="flex flex-wrap items-center justify-between gap-2">
-                    <h3 className="text-base font-bold text-primary">
-                      {c.titleUr}
-                    </h3>
+                    <h3 className="text-base font-bold text-primary">{c.titleUr}</h3>
                     <span className="text-xs text-ink-muted">
-                      {c.implementedLessonSlugs.length} / {c.plannedLessons} اسباق
+                      {c._count.lessons} شائع شدہ اسباق
                     </span>
                   </div>
-                  {c.proposed && (
-                    <span className="mt-1 inline-block rounded-full bg-warning/10 px-2.5 py-0.5 text-xs text-warning">
-                      مجوزہ تقسیم
-                    </span>
-                  )}
-                  {c.implementedLessonSlugs.length > 0 && (
-                    <ul className="mt-2 space-y-1.5">
-                      {c.implementedLessonSlugs.map((ls) => {
-                        const lesson = lessons.find((l) => l.slug === ls);
-                        if (!lesson) return null;
-                        return (
-                          <li key={ls}>
-                            <Link href={`/read/${ls}`} className="text-base text-accent hover:underline">
-                              ← {lesson.titleUr}
-                            </Link>
-                          </li>
-                        );
-                      })}
-                    </ul>
-                  )}
+                  <span className="mt-1 inline-block rounded-full bg-warning/10 px-2.5 py-0.5 text-xs text-warning">
+                    مجوزہ تقسیم — حتمی فہرست تصدیق شدہ نسخے سے
+                  </span>
+                  {book.lessons
+                    .filter((l) => l.chapterId === c.id)
+                    .map((l) => (
+                      <Link
+                        key={l.id}
+                        href={`/read/${l.uniqueLessonCode}`}
+                        className="mt-2 block text-base text-accent hover:underline"
+                      >
+                        ← {l.titleUr}
+                      </Link>
+                    ))}
                 </li>
               ))}
             </ol>
@@ -121,23 +118,23 @@ export default async function BookPage({ params }: Props) {
             <dl className="space-y-2 text-sm leading-7">
               <div className="flex justify-between gap-3">
                 <dt className="text-ink-muted">علم</dt>
-                <dd>{subject?.nameUr ?? "—"}</dd>
+                <dd>{book.subject.nameUr}</dd>
               </div>
               <div className="flex justify-between gap-3">
                 <dt className="text-ink-muted">زبان</dt>
-                <dd>{book.languageUr}</dd>
+                <dd>{languageLabelUr}</dd>
               </div>
               <div className="flex justify-between gap-3">
                 <dt className="text-ink-muted">درجہ</dt>
-                <dd>{book.levelUr}</dd>
+                <dd>{book.academicImportanceUr ?? "—"}</dd>
               </div>
               <div className="flex justify-between gap-3">
                 <dt className="text-ink-muted">مصنف کا دور</dt>
-                <dd>{book.eraUr}</dd>
+                <dd>{book.historicalPeriodUr ?? "—"}</dd>
               </div>
               <div className="flex justify-between gap-3">
-                <dt className="text-ink-muted">تیار اسباق</dt>
-                <dd className="tabular-nums">{implementedCount}</dd>
+                <dt className="text-ink-muted">شائع شدہ اسباق</dt>
+                <dd className="tabular-nums">{publishedCount}</dd>
               </div>
             </dl>
           </div>
@@ -149,9 +146,9 @@ export default async function BookPage({ params }: Props) {
             باب کی فہرست والا صفحہ دیکھیں
           </Link>
 
-          {lessons.length > 0 && (
+          {book.lessons.length > 0 && (
             <Link
-              href={`/read/${lessons[0].slug}`}
+              href={`/read/${book.lessons[0].uniqueLessonCode}`}
               className="block rounded-lg bg-primary px-5 py-3 text-center text-base font-bold text-on-primary hover:bg-primary-soft"
             >
               پہلا سبق پڑھیں

@@ -86,3 +86,12 @@ the CMS; backend, database and authentication arrive in Prompt 3.
   publication state machine implemented and tested — 65/65 integration checks
   on a disposable test database. See `download/prompt-3-verification-report.md`
   and `docs/DEVELOPMENT_ROADMAP.md` §2a.
+- **M3 — Complete public website: implemented.** Every programme, subject,
+  book and lesson page is served from PostgreSQL through the cached query
+  layer (`src/server/queries/catalog.ts`) — no hard-coded curriculum data in
+  components. 8-item Urdu RTL navigation, premium homepage, 22 public pages
+  (about, teachers, resources, contact with a working form, FAQ, privacy,
+  terms, academic disclaimer), sitemap.xml + robots.txt, per-page metadata,
+  legacy URL redirects. 212/212 UI checks (30 screens × 5 widths, 3 themes,
+  link crawl, SEO assertions, DB-content assertions) + 65/65 backend
+  regression. See `download/prompt-4-verification-report.md`.

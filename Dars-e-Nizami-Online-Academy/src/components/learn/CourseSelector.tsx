@@ -1,21 +1,29 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { PROGRAMMES } from "@/data/programmes";
 
 /**
- * Course selector — programme → academic year chain. In the student phase
- * this becomes the enrolment flow; here it navigates the curriculum.
+ * Course selector — programme → academic year chain. Prop-driven (the server
+ * pages pass database rows); in the student phase this becomes the enrolment
+ * flow, here it navigates the curriculum.
  */
+export interface SelectorProgramme {
+  slug: string;
+  titleUr: string;
+  years: { number: number; titleUr: string; stageLabelUr?: string | null }[];
+}
+
 export function CourseSelector({
+  programmes,
   programmeSlug,
   yearOrder,
 }: {
+  programmes: readonly SelectorProgramme[];
   programmeSlug?: string;
   yearOrder?: number;
 }) {
   const router = useRouter();
-  const programme = PROGRAMMES.find((p) => p.slug === programmeSlug);
+  const programme = programmes.find((p) => p.slug === programmeSlug);
 
   const go = (p: string, y?: number) => {
     router.push(y ? `/programmes/${p}/years/${y}` : `/programmes/${p}`);
@@ -33,9 +41,9 @@ export function CourseSelector({
           <option value="" disabled>
             پروگرام منتخب کیجیے
           </option>
-          {PROGRAMMES.map((p) => (
+          {programmes.map((p) => (
             <option key={p.slug} value={p.slug}>
-              {p.nameUr}
+              {p.titleUr}
             </option>
           ))}
         </select>
@@ -52,9 +60,9 @@ export function CourseSelector({
               سال منتخب کیجیے
             </option>
             {programme.years.map((y) => (
-              <option key={y.order} value={y.order}>
+              <option key={y.number} value={y.number}>
                 {y.titleUr}
-                {y.stageUr ? ` (${y.stageUr})` : ""}
+                {y.stageLabelUr ? ` (${y.stageLabelUr})` : ""}
               </option>
             ))}
           </select>

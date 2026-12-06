@@ -132,6 +132,18 @@ export const lessonBlockSchema = z.discriminatedUnion("type", [
     data: z.object({ question: z.string().trim().min(1), answer: z.string().trim().min(1) }),
   }),
   z.object({
+    type: z.literal("SUMMARY"),
+    data: z.object({ points: z.array(z.string().trim().min(1)).min(1) }),
+  }),
+  z.object({
+    type: z.literal("CALLOUT"),
+    data: z.object({
+      variant: z.enum(["definition", "note", "warning", "tip"]).default("note"),
+      title: z.string().trim().min(1),
+      text: z.string().trim().min(1),
+    }),
+  }),
+  z.object({
     type: z.literal("GLOSSARY"),
     data: z.object({
       items: z

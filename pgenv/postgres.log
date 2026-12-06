@@ -108,3 +108,90 @@
 2026-12-05 06:57:07.533 UTC [3223] LOG:  checkpoint complete: time: wrote 23 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=2.305 s, sync=0.001 s, total=2.306 s; sync files=17, longest=0.001 s, average=0.001 s; distance=24 kB, estimate=6165 kB; lsn=0/048EBE18, redo lsn=0/048EBDC0
 2026-12-05 07:02:05.600 UTC [3223] LOG:  checkpoint starting: time
 2026-12-05 07:02:06.603 UTC [3223] LOG:  checkpoint complete: time: wrote 10 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.003 s, sync=0.001 s, total=1.003 s; sync files=11, longest=0.001 s, average=0.001 s; distance=3 kB, estimate=5549 kB; lsn=0/048ECAB8, redo lsn=0/048ECA60
+2026-12-06 14:11:23.159 UTC [1294] FATAL:  data directory "/home/z/my-project/pgenv/data" has invalid permissions
+2026-12-06 14:11:23.159 UTC [1294] DETAIL:  Permissions should be u=rwx (0700) or u=rwx,g=rx (0750).
+2026-12-06 14:11:38.486 UTC [1346] FATAL:  could not open directory "pg_notify": No such file or directory
+2026-12-06 14:11:38.488 UTC [1346] LOG:  database system is shut down
+2026-12-06 14:11:56.268 UTC [1403] LOG:  starting PostgreSQL 19.0 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0, 64-bit
+2026-12-06 14:11:56.268 UTC [1403] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-12-06 14:11:56.269 UTC [1403] LOG:  listening on Unix socket "/home/z/my-project/pgenv/sock/.s.PGSQL.5433"
+2026-12-06 14:11:56.270 UTC [1403] LOG:  could not open directory "pg_tblspc": No such file or directory
+2026-12-06 14:11:56.271 UTC [1408] LOG:  database system was interrupted; last known up at 2026-12-05 07:02:06 UTC
+2026-12-06 14:11:56.271 UTC [1408] LOG:  creating missing WAL directory "pg_wal/archive_status"
+2026-12-06 14:11:56.271 UTC [1408] LOG:  creating missing WAL directory "pg_wal/summaries"
+2026-12-06 14:11:56.283 UTC [1408] LOG:  could not open directory "pg_tblspc": No such file or directory
+2026-12-06 14:11:56.284 UTC [1408] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-06 14:11:56.284 UTC [1408] LOG:  could not open directory "pg_tblspc": No such file or directory
+2026-12-06 14:11:56.285 UTC [1408] FATAL:  could not open directory "pg_tblspc": No such file or directory
+2026-12-06 14:11:56.285 UTC [1403] LOG:  startup process (PID 1408) exited with exit code 1
+2026-12-06 14:11:56.286 UTC [1403] LOG:  terminating any other active server processes
+2026-12-06 14:11:56.286 UTC [1403] LOG:  shutting down due to startup process failure
+2026-12-06 14:11:56.289 UTC [1403] LOG:  database system is shut down
+2026-12-06 14:12:07.923 UTC [1433] LOG:  starting PostgreSQL 19.0 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0, 64-bit
+2026-12-06 14:12:07.923 UTC [1433] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-12-06 14:12:07.923 UTC [1433] LOG:  listening on Unix socket "/home/z/my-project/pgenv/sock/.s.PGSQL.5433"
+2026-12-06 14:12:07.925 UTC [1438] LOG:  database system was interrupted while in recovery at 2026-12-06 14:11:56 UTC
+2026-12-06 14:12:07.925 UTC [1438] HINT:  This probably means that some data is corrupted and you will have to use the last backup for recovery.
+2026-12-06 14:12:07.937 UTC [1438] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-06 14:12:07.938 UTC [1438] LOG:  redo starts at 0/048ECA60
+2026-12-06 14:12:07.938 UTC [1438] LOG:  invalid record length at 0/048ECB70: expected at least 24, got 0
+2026-12-06 14:12:07.938 UTC [1438] LOG:  redo done at 0/048ECB38 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-06 14:12:07.939 UTC [1436] LOG:  checkpoint starting: end-of-recovery fast wait
+2026-12-06 14:12:07.939 UTC [1436] ERROR:  could not open directory "pg_logical/snapshots": No such file or directory
+2026-12-06 14:12:07.939 UTC [1438] FATAL:  checkpoint request failed
+2026-12-06 14:12:07.939 UTC [1438] HINT:  Consult recent messages in the server log for details.
+2026-12-06 14:12:07.940 UTC [1433] LOG:  startup process (PID 1438) exited with exit code 1
+2026-12-06 14:12:07.940 UTC [1433] LOG:  terminating any other active server processes
+2026-12-06 14:12:07.941 UTC [1433] LOG:  shutting down due to startup process failure
+2026-12-06 14:12:07.942 UTC [1433] LOG:  database system is shut down
+2026-12-06 14:12:26.694 UTC [1463] LOG:  starting PostgreSQL 19.0 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0, 64-bit
+2026-12-06 14:12:26.694 UTC [1463] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-12-06 14:12:26.694 UTC [1463] LOG:  listening on Unix socket "/home/z/my-project/pgenv/sock/.s.PGSQL.5433"
+2026-12-06 14:12:26.695 UTC [1468] LOG:  database system shutdown was interrupted; last known up at 2026-12-06 14:12:07 UTC
+2026-12-06 14:12:26.706 UTC [1468] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-06 14:12:26.707 UTC [1468] LOG:  redo starts at 0/048ECA60
+2026-12-06 14:12:26.707 UTC [1468] LOG:  invalid record length at 0/048ECB70: expected at least 24, got 0
+2026-12-06 14:12:26.707 UTC [1468] LOG:  redo done at 0/048ECB38 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-06 14:12:26.708 UTC [1466] LOG:  checkpoint starting: end-of-recovery fast wait
+2026-12-06 14:12:26.708 UTC [1466] LOG:  checkpoint complete: end-of-recovery fast wait: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.001 s; sync files=2, longest=0.001 s, average=0.001 s; distance=0 kB, estimate=0 kB; lsn=0/048ECB70, redo lsn=0/048ECB70
+2026-12-06 14:12:26.709 UTC [1463] LOG:  database system is ready to accept connections
+2026-12-06 14:12:43.298 UTC [1466] LOG:  checkpoint starting: fast force wait
+2026-12-06 14:12:43.299 UTC [1466] LOG:  checkpoint complete: fast force wait: wrote 6 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.001 s; sync files=7, longest=0.001 s, average=0.000 s; distance=6614 kB, estimate=6614 kB; lsn=0/04F626D8, redo lsn=0/04F62680
+2026-12-06 14:12:43.653 UTC [1466] LOG:  checkpoint starting: fast force wait
+2026-12-06 14:12:43.654 UTC [1466] LOG:  checkpoint complete: fast force wait: wrote 31 buffers (0.2%), wrote 2 SLRU buffers; 0 WAL file(s) added, 0 removed, 1 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=11, longest=0.001 s, average=0.000 s; distance=6815 kB, estimate=6815 kB; lsn=0/0560A350, redo lsn=0/0560A2F8
+2026-12-06 14:13:26.445 UTC [1466] LOG:  checkpoint starting: fast force wait
+2026-12-06 14:13:26.447 UTC [1466] LOG:  checkpoint complete: fast force wait: wrote 55 buffers (0.3%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=40, longest=0.001 s, average=0.000 s; distance=6963 kB, estimate=6963 kB; lsn=0/05CD7168, redo lsn=0/05CD7110
+2026-12-06 14:13:26.882 UTC [1466] LOG:  checkpoint starting: fast force wait
+2026-12-06 14:13:26.883 UTC [1466] LOG:  checkpoint complete: fast force wait: wrote 15 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 1 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=10, longest=0.001 s, average=0.000 s; distance=6728 kB, estimate=6940 kB; lsn=0/06369460, redo lsn=0/06369408
+2026-12-06 14:13:40.536 UTC [1466] LOG:  checkpoint starting: fast force wait
+2026-12-06 14:13:40.537 UTC [1466] LOG:  checkpoint complete: fast force wait: wrote 3 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.001 s; sync files=4, longest=0.001 s, average=0.000 s; distance=6643 kB, estimate=6910 kB; lsn=0/069E62E0, redo lsn=0/069E6288
+2026-12-06 14:13:40.984 UTC [1466] LOG:  checkpoint starting: fast force wait
+2026-12-06 14:13:40.985 UTC [1466] LOG:  checkpoint complete: fast force wait: wrote 3 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 1 recycled; write=0.001 s, sync=0.001 s, total=0.001 s; sync files=4, longest=0.001 s, average=0.000 s; distance=6643 kB, estimate=6883 kB; lsn=0/07063220, redo lsn=0/070631C8
+2026-12-06 14:18:41.082 UTC [1466] LOG:  checkpoint starting: time
+2026-12-06 14:18:58.015 UTC [1466] LOG:  checkpoint complete: time: wrote 169 buffers (1.0%), wrote 2 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=16.933 s, sync=0.001 s, total=16.933 s; sync files=103, longest=0.001 s, average=0.001 s; distance=546 kB, estimate=6249 kB; lsn=0/070EBB78, redo lsn=0/070EBAE8
+2026-12-06 14:33:41.325 UTC [1466] LOG:  checkpoint starting: time
+2026-12-06 14:33:42.528 UTC [1466] LOG:  checkpoint complete: time: wrote 12 buffers (0.1%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.203 s, sync=0.001 s, total=1.204 s; sync files=10, longest=0.001 s, average=0.001 s; distance=51 kB, estimate=5630 kB; lsn=0/070F8B08, redo lsn=0/070F8AB0
+2026-12-06 14:38:41.628 UTC [1466] LOG:  checkpoint starting: time
+2026-12-06 14:38:42.635 UTC [1466] LOG:  checkpoint complete: time: wrote 10 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.007 s, sync=0.001 s, total=1.008 s; sync files=11, longest=0.001 s, average=0.001 s; distance=7 kB, estimate=5067 kB; lsn=0/070FA880, redo lsn=0/070FA828
+2026-12-06 14:43:41.694 UTC [1466] LOG:  checkpoint starting: time
+2026-12-06 14:43:42.898 UTC [1466] LOG:  checkpoint complete: time: wrote 12 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.203 s, sync=0.001 s, total=1.205 s; sync files=10, longest=0.001 s, average=0.001 s; distance=4 kB, estimate=4561 kB; lsn=0/070FB980, redo lsn=0/070FB928
+2026-12-06 14:48:41.995 UTC [1466] LOG:  checkpoint starting: time
+2026-12-06 14:48:42.998 UTC [1466] LOG:  checkpoint complete: time: wrote 10 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.003 s, sync=0.001 s, total=1.004 s; sync files=11, longest=0.001 s, average=0.001 s; distance=7 kB, estimate=4106 kB; lsn=0/070FD680, redo lsn=0/070FD628
+2026-12-06 14:52:08.537 UTC [3602] ERROR:  duplicate key value violates unique constraint "CurriculumProgram_familyKey_variantKey_key"
+2026-12-06 14:52:08.537 UTC [3602] DETAIL:  Key ("familyKey", "variantKey")=(C, SEVEN_YEAR) already exists.
+2026-12-06 14:52:08.537 UTC [3602] STATEMENT:  INSERT INTO "public"."CurriculumProgram" ("id","familyKey","variantKey","titleUr","titleEn","durationYears","classification","descriptionUr","createdAt","updatedAt") VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10) RETURNING "public"."CurriculumProgram"."id"
+2026-12-06 14:52:08.605 UTC [3602] ERROR:  duplicate key value violates unique constraint "ProgramSubjectMapping_academicYearId_subjectId_key"
+2026-12-06 14:52:08.605 UTC [3602] DETAIL:  Key ("academicYearId", "subjectId")=(cmxbymuwd0014roqahkj73392, cmxbymtlh0032qoqa3s0oy1bp) already exists.
+2026-12-06 14:52:08.605 UTC [3602] STATEMENT:  INSERT INTO "public"."ProgramSubjectMapping" ("id","academicYearId","subjectId","sortOrder") VALUES ($1,$2,$3,$4) RETURNING "public"."ProgramSubjectMapping"."id", "public"."ProgramSubjectMapping"."academicYearId", "public"."ProgramSubjectMapping"."subjectId", "public"."ProgramSubjectMapping"."objectivesUr", "public"."ProgramSubjectMapping"."learningHours", "public"."ProgramSubjectMapping"."assessmentRequirementsUr", "public"."ProgramSubjectMapping"."sortOrder"
+2026-12-06 14:52:09.295 UTC [3605] FATAL:  terminating connection due to administrator command
+2026-12-06 14:52:09.295 UTC [3605] DETAIL:  Signal sent by PID 3609, UID 1001.
+2026-12-06 14:52:09.295 UTC [3604] FATAL:  terminating connection due to administrator command
+2026-12-06 14:52:09.295 UTC [3604] DETAIL:  Signal sent by PID 3609, UID 1001.
+2026-12-06 14:52:09.296 UTC [3608] FATAL:  terminating connection due to administrator command
+2026-12-06 14:52:09.296 UTC [3608] DETAIL:  Signal sent by PID 3609, UID 1001.
+2026-12-06 14:52:09.297 UTC [3603] FATAL:  terminating connection due to administrator command
+2026-12-06 14:52:09.297 UTC [3603] DETAIL:  Signal sent by PID 3609, UID 1001.
+2026-12-06 14:52:09.297 UTC [3606] FATAL:  terminating connection due to administrator command
+2026-12-06 14:52:09.297 UTC [3606] DETAIL:  Signal sent by PID 3609, UID 1001.
+2026-12-06 14:52:09.398 UTC [1466] LOG:  checkpoint starting: fast force wait
+2026-12-06 14:52:09.399 UTC [1466] LOG:  checkpoint complete: fast force wait: wrote 12 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.001 s; sync files=13, longest=0.001 s, average=0.000 s; distance=6863 kB, estimate=6863 kB; lsn=0/077B1408, redo lsn=0/077B13B0

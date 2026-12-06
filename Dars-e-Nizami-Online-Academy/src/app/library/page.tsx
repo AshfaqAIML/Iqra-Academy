@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { listBooks, listSubjects } from "@/server/queries/catalog";
 import { LibraryBrowser } from "@/components/learn/LibraryBrowser";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 
@@ -7,7 +8,26 @@ export const metadata: Metadata = {
   description: "کلاسیکی درسِ نظامی کتابوں کا ڈیجیٹل کتب خانہ — موضوع، مصنف اور درجے کے مطابق۔",
 };
 
-export default function LibraryPage() {
+export default async function LibraryPage() {
+  const [books, subjects] = await Promise.all([listBooks(), listSubjects()]);
+
+  const browserBooks = books.map((b) => ({
+    slug: b.slug,
+    titleAr: b.titleAr,
+    titleUr: b.titleUr,
+    authorNameUr: b.author.nameUr,
+    descriptionUr: b.descriptionUr,
+    languageLabelUr:
+      b.originalLanguage === "ARABIC" ? "عربی" : b.originalLanguage === "PERSIAN" ? "فارسی" : "اردو",
+    levelLabelUr: b.academicImportanceUr ?? "عمومی",
+    eraLabelUr: b.historicalPeriodUr ?? "—",
+    verified: b.verificationStatus === "VERIFIED",
+    subjectSlug: b.subject.slug,
+    subjectNameUr: b.subject.nameUr,
+    subjectGroupKey: b.subject.groupKey,
+    searchText: b.searchTextNormalized ?? "",
+  }));
+
   return (
     <div dir="rtl" lang="ur" className="mx-auto max-w-6xl px-4 py-10">
       <Breadcrumbs items={[{ label: "ہوم", href: "/" }, { label: "کتب خانہ" }]} />
@@ -21,7 +41,10 @@ export default function LibraryPage() {
         </p>
       </header>
 
-      <LibraryBrowser />
+      <LibraryBrowser
+        books={browserBooks}
+        subjects={subjects.map((s) => ({ slug: s.slug, nameUr: s.nameUr }))}
+      />
     </div>
   );
 }

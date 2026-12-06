@@ -69,7 +69,7 @@ export function SiteHeader() {
             aria-label="مینو کھولیں"
             aria-expanded={open}
             onClick={() => setOpen((v) => !v)}
-            className="grid size-10 place-items-center rounded-md hover:bg-white/10 md:hidden"
+            className="grid size-10 place-items-center rounded-md hover:bg-white/10 xl:hidden"
           >
             <span aria-hidden className="text-2xl leading-none">{open ? "✕" : "☰"}</span>
           </button>
@@ -84,7 +84,9 @@ export function SiteHeader() {
           </Link>
         </div>
 
-        <nav aria-label="مرکزی مینو" className="hidden items-center gap-1 md:flex">
+        {/* 8-item nav needs the full desktop width — the hamburger serves
+            tablet sizes (responsive mobile navigation, Prompt 4 §1). */}
+        <nav aria-label="مرکزی مینو" className="hidden items-center gap-1 xl:flex">
           {NAV_ITEMS.map((item) => (
             <Link
               key={item.href}
@@ -110,7 +112,7 @@ export function SiteHeader() {
           </Link>
           <ThemeSwitcher compact />
           {me ? (
-            <div className="hidden items-center gap-2 lg:flex">
+            <div className="hidden items-center gap-2 xl:flex">
               <span className="max-w-32 truncate text-sm" title={me.displayName}>
                 {me.displayName}
               </span>
@@ -134,7 +136,7 @@ export function SiteHeader() {
       </div>
 
       {open && (
-        <div className="border-t border-white/10 bg-primary-deep md:hidden">
+        <div className="border-t border-white/10 bg-primary-deep xl:hidden">
           <nav aria-label="موبائل مینو" className="mx-auto grid max-w-6xl gap-1 px-4 py-4">
             {NAV_ITEMS.map((item) => (
               <Link

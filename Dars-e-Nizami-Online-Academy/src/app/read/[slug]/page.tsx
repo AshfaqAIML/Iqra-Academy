@@ -1,11 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
-import { LESSONS, lessonBySlug, siblingLessons } from "@/data/lessons";
-import { bookBySlug } from "@/data/books";
-import { chaptersOfBook } from "@/data/chapters";
-import { examsOfLesson } from "@/data/exam";
-import { LessonBlockRenderer } from "@/components/learn/LessonBlockRenderer";
+import { notFound, redirect } from "next/navigation";
+import { getPublishedLesson, lessonNeighbours, staticParams } from "@/server/queries/catalog";
+import { DbLessonBlocks } from "@/components/learn/DbLessonBlocks";
 import { LessonNavigation } from "@/components/learn/LessonNavigation";
 import { VideoEmbed } from "@/components/learn/VideoEmbed";
 import { ReaderShell } from "@/components/reader/ReaderShell";
@@ -16,25 +13,44 @@ interface Props {
   params: Promise<{ slug: string }>;
 }
 
-export function generateStaticParams() {
-  return LESSONS.map((l) => ({ slug: l.slug }));
+export async function generateStaticParams() {
+  const { lessonCodes } = await staticParams();
+  return lessonCodes.map((slug) => ({ slug }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  const lesson = lessonBySlug(slug);
-  return { title: lesson?.titleUr ?? "سبق" };
+  const lesson = await getPublishedLesson(slug);
+  if (!lesson) return { title: "سبق موجود نہیں" };
+  return {
+    title: lesson.titleUr,
+    description: `${lesson.book.titleUr} — ${lesson.subject.nameUr} کا سبق: ${lesson.titleUr}`,
+  };
 }
+
+/** YouTube id extraction for optional video resources. */
+function youtubeId(url: string): string | null {
+  const m = url.match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([A-Za-z0-9_-]{6,})/);
+  return m ? m[1] : null;
+}
+
+/** Legacy design-phase lesson URLs → stable lesson codes. */
+const LEGACY_CODES: Record<string, string> = {
+  "mizan-as-sarf-01": "SARF-MZ-CH01-L01",
+  "mizan-as-sarf-02": "SARF-MZ-CH01-L02",
+};
 
 export default async function ReadLessonPage({ params }: Props) {
   const { slug } = await params;
-  const lesson = lessonBySlug(slug);
+  const legacy = LEGACY_CODES[slug.toLowerCase()];
+  if (legacy) redirect(`/read/${legacy}`);
+  const lesson = await getPublishedLesson(slug);
   if (!lesson) notFound();
 
-  const book = bookBySlug(lesson.bookSlug)!;
-  const chapter = chaptersOfBook(lesson.bookSlug).find((c) => c.order === lesson.chapterOrder);
-  const { prev, next } = siblingLessons(lesson);
-  const exams = examsOfLesson(lesson.slug);
+  const objectives = (lesson.learningObjectivesUr as string[] | null) ?? undefined;
+
+  // prev/next within the same book (published only)
+  const siblings = await lessonNeighbours(lesson.bookId, lesson.orderIndex);
 
   return (
     <div dir="rtl" lang="ur">
@@ -43,9 +59,9 @@ export default async function ReadLessonPage({ params }: Props) {
           items={[
             { label: "ہوم", href: "/" },
             { label: "کتب خانہ", href: "/library" },
-            { label: book.titleUr, href: `/library/${book.slug}` },
-            ...(chapter
-              ? [{ label: chapter.titleUr, href: `/library/${book.slug}/chapters` }]
+            { label: lesson.book.titleUr, href: `/library/${lesson.book.slug}` },
+            ...(lesson.chapter
+              ? [{ label: lesson.chapter.titleUr, href: `/library/${lesson.book.slug}/chapters` }]
               : []),
             { label: lesson.titleUr },
           ]}
@@ -54,52 +70,45 @@ export default async function ReadLessonPage({ params }: Props) {
         <header className="mb-2">
           <h1 className="text-3xl font-bold leading-[1.9] text-primary">{lesson.titleUr}</h1>
           <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-ink-muted">
-            <Link href={`/library/${book.slug}`} className="hover:text-primary">
-              {book.titleUr}
+            <Link href={`/library/${lesson.book.slug}`} className="hover:text-primary">
+              {lesson.book.titleUr}
             </Link>
-            {chapter && <span>{chapter.titleUr}</span>}
-            <span>تقریباً {lesson.readMinutes} منٹ مطالعہ</span>
-            <span className="rounded-full bg-warning/10 px-2.5 py-0.5 text-xs font-bold text-warning">
-              ڈیمانسٹریشن
-            </span>
+            {lesson.chapter && <span>{lesson.chapter.titleUr}</span>}
+            <span>تقریباً {lesson.estimatedDurationMinutes} منٹ مطالعہ</span>
+            <Link href={`/subjects/${lesson.subject.slug}`} className="hover:text-primary">
+              {lesson.subject.nameUr}
+            </Link>
           </div>
         </header>
       </div>
 
       <ToastProvider>
-        <ReaderShell slug={lesson.slug} titleUr={lesson.titleUr} statusLabelUr={lesson.statusLabelUr}>
-          <LessonBlockRenderer blocks={lesson.blocks} />
+        <ReaderShell
+          slug={lesson.uniqueLessonCode}
+          titleUr={lesson.titleUr}
+          statusLabelUr="شائع شدہ سبق"
+        >
+          <DbLessonBlocks blocks={lesson.blocks} objectives={objectives} />
 
-          {/* Optional video resource — never a replacement for the written lesson */}
-          <section className="mt-10">
-            <h2 className="mb-3 flex items-center gap-3 text-xl font-bold text-primary">
-              <span aria-hidden className="gold-rule inline-block w-8" />
-              اختیاری ویڈیو
-            </h2>
-            <VideoEmbed />
-          </section>
-
-          {exams.length > 0 && (
-            <section className="mt-8 rounded-lg border border-accent/40 bg-accent/5 px-5 py-5">
-              <h2 className="text-lg font-bold text-accent">اس سبق کا امتحان</h2>
-              <p className="mt-1 text-sm leading-7 text-ink-muted">
-                نمونہ امتحان — وقت، اقساطِ سوال اور فی سوال وضاحت کے ساتھ۔
-              </p>
-              <div className="mt-3 flex flex-wrap gap-3">
-                {exams.map((e) => (
-                  <Link
-                    key={e.slug}
-                    href={`/exam/${e.slug}`}
-                    className="rounded-md bg-accent px-5 py-2 text-base font-bold text-white hover:bg-accent-strong"
-                  >
-                    {e.titleUr} ←
-                  </Link>
-                ))}
-              </div>
+          {lesson.videos.length > 0 && (
+            <section className="mt-10">
+              <h2 className="mb-3 flex items-center gap-3 text-xl font-bold text-primary">
+                <span aria-hidden className="gold-rule inline-block w-8" />
+                اختیاری ویڈیو
+              </h2>
+              {lesson.videos.map((v) => {
+                const id = youtubeId(v.youtubeUrl);
+                return id ? (
+                  <VideoEmbed key={v.id} videoId={id} title={v.titleUr} />
+                ) : null;
+              })}
             </section>
           )}
 
-          <LessonNavigation prev={prev} next={next} />
+          <LessonNavigation
+            prev={siblings.prev ? { slug: siblings.prev.uniqueLessonCode, titleUr: siblings.prev.titleUr } : undefined}
+            next={siblings.next ? { slug: siblings.next.uniqueLessonCode, titleUr: siblings.next.titleUr } : undefined}
+          />
         </ReaderShell>
       </ToastProvider>
     </div>

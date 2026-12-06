@@ -38,6 +38,18 @@ case "${1:-help}" in
     "$BIN/initdb" -D "$DATA" -E UTF8 --locale=C -A trust -U z
     echo "Initialised data dir: $DATA"
     ;;
+  repair)
+    # Sandbox recycles wipe empty directories (including PostgreSQL's runtime
+    # subdirs) and reset data-dir permissions. Recreate them — the database
+    # files themselves survive.
+    chmod 700 "$DATA" 2>/dev/null || true
+    for d in pg_notify pg_stat pg_stat_tmp pg_snapshots pg_serial pg_twophase \
+             pg_replslot pg_tblspc pg_commit_ts \
+             pg_logical/snapshots pg_logical/mappings; do
+      mkdir -p "$DATA/$d" && chmod 700 "$DATA/$d"
+    done
+    echo "Recreated runtime subdirectories in: $DATA"
+    ;;
   start)
     mkdir -p "$SOCK"
     if "$BIN/pg_ctl" -D "$DATA" status >/dev/null 2>&1; then

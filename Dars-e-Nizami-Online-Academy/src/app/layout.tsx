@@ -27,13 +27,21 @@ const inter = Inter({
   display: "swap",
 });
 
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "درسِ نظامی آن لائن اکیڈمی",
     template: "%s | درسِ نظامی آن لائن اکیڈمی",
   },
   description:
     "اہلِ سنت وجماعت (بریلوی) مسلک پر مبنی مکمل آن لائن درسِ نظامی تعلیمی ادارہ — چار نصابی پروگرام، عربی متون مع اردو ترجمہ، تفصیلی اسباق، امتحانات اور کتب خانہ۔",
+  openGraph: {
+    type: "website",
+    locale: "ur_PK",
+    siteName: "درسِ نظامی آن لائن اکیڈمی",
+  },
 };
 
 /* Applies the saved theme before first paint — no flash of the wrong theme.
@@ -51,6 +59,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
       </head>
       <body className="min-h-dvh flex flex-col">
+        <a
+          href="#content"
+          className="sr-only focus:not-sr-only focus:absolute focus:right-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-primary focus:px-4 focus:py-2 focus:text-on-primary"
+        >
+          براہِ راست مواد پر جائیے
+        </a>
         <ThemeProvider>
           <SiteHeader />
           <main id="content" className="flex-1">

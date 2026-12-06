@@ -76,6 +76,9 @@ messages, machine-readable codes). Validation errors return 400 with
 
 - GET `/api/search?q=` — catalogue search with Arabic/Urdu normalisation
   (diacritics stripped, alef/yaa/taa variants unified) over `searchTextNormalized`.
+- POST `/api/contact` — public contact form (Prompt 4): Zod-validated, rate
+  limit 3/hour/IP, stored in `ContactMessage` (never exposed publicly);
+  returns 201 with a short reference id.
 
 ## Error codes (selection)
 
