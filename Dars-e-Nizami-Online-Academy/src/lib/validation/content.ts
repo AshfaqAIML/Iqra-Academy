@@ -8,6 +8,7 @@ import {
   ORIGINAL_LANGUAGES,
   COPYRIGHT_STATUSES,
   BOOK_REFERENCE_TYPES,
+  LESSON_SECTION_KEYS,
 } from "@/lib/constants/content";
 
 /** ---------- catalogue ---------- */
@@ -176,7 +177,29 @@ export const lessonBlockSchema = z.discriminatedUnion("type", [
     type: z.literal("MATH"),
     data: z.object({ notation: z.string().trim().min(1), noteUr: z.string().optional() }),
   }),
+  z.object({
+    // Hadith narrator chain (isnad) — Prompt 7 §4/§6: a Hadith lesson
+    // supports narrators and source citations.
+    type: z.literal("NARRATORS"),
+    data: z.object({
+      items: z
+        .array(
+          z.object({
+            nameAr: z.string().trim().min(1),
+            nameUr: z.string().trim().min(1),
+            roleUr: z.string().optional(), // صحابی | تابعی | ...
+          }),
+        )
+        .min(1),
+      conclusionUr: z.string().optional(),
+    }),
+  }),
 ]);
+
+/** A block plus its lesson-section assignment (Prompt 7 §4). */
+export const lessonBlockWithSectionSchema = lessonBlockSchema.and(
+  z.object({ sectionKey: z.enum(LESSON_SECTION_KEYS).optional() }),
+);
 
 export const lessonCreateSchema = z.object({
   uniqueLessonCode: z
@@ -194,7 +217,7 @@ export const lessonCreateSchema = z.object({
 });
 
 export const lessonUpdateSchema = lessonCreateSchema.partial().extend({
-  blocks: z.array(lessonBlockSchema).max(500).optional(),
+  blocks: z.array(lessonBlockWithSectionSchema).max(500).optional(),
   changeSummaryUr: z.string().optional(),
 });
 

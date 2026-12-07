@@ -707,6 +707,218 @@ async function main() {
     record("learning", "multi-programme enrolment allowed", enrollB.status === 201);
   }
 
+  /* ---------- 8d. reading experience (Prompt 7) ---------- */
+  console.log("8d) Reading experience — sections, reader state, highlights, in-book search, long lesson");
+  {
+    // the book that actually holds SARF-TEST-01 (kitab-un-sarf-test) + its subject
+    const allBooks = (await api("GET", "/api/admin/books", { cookie: adminCookie })).json?.data?.books ?? [];
+    const testBook = allBooks.find((b) => b.slug === "kitab-un-sarf-test");
+    const allSubjects = (await api("GET", "/api/admin/subjects", { cookie: adminCookie })).json?.data?.subjects ?? [];
+    const testSubject = allSubjects.find((s) => s.slug === testBook?.subject?.slug);
+    // §2/§3/§4 — the published lesson renders with the section structure:
+    // paragraph numbering, provenance, ToC, and the paired translation
+    const pageRes = await fetch(`${BASE}/read/SARF-TEST-01`);
+    const pageHtml = await pageRes.text();
+    record(
+      "reading",
+      "lesson page renders with 19-section structure + Arabic numbering + provenance",
+      pageRes.status === 200 &&
+        pageHtml.includes("اصل عربی عبارت") &&
+        pageHtml.includes("فقرہ") &&
+        pageHtml.includes("اردو ترجمہ") &&
+        pageHtml.includes("سبق کے حصے"),
+    );
+    record(
+      "reading",
+      "curriculum placement strip + reader controls present",
+      pageHtml.includes("نصابی مقام") &&
+        pageHtml.includes("طباعت") &&
+        pageHtml.includes("بے توجہی سے پڑھیں"),
+    );
+
+    // §5 — search inside a book (public) — the TEST book holds SARF-TEST-01
+    const searchShort = await api("GET", `/api/books/${testBook?.slug}/search?q=ص`);
+    record("reading", "in-book search with <2 chars → empty", searchShort.status === 200 && searchShort.json?.data?.results?.length === 0);
+    const searchHit = await api("GET", `/api/books/${testBook?.slug}/search?q=` + encodeURIComponent("تشریح"));
+    record(
+      "reading",
+      "in-book search finds the published lesson with excerpt",
+      searchHit.status === 200 &&
+        searchHit.json?.data?.results?.some((r) => r.uniqueLessonCode === "SARF-TEST-01" && (r.excerpt?.length ?? 0) > 0),
+      `${testBook?.slug}: ${JSON.stringify(searchHit.json?.data?.results ?? []).slice(0, 160)}`,
+    );
+
+    // §7 — reader state round-trip: anonymous blocked, student state persists
+    const stateAnon = await api("GET", "/api/reader/SARF-TEST-01");
+    record("reading", "anonymous reader state → 401", stateAnon.status === 401);
+    const readerLesson = await api("GET", "/api/lessons?code=SARF-TEST-01", { cookie: cookieA }).catch(() => null);
+    void readerLesson;
+
+    const readLesson = await api("GET", "/api/reader/SARF-TEST-01", { cookie: cookieA });
+    record(
+      "reading",
+      "student reader state round-trips (progress object + empty marks)",
+      readLesson.status === 200 &&
+        Array.isArray(readLesson.json?.data?.bookmarks) &&
+        Array.isArray(readLesson.json?.data?.highlights) &&
+        typeof readLesson.json?.data?.progress === "object",
+    );
+    const lessonIdForReader = publishedLessonId;
+
+    // PUT reading progress (lastSeenBlock) then read it back
+    const prog = await api("PUT", "/api/progress/complete", {
+      cookie: cookieA,
+      body: { lessonId: lessonIdForReader, secondsSpent: 60, lastSeenBlock: 5 },
+    });
+    record("reading", "reading progress recorded", prog.status === 200);
+    const afterProg = await api("GET", "/api/reader/SARF-TEST-01", { cookie: cookieA });
+    record(
+      "reading",
+      "resume position persisted (lastSeenBlock = 5)",
+      afterProg.status === 200 && afterProg.json?.data?.lastSeenBlock === 5,
+    );
+
+    // highlight + bookmark coexist on the same block (kind separation)
+    const hl = await api("POST", "/api/bookmarks", {
+      cookie: cookieA,
+      body: { lessonId: lessonIdForReader, blockOrderIndex: 3, kind: "HIGHLIGHT" },
+    });
+    const bm = await api("POST", "/api/bookmarks", {
+      cookie: cookieA,
+      body: { lessonId: lessonIdForReader, blockOrderIndex: 3, kind: "BOOKMARK" },
+    });
+    const marks = await api("GET", "/api/reader/SARF-TEST-01", { cookie: cookieA });
+    record(
+      "reading",
+      "highlight + bookmark on the same block both persist",
+      hl.status === 201 &&
+        bm.status === 201 &&
+        marks.json?.data?.highlights?.some((m) => m.blockOrderIndex === 3) &&
+        marks.json?.data?.bookmarks?.some((m) => m.blockOrderIndex === 3),
+    );
+
+    // private note anchored to a block
+    const note = await api("POST", "/api/notes", {
+      cookie: cookieA,
+      body: { lessonId: lessonIdForReader, blockOrderIndex: 3, bodyUr: "یہاں دوبارہ دیکھنا ہے" },
+    });
+    const withNote = await api("GET", "/api/reader/SARF-TEST-01", { cookie: cookieA });
+    record(
+      "reading",
+      "block-anchored private note persisted",
+      note.status === 201 &&
+        withNote.json?.data?.notes?.some((n) => n.bodyUr === "یہاں دوبارہ دیکھنا ہے"),
+    );
+
+    // §4 — bad section key rejected; NARRATORS accepted
+    const badSection = await api("POST", "/api/admin/lessons", {
+      cookie: adminCookie,
+      body: {
+        uniqueLessonCode: "SARF-TEST-BADSEC",
+        bookId: (await api("GET", "/api/admin/books", { cookie: adminCookie })).json?.data?.books?.[0]?.id,
+        subjectId: (await api("GET", "/api/admin/subjects", { cookie: adminCookie })).json?.data?.subjects?.[0]?.id,
+        orderIndex: 95,
+        titleUr: "غلط حصہ — ٹیسٹ",
+        blocks: [{ type: "EXPLANATION_UR", data: { text: "ٹیسٹ" }, sectionKey: "NOT_A_SECTION" }],
+      },
+    });
+    record("reading", "invalid sectionKey → 400", badSection.status === 400);
+    const narrators = await api("POST", "/api/admin/lessons", {
+      cookie: adminCookie,
+      body: {
+        uniqueLessonCode: "HDT-TEST-01",
+        bookId: testBook?.id,
+        subjectId: testSubject?.id,
+        orderIndex: 96,
+        titleUr: "سلسلۂ روایت — ٹیسٹ",
+        blocks: [
+          {
+            type: "NARRATORS",
+            data: {
+              items: [{ nameAr: "مالک", nameUr: "امام مالک", roleUr: "تابعی" }],
+              conclusionUr: "سند صحیح",
+            },
+            sectionKey: "ARABIC_TEXT",
+          },
+        ],
+      },
+    });
+    record(
+      "reading",
+      "NARRATORS block with sectionKey accepted",
+      narrators.status === 201,
+      `${narrators.status} ${JSON.stringify(narrators.json).slice(0, 200)}`,
+    );
+
+    // §9 — a very long lesson (100 Arabic+translation pairs) publishes and renders.
+    // Run-unique code: the ISR route cache survives across suite runs, and a
+    // 404 cached for this param in an earlier run would keep failing this one.
+    const runId = Date.now().toString(36).toUpperCase().slice(-5);
+    const LONG_CODE = `SARF-TEST-LNG-${runId}`;
+    const longBlocks = [];
+    for (let i = 0; i < 100; i++) {
+      if (i % 5 === 0) longBlocks.push({ type: "EXERCISE", data: { question: `سوال ${i + 1}`, answer: `جواب ${i + 1}` }, sectionKey: "EXERCISES" });
+      const arabicOrder = longBlocks.length + 1; // 1-based orderIndex of this Arabic block
+      longBlocks.push({ type: "ARABIC_PASSAGE", data: { textAr: `عبارت نمبر ${i + 1} للاختبار`, source: "ٹیسٹ" }, sectionKey: "ARABIC_TEXT" });
+      longBlocks.push({ type: "URDU_TRANSLATION", data: { textUr: `ترجمہ نمبر ${i + 1}`, arabicBlockOrder: arabicOrder }, sectionKey: "ARABIC_TEXT" });
+    }
+    const longCreate = await api("POST", "/api/admin/lessons", {
+      cookie: adminCookie,
+      body: {
+        uniqueLessonCode: LONG_CODE,
+        bookId: testBook?.id,
+        subjectId: testSubject?.id,
+        orderIndex: 97,
+        titleUr: "طویل سبق — کارکردگی کا امتحان",
+        blocks: longBlocks,
+      },
+    });
+    const longId = longCreate.json?.data?.lesson?.id;
+    record(
+      "reading",
+      "220-block long lesson created",
+      longCreate.status === 201 && longBlocks.length === 220,
+      `${longCreate.status} ${JSON.stringify(longCreate.json).slice(0, 200)}`,
+    );
+
+    // walk the long lesson to PUBLISHED (dual approvals, same as §7)
+    await api("POST", `/api/admin/lessons/${longId}/transition`, { cookie: adminCookie, body: { toStatus: "SUBMITTED_FOR_REVIEW" } });
+    const a1 = await api("POST", "/api/admin/reviews", { cookie: adminCookie, body: { lessonId: longId, reviewType: "ACADEMIC" } });
+    const l1 = await api("POST", "/api/admin/reviews", { cookie: adminCookie, body: { lessonId: longId, reviewType: "LANGUAGE_UR" } });
+    await api("PUT", "/api/admin/reviews", { cookie: adminCookie, body: { assignmentId: a1.json?.data?.assignment?.id, outcome: "APPROVED", arabicQuotationVerified: true, urduTranslationVerified: true, citationsVerified: true, copyrightVerified: true } });
+    await api("PUT", "/api/admin/reviews", { cookie: adminCookie, body: { assignmentId: l1.json?.data?.assignment?.id, outcome: "APPROVED", urduTranslationVerified: true, copyrightVerified: true } });
+    await api("POST", `/api/admin/lessons/${longId}/transition`, { cookie: adminCookie, body: { toStatus: "APPROVED" } });
+    const longPub = await api("POST", `/api/admin/lessons/${longId}/transition`, { cookie: adminCookie, body: { toStatus: "PUBLISHED" } });
+    record("reading", "long lesson published through dual review", longPub.status === 200 && longPub.json?.data?.to === "PUBLISHED");
+
+    const longStart = Date.now();
+    const longPage = await fetch(`${BASE}/read/${LONG_CODE}`);
+    const longHtml = await longPage.text();
+    const longMs = Date.now() - longStart;
+    record(
+      "reading",
+      `220-block lesson page renders in ${longMs}ms (§9) with numbering + chunks note`,
+      longPage.status === 200 &&
+        longHtml.includes("فقرہ") &&
+        longMs < 15000,
+      `${longMs}ms status=${longPage.status} len=${longHtml.length} hasفقرہ=${longHtml.includes("فقرہ")}`,
+    );
+
+    // §5 — book-level progress (completed + continue-reading)
+    await api("POST", "/api/progress/complete", { cookie: cookieA, body: { lessonId: lessonIdForReader, secondsSpent: 120 } });
+    const bookProg = await api("GET", `/api/books/${testBook?.slug}/progress`, { cookie: cookieA });
+    record(
+      "reading",
+      "book progress endpoint: completed lessons + total + last lesson",
+      bookProg.status === 200 &&
+        Array.isArray(bookProg.json?.data?.completedCodes) &&
+        bookProg.json?.data?.completedCodes.includes("SARF-TEST-01") &&
+        typeof bookProg.json?.data?.total === "number" &&
+        typeof bookProg.json?.data?.lastLessonCode === "string",
+      `${bookProg.status} ${JSON.stringify(bookProg.json?.data ?? {}).slice(0, 160)}`,
+    );
+  }
+
   /* ---------- 9. exam + auto-grading ---------- */
   console.log("9) Examination");
   {

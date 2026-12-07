@@ -205,13 +205,65 @@ export async function getPublishedLesson(code: string) {
     },
     include: {
       blocks: { orderBy: { orderIndex: "asc" } },
-      book: { include: { author: true, chapters: { where: { deletedAt: null }, orderBy: { orderIndex: "asc" }, select: { orderIndex: true, titleUr: true } } } },
+      book: {
+        include: {
+          author: true,
+          chapters: { where: { deletedAt: null }, orderBy: { orderIndex: "asc" }, select: { orderIndex: true, titleUr: true } },
+          editions: { orderBy: { createdAt: "asc" }, include: { publisher: true } },
+        },
+      },
       subject: true,
       chapter: true,
       references: true,
       videos: true,
     },
   });
+}
+
+/**
+ * Where a lesson's book sits in the curriculum (Prompt 7 §1 hierarchy):
+ * every programme-year that prescribes it, honest about multiplicity.
+ */
+export async function lessonCurriculumContext(bookId: string) {
+  "use cache";
+  cacheLife("hours");
+  const mappings = await prisma.programBookMapping.findMany({
+    where: { bookId },
+    select: {
+      subjectMapping: {
+        select: {
+          academicYear: {
+            select: {
+              yearNumber: true,
+              titleUr: true,
+              program: { select: { familyKey: true, variantKey: true, titleUr: true } },
+            },
+          },
+          subject: { select: { slug: true, nameUr: true } },
+        },
+      },
+    },
+    orderBy: { orderIndex: "asc" },
+    take: 12,
+  });
+  const seen = new Set<string>();
+  const placements = [];
+  for (const m of mappings) {
+    const { academicYear, subject } = m.subjectMapping;
+    const key = `${academicYear.program.familyKey}-${academicYear.program.variantKey}-${academicYear.yearNumber}-${subject.slug}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    placements.push({
+      programme: {
+        slug: programmeSlug(academicYear.program.familyKey, academicYear.program.variantKey),
+        titleUr: academicYear.program.titleUr,
+      },
+      yearNumber: academicYear.yearNumber,
+      yearTitleUr: academicYear.titleUr,
+      subject: { slug: subject.slug, nameUr: subject.nameUr },
+    });
+  }
+  return placements;
 }
 
 export async function listTeachers() {
@@ -272,13 +324,16 @@ export async function booksForSubjects(subjectIds: readonly string[]) {
 export async function lessonNeighbours(bookId: string, orderIndex: number) {
   "use cache";
   cacheLife("hours");
+  // gt/lt + take-1: orderIndex gaps (draft/unpublished rows) never break nav
   const [prev, next] = await Promise.all([
     prisma.lesson.findFirst({
-      where: { bookId, orderIndex: orderIndex - 1, publicationStatus: "PUBLISHED", deletedAt: null },
+      where: { bookId, orderIndex: { lt: orderIndex }, publicationStatus: "PUBLISHED", deletedAt: null },
+      orderBy: { orderIndex: "desc" },
       select: { uniqueLessonCode: true, titleUr: true },
     }),
     prisma.lesson.findFirst({
-      where: { bookId, orderIndex: orderIndex + 1, publicationStatus: "PUBLISHED", deletedAt: null },
+      where: { bookId, orderIndex: { gt: orderIndex }, publicationStatus: "PUBLISHED", deletedAt: null },
+      orderBy: { orderIndex: "asc" },
       select: { uniqueLessonCode: true, titleUr: true },
     }),
   ]);

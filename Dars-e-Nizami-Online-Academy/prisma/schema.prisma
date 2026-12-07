@@ -647,6 +647,7 @@ model LessonBlock {
   dir             String  @default("rtl")
   lang            String  @default("ur")
   arabicPassageId String? // links an URDU_TRANSLATION block to its Arabic block
+  sectionKey      String? // LESSON_SECTION_KEYS — the 19-section lesson structure (Prompt 7 §4)
 
   lesson         Lesson         @relation(fields: [lessonId], references: [id], onDelete: Cascade)
   arabicPassage ArabicPassage? @relation(fields: [arabicPassageId], references: [id], onDelete: SetNull)
@@ -842,13 +843,14 @@ model Bookmark {
   userId         String
   lessonId       String
   blockOrderIndex Int     @default(0) // 0 = lesson-level bookmark
+  kind           String   @default("BOOKMARK") // BOOKMARK | HIGHLIGHT (Prompt 7 §7)
   noteUr         String?
   createdAt       DateTime @default(now())
 
   user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
   lesson Lesson @relation(fields: [lessonId], references: [id], onDelete: Cascade)
 
-  @@unique([userId, lessonId, blockOrderIndex])
+  @@unique([userId, lessonId, blockOrderIndex, kind])
   @@index([userId, createdAt])
 }
 

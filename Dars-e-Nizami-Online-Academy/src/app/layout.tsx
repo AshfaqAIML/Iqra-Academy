@@ -48,7 +48,7 @@ export const metadata: Metadata = {
    Default theme: Theme 3 — Emerald Green & Gold. */
 const themeInitScript = `(function(){try{var d=document.documentElement;var t=localStorage.getItem('dna-theme');if(t!=='navy'&&t!=='parchment'&&t!=='emerald'){t='emerald';}d.setAttribute('data-theme',t);if(localStorage.getItem('dna-reading')==='night'){d.setAttribute('data-reading','night');}}catch(e){d.setAttribute('data-theme','emerald');}})();`;
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html
       lang="ur"

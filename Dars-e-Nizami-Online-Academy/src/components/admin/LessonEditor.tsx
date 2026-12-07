@@ -2,6 +2,11 @@
 
 import { useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
+import {
+  LESSON_SECTION_KEYS,
+  LESSON_SECTION_LABELS_UR,
+  type LessonSectionKey,
+} from "@/lib/constants/content";
 
 /**
  * Full lesson block editor (Prompt 6 §4): all 17 typed blocks, structured
@@ -13,12 +18,13 @@ export type BlockType =
   | "ARABIC_PASSAGE" | "URDU_TRANSLATION" | "EXPLANATION_UR" | "EXAMPLE"
   | "TABLE" | "DEFINITION" | "EXERCISE" | "GLOSSARY" | "SUMMARY"
   | "CALLOUT" | "FOOTNOTE" | "REFERENCE" | "EDITOR_NOTE" | "VIDEO"
-  | "IMAGE" | "ATTACHMENT" | "MATH";
+  | "IMAGE" | "ATTACHMENT" | "MATH" | "NARRATORS";
 
 export interface EditorBlock {
   key: string;
   type: BlockType;
   data: Record<string, unknown>;
+  sectionKey?: LessonSectionKey; // Prompt 7 §4 — the 19-section structure
 }
 
 export const BLOCK_TYPE_LABELS: Record<BlockType, string> = {
@@ -39,6 +45,7 @@ export const BLOCK_TYPE_LABELS: Record<BlockType, string> = {
   IMAGE: "تصویر/خاکہ",
   ATTACHMENT: "ملف",
   MATH: "ریاضیاتی علامت",
+  NARRATORS: "سلسلۂ روایت",
 };
 
 export interface LessonVersionRow {
@@ -102,6 +109,15 @@ export function LessonEditor({
             const [ar = "", ur = "", note] = line.split("|").map((x) => x.trim());
             return note ? { ar, ur, note } : { ar, ur };
           });
+      } else if (b.type === "NARRATORS") {
+        d.items = String(d.items ?? "")
+          .split("\n")
+          .map((line) => line.trim())
+          .filter(Boolean)
+          .map((line) => {
+            const [nameAr = "", nameUr = "", roleUr] = line.split("|").map((x) => x.trim());
+            return roleUr ? { nameAr, nameUr, roleUr } : { nameAr, nameUr };
+          });
       } else if (b.type === "TABLE") {
         d.headers = String(d.headers ?? "")
           .split("|")
@@ -127,7 +143,7 @@ export function LessonEditor({
       if (b.type === "URDU_TRANSLATION") {
         d.arabicBlockOrder = Number(d.arabicBlockOrder) || 1;
       }
-      return { type: b.type, data: d };
+      return { type: b.type, data: d, sectionKey: b.sectionKey };
     });
   };
 
@@ -206,7 +222,7 @@ export function LessonEditor({
         ? { textUr: "", arabicBlockOrder: arabicOrders[0] ?? 1 }
         : newType === "TABLE"
           ? { headers: "", rows: "" }
-          : newType === "EXAMPLE" || newType === "GLOSSARY"
+          : newType === "EXAMPLE" || newType === "GLOSSARY" || newType === "NARRATORS"
             ? { items: "" }
             : newType === "SUMMARY"
               ? { points: "" }
@@ -355,8 +371,31 @@ export function LessonEditor({
             }`}
           >
             <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
-              <span className="rounded-full bg-surface-alt px-3 py-1 text-xs font-bold text-ink-muted">
-                {i + 1}۔ {BLOCK_TYPE_LABELS[block.type]}
+              <span className="flex flex-wrap items-center gap-2">
+                <span className="rounded-full bg-surface-alt px-3 py-1 text-xs font-bold text-ink-muted">
+                  {i + 1}۔ {BLOCK_TYPE_LABELS[block.type]}
+                </span>
+                <select
+                  aria-label="حصہ"
+                  className="rounded-full border border-line bg-surface-raised px-2 py-1 text-xs text-ink-muted"
+                  value={block.sectionKey ?? ""}
+                  onChange={(e) =>
+                    setBlocks((prev) =>
+                      prev.map((b) =>
+                        b.key === block.key
+                          ? { ...b, sectionKey: (e.target.value || undefined) as LessonSectionKey | undefined }
+                          : b,
+                      ),
+                    )
+                  }
+                >
+                  <option value="">— کوئی حصہ منتخب نہیں —</option>
+                  {LESSON_SECTION_KEYS.filter((k) => k !== "TITLE").map((k) => (
+                    <option key={k} value={k}>
+                      {LESSON_SECTION_LABELS_UR[k]}
+                    </option>
+                  ))}
+                </select>
               </span>
               <div className="flex items-center gap-1">
                 <button type="button" onClick={() => move(i, -1)} aria-label="اوپر" className="rounded px-2 py-1 text-sm hover:bg-surface-alt">↑</button>
@@ -539,6 +578,18 @@ function BlockFields({
         <div>
           {t("علامتی عبارت (بائیں سے دائیں)", d.notation, (v) => setField("notation", v), 2, "ltr", undefined as unknown as string)}
           {i("نوٹ (اردو، اختیاری)", d.noteUr, (v) => setField("noteUr", v))}
+        </div>
+      );
+    case "NARRATORS":
+      return (
+        <div>
+          {t(
+            "راوی — ہر سطر: عربی نام | اردو نام | مقام (اختیاری)",
+            d.items,
+            (v) => setField("items", v),
+            4,
+          )}
+          {i("خلاصہ (اختیاری)", d.conclusionUr, (v) => setField("conclusionUr", v))}
         </div>
       );
     default:

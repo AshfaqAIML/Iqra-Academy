@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { getBook, staticParams } from "@/server/queries/catalog";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { Callout } from "@/components/ui/Callout";
+import { BookStudyPanel } from "@/components/learn/BookStudyPanel";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -113,6 +114,12 @@ export default async function BookPage({ params }: Props) {
         </section>
 
         <aside className="space-y-4 lg:sticky lg:top-24 lg:self-start">
+          {/* §5 — search inside this book, continue reading, my progress */}
+          <BookStudyPanel
+            slug={book.slug}
+            firstLessonCode={book.lessons[0]?.uniqueLessonCode ?? null}
+          />
+
           <div className="rounded-lg border border-line bg-surface-raised p-5 shadow-card">
             <h3 className="mb-3 text-base font-bold text-primary">کتاب کی معلومات</h3>
             <dl className="space-y-2 text-sm leading-7">

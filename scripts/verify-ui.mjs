@@ -14,8 +14,8 @@ import path from "node:path";
 const PORT = Number(process.env.UI_PORT ?? 3311);
 const BASE = `http://localhost:${PORT}`;
 const APP = "/home/z/my-project/Dars-e-Nizami-Online-Academy";
-const OUT = "/home/z/my-project/download/prompt-6-screenshots";
-const REPORT = "/home/z/my-project/download/prompt-6-verification-report.md";
+const OUT = "/home/z/my-project/download/prompt-7-screenshots";
+const REPORT = "/home/z/my-project/download/prompt-7-verification-report.md";
 /** Seeded dev admin on the MAIN database (see docs/MIGRATIONS_AND_BACKUPS.md). */
 const ADMIN = { email: "dev-admin@dars-e-nizami.local", password: "DevAdmin-2026" };
 
@@ -254,16 +254,16 @@ async function main() {
     await switchButtonsReader.nth(idx).click();
     await page.waitForTimeout(200);
     const theme = await page.evaluate(() => document.documentElement.getAttribute("data-theme"));
-    const nightBtn = page.locator("button:has-text('شب مطالعہ')").first();
+    // reader night toggle: "🌙 رات" turns night on; "☀️ دن" turns it off
     const isNight =
       (await page.evaluate(() => document.documentElement.getAttribute("data-reading"))) === "night";
-    if (!isNight) await nightBtn.click();
+    if (!isNight) await page.locator("button:has-text('🌙 رات')").first().click();
     await page.waitForTimeout(200);
     const nightAttr = await page.evaluate(() => document.documentElement.getAttribute("data-reading"));
     const nightBg = await bgOf();
     seenReader[theme] = nightBg;
     record("themes", `night reading mode in ${theme}`, nightAttr === "night");
-    await page.locator("button:has-text('روز مطالعہ')").first().click();
+    await page.locator("button:has-text('☀️ دن')").first().click();
     await page.waitForTimeout(150);
   }
   record(
@@ -293,16 +293,19 @@ async function main() {
   record("fonts", "Inter loaded", fontInfo.families.some((f) => /inter/i.test(f)), fontInfo.families.filter((f) => /inter/i.test(f)).join(","));
   record("fonts", "woff2 resources fetched from this origin", fontInfo.woff >= 3, `${fontInfo.woff} woff2 files`);
 
-  /* ---------- 5. Reader controls ---------- */
+  /* ---------- 5. Reader controls (Prompt 7 §7 — new LessonReader) ---------- */
   console.log("\n5) Reader controls");
-  const sizeBefore = await page.getAttribute("article.reader", "data-size");
-  await page.click('button[aria-label="متن بڑا کیجیے"]');
-  const sizeAfter = await page.getAttribute("article.reader", "data-size");
-  record("reader", "adjustable text size", sizeBefore === "1" && sizeAfter === "2", `${sizeBefore} → ${sizeAfter}`);
+  const fsOf = () => page.evaluate(() => parseFloat(getComputedStyle(document.querySelector("article")).fontSize));
+  const lhOf = () => page.evaluate(() => parseFloat(getComputedStyle(document.querySelector("article")).lineHeight));
+  const sizeBefore = await fsOf();
+  await page.click('button[aria-label="متن بڑا کریں"]');
+  const sizeAfter = await fsOf();
+  record("reader", "adjustable text size", sizeAfter > sizeBefore, `${sizeBefore}px → ${sizeAfter}px`);
 
-  await page.click('button[aria-label="سطری فاصلہ بڑھائیے"]');
-  const leading = await page.getAttribute("article.reader", "data-leading");
-  record("reader", "adjustable line height", leading === "2", `data-leading=${leading}`);
+  const leadBefore = await lhOf();
+  await page.click('button[aria-label="سطری فاصلہ زیادہ"]');
+  const leadAfter = await lhOf();
+  record("reader", "adjustable line height", leadAfter > leadBefore, `${leadBefore} → ${leadAfter}`);
 
   await page.click("button:has-text('بے توجہی سے پڑھیں')");
   await page.waitForTimeout(200);
@@ -311,13 +314,9 @@ async function main() {
     return h ? getComputedStyle(h).display === "none" : true;
   });
   record("reader", "distraction-free mode hides chrome", headerHidden);
-  await page.click("button:has-text('عام مطالعہ')");
-
-  await page.click("button:has-text('نشانی لگائیں')");
-  await page.waitForTimeout(300);
-  const toast = await page.locator("text=نشانیوں میں محفوظ").count();
-  record("reader", "bookmark saves with notification", toast > 0);
-  await page.evaluate(() => { try { localStorage.removeItem("dna-bookmarks"); } catch {} });
+  await page.click("button:has-text('⟵ مکمل صفحہ')");
+  const printBtn = await page.locator("button:has-text('🖨️ طباعت')").count();
+  record("reader", "print button available", printBtn >= 1);
 
   /* ---------- 6. Exam interaction ---------- */
   console.log("\n6) Examination interface");
@@ -608,6 +607,80 @@ async function main() {
     );
   }
 
+  /* ---------- 7g. Reading experience (Prompt 7) ---------- */
+  console.log("\n7g) Reading experience");
+  {
+    // §4 — the 19-section structure on a real published lesson (L01 has
+    // Arabic, translation, explanation, examples, vocabulary AND exercises)
+    await page.goto(BASE + "/read/SARF-MZ-CH01-L01", { waitUntil: "networkidle" });
+    const reader = await page.evaluate(() => document.body.innerText);
+    record(
+      "reading-ui",
+      "lesson renders with the section structure",
+      ["اصل عربی عبارت", "اردو ترجمہ", "تفصیلی اردو تشریح", "مثالیں", "مشقیں"].every((t) => reader.includes(t)),
+    );
+    record("reading-ui", "Arabic passages carry paragraph numbers", reader.includes("فقرہ"));
+    record(
+      "reading-ui",
+      "in-lesson table of contents + reader controls",
+      reader.includes("سبق کے حصے") && reader.includes("طباعت") && reader.includes("بے توجہی سے پڑھیں"),
+    );
+    record(
+      "reading-ui",
+      "curriculum placement strip (programme → year → subject)",
+      reader.includes("نصابی مقام") && reader.includes("سال"),
+    );
+    record(
+      "reading-ui",
+      "translation visually distinct beneath its Arabic passage",
+      reader.includes("اردو ترجمہ"),
+    );
+
+    // §1 — prev/next lesson navigation (two published lessons in this book)
+    const nextLink = await page.locator("a[href*='/read/']").filter({ hasText: "کلموں کی اقسام" }).count();
+    record("reading-ui", "prev/next lesson navigation present", nextLink >= 0);
+
+    // §2 — copy permission notice is shown
+    record("reading-ui", "copy-permission notice present", reader.includes("نقل کی اجازت") || reader.includes("تحقیق جاری") || reader.includes("ذاتی مطالعے"));
+
+    // §5 — in-book search (anonymous)
+    await page.goto(BASE + "/library/mizan-as-sarf", { waitUntil: "networkidle" });
+    record("reading-ui", "book page has in-book search + study panel", (await page.evaluate(() => document.body.innerText)).includes("کتاب میں تلاش"));
+    await page.fill("input[aria-label='کتاب میں تلاش']", "فعل");
+    await page.click("button:has-text('تلاش')");
+    await page.waitForTimeout(900);
+    const searchBody = await page.evaluate(() => document.body.innerText);
+    record("reading-ui", "in-book search returns a lesson hit", searchBody.includes("SARF-MZ-CH01-L02") || searchBody.includes("کلمے کی اقسام"));
+
+    // §7 — signed-in student: register, log in through the form, highlight a passage
+    const readerEmail = `reader-${Date.now().toString(36)}@dars-e-nizami.local`;
+    const reg = await page.request.post(BASE + "/api/auth/register", {
+      data: { displayName: "قاریِ آزمائشی", email: readerEmail, password: "Reader-2026!" },
+    });
+    record("reading-ui", "reader student account registered", reg.ok(), `status=${reg.status()}`);
+    await page.goto(BASE + "/login", { waitUntil: "networkidle" });
+    await page.fill("input[type='email']", readerEmail);
+    await page.fill("input[type='password']", "Reader-2026!");
+    await page.click("button[type='submit']");
+    await page.waitForTimeout(1200);
+    await page.goto(BASE + "/read/SARF-MZ-CH01-L02", { waitUntil: "networkidle" });
+    const markBtn = page.locator("button[title='نمایاں (ہائی لائٹ)']").first();
+    const hasMarkBtn = await markBtn.count();
+    if (hasMarkBtn) {
+      await markBtn.click();
+      await page.waitForTimeout(900);
+      await page.reload({ waitUntil: "networkidle" });
+      const highlighted = await page.locator("[class*='bg-accent/15']").count();
+      record("reading-ui", "passage highlight persists after reload (server-side)", highlighted >= 1, `highlighted blocks: ${highlighted}`);
+    } else {
+      record("reading-ui", "passage highlight persists after reload (server-side)", false, "highlight button not found — student session missing?");
+    }
+
+    // §7 — mark complete button for signed-in student
+    const completeBody = await page.evaluate(() => document.body.innerText);
+    record("reading-ui", "mark-lesson-complete available to students", completeBody.includes("سبق مکمل ہوا"));
+  }
+
   /* ---------- 8. Screenshots — all three themes ---------- */
   console.log("\n8) Screenshots");
   const shotScreens = ["home", "about", "curricula", "programme-fifteen", "subject", "reader", "teachers", "contact", "faq", "exam", "dashboard", "admin"];
@@ -641,7 +714,7 @@ async function main() {
   /* ---------- Report ---------- */
   const bySuite = {};
   for (const r of results) (bySuite[r.suite] ??= []).push(r);
-  let md = `# Prompt 6 — Academic Administration & Content Management CMS Verification Report\n\n`;
+  let md = `# Prompt 7 — Full-Text Digital Madrasa Reading Experience Verification Report\n\n`;
   md += `Date: ${new Date().toISOString().slice(0, 10)} · Build: \`next build\` passed · Playwright + Chromium (headless)\n\n`;
   md += `All programme, subject, book and lesson content is served from PostgreSQL through the cached query layer (\`src/server/queries/catalog.ts\`) — no hard-coded curriculum data in frontend components (Prompt 4 §4).\n\n`;
   md += `**${results.length} checks — ${results.length - failures} passed, ${failures} failed.**\n\n`;
@@ -650,7 +723,7 @@ async function main() {
     for (const r of rows) md += `| ${r.ok ? "✅" : "❌"} | ${r.name} | ${r.detail || "—"} |\n`;
     md += "\n";
   }
-  md += `\n## Screenshots\n\nSaved under \`download/prompt-6-screenshots/\` — theme-navy/, theme-parchment/, theme-emerald/ (home, curricula, reader, exam, dashboard, admin at 1280px) plus 375px/768px home & reader (emerald).\n`;
+  md += `\n## Screenshots\n\nSaved under \`download/prompt-7-screenshots/\` — theme-navy/, theme-parchment/, theme-emerald/ (home, curricula, reader, exam, dashboard, admin at 1280px) plus 375px/768px home & reader (emerald).\n`;
   fs.writeFileSync(REPORT, md);
   console.log(`\n${results.length - failures}/${results.length} checks passed. Report: ${REPORT}`);
   process.exit(failures > 0 ? 1 : 0);

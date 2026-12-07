@@ -165,6 +165,90 @@ export function LessonBlockRenderer({ blocks }: { blocks: readonly LessonBlock[]
                 </ol>
               </section>
             );
+          case "image":
+            return (
+              <figure key={i} className="my-4">
+                {/* eslint-disable-next-line @next/next/no-img-element -- archival images are remote; next/image brings no benefit here */}
+                <img
+                  src={block.url}
+                  alt={block.altUr}
+                  loading="lazy"
+                  className="mx-auto max-h-[28rem] rounded-lg border border-line bg-surface-raised px-2 py-2"
+                />
+                {block.captionUr && (
+                  <figcaption className="mt-2 text-center text-sm text-ink-muted">
+                    {block.captionUr}
+                    {block.licenseUr ? ` — ${block.licenseUr}` : ""}
+                  </figcaption>
+                )}
+              </figure>
+            );
+          case "attachment":
+            return (
+              <a
+                key={i}
+                href={block.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="my-3 flex items-center justify-between gap-3 rounded-lg border border-line bg-surface-raised px-5 py-3 text-base font-bold text-primary hover:bg-primary/5"
+              >
+                <span>📎 {block.labelUr}</span>
+                <span className="text-xs font-normal text-ink-muted">
+                  {block.licenseStatus === "PUBLIC_DOMAIN"
+                    ? "عام — ڈاؤنلوڈ کی اجازت"
+                    : block.licenseStatus === "LICENSED"
+                      ? "لائسنس یافتہ — ذاتی مطالعہ"
+                      : "حقوق کی تحقیق جاری"}
+                </span>
+              </a>
+            );
+          case "math":
+            return (
+              <div key={i} dir="ltr" className="my-4 rounded-lg border border-line bg-surface-raised px-5 py-4">
+                <p className="font-latin text-lg text-ink">{block.notation}</p>
+                {block.noteUr && <p dir="rtl" className="mt-2 text-sm text-ink-muted">{block.noteUr}</p>}
+              </div>
+            );
+          case "narrators":
+            return (
+              <section key={i} className="rounded-lg border border-line bg-surface-raised px-5 py-4">
+                <h4 className="mb-2 text-lg font-bold text-ink">سلسلۂ روایت</h4>
+                <ol className="space-y-2">
+                  {block.items.map((n, j) => (
+                    <li key={j} className="flex flex-wrap items-baseline gap-2 border-b border-line/60 pb-1.5 last:border-0">
+                      <span className="font-arabic text-lg text-ink">{n.nameAr}</span>
+                      <span className="text-ink-muted">({n.nameUr})</span>
+                      {n.roleUr && (
+                        <span className="rounded-full bg-primary/10 px-2.5 py-0.5 text-xs font-bold text-primary">
+                          {n.roleUr}
+                        </span>
+                      )}
+                    </li>
+                  ))}
+                </ol>
+                {block.conclusionUr && <p className="mt-3 text-sm leading-7 text-ink-muted">{block.conclusionUr}</p>}
+              </section>
+            );
+          case "reference":
+            return (
+              <p key={i} className="my-2 rounded-md bg-surface-alt/60 px-4 py-2 text-sm leading-7 text-ink-muted">
+                📖 {block.citationUr}
+                {block.sourceUrl && (
+                  <>
+                    {" — "}
+                    <a href={block.sourceUrl} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline" dir="ltr">
+                      {block.sourceUrl}
+                    </a>
+                  </>
+                )}
+              </p>
+            );
+          case "footnote":
+            return (
+              <p key={i} className="my-2 border-s-2 border-line ps-3 text-xs leading-6 text-ink-muted">
+                {block.text}
+              </p>
+            );
           default:
             return null;
         }

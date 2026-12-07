@@ -1,8 +1,8 @@
 # Prompt 3 — Backend, Database & Authentication Verification Report
 
-Database: **real embedded PostgreSQL 19** (disposable test DB `darsacademy_test`) · Prisma 7.10.1 · 97 checks
+Database: **real embedded PostgreSQL 19** (disposable test DB `darsacademy_test`) · Prisma 7.10.1 · 113 checks
 
-**97/97 checks passed.**
+**113/113 checks passed.**
 
 ## health
 
@@ -70,13 +70,13 @@ Database: **real embedded PostgreSQL 19** (disposable test DB `darsacademy_test`
 | ✅ | global book created once | — |
 | ✅ | 3 canonical chapters on the shared book | — |
 | ✅ | translation without its Arabic block → 400 | — |
-| ✅ | lesson created with paired Arabic+translation blocks | 201 {"ok":true,"data":{"lesson":{"id":"cmxc2tuya002tgwqasfhqgw8y","uniqueLessonCode":"SARF-TEST-01","bookId":"cmxc2tuim001fgwqapakq8ywl","chapterId":null,"moduleId":null,"subjectId":"cmxc2tt320032g2qabuyzj1ce","orderIndex":1,"titleUr":"تعریفِ علمِ صرف — ٹیسٹ","est |
+| ✅ | lesson created with paired Arabic+translation blocks | 201 {"ok":true,"data":{"lesson":{"id":"cmxcj2467002txpsoba548foz","uniqueLessonCode":"SARF-TEST-01","bookId":"cmxcj23ri001fxpsohtdrnxkg","chapterId":null,"moduleId":null,"subjectId":"cmxcj22ea0032wvsoot8fclco","orderIndex":1,"titleUr":"تعریفِ علمِ صرف — ٹیسٹ","est |
 
 ## shared-book
 
 | نتیجہ | Check | Detail |
 |---|---|---|
-| ✅ | same book mapped to both programmes — no duplication, own chapters (3 vs 2) | bookId=kq8ywl, ch7=3, ch8=2 |
+| ✅ | same book mapped to both programmes — no duplication, own chapters (3 vs 2) | bookId=drnxkg, ch7=3, ch8=2 |
 | ✅ | chapters from another book → 400 | — |
 
 ## curriculum-mgmt
@@ -142,6 +142,27 @@ Database: **real embedded PostgreSQL 19** (disposable test DB `darsacademy_test`
 | ✅ | explicit completion recorded | — |
 | ✅ | multi-programme enrolment allowed | — |
 
+## reading
+
+| نتیجہ | Check | Detail |
+|---|---|---|
+| ✅ | lesson page renders with 19-section structure + Arabic numbering + provenance | — |
+| ✅ | curriculum placement strip + reader controls present | — |
+| ✅ | in-book search with <2 chars → empty | — |
+| ✅ | in-book search finds the published lesson with excerpt | kitab-un-sarf-test: [{"uniqueLessonCode":"SARF-TEST-01","titleUr":"تعریفِ علمِ صرف — ٹیسٹ","chapterTitleUr":null,"excerpt":"… ٹیسٹ علم الصرف علم صرف کی تعریف تفصیلی تشریح — ٹیسٹ مو |
+| ✅ | anonymous reader state → 401 | — |
+| ✅ | student reader state round-trips (progress object + empty marks) | — |
+| ✅ | reading progress recorded | — |
+| ✅ | resume position persisted (lastSeenBlock = 5) | — |
+| ✅ | highlight + bookmark on the same block both persist | — |
+| ✅ | block-anchored private note persisted | — |
+| ✅ | invalid sectionKey → 400 | — |
+| ✅ | NARRATORS block with sectionKey accepted | 201 {"ok":true,"data":{"lesson":{"id":"cmxcj24p4003uxpsom1rp2994","uniqueLessonCode":"HDT-TEST-01","bookId":"cmxcj23ri001fxpsohtdrnxkg","chapterId":null,"moduleId":null,"subjectId":"cmxcj22ea0032wvsoot8fc |
+| ✅ | 220-block long lesson created | 201 {"ok":true,"data":{"lesson":{"id":"cmxcj24pi003yxpso4a58u0yx","uniqueLessonCode":"SARF-TEST-LNG-J24PC","bookId":"cmxcj23ri001fxpsohtdrnxkg","chapterId":null,"moduleId":null,"subjectId":"cmxcj22ea0032w |
+| ✅ | long lesson published through dual review | — |
+| ✅ | 220-block lesson page renders in 82ms (§9) with numbering + chunks note | 82ms status=200 len=229279 hasفقرہ=true |
+| ✅ | book progress endpoint: completed lessons + total + last lesson | 200 {"book":{"id":"cmxcj23ri001fxpsohtdrnxkg"},"completedCodes":["SARF-TEST-01"],"total":2,"lastLessonCode":"SARF-TEST-01","lastLessonTitleUr":"تعریفِ علمِ صرف — ٹی |
+
 ## assessment
 
 | نتیجہ | Check | Detail |
@@ -166,7 +187,7 @@ Database: **real embedded PostgreSQL 19** (disposable test DB `darsacademy_test`
 
 | نتیجہ | Check | Detail |
 |---|---|---|
-| ✅ | sensitive actions audit-logged (login, program create, publish, review, enrol) | user.login, user.password.reset.completed, user.password.reset.requested, exam.attempt.start, exam.create, exam.question.create, student.enroll, lesson.status.change |
+| ✅ | sensitive actions audit-logged (login, program create, publish, review, enrol) | user.login, user.password.reset.completed, user.password.reset.requested, exam.attempt.start, exam.create, exam.question.create, lesson.status.change, review.outcome |
 
 ## search
 

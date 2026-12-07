@@ -35,13 +35,20 @@ export async function POST(request: Request) {
 
     const bookmark = await prisma.bookmark.upsert({
       where: {
-        userId_lessonId_blockOrderIndex: {
+        userId_lessonId_blockOrderIndex_kind: {
           userId: user.id,
           lessonId: body.lessonId,
           blockOrderIndex: body.blockOrderIndex,
+          kind: body.kind,
         },
       },
-      create: { userId: user.id, lessonId: body.lessonId, blockOrderIndex: body.blockOrderIndex, noteUr: body.noteUr },
+      create: {
+        userId: user.id,
+        lessonId: body.lessonId,
+        blockOrderIndex: body.blockOrderIndex,
+        kind: body.kind,
+        noteUr: body.noteUr,
+      },
       update: { noteUr: body.noteUr },
     });
     return ok({ bookmark }, { status: 201 });

@@ -33,6 +33,7 @@ export const noteUpsertSchema = z.object({
 });
 
 export const bookmarkUpsertSchema = z.object({
+  kind: z.enum(["BOOKMARK", "HIGHLIGHT"]).default("BOOKMARK"), // Prompt 7 §7 — passage highlights
   lessonId: z.string().min(1),
   blockOrderIndex: z.number().int().min(0).default(0),
   noteUr: z.string().max(1000).optional(),

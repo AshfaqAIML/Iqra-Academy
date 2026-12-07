@@ -74,9 +74,12 @@ messages, machine-readable codes). Validation errors return 400 with
 |---|---|
 | GET/POST/PUT `/api/enrollments` | own enrolments; self-enrol (multi-programme, idempotent) |
 | POST `/api/progress/complete` | **explicit** completion only + chapter roll-up |
-| PUT `/api/progress/complete` | reading progress (not completion) |
+| PUT `/api/progress/complete` | reading progress (not completion, lastSeenBlock → resume) |
 | GET/POST/DELETE `/api/notes` | private notes (own rows only) |
-| GET/POST/DELETE `/api/bookmarks` | private bookmarks (own rows only) |
+| GET/POST/DELETE `/api/bookmarks` | private bookmarks (own rows only; `kind` = BOOKMARK \| HIGHLIGHT — passage highlights, Prompt 7 §7) |
+| GET `/api/reader/[code]` | one round trip: progress + bookmarks + highlights + notes + lastSeenBlock for a lesson |
+| GET `/api/books/[slug]/search?q=` | **public** in-book search over published lessons (normalized column, excerpt) |
+| GET `/api/books/[slug]/progress` | completed lessons + total + last lesson (continue reading) for a book |
 | GET `/api/lessons/[id]` | PUBLISHED lessons only (drafts → 404) |
 | GET `/api/exams/[id]` | ACTIVE exam + own attempts |
 | POST `/api/exams/[id]` | start attempt (answer key never sent; one open attempt) |

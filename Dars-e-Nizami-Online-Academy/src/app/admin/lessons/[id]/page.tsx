@@ -8,6 +8,7 @@ import {
   type EditorBlock,
   type BlockType,
 } from "@/components/admin/LessonEditor";
+import type { LessonSectionKey } from "@/lib/constants/content";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 
 // A per-lesson editor: rendered on demand (blocking) — it reads live DB rows
@@ -41,7 +42,7 @@ export default async function AdminLessonEditPage({ params }: Props) {
 
 /** DB rows → editor format: arrays become editable line-based text. */
 function toEditorBlock(
-  block: { id: string; type: string; data: unknown },
+  block: { id: string; type: string; data: unknown; sectionKey?: string | null },
   index: number,
   arabicOrder: Map<number, number>,
 ): EditorBlock | null {
@@ -62,7 +63,7 @@ function toEditorBlock(
     data.points = ((d.points as string[]) ?? []).join("\n");
   }
 
-  return { key: `b${block.id}-${index}`, type, data };
+  return { key: `b${block.id}-${index}`, type, data, sectionKey: (block.sectionKey as LessonSectionKey | null) ?? undefined };
 }
 
 async function LessonEdit({ id }: { id: string }) {

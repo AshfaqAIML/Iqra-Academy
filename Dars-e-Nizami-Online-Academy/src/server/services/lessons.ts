@@ -10,6 +10,7 @@ import { buildSearchText } from "@/lib/arabic";
  * search column. Block order is authoritative and 1-based.
  */
 export interface BlockInput {
+  sectionKey?: string; // LESSON_SECTION_KEYS (Prompt 7 §4)
   type: string;
   data: {
     textAr?: string;
@@ -17,7 +18,7 @@ export interface BlockInput {
     text?: string;
     title?: string;
     question?: string;
-    items?: { ar: string; ur: string; note?: string }[];
+    items?: unknown[]; // EXAMPLE/GLOSSARY {ar,ur,note} | NARRATORS {nameAr,nameUr,roleUr}
     headers?: string[];
     rows?: string[][];
     arabicBlockOrder?: number;
@@ -136,6 +137,7 @@ export async function writeLessonBlocks(
             lang: "ar",
             dir: "rtl",
             arabicPassageId: arabicByOrder.get(orderIndex),
+            sectionKey: block.sectionKey,
           },
         });
       } else if (block.type === "URDU_TRANSLATION") {
@@ -160,6 +162,7 @@ export async function writeLessonBlocks(
             lang: "ur",
             dir: "rtl",
             arabicPassageId: arabicId,
+            sectionKey: block.sectionKey,
           },
         });
       } else {
@@ -173,6 +176,7 @@ export async function writeLessonBlocks(
             data: block.data as never,
             lang,
             dir: "rtl",
+            sectionKey: block.sectionKey,
           },
         });
       }

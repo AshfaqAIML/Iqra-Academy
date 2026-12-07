@@ -143,3 +143,25 @@ the CMS; backend, database and authentication arrive in Prompt 3.
   `lessons/[id]/restore`, `lessons/[id]` block types IMAGE/ATTACHMENT/MATH,
   `import` (dry-run/commit). 97/97 backend checks (+20 CMS) and the UI suite
   with five new admin screens.
+- **M6 — Reading experience: implemented.** The main educational reading
+  engine: every lesson is a 19-section structured digital-textbook page
+  (تمہید → مقاصد → سابقہ معلومات → اصل عربی عبارت → اردو ترجمہ → تشریح →
+  اصطلاحات → لغوی وضاحت → قواعد و تحلیل → مثالیں → تطبیقات → مباحث → خلاصہ →
+  سوالات → مشقیں → حوالہ جات → مزید مطالعہ → اختیاری ویڈیو), configurable per
+  subject (Sarf conjugation tables, Hadith narrator chains via the new
+  NARRATORS block). Arabic passages render in Naskh with full diacritics,
+  فقرہ paragraph numbering, and a provenance card (source, جزء/صفحہ, edition,
+  publisher, copyright notice, verification badge); copying appends
+  attribution per permissions. Translations stay visually distinct
+  immediately beneath their Arabic. Signed-in students get server-persisted
+  study state: passage bookmarks, highlights (new Bookmark.kind), private
+  block-anchored notes, explicit completion, and a continue-where-you-stopped
+  banner. Reader controls: text size, line spacing, night mode,
+  distraction-free mode, print. Long lessons render in order-preserving
+  40-block lazy chunks (a 220-block lesson publishes and renders — tested).
+  Book pages gain public in-book search, continue-reading and
+  completed/total progress; lessons show their programme→year→subject
+  placement. Also fixed a caching bug found by a dedicated repro: a lesson
+  page requested before publication stayed 404 for hours (ISR profile);
+  the reader route now uses a minutes profile. 113/113 backend checks
+  (+13 reading) and the UI suite with reader assertions.

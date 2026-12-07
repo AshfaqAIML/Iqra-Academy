@@ -84,7 +84,15 @@ export type LessonBlock =
   | { kind: "exercise"; question: string; answer: string }
   | { kind: "callout"; variant: "definition" | "important" | "revision"; title?: string; text: string }
   | { kind: "summary"; points: string[] }
-  | { kind: "references"; items: string[] };
+  | { kind: "references"; items: string[] }
+  // Prompt 7 additions — images/diagrams, downloadable attachments, math
+  // notation, Hadith narrator chains and single scholarly references.
+  | { kind: "image"; url: string; altUr: string; captionUr?: string; licenseUr?: string }
+  | { kind: "attachment"; url: string; labelUr: string; licenseStatus: string }
+  | { kind: "math"; notation: string; noteUr?: string }
+  | { kind: "narrators"; items: { nameAr: string; nameUr: string; roleUr?: string }[]; conclusionUr?: string }
+  | { kind: "reference"; citationUr: string; sourceUrl?: string }
+  | { kind: "footnote"; text: string };
 
 export type LessonStatus = "demo" | "draft" | "in-review" | "published";
 
