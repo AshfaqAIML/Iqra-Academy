@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "title": "میرے سرٹیفکیٹ",
+    "description": "اکیڈمی کے آپ کو عطا کردہ تعلیمی تکمیل کے سرٹیفکیٹ، عوامی تصدیق کے ساتھ۔"
+  },
+  "list": {
+    "title": "میرے سرٹیفکیٹ",
+    "lead": "پروگرام، مضمون یا کتاب مکمل کرنے پر اکیڈمی کی جانب سے آپ کو عطا کردہ سرٹیفکیٹ۔ ہر سرٹیفکیٹ میں عوامی تصدیق کا سیریل نمبر موجود ہے۔",
+    "emptyTitle": "ابھی کوئی سرٹیفکیٹ نہیں",
+    "emptyBody": "جب آپ کوئی اہل امتحان کامیابی سے پاس کریں گے تو اکیڈمی آپ کا سرٹیفکیٹ جاری کرے گی اور وہ یہاں ظاہر ہوگا۔",
+    "colSerial": "سیریل",
+    "colTitle": "سرٹیفکیٹ",
+    "colProgramme": "پروگرام",
+    "colScope": "حلقہ",
+    "colIssued": "تاریخِ اجرا",
+    "colActions": "کارروائیاں",
+    "view": "دیکھیے",
+    "verify": "تصدیق",
+    "issuedOn": "اجرا: {date}"
+  },
+  "scope": {
+    "PROGRAM": "تکمیلِ پروگرام",
+    "SUBJECT": "تکمیلِ مضمون",
+    "BOOK": "تکمیلِ کتاب"
+  },
+  "disclaimer": {
+    "title": "توجہ دیجیے",
+    "body": "یہ صرف اکیڈمی کے تعلیمی تکمیل کے ریکارڈ ہیں۔ یہ کسی تسلیم شدہ ادارے کی سند، ڈگری یا اجازت (اجازت نامہ) نہیں ہیں۔"
+  },
+  "view": {
+    "title": "سرٹیفکیٹ",
+    "print": "سرٹیفکیٹ پرنٹ کیجیے",
+    "serial": "سیریل: {serial}",
+    "issuedOn": "تاریخِ اجرا: {date}",
+    "programme": "پروگرام: {title}",
+    "printNote": "پرنٹ کا بٹن دبا کر ایک کاپی حاصل کیجیے۔"
+  },
+  "cert": {
+    "academyUr": "درسِ نظامی آن لائن اکیڈمی",
+    "academyEn": "Dars-e-Nizami Online Academy",
+    "ofCompletionUr": "تعلیمی تکمیل کا سرٹیفکیٹ",
+    "ofCompletionEn": "Certificate of Completion",
+    "awardedToUr": "یہ سرٹیفکیٹ عطا کیا جاتا ہے",
+    "awardedToEn": "This certificate is awarded to",
+    "forCompletingUr": "نے کامیابی سے مکمل کیا",
+    "forCompletingEn": "for successfully completing",
+    "disclaimerUr": "یہ اکیڈمی کا تعلیمی مکمل سرٹیفکیٹ ہے — یہ کسی تسلیم شدہ ادارے کی سند، ڈگری یا اجازت نہیں۔",
+    "disclaimerEn": "This is an Academy educational completion certificate — it is not a sanad, degree or authorization issued by any recognised institution."
+  },
+  "verify": {
+    "title": "تصدیقِ سرٹیفکیٹ",
+    "lead": "اکیڈمی کے ہر سرٹیفکیٹ میں ایک عوامی سیریل (DNA-سال-تسلسل) موجود ہے۔ تصدیق کے لیے /verify/<سیریل> کھولیے۔",
+    "validTitle": "درست سرٹیفکیٹ",
+    "validBody": "یہ سیریل اکیڈمی کے ایک درست اور غیر منسوخ سرٹیفکیٹ سے تعلق رکھتا ہے۔",
+    "revokedTitle": "منسوخ سرٹیفکیٹ",
+    "revokedBody": "یہ سرٹیفکیٹ اکیڈمی نے منسوخ کر دیا ہے اور یہ اب قابلِ اعتبار نہیں۔",
+    "unknownTitle": "سرٹیفکیٹ موجود نہیں",
+    "unknownBody": "اس سیریل نمبر کا کوئی سرٹیفکیٹ موجود نہیں۔ براہِ کرم سیریل درست کر کے دوبارہ کوشش کیجیے۔",
+    "labelSerial": "سیریل",
+    "labelTitle": "سرٹیفکیٹ",
+    "labelStudent": "طالبِ علم",
+    "labelProgramme": "پروگرام",
+    "labelScope": "حلقہ",
+    "labelIssued": "تاریخِ اجرا"
+  }
+}

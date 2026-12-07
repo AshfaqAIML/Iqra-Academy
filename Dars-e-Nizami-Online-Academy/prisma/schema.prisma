@@ -59,6 +59,7 @@ model User {
   studyGoals      StudyGoal[]
   savedVocabulary SavedVocabulary[]
   attempts        StudentAttempt[]
+  certificates    Certificate[]
   classesTaught   Class[]     @relation("ClassTeacher")
   auditLogs       AuditLog[] @relation("AuditActor")
   grantedRoles    UserRole[] @relation("GrantedBy")
@@ -221,6 +222,8 @@ model CurriculumProgram {
   versions        CurriculumVersion[]
   stages          AcademicStage[]
   years           AcademicYear[]
+  questions       Question[]
+  certificates    Certificate[]
   enrollments     Enrollment[]
   studentProfiles StudentProfile[]
   examinations    Examination[]
@@ -303,6 +306,8 @@ model AcademicYear {
   mappings ProgramSubjectMapping[]
   examinations Examination[]
 
+  questions       Question[]
+
   @@unique([programId, yearNumber])
   @@index([stageId])
 }
@@ -347,6 +352,7 @@ model Subject {
   videos          VideoResource[]
   glossary        GlossaryEntry[]
   examinations    Examination[]
+  certificates Certificate[]
 
   @@index([groupKey])
   @@index([nameUr])
@@ -493,6 +499,7 @@ model Book {
   references          ScholarlyReference[]
   questions           Question[]
   examinations        Examination[]
+  certificates Certificate[]
 
   @@index([authorId])
   @@index([subjectId])
@@ -955,7 +962,9 @@ model Examination {
   questionSelection  Json? // bank size + randomisation seed policy
   shuffleQuestions   Boolean  @default(true)
   shuffleOptions     Boolean  @default(true)
+  maxAttempts        Int      @default(0) // 0 = unlimited (Prompt 9 §4 retakes)
   status             String   @default("DRAFT") // DRAFT | ACTIVE | ARCHIVED
+  slug               String?  @unique // public URL, e.g. mizan-as-sarf-01
   createdAt          DateTime @default(now())
   updatedAt          DateTime @updatedAt
 
@@ -966,6 +975,7 @@ model Examination {
   chapter  BookChapter?       @relation(fields: [chapterId], references: [id], onDelete: SetNull)
   lesson   Lesson?            @relation(fields: [lessonId], references: [id], onDelete: SetNull)
   attempts StudentAttempt[]
+  certificates Certificate[]
 
   @@index([scope, scopeId])
   @@index([status])
@@ -981,6 +991,8 @@ model Question {
   bookId             String?
   chapterId          String?
   lessonId           String?
+  curriculumProgramId String?
+  academicYearId      String?
   learningObjectiveUr String?
   difficultyLevel    Int     @default(1)
   gradingMode        String  @default("AUTO") // AUTO | RUBRIC
@@ -994,6 +1006,8 @@ model Question {
   book    Book?            @relation(fields: [bookId], references: [id], onDelete: SetNull)
   chapter BookChapter?     @relation(fields: [chapterId], references: [id], onDelete: SetNull)
   lesson  Lesson?          @relation(fields: [lessonId], references: [id], onDelete: SetNull)
+  program CurriculumProgram? @relation(fields: [curriculumProgramId], references: [id], onDelete: SetNull)
+  year    AcademicYear?      @relation(fields: [academicYearId], references: [id], onDelete: SetNull)
   options QuestionOption[]
   key     AnswerKey?
   answers StudentAnswer[]
@@ -1001,6 +1015,8 @@ model Question {
   @@index([type, reviewStatus])
   @@index([subjectId])
   @@index([lessonId])
+  @@index([curriculumProgramId])
+  @@index([academicYearId])
 }
 
 model QuestionOption {
@@ -1033,6 +1049,8 @@ model StudentAttempt {
   examinationId  String
   attemptNumber  Int
   startedAt      DateTime  @default(now())
+  expiresAt      DateTime? // startedAt + timeLimitMinutes (+ grace) — server-enforced
+  questionOrder  Json?     // shuffled question ids for THIS attempt (Prompt 9 §4)
   submittedAt    DateTime?
   score          Int?
   passed         Boolean?
@@ -1072,6 +1090,44 @@ model ExaminationResult {
   reportJson  Json?
 
   attempt StudentAttempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+}
+
+// ============================================================================
+// Group 6b — Certificates (Prompt 9 §7)
+// Platform learning-completion certificates only. These are NOT recognised
+// institutional sanads, degrees or Ijazah — every certificate view and the
+// verification page carry the explicit disclaimer (certificates module,
+// disclaimer key). Serials are public-verifiable via /verify/[serial].
+// ============================================================================
+
+model Certificate {
+  id                  String    @id @default(cuid())
+  serial              String    @unique // DNA-<year>-<seq> — public verification
+  userId              String
+  scopeType           String // PROGRAM | SUBJECT | BOOK (constants/assessment)
+  curriculumProgramId String?
+  subjectId           String?
+  bookId             String?
+  examinationId      String? // the qualifying examination, when applicable
+  titleUr             String
+  titleEn             String
+  studentNameUr       String // frozen at issue time
+  studentNameEn       String
+  programmeTitleUr    String?
+  programmeTitleEn    String?
+  issuedAt            DateTime  @default(now())
+  revokedAt           DateTime?
+  issuedById          String
+
+  user        User               @relation(fields: [userId], references: [id], onDelete: Cascade)
+  program     CurriculumProgram? @relation(fields: [curriculumProgramId], references: [id], onDelete: SetNull)
+  subject     Subject?           @relation(fields: [subjectId], references: [id], onDelete: SetNull)
+  book        Book?              @relation(fields: [bookId], references: [id], onDelete: SetNull)
+  examination Examination?       @relation(fields: [examinationId], references: [id], onDelete: SetNull)
+
+  @@index([userId])
+  @@index([scopeType])
+  @@index([issuedAt])
 }
 
 // ============================================================================

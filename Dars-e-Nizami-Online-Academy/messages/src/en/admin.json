@@ -7,7 +7,12 @@
     "editor": "Lesson builder",
     "library": "Library management",
     "reviews": "Review desk",
-    "import": "Bulk import"
+    "import": "Bulk import",
+    "questions": "Question bank",
+    "exams": "Examinations",
+    "grading": "Grading desk",
+    "reports": "Examination reports",
+    "certificates": "Certificates"
   },
   "common": {
     "statusLabel": "Status",
@@ -62,6 +67,87 @@
     "authority": {
       "INSTITUTIONAL": "Institutional",
       "ACADEMY_DESIGNED": "Academy-designed"
+    },
+    "questionLabel": "Question",
+    "examLabel": "Examination",
+    "marksLabel": "Marks",
+    "totalMarksLabel": "Total marks",
+    "passingScoreLabel": "Passing score",
+    "difficultyLabel": "Difficulty",
+    "studentLabel": "Student",
+    "reviewerLabel": "Reviewer",
+    "reviewStatusLabel": "Review status",
+    "optionLabel": "Option",
+    "correctAnswerLabel": "Correct answer",
+    "rubricLabel": "Grading rubric",
+    "explanationLabel": "Explanation",
+    "questionBodyLabel": "Question text",
+    "serialLabel": "Serial",
+    "issuedLabel": "Issued",
+    "revokedLabel": "Revoked",
+    "validLabel": "Valid",
+    "allOption": "— All —",
+    "applyFilters": "Apply filters",
+    "resetFilters": "Reset",
+    "noAnswer": "— No answer —",
+    "unlimited": "Unlimited",
+    "questionReview": {
+      "PENDING": "Pending review",
+      "APPROVED": "Approved",
+      "REJECTED": "Rejected"
+    },
+    "examStatus": {
+      "DRAFT": "Draft",
+      "ACTIVE": "Active",
+      "ARCHIVED": "Archived"
+    },
+    "attemptStatus": {
+      "IN_PROGRESS": "In progress",
+      "SUBMITTED": "Submitted — awaiting grading",
+      "GRADED": "Graded"
+    },
+    "gradingMode": {
+      "AUTO": "Automatic",
+      "RUBRIC": "Teacher rubric"
+    },
+    "examScope": {
+      "LESSON": "Lesson",
+      "CHAPTER": "Chapter",
+      "MODULE": "Module",
+      "SUBJECT": "Subject",
+      "BOOK": "Book",
+      "YEAR": "Year",
+      "FINAL": "Final"
+    },
+    "certScope": {
+      "PROGRAM": "Programme",
+      "SUBJECT": "Subject",
+      "BOOK": "Book"
+    },
+    "questionTypes": {
+      "MCQ": "Multiple choice (MCQ)",
+      "MULTI_SELECT": "Multiple select",
+      "TRUE_FALSE": "True / False",
+      "FILL_BLANK": "Fill in the blank",
+      "MATCHING": "Matching pairs",
+      "SHORT_ANSWER": "Short answer",
+      "LONG_ANSWER": "Long answer",
+      "TRANSLATION_AR_UR": "Translation (Arabic → Urdu)",
+      "TRANSLATION_UR_AR": "Translation (Urdu → Arabic)",
+      "ARABIC_GRAMMATICAL_ANALYSIS": "Arabic grammatical analysis",
+      "IRAB": "I’rab (parsing)",
+      "SARF_CONJUGATION": "Sarf conjugation",
+      "FIQH_PROBLEM_SOLVING": "Fiqh problem solving",
+      "HADITH_EXPLANATION": "Hadith explanation",
+      "QURANIC_VOCABULARY": "Qur’anic vocabulary",
+      "ESSAY": "Essay"
+    },
+    "difficultyLevel": {
+      "1": "1 — very easy",
+      "2": "2 — easy",
+      "3": "3 — moderate",
+      "4": "4 — difficult",
+      "5": "5 — very difficult"
     }
   },
   "dashboard": {
@@ -548,5 +634,334 @@
     "review_academic": "Academic review",
     "review_language": "Language review",
     "audit_view": "View the audit log"
+  },
+  "questions": {
+    "title": "Question bank",
+    "description": "Examination questions — create, classify and review them before assembly into examinations.",
+    "loading": "Loading the question bank…",
+    "lead": "Every question is written in Urdu (with the original Arabic where applicable), classified by subject, book, chapter and lesson, and reviewed by an academic reviewer. Only approved questions can be assembled into an examination — the answer key never leaves the server.",
+    "countHeading": "Bank questions ({count})",
+    "listCaption": "The latest bank questions — expand a question to see its options, answer key, rubric and review actions.",
+    "empty": "No question matches the selected filters.",
+    "emptyBank": "The question bank is empty — add the first question with the form above.",
+    "filters": {
+      "title": "Filters",
+      "subject": "Subject",
+      "programme": "Programme",
+      "year": "Academic year",
+      "chapter": "Chapter",
+      "lesson": "Lesson",
+      "type": "Type",
+      "difficulty": "Difficulty",
+      "reviewStatus": "Review status",
+      "search": "Search question text (Urdu)",
+      "searchPlaceholder": "Search…",
+      "apply": "Apply filters",
+      "reset": "Reset"
+    },
+    "columns": {
+      "question": "Question",
+      "type": "Type",
+      "difficulty": "Difficulty",
+      "review": "Review",
+      "reviewer": "Reviewer"
+    },
+    "detail": {
+      "options": "Options",
+      "correctAnswer": "Correct answer",
+      "rubric": "Grading rubric (teacher guide)",
+      "explanation": "Explanation",
+      "objective": "Learning objective",
+      "classification": "Classification",
+      "reviewer": "Reviewer",
+      "noReviewer": "Not reviewed yet",
+      "left": "Left item",
+      "right": "Right item",
+      "pairedWith": "pairs with",
+      "answerShape": "Answer shape",
+      "createdAt": "Created",
+      "updatedAt": "Updated"
+    },
+    "reviewForm": {
+      "title": "Review decision",
+      "approve": "Approve",
+      "reject": "Reject",
+      "note": "Review note (Urdu, optional)",
+      "notePlaceholder": "A note for the author…",
+      "hint": "Only approved questions can be assembled into an examination.",
+      "submit": "Save decision",
+      "success": "The review decision has been saved."
+    },
+    "form": {
+      "title": "New question",
+      "type": "Question type",
+      "bodyUr": "Question text (Urdu)",
+      "bodyAr": "Question text (Arabic, optional)",
+      "difficulty": "Difficulty level",
+      "gradingMode": "Grading mode",
+      "subject": "Subject",
+      "programme": "Programme",
+      "year": "Academic year",
+      "book": "Book",
+      "chapter": "Chapter (optional)",
+      "lesson": "Lesson (optional)",
+      "objective": "Learning objective (Urdu, optional)",
+      "explanationAuto": "Answer explanation (Urdu) — shown to the student after the examination",
+      "rubricGuidance": "Grading guidance (Urdu) — how the teacher should judge the answer",
+      "options": "Options",
+      "addOption": "Add option",
+      "removeOption": "Remove",
+      "optionTextUr": "Option text (Urdu)",
+      "optionTextAr": "Option text (Arabic, optional)",
+      "isCorrect": "Correct",
+      "role": "Role",
+      "roleLeft": "Left (L)",
+      "roleRight": "Right (R)",
+      "pairFor": "For each left item select its correct right item",
+      "correctText": "Correct answer (text)",
+      "protocolTitle": "Answer-shape protocol (per type)",
+      "protocolMcq": "MCQ / True-False — key: index of the correct option (mark it as correct).",
+      "protocolMulti": "Multiple select — key: indexes of every correct option (mark them as correct).",
+      "protocolText": "Fill-the-blank / Translation AR→UR / Qur’anic vocabulary — key: the exact expected text.",
+      "protocolMatching": "Matching — options carry a role marker (L left, R right); the key stores the left→right pairs.",
+      "protocolRubric": "Every descriptive type — teacher-graded (RUBRIC): no answer key; write the grading guidance instead.",
+      "matchingNote": "Option ids are generated by the API at creation time, so the stored pairs reference the options by their position in the list above.",
+      "autoNote": "This type is graded automatically — provide the structured correct answer.",
+      "rubricNote": "This is a descriptive type — it is always graded by the teacher; write the grading guidance below.",
+      "submit": "Add question to the bank",
+      "success": "Question added to the bank — status: pending review"
+    }
+  },
+  "exams": {
+    "title": "Examinations",
+    "description": "Assemble approved questions into examinations — scope, marks, timing and status.",
+    "loading": "Loading examinations…",
+    "lead": "An examination is assembled from approved bank questions only. Configure the scope, total and passing marks, the time limit and the retake policy; per-question marks default to an even split of the total, and the passing score can never exceed the total marks.",
+    "countHeading": "Examinations ({count})",
+    "listCaption": "Configured examinations with scope, status, marks and attempts.",
+    "empty": "No examination has been created yet — assemble the first one below.",
+    "columns": {
+      "exam": "Examination",
+      "scope": "Scope",
+      "subject": "Subject / programme",
+      "slug": "Slug",
+      "status": "Status",
+      "time": "Time",
+      "marks": "Marks",
+      "attempts": "Attempts",
+      "questions": "Questions",
+      "actions": "Actions"
+    },
+    "minutesShort": "{minutes} min",
+    "passingShort": "Pass: {score}",
+    "attemptsUsed": "{count} attempts",
+    "questionsCount": "{count} questions",
+    "noSlug": "— no slug —",
+    "statusForm": {
+      "label": "Status",
+      "hint": "Change the examination status — draft, active or archived.",
+      "success": "Examination status updated."
+    },
+    "builder": {
+      "title": "New examination",
+      "scope": "Examination scope",
+      "scopeHint": "The scope states which academic unit this examination belongs to.",
+      "target": "Target (for the selected scope)",
+      "academicYear": "Academic year",
+      "subjectOptional": "Subject (optional)",
+      "subjectRequired": "Subject",
+      "titleUr": "Examination title (Urdu)",
+      "slug": "slug (lowercase letters, digits and dashes — public URL, optional)",
+      "timeLimit": "Time limit (minutes, 1–600)",
+      "totalMarks": "Total marks (1–1000)",
+      "passingScore": "Passing score (≤ total marks)",
+      "maxAttempts": "Maximum attempts",
+      "maxAttemptsHint": "0 means unlimited attempts",
+      "retakePolicy": "Retake policy (Urdu, optional)",
+      "shuffleQuestions": "Shuffle question order",
+      "shuffleOptions": "Shuffle option order",
+      "picker": "Question picker — approved questions only",
+      "pickerEmpty": "No approved question is available in the bank yet — approve questions first.",
+      "filterSubject": "Subject",
+      "filterChapter": "Chapter",
+      "filterType": "Type",
+      "filterDifficulty": "Difficulty",
+      "selected": "Selected ({count})",
+      "marksEditor": "Per-question marks (leave empty for an even split of the total)",
+      "marksSum": "Selected marks: {sum} of {total}",
+      "invalidPassing": "The passing score cannot exceed the total marks.",
+      "submit": "Create examination",
+      "success": "Examination created — status: active"
+    }
+  },
+  "grading": {
+    "title": "Grading desk",
+    "description": "The teacher grading queue for descriptive answers.",
+    "loading": "Loading the grading queue…",
+    "lead": "Objective answers are scored automatically when the attempt is submitted; descriptive answers are graded here by the teacher. An attempt is finalised — total score and pass state — as soon as its last rubric answer carries a teacher score.",
+    "queueHeading": "Awaiting teacher grading ({count})",
+    "emptyQueue": "No descriptive answer is awaiting grading at the moment.",
+    "attemptBadge": "Attempt {number}",
+    "summary": {
+      "auto": "Auto-graded so far: {score} marks",
+      "teacher": "Teacher-graded so far: {score} marks",
+      "pending": "{count} answers awaiting grading"
+    },
+    "questionMeta": {
+      "marks": "out of {max} marks"
+    },
+    "studentAnswer": "Student’s answer",
+    "rubricHeading": "Grading guidance",
+    "noAnswerText": "The student submitted no answer.",
+    "form": {
+      "score": "Marks (0–{max})",
+      "feedback": "Feedback (Urdu, optional)",
+      "feedbackPlaceholder": "A note for the student…",
+      "submit": "Save grade",
+      "success": "Grade saved — the attempt finalises once its last rubric answer is scored."
+    },
+    "gradedHeading": "Recently finalised attempts ({count})",
+    "gradedEmpty": "No attempt has been finalised yet.",
+    "gradedCaption": "Finalised attempts with total score and pass state.",
+    "columns": {
+      "student": "Student",
+      "exam": "Examination",
+      "score": "Score",
+      "passed": "Result",
+      "status": "Status"
+    },
+    "scorePair": "{score} / {total}",
+    "passedLabel": "Passed",
+    "failedLabel": "Not passed",
+    "autoTeacherSplit": "Auto {auto} · Teacher {teacher}"
+  },
+  "reports": {
+    "title": "Examination reports",
+    "description": "Class-wise, student-wise and subject-wise examination reports from recorded attempts.",
+    "loading": "Loading reports…",
+    "lead": "Every figure below is computed from the attempts recorded in the database — nothing is estimated. Narrow the report to one examination or view the whole academy.",
+    "filter": {
+      "exam": "Examination",
+      "all": "All examinations",
+      "apply": "Apply",
+      "reset": "Reset"
+    },
+    "emptyAll": "No examination result has been recorded yet — figures appear once students submit attempts.",
+    "classTable": {
+      "title": "Class-wise performance",
+      "caption": "Per examination: attempts, unique students, average and pass rate.",
+      "columns": {
+        "exam": "Examination",
+        "attempts": "Attempts",
+        "students": "Unique students",
+        "average": "Average",
+        "passRate": "Pass rate"
+      },
+      "empty": "No attempt data available."
+    },
+    "studentTable": {
+      "title": "Student-wise results",
+      "caption": "Per student: attempts, examinations taken, best and latest score, latest result.",
+      "columns": {
+        "student": "Student",
+        "attempts": "Attempts",
+        "exams": "Exams taken",
+        "best": "Best score",
+        "latest": "Latest score",
+        "latestResult": "Latest result"
+      },
+      "empty": "No student result available."
+    },
+    "subjectTable": {
+      "title": "Subject-wise performance",
+      "caption": "Active examinations with their subject’s average and pass rate.",
+      "columns": {
+        "exam": "Examination",
+        "subject": "Subject",
+        "attempts": "Attempts",
+        "average": "Average",
+        "passRate": "Pass rate"
+      },
+      "empty": "No subject data available."
+    },
+    "questionStats": {
+      "title": "Question difficulty statistics",
+      "caption": "Correct rate per question, difficulty label and the most common mistakes.",
+      "columns": {
+        "question": "Question",
+        "appearances": "Appearances",
+        "correctRate": "Correct rate",
+        "difficulty": "Difficulty",
+        "mistakes": "Common mistakes (top 3)"
+      },
+      "empty": "No question statistic available.",
+      "noData": "—"
+    },
+    "difficulty": {
+      "hard": "Hard",
+      "medium": "Medium",
+      "easy": "Easy"
+    },
+    "weakTopics": {
+      "title": "Weak topics",
+      "caption": "Topics whose correct rate is below 50% (at least 2 appearances).",
+      "columns": {
+        "topic": "Topic",
+        "kind": "Kind",
+        "appearances": "Appearances",
+        "correctRate": "Correct rate"
+      },
+      "empty": "No weak topic detected."
+    },
+    "topicKind": {
+      "CHAPTER": "Chapter",
+      "LESSON": "Lesson",
+      "OBJECTIVE": "Learning objective"
+    },
+    "recommendations": {
+      "title": "Revision recommendations",
+      "item": "Review again: {topic} — current correct rate {rate}",
+      "empty": "No recommendation available."
+    }
+  },
+  "certificates": {
+    "title": "Certificates",
+    "description": "Issue and revoke platform learning-completion certificates.",
+    "loading": "Loading certificates…",
+    "lead": "Certificates are issued for passed qualifying examinations or manually by authorised staff. Every serial is publicly verifiable.",
+    "disclaimer": "These certificates record learning completed on this platform and are issued by the Dars-e-Nizami Online Academy. They are NOT recognised institutional sanads, degrees or Ijazah, and the Academy claims no accreditation it does not possess — this disclaimer appears on every certificate and on the public verification page.",
+    "verifyNote": "Public verification: /verify/{serial}",
+    "listHeading": "Issued certificates ({count})",
+    "listCaption": "Issued certificates with serial, student, scope and status.",
+    "empty": "No certificate has been issued yet.",
+    "columns": {
+      "serial": "Serial",
+      "student": "Student",
+      "scope": "Scope",
+      "target": "Programme / subject / book",
+      "issuedAt": "Issued on",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "statusValid": "Valid",
+    "statusRevoked": "Revoked",
+    "issueForm": {
+      "title": "Issue a certificate",
+      "student": "Student",
+      "scopeType": "Scope",
+      "programme": "Programme",
+      "subject": "Subject",
+      "book": "Book",
+      "examination": "Qualifying examination (optional)",
+      "titleUr": "Certificate title (Urdu)",
+      "titleEn": "Certificate title (English)",
+      "submit": "Issue certificate",
+      "success": "Certificate issued.",
+      "successExisting": "An identical live certificate already exists — nothing new was issued."
+    },
+    "revokeForm": {
+      "label": "Revoke",
+      "success": "Certificate revoked."
+    }
   }
 }

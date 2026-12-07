@@ -1,26 +1,171 @@
 {
+  "meta": {
+    "title": "امتحانات",
+    "description": "اکیڈمی کے آن لائن امتحانات — مقررہ وقت، خودکار محفوظ جوابات اور تفصیلی نتائج۔"
+  },
   "fallbackTitle": "امتحان",
-  "questionCount": "سوالات: {count}",
-  "duration": "وقت: {minutes} منٹ",
-  "subjectLabel": "علم: ",
-  "result": "نتیجہ",
-  "scoreLabel": "آپ نے {total} میں سے {score} جواب درست کیے",
-  "allCorrect": "ماشاءاللہ! تمام جوابات درست ہیں۔",
-  "goodTry": "اچھی کوشش — غلط جوابات کی وضاحتیں نیچے پڑھیے۔",
-  "tryAgainAdvice": "دوبارہ سبق پڑھ کر کوشش کیجیے — وضاحتیں نیچے موجود ہیں۔",
+  "loading": "امتحان لوڈ ہو رہا ہے…",
+  "loadError": "امتحان لوڈ نہیں ہو سکا۔",
   "retry": "دوبارہ کوشش کیجیے",
-  "yourAnswer": "آپ کا جواب: ",
-  "correctAnswer": "درست جواب: ",
-  "questionOf": "سوال {current} از {total}",
-  "questionNumber": "سوال {number}",
-  "timeRemainingAria": "وقت باقی",
-  "answeredAria": "جواب دیا گیا",
-  "answerPlaceholder": "اپنا جواب یہاں لکھیے…",
-  "finishAndViewResult": "مکمل کیجیے — نتیجہ دیکھیے",
-  "questionMap": "سوالات کا نقشہ",
-  "questionMapAria": "سوال {number}",
-  "answersSummary": "جوابات: {answered} / {total}",
-  "finishExam": "امتحان مکمل کیجیے",
-  "completeAnswersFirst": "جوابات مکمل کیجیے",
-  "sampleNotice": "یہ نمونہ امتحان ہے — نتیجہ محض رہنمائی کے لیے ہے؛ باقاعدہ درجہ بندی امتحانی نظام (مرحلۂ ۹) میں آئے گی۔"
+  "scope": {
+    "LESSON": "سبق کا امتحان",
+    "CHAPTER": "باب کا امتحان",
+    "MODULE": "ماڈیول کا امتحان",
+    "SUBJECT": "مضمون کا امتحان",
+    "BOOK": "کتاب کا امتحان",
+    "YEAR": "سالانہ امتحان",
+    "FINAL": "آخری امتحان"
+  },
+  "metaCard": {
+    "questionCount": "سوالات: {count}",
+    "timeLimit": "وقت: {minutes} منٹ",
+    "totalMarks": "کل نمبر: {marks}",
+    "passingScore": "کامیابی کے نمبر: {marks}",
+    "attemptsLimited": "کوششیں: {used} از {max}",
+    "attemptsUnlimited": "کوششیں: {used} — کوئی حد نہیں",
+    "gradingNote": "عین سوالات کی تصحیح خودکار ہے، تحریری جوابات استاد ربرک کے مطابق جانچتے ہیں۔"
+  },
+  "start": "امتحان شروع کیجیے",
+  "resume": "کوشش جاری رکھیے",
+  "viewLastResult": "آخری نتیجہ دیکھیے",
+  "hideLastResult": "نتیجہ چھپائیے",
+  "openAttemptNote": "آپ کی کوشش ابھی جاری ہے — آپ کے غیر حاضری میں بھی وقت گرتا رہتا ہے۔",
+  "attemptsTitle": "آپ کی کوششیں",
+  "attemptsEmpty": "آپ نے یہ امتحان ابھی نہیں دیا۔",
+  "attempts": {
+    "colAttempt": "کوشش",
+    "colDate": "تاریخ",
+    "colStatus": "حالت",
+    "colScore": "نمبر",
+    "colResult": "نتائج"
+  },
+  "attemptStatus": {
+    "IN_PROGRESS": "جاری",
+    "SUBMITTED": "تصحیح زیرِ التوا",
+    "GRADED": "تصحیح شدہ"
+  },
+  "timer": {
+    "timeRemaining": "باقی وقت",
+    "low": "وقت ختم ہونے والا ہے — امتحان خودکار طور پر جمع ہو جائے گا۔"
+  },
+  "autosave": {
+    "saving": "محفوظ ہو رہا ہے…",
+    "saved": "محفوظ ہو گیا",
+    "savedAt": "{time} پر محفوظ",
+    "error": "محفوظ نہیں ہو سکا — دوبارہ کوشش کی جائے گی۔",
+    "note": "آپ کے جوابات خودکار طور پر محفوظ ہوتے رہتے ہیں۔"
+  },
+  "player": {
+    "questionOf": "سوال {current} از {total}",
+    "progress": "پیش رفت",
+    "questionMap": "سوالات کا نقشہ",
+    "questionMapAria": "سوال {number}",
+    "answeredAria": "جواب دیا گیا",
+    "unansweredAria": "جواب نہیں دیا گیا",
+    "answersSummary": "{total} میں سے {answered} جوابات"
+  },
+  "questionTypes": {
+    "MCQ": "متعدد الجوابات",
+    "MULTI_SELECT": "کثیر انتخاب",
+    "TRUE_FALSE": "درست یا غلط",
+    "FILL_BLANK": "خانہ پُر کیجیے",
+    "MATCHING": "جوڑے ملائیے",
+    "SHORT_ANSWER": "مختصر جواب",
+    "LONG_ANSWER": "تفصیلی جواب",
+    "TRANSLATION_AR_UR": "عربی سے اردو ترجمہ",
+    "TRANSLATION_UR_AR": "اردو سے عربی ترجمہ",
+    "ARABIC_GRAMMATICAL_ANALYSIS": "عربی گرامر کی تحلیل",
+    "IRAB": "اِعراب",
+    "SARF_CONJUGATION": "صرف کی تصریف",
+    "FIQH_PROBLEM_SOLVING": "مسئلۂ فقہ",
+    "HADITH_EXPLANATION": "شرحِ حدیث",
+    "QURANIC_VOCABULARY": "قرآنی الفاظ",
+    "ESSAY": "مضمون"
+  },
+  "input": {
+    "answerPlaceholder": "اپنا جواب یہاں لکھیے…",
+    "textPlaceholder": "مطلوبہ لفظ یہاں لکھیے…",
+    "multiSelectHint": "تمام درست مشاعات منتخب کیجیے۔",
+    "matchingHint": "پہلے کالم میں کوئی چیز منتخب کیجیے، پھر دوسرے کالم میں اس کا جوڑا۔",
+    "matchingClear": "مٹائیے",
+    "keyboardHint": "اشارہ: کلید ۱ تا ۹ سے مشاقت منتخب ہو سکتی ہیں۔",
+    "rubricNote": "یہ جواب استاد ربرک کے مطابق جانچیں گے۔",
+    "structuredNote": "مطلوبہ خانے پُر کیجیے۔"
+  },
+  "irabLabels": {
+    "raf": "علامتِ رفع",
+    "nasb": "علامتِ نصب",
+    "jarr": "علامتِ جر"
+  },
+  "sarfLabels": {
+    "past": "ماضی",
+    "present": "مضارع",
+    "imperative": "امر",
+    "masdar": "مصدر"
+  },
+  "grammarLabels": {
+    "sentenceType": "نوعیتِ جملہ",
+    "subject": "فاعل",
+    "predicate": "مبتدا/خبر"
+  },
+  "submit": {
+    "button": "امتحان جمع کیجیے",
+    "confirmTitle": "امتحان جمع کر دیجیے؟",
+    "confirmBody": "آپ نے {total} میں سے {answered} سوالوں کے جوابات دیے ہیں۔ جمع کرنے کے بعد جوابات تبدیل نہیں ہو سکتے۔",
+    "confirm": "جمع کیجیے",
+    "keepAnswering": "جوابات جاری رکھیے",
+    "sending": "جمع ہو رہا ہے…",
+    "timeExpired": "وقت مکمل ہو گیا — آپ کے محفوظ جوابات جمع کر دیے گئے ہیں۔",
+    "error": "امتحان جمع نہیں ہو سکا۔ دوبارہ کوشش کیجیے۔"
+  },
+  "result": {
+    "title": "نتیجۂ امتحان",
+    "awaitingTitle": "استاد کی تصحیح زیرِ التوا",
+    "awaitingBody": "اس کوشش کے تحریری جوابات استاد ربرک کے مطابق جانچ رہے ہیں۔ تصحیح مکمل ہونے پر حتمی نتیجہ یہاں ظاہر ہوگا۔",
+    "passed": "کامیاب",
+    "failed": "ناکام",
+    "scoreLine": "نمبر: {total} میں سے {score}",
+    "passLine": "کامیابی کے نمبر: {marks}",
+    "submittedAt": "جمع شدہ: {date}",
+    "reviewTitle": "سوال بہ سوال جائزہ",
+    "questionNumber": "سوال {number}",
+    "marksLine": "{max} میں سے {got} نمبر",
+    "yourAnswer": "آپ کا جواب",
+    "noAnswer": "جواب نہیں دیا گیا",
+    "correctAnswer": "درست جواب",
+    "explanation": "وضاحت",
+    "awaitingScore": "استاد کی تصحیح زیرِ التوا",
+    "teacherFeedback": "استاد کے تبصرے",
+    "autoGraded": "خودکار تصحیح",
+    "rubricGraded": "استاد کی تصحیح",
+    "newAttempt": "نئی کوشش شروع کیجیے",
+    "backToList": "میرے امتحانات کی طرف واپس"
+  },
+  "list": {
+    "title": "میرے امتحانات",
+    "lead": "اکیڈمی کے فعال امتحانات — مقررہ وقت، خودکار محفوظ جوابات اور استاد کی تصحیح شدہ نتائج۔",
+    "emptyTitle": "ابھی کوئی امتحان موجود نہیں",
+    "emptyBody": "جب آپ کے استاد کوئی امتحان فعال کریں گے تو وہ یہاں ظاہر ہوگا۔",
+    "questionCount": "{count} سوالات",
+    "timeLimit": "{minutes} منٹ",
+    "totalMarks": "{marks} نمبر",
+    "passingScore": "کامیابی: {marks}",
+    "attemptsUsed": "کوششیں: {used} از {max}",
+    "unlimitedAttempts": "کوششیں: {used} — کوئی حد نہیں",
+    "bestScore": "بہترین نمبر: {score}",
+    "passedBadge": "کامیاب",
+    "openBadge": "جاری",
+    "resume": "جاری رکھیے",
+    "start": "شروع کیجیے",
+    "open": "کھولیے"
+  },
+  "history": {
+    "title": "تاریخِ کوششیں",
+    "empty": "ابھی کوئی کوشش نہیں۔",
+    "colExam": "امتحان",
+    "colAttempt": "کوشش",
+    "colDate": "تاریخ",
+    "colScore": "نمبر",
+    "colResult": "نتیجہ"
+  }
 }

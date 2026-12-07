@@ -224,6 +224,21 @@ async function AdminDashboard({ locale }: { locale: AppLocale }) {
           <Link href="/admin/import" className="rounded-lg border border-line bg-surface-raised px-4 py-3 text-center text-base hover:border-primary/40">
             {tNav("import")}
           </Link>
+          <Link href="/admin/questions" className="rounded-lg border border-line bg-surface-raised px-4 py-3 text-center text-base hover:border-primary/40">
+            {tNav("questions")}
+          </Link>
+          <Link href="/admin/exams" className="rounded-lg border border-line bg-surface-raised px-4 py-3 text-center text-base hover:border-primary/40">
+            {tNav("exams")}
+          </Link>
+          <Link href="/admin/grading" className="rounded-lg border border-line bg-surface-raised px-4 py-3 text-center text-base hover:border-primary/40">
+            {tNav("grading")}
+          </Link>
+          <Link href="/admin/reports" className="rounded-lg border border-line bg-surface-raised px-4 py-3 text-center text-base hover:border-primary/40">
+            {tNav("reports")}
+          </Link>
+          <Link href="/admin/certificates" className="rounded-lg border border-line bg-surface-raised px-4 py-3 text-center text-base hover:border-primary/40">
+            {tNav("certificates")}
+          </Link>
         </CardBody>
       </Card>
 

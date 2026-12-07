@@ -10,5 +10,10 @@ export default defineConfig({
   },
   datasource: {
     url: process.env["DATABASE_URL"],
+    // Shadow database for migrate diff/dev (sandbox-embedded PostgreSQL; the
+    // schema is replayed here, never touched in production).
+    shadowDatabaseUrl:
+      process.env["SHADOW_DATABASE_URL"] ??
+      "postgresql://z@127.0.0.1:5433/darsacademy_shadow",
   },
 });

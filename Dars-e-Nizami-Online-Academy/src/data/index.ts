@@ -3,10 +3,10 @@ import { SUBJECTS, subjectBySlug } from "./subjects";
 import { BOOKS, bookBySlug } from "./books";
 import { LESSONS, lessonBySlug } from "./lessons";
 import { CHAPTERS, chaptersOfBook } from "./chapters";
-import { EXAMS, examBySlug, examsOfLesson } from "./exam";
+
 import type { SearchDoc } from "@/lib/types";
 
-export { PROGRAMMES, programmeBySlug, SUBJECTS, subjectBySlug, BOOKS, bookBySlug, LESSONS, lessonBySlug, CHAPTERS, chaptersOfBook, EXAMS, examBySlug, examsOfLesson };
+export { PROGRAMMES, programmeBySlug, SUBJECTS, subjectBySlug, BOOKS, bookBySlug, LESSONS, lessonBySlug, CHAPTERS, chaptersOfBook };
 
 /**
  * Search-time normalisation only — stored text is never altered. Strips

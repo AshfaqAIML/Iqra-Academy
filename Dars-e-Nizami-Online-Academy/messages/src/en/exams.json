@@ -1,26 +1,171 @@
 {
+  "meta": {
+    "title": "Examinations",
+    "description": "Sit the Academy's online examinations — timed attempts, saved answers and detailed results."
+  },
   "fallbackTitle": "Examination",
-  "questionCount": "Questions: {count}",
-  "duration": "Time: {minutes} minutes",
-  "subjectLabel": "Subject: ",
-  "result": "Result",
-  "scoreLabel": "You got {score} of {total}",
-  "allCorrect": "Masha'Allah! All answers are correct.",
-  "goodTry": "A good effort — read the explanations of the incorrect answers below.",
-  "tryAgainAdvice": "Read the lesson again and try again — the explanations are below.",
+  "loading": "Loading the examination…",
+  "loadError": "The examination could not be loaded.",
   "retry": "Try again",
-  "yourAnswer": "Your answer: ",
-  "correctAnswer": "Correct answer: ",
-  "questionOf": "Question {current} of {total}",
-  "questionNumber": "Question {number}",
-  "timeRemainingAria": "Time remaining",
-  "answeredAria": "answered",
-  "answerPlaceholder": "Write your answer here…",
-  "finishAndViewResult": "Finish — view the result",
-  "questionMap": "Question map",
-  "questionMapAria": "Question {number}",
-  "answersSummary": "Answers: {answered} of {total}",
-  "finishExam": "Finish the examination",
-  "completeAnswersFirst": "Complete all answers first",
-  "sampleNotice": "This is a sample examination — the result is for guidance only; formal grading will arrive with the examination system (Phase 9)."
+  "scope": {
+    "LESSON": "Lesson examination",
+    "CHAPTER": "Chapter examination",
+    "MODULE": "Module examination",
+    "SUBJECT": "Subject examination",
+    "BOOK": "Book examination",
+    "YEAR": "Year examination",
+    "FINAL": "Final examination"
+  },
+  "metaCard": {
+    "questionCount": "Questions: {count}",
+    "timeLimit": "Time limit: {minutes} minutes",
+    "totalMarks": "Total marks: {marks}",
+    "passingScore": "Passing score: {marks}",
+    "attemptsLimited": "Attempts used: {used} of {max}",
+    "attemptsUnlimited": "Attempts used: {used} — no limit",
+    "gradingNote": "Objective questions are graded automatically. Written answers are graded by a teacher against the rubric."
+  },
+  "start": "Start examination",
+  "resume": "Resume attempt",
+  "viewLastResult": "View last result",
+  "hideLastResult": "Hide last result",
+  "openAttemptNote": "Your attempt is still open — the timer keeps running while you are away.",
+  "attemptsTitle": "Your attempts",
+  "attemptsEmpty": "You have not attempted this examination yet.",
+  "attempts": {
+    "colAttempt": "Attempt",
+    "colDate": "Date",
+    "colStatus": "Status",
+    "colScore": "Score",
+    "colResult": "Result"
+  },
+  "attemptStatus": {
+    "IN_PROGRESS": "In progress",
+    "SUBMITTED": "Awaiting grading",
+    "GRADED": "Graded"
+  },
+  "timer": {
+    "timeRemaining": "Time remaining",
+    "low": "Time is running out — the examination will be submitted automatically."
+  },
+  "autosave": {
+    "saving": "Saving…",
+    "saved": "Saved",
+    "savedAt": "Saved {time}",
+    "error": "Could not save — the answer will be retried.",
+    "note": "Your answers are saved automatically."
+  },
+  "player": {
+    "questionOf": "Question {current} of {total}",
+    "progress": "Progress",
+    "questionMap": "Question map",
+    "questionMapAria": "Question {number}",
+    "answeredAria": "answered",
+    "unansweredAria": "not answered",
+    "answersSummary": "{answered} of {total} answered"
+  },
+  "questionTypes": {
+    "MCQ": "Multiple choice",
+    "MULTI_SELECT": "Multiple selection",
+    "TRUE_FALSE": "True or false",
+    "FILL_BLANK": "Fill in the blank",
+    "MATCHING": "Matching pairs",
+    "SHORT_ANSWER": "Short answer",
+    "LONG_ANSWER": "Long answer",
+    "TRANSLATION_AR_UR": "Arabic to Urdu translation",
+    "TRANSLATION_UR_AR": "Urdu to Arabic translation",
+    "ARABIC_GRAMMATICAL_ANALYSIS": "Arabic grammatical analysis",
+    "IRAB": "I'rab (case endings)",
+    "SARF_CONJUGATION": "Sarf conjugation",
+    "FIQH_PROBLEM_SOLVING": "Fiqh problem solving",
+    "HADITH_EXPLANATION": "Hadith explanation",
+    "QURANIC_VOCABULARY": "Qur'anic vocabulary",
+    "ESSAY": "Essay"
+  },
+  "input": {
+    "answerPlaceholder": "Write your answer here…",
+    "textPlaceholder": "Write the required word here…",
+    "multiSelectHint": "Select every correct option.",
+    "matchingHint": "Select an item in the first column, then its pair in the second column.",
+    "matchingClear": "Clear",
+    "keyboardHint": "Tip: keys 1–9 choose an option.",
+    "rubricNote": "This answer will be graded by a teacher against the rubric.",
+    "structuredNote": "Fill in the required fields."
+  },
+  "irabLabels": {
+    "raf": "Sign of raf' (nominative)",
+    "nasb": "Sign of nasb (accusative)",
+    "jarr": "Sign of jarr (genitive)"
+  },
+  "sarfLabels": {
+    "past": "Past tense (al-madi)",
+    "present": "Present tense (al-mudari')",
+    "imperative": "Imperative (al-amr)",
+    "masdar": "Verbal noun (al-masdar)"
+  },
+  "grammarLabels": {
+    "sentenceType": "Type of sentence",
+    "subject": "Subject (al-fa'il)",
+    "predicate": "Predicate (al-khabar)"
+  },
+  "submit": {
+    "button": "Submit examination",
+    "confirmTitle": "Submit the examination?",
+    "confirmBody": "You have answered {answered} of {total} questions. Once submitted, the answers cannot be changed.",
+    "confirm": "Submit",
+    "keepAnswering": "Keep answering",
+    "sending": "Submitting…",
+    "timeExpired": "Time is up — your saved answers have been submitted.",
+    "error": "The examination could not be submitted. Please try again."
+  },
+  "result": {
+    "title": "Examination result",
+    "awaitingTitle": "Awaiting teacher grading",
+    "awaitingBody": "The written answers of this attempt are being checked by a teacher against the rubric. The final result will appear here once the grading is complete.",
+    "passed": "Passed",
+    "failed": "Not passed",
+    "scoreLine": "Score: {score} of {total}",
+    "passLine": "Passing score: {marks}",
+    "submittedAt": "Submitted {date}",
+    "reviewTitle": "Question-by-question review",
+    "questionNumber": "Question {number}",
+    "marksLine": "{got} of {max} marks",
+    "yourAnswer": "Your answer",
+    "noAnswer": "Not answered",
+    "correctAnswer": "Correct answer",
+    "explanation": "Explanation",
+    "awaitingScore": "Awaiting teacher grading",
+    "teacherFeedback": "Teacher's remarks",
+    "autoGraded": "Auto-graded",
+    "rubricGraded": "Teacher-graded",
+    "newAttempt": "Start a new attempt",
+    "backToList": "Back to my examinations"
+  },
+  "list": {
+    "title": "My examinations",
+    "lead": "The Academy's active examinations — timed attempts, automatically saved answers and teacher-graded results.",
+    "emptyTitle": "No examinations available yet",
+    "emptyBody": "When your teacher activates an examination, it will appear here.",
+    "questionCount": "{count} questions",
+    "timeLimit": "{minutes} minutes",
+    "totalMarks": "{marks} marks",
+    "passingScore": "Passing: {marks}",
+    "attemptsUsed": "Attempts: {used} of {max}",
+    "unlimitedAttempts": "Attempts: {used} — no limit",
+    "bestScore": "Best score: {score}",
+    "passedBadge": "Passed",
+    "openBadge": "In progress",
+    "resume": "Resume",
+    "start": "Start",
+    "open": "Open"
+  },
+  "history": {
+    "title": "Attempt history",
+    "empty": "No attempts yet.",
+    "colExam": "Examination",
+    "colAttempt": "Attempt",
+    "colDate": "Date",
+    "colScore": "Score",
+    "colResult": "Result"
+  }
 }

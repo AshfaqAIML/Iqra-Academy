@@ -18,7 +18,7 @@ import { routing } from "@/i18n/routing";
 
 const handleI18nRouting = createMiddleware(routing);
 
-const PRIVATE_PREFIXES = ["/admin", "/dashboard", "/study", "/vocabulary", "/notes", "/profile"];
+const PRIVATE_PREFIXES = ["/admin", "/dashboard", "/study", "/vocabulary", "/notes", "/profile", "/exam", "/certificates"];
 
 /** Path without its /ur|/en prefix (empty prefix → unchanged). */
 function stripLocale(pathname: string): string {

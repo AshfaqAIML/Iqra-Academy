@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "title": "My certificates",
+    "description": "The Academy's learning-completion certificates issued to you, with public verification."
+  },
+  "list": {
+    "title": "My certificates",
+    "lead": "Certificates the Academy has issued to you for completing a programme, subject or book. Each carries a public verification serial.",
+    "emptyTitle": "No certificates yet",
+    "emptyBody": "When you pass a qualifying examination, the Academy issues your certificate and it appears here.",
+    "colSerial": "Serial",
+    "colTitle": "Certificate",
+    "colProgramme": "Programme",
+    "colScope": "Scope",
+    "colIssued": "Issued",
+    "colActions": "Actions",
+    "view": "View",
+    "verify": "Verify",
+    "issuedOn": "Issued {date}"
+  },
+  "scope": {
+    "PROGRAM": "Programme completion",
+    "SUBJECT": "Subject completion",
+    "BOOK": "Book completion"
+  },
+  "disclaimer": {
+    "title": "Please note",
+    "body": "These are Academy learning-completion records only. They are not a sanad, degree or authorization (ijazah) issued by any recognised institution."
+  },
+  "view": {
+    "title": "Certificate",
+    "print": "Print certificate",
+    "serial": "Serial: {serial}",
+    "issuedOn": "Issued on {date}",
+    "programme": "Programme: {title}",
+    "printNote": "Use the print button to keep a physical copy."
+  },
+  "cert": {
+    "academyUr": "درسِ نظامی آن لائن اکیڈمی",
+    "academyEn": "Dars-e-Nizami Online Academy",
+    "ofCompletionUr": "تعلیمی تکمیل کا سرٹیفکیٹ",
+    "ofCompletionEn": "Certificate of Completion",
+    "awardedToUr": "یہ سرٹیفکیٹ عطا کیا جاتا ہے",
+    "awardedToEn": "This certificate is awarded to",
+    "forCompletingUr": "نے کامیابی سے مکمل کیا",
+    "forCompletingEn": "for successfully completing",
+    "disclaimerUr": "یہ اکیڈمی کا تعلیمی مکمل سرٹیفکیٹ ہے — یہ کسی تسلیم شدہ ادارے کی سند، ڈگری یا اجازت نہیں۔",
+    "disclaimerEn": "This is an Academy educational completion certificate — it is not a sanad, degree or authorization issued by any recognised institution."
+  },
+  "verify": {
+    "title": "Certificate verification",
+    "lead": "Each certificate issued by the Academy carries a public serial (DNA-YEAR-SEQUENCE). Open /verify/<serial> to check its authenticity.",
+    "validTitle": "Valid certificate",
+    "validBody": "This serial corresponds to a valid, unrevoked certificate of the Academy.",
+    "revokedTitle": "Revoked certificate",
+    "revokedBody": "This certificate has been revoked by the Academy and is no longer valid.",
+    "unknownTitle": "Certificate not found",
+    "unknownBody": "No certificate exists with this serial. Please check the serial and try again.",
+    "labelSerial": "Serial",
+    "labelTitle": "Certificate",
+    "labelStudent": "Student",
+    "labelProgramme": "Programme",
+    "labelScope": "Scope",
+    "labelIssued": "Issued on"
+  }
+}

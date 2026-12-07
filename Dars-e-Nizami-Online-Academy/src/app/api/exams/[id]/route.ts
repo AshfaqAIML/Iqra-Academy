@@ -4,36 +4,67 @@ import { requireUser } from "@/server/auth/guards";
 import { currentUser } from "@/server/auth/session";
 import { rateLimit, clientIp } from "@/server/rate-limit";
 import { audit } from "@/server/audit";
-import { Prisma } from "@/generated/prisma/client";
+import {
+  startAttempt,
+  autosaveAttempt,
+  attemptView,
+  attemptResultView,
+} from "@/server/services/exams";
+import { submitAttempt } from "@/server/services/grading";
+import { attemptSubmitSchema } from "@/lib/validation/assessment";
 
 interface Params {
   params: Promise<{ id: string }>;
 }
 
-/** GET /api/exams/[id] — an ACTIVE examination with the student's OWN attempts. */
+/**
+ * GET /api/exams/[id] — an ACTIVE examination (by id or slug) with the
+ * student's OWN attempts, the open attempt for resume, and the last finished
+ * attempt's detailed result (feedback + explanations).
+ */
 export async function GET(_request: Request, { params }: Params) {
   return handle(async () => {
     const user = await requireUser(await currentUser());
     const { id } = await params;
 
     const exam = await prisma.examination.findFirst({
-      where: { id, status: "ACTIVE" },
-      include: {
-        attempts: {
-          where: { userId: user.id }, // own attempts only — never other students'
-          orderBy: { startedAt: "desc" },
-        },
-      },
+      where: { OR: [{ id }, { slug: id }], status: "ACTIVE" },
     });
     if (!exam) throw new ApiError(404, "NOT_FOUND", "امتحان موجود نہیں یا غیر فعال ہے");
-    return ok({ exam });
+
+    const attempts = await prisma.studentAttempt.findMany({
+      where: { userId: user.id, examinationId: exam.id },
+      orderBy: { startedAt: "desc" },
+    });
+    const open = attempts.find((a) => a.status === "IN_PROGRESS");
+    const lastFinished = attempts.find((a) => a.status !== "IN_PROGRESS");
+
+    const [openAttempt, lastResult] = await Promise.all([
+      open ? attemptView(open.id) : Promise.resolve(null),
+      lastFinished ? attemptResultView(lastFinished.id, user.id) : Promise.resolve(null),
+    ]);
+
+    return ok({
+      exam,
+      attempts: attempts.map((a) => ({
+        id: a.id,
+        attemptNumber: a.attemptNumber,
+        startedAt: a.startedAt.toISOString(),
+        submittedAt: a.submittedAt?.toISOString() ?? null,
+        status: a.status,
+        score: a.score,
+        passed: a.passed,
+      })),
+      openAttempt,
+      lastResult,
+    });
   });
 }
 
 /**
- * POST /api/exams/[id] — start an attempt: questions resolve from the exam's
- * selection; StudentAnswers are pre-created; the answer KEY is never sent to
- * the client. One open attempt per student per exam.
+ * POST /api/exams/[id] — start (or resume) an attempt. Questions resolve from
+ * the exam's APPROVED selection; per-attempt order is randomised; the answer
+ * key is stripped server-side and NEVER sent to the client.
  */
 export async function POST(request: Request, { params }: Params) {
   return handle(async () => {
@@ -45,84 +76,84 @@ export async function POST(request: Request, { params }: Params) {
       throw new ApiError(429, "RATE_LIMITED", "بہت زیادہ کوششیں — ایک گھنٹے بعد کوشش کیجیے");
     }
 
-    const exam = await prisma.examination.findFirst({ where: { id, status: "ACTIVE" } });
-    if (!exam) throw new ApiError(404, "NOT_FOUND", "امتحان موجود نہیں یا غیر فعال ہے");
-
-    const selection = (exam.questionSelection as { questionIds?: string[] } | null)?.questionIds ?? [];
-    if (selection.length === 0) {
-      throw new ApiError(409, "EMPTY_EXAM", "اس امتحان میں سوالات موجود نہیں");
-    }
-
-    const openAttempt = await prisma.studentAttempt.findFirst({
-      where: { userId: user.id, examinationId: exam.id, status: "IN_PROGRESS" },
-    });
-    if (openAttempt) {
-      throw new ApiError(409, "ATTEMPT_OPEN", "آپ کی ایک کوشش پہلے سے جاری ہے — پہلے مکمل کیجیے");
-    }
-
-    const attemptNumber =
-      (await prisma.studentAttempt.count({ where: { userId: user.id, examinationId: exam.id } })) + 1;
-
-    const attempt = await prisma.$transaction(async (tx) => {
-      const created = await tx.studentAttempt.create({
-        data: {
-          userId: user.id,
-          examinationId: exam.id,
-          attemptNumber,
-          status: "IN_PROGRESS",
-        },
-      });
-      const questions = await tx.question.findMany({
-        where: { id: { in: selection }, reviewStatus: { not: "REJECTED" } },
-        include: { options: { orderBy: { orderIndex: "asc" } } },
-      });
-      for (const q of questions) {
-        await tx.studentAnswer.create({
-          data: { attemptId: created.id, questionId: q.id, answer: Prisma.DbNull },
-        });
-      }
-      return { ...created, questions };
-    });
+    const { attempt, examination, resumed } = await startAttempt(user.id, id);
 
     await audit({
       actorId: user.id,
-      action: "exam.attempt.start",
+      action: resumed ? "exam.attempt.resume" : "exam.attempt.start",
       entityType: "StudentAttempt",
-      entityId: attempt.id,
+      entityId: attempt?.id ?? examination.id,
       ip: clientIp(request.headers),
     });
 
-    return ok({ attempt }, { status: 201 });
+    return ok(
+      {
+        attempt,
+        examination: {
+          id: examination.id,
+          slug: examination.slug,
+          titleUr: examination.titleUr,
+          timeLimitMinutes: examination.timeLimitMinutes,
+          totalMarks: examination.totalMarks,
+          passingScore: examination.passingScore,
+          shuffleQuestions: examination.shuffleQuestions,
+          shuffleOptions: examination.shuffleOptions,
+          maxAttempts: examination.maxAttempts,
+        },
+        resumed,
+      },
+      { status: resumed ? 200 : 201 },
+    );
   });
 }
 
-/**
- * PUT /api/exams/[id] — submit the open attempt: answers in the body
- * ({ answers: [{ questionId, answer }] }), auto-graded immediately.
- */
+/** PATCH /api/exams/[id] — autosave answers of the open attempt (§4/§8). */
+export async function PATCH(request: Request, { params }: Params) {
+  return handle(async () => {
+    const user = await requireUser(await currentUser());
+    const { id } = await params;
+    const body = attemptSubmitSchema.parse(await readJson(request));
+    const saved = await autosaveAttempt(user.id, id, body.answers);
+    return ok(saved);
+  });
+}
+
+/** PUT /api/exams/[id] — submit the open attempt: answers in the body,
+ *  auto-graded immediately; descriptive answers await teacher grading. */
 export async function PUT(request: Request, { params }: Params) {
   return handle(async () => {
     const user = await requireUser(await currentUser());
     const { id } = await params;
-    const { attemptSubmitSchema } = await import("@/lib/validation/assessment");
-    const { submitAttempt } = await import("@/server/services/grading");
     const body = attemptSubmitSchema.parse(await readJson(request));
 
     const attempt = await prisma.studentAttempt.findFirst({
-      where: { examinationId: id, userId: user.id, status: "IN_PROGRESS" },
+      where: {
+        examination: { OR: [{ id }, { slug: id }] },
+        userId: user.id,
+        status: "IN_PROGRESS",
+      },
     });
-    if (!attempt) {
-      throw new ApiError(404, "NOT_FOUND", "کوئی جاری کوشش موجود نہیں");
-    }
+    if (!attempt) throw new ApiError(404, "NOT_FOUND", "کوئی جاری کوشش موجود نہیں");
 
     for (const a of body.answers) {
       await prisma.studentAnswer.updateMany({
         where: { attemptId: attempt.id, questionId: a.questionId },
-        data: { answer: a.answer as never },
+        data: { answer: (a.answer ?? undefined) as never },
       });
     }
 
     const result = await submitAttempt(attempt.id, user.id);
-    return ok(result);
+    const detail = await attemptResultView(attempt.id, user.id);
+
+    await audit({
+      actorId: user.id,
+      action: "exam.attempt.submit",
+      entityType: "StudentAttempt",
+      entityId: attempt.id,
+      detail: { score: result.score, passed: result.passed },
+      ip: clientIp(request.headers),
+    });
+
+    return ok({ result, detail });
   });
 }

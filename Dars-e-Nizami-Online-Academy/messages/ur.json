@@ -43,7 +43,12 @@
       "editor": "سبق ترتیب دینے والا",
       "library": "کتبوں کا انتظام",
       "reviews": "جائزہ ڈیسک",
-      "import": "بلک درآمد"
+      "import": "بلک درآمد",
+      "questions": "سوال بینک",
+      "exams": "امتحانات",
+      "grading": "میزِ تصحیح",
+      "reports": "امتحانی رپورٹس",
+      "certificates": "سرٹیفکیٹس"
     },
     "common": {
       "statusLabel": "حالت",
@@ -98,6 +103,87 @@
       "authority": {
         "INSTITUTIONAL": "ادارہ جاتی",
         "ACADEMY_DESIGNED": "اکیڈمی کا نقشہ"
+      },
+      "questionLabel": "سوال",
+      "examLabel": "امتحان",
+      "marksLabel": "نمبر",
+      "totalMarksLabel": "کل نمبر",
+      "passingScoreLabel": "نقبولی کے نمبر",
+      "difficultyLabel": "درجۂ صعوبت",
+      "studentLabel": "طالبِ علم",
+      "reviewerLabel": "مراجع",
+      "reviewStatusLabel": "حالتِ مراجعہ",
+      "optionLabel": "متبادل",
+      "correctAnswerLabel": "درست جواب",
+      "rubricLabel": "معیارِ تصحیح",
+      "explanationLabel": "وضاحت",
+      "questionBodyLabel": "متنِ سوال",
+      "serialLabel": "سیریل",
+      "issuedLabel": "صدور",
+      "revokedLabel": "منسوخ",
+      "validLabel": "معتبر",
+      "allOption": "— سب —",
+      "applyFilters": "چھانٹ لگائیے",
+      "resetFilters": "صاف کیجیے",
+      "noAnswer": "— کوئی جواب نہیں —",
+      "unlimited": "بے حد",
+      "questionReview": {
+        "PENDING": "زیرِ مراجعہ",
+        "APPROVED": "منظور شدہ",
+        "REJECTED": "مسترد"
+      },
+      "examStatus": {
+        "DRAFT": "مسودہ",
+        "ACTIVE": "فعال",
+        "ARCHIVED": "محفوظ (آرکائیو)"
+      },
+      "attemptStatus": {
+        "IN_PROGRESS": "جاری",
+        "SUBMITTED": "جمع شدہ — تصحیح کے منتظر",
+        "GRADED": "تصحیح شدہ"
+      },
+      "gradingMode": {
+        "AUTO": "خودکار",
+        "RUBRIC": "استاد کی تصحیح"
+      },
+      "examScope": {
+        "LESSON": "سبق",
+        "CHAPTER": "باب",
+        "MODULE": "ماڈیول",
+        "SUBJECT": "مضمون",
+        "BOOK": "کتاب",
+        "YEAR": "سال",
+        "FINAL": "فائنل"
+      },
+      "certScope": {
+        "PROGRAM": "پروگرام",
+        "SUBJECT": "مضمون",
+        "BOOK": "کتاب"
+      },
+      "questionTypes": {
+        "MCQ": "متعدد الاختیار (MCQ)",
+        "MULTI_SELECT": "کثیر الانتخاب",
+        "TRUE_FALSE": "درست / غلط",
+        "FILL_BLANK": "خالی خانہ پُر کیجیے",
+        "MATCHING": "جوڑے ملائیے",
+        "SHORT_ANSWER": "مختصر جواب",
+        "LONG_ANSWER": "طویل جواب",
+        "TRANSLATION_AR_UR": "ترجمہ (عربی سے اردو)",
+        "TRANSLATION_UR_AR": "ترجمہ (اردو سے عربی)",
+        "ARABIC_GRAMMATICAL_ANALYSIS": "نحوی تجزیہ",
+        "IRAB": "اعراب (نحوی تقطیع)",
+        "SARF_CONJUGATION": "تصریفِ صرفی",
+        "FIQH_PROBLEM_SOLVING": "حلِ مسئلہ (فقہ)",
+        "HADITH_EXPLANATION": "شرحِ حدیث",
+        "QURANIC_VOCABULARY": "مفرداتِ قرآنی",
+        "ESSAY": "مضمون نویسی"
+      },
+      "difficultyLevel": {
+        "1": "۱ — نہایت آسان",
+        "2": "۲ — آسان",
+        "3": "۳ — درمیانہ",
+        "4": "۴ — دشوار",
+        "5": "۵ — نہایت دشوار"
       }
     },
     "dashboard": {
@@ -584,6 +670,335 @@
       "review_academic": "علمی جائزہ",
       "review_language": "لسانی جائزہ",
       "audit_view": "آڈٹ لاگ کا مشاہدہ"
+    },
+    "questions": {
+      "title": "سوال بینک",
+      "description": "امتحانی سوالات — تخلیق، درجہ بندی اور مراجعہ، پھر امتحان میں شمولیت۔",
+      "loading": "…سوال بینک لوڈ ہو رہا ہے",
+      "lead": "ہر سوال اردو میں لکھا جاتا ہے (جہاں قابلِ اطلاق ہو اصل عربی کے ساتھ)، مضمون، کتاب، باب اور سبق کے مطابق درجہ بند ہوتا ہے، اور علمی مراجع کے جائزے سے گزرتا ہے۔ صرف منظور شدہ سوال ہی امتحان میں شامل کیا جا سکتا ہے — جواب کی کنجی سرور سے باہر نہیں جاتی۔",
+      "countHeading": "بینک کے سوالات ({count})",
+      "listCaption": "بینک کے تازہ ترین سوالات — متبادل، کنجی اور فیصلۂ مراجعہ کے لیے سوال کھولیے۔",
+      "empty": "منتخب چھانٹوں پر کوئی سوال مطابق نہیں۔",
+      "emptyBank": "سوال بینک خالی ہے — اوپر والے فارم سے پہلا سوال شامل کیجیے۔",
+      "filters": {
+        "title": "چھانٹیں",
+        "subject": "مضمون",
+        "programme": "پروگرام",
+        "year": "تعلیمی سال",
+        "chapter": "باب",
+        "lesson": "سبق",
+        "type": "قسم",
+        "difficulty": "درجۂ صعوبت",
+        "reviewStatus": "حالتِ مراجعہ",
+        "search": "متنِ سوال میں تلاش (اردو)",
+        "searchPlaceholder": "…تلاش",
+        "apply": "چھانٹ لگائیے",
+        "reset": "صاف کیجیے"
+      },
+      "columns": {
+        "question": "سوال",
+        "type": "قسم",
+        "difficulty": "صعوبت",
+        "review": "مراجعہ",
+        "reviewer": "مراجع"
+      },
+      "detail": {
+        "options": "متبادل",
+        "correctAnswer": "درست جواب",
+        "rubric": "معیارِ تصحیح (استاد کی ہدایت)",
+        "explanation": "وضاحت",
+        "objective": "تعلیمی مقصد",
+        "classification": "درجہ بندی",
+        "reviewer": "مراجع",
+        "noReviewer": "ابھی مراجعہ نہیں ہوا",
+        "left": "بایاں جوڑا",
+        "right": "دایاں جوڑا",
+        "pairedWith": "کا جوڑ",
+        "answerShape": "شکلِ جواب",
+        "createdAt": "تخلیق",
+        "updatedAt": "تجدید"
+      },
+      "reviewForm": {
+        "title": "فیصلۂ مراجعہ",
+        "approve": "منظور کیجیے",
+        "reject": "مسترد کیجیے",
+        "note": "مراجعاتی نوٹ (اردو، اختیاری)",
+        "notePlaceholder": "…مصنف کے لیے نوٹ",
+        "hint": "صرف منظور شدہ سوال ہی امتحان میں شامل ہو سکتے ہیں۔",
+        "submit": "فیصلہ محفوظ کیجیے",
+        "success": "فیصلۂ مراجعہ محفوظ ہو گیا۔"
+      },
+      "form": {
+        "title": "نیا سوال",
+        "type": "قسمِ سوال",
+        "bodyUr": "متنِ سوال (اردو)",
+        "bodyAr": "متنِ سوال (عربی، اختیاری)",
+        "difficulty": "درجۂ صعوبت",
+        "gradingMode": "طریقۂ تصحیح",
+        "subject": "مضمون",
+        "programme": "پروگرام",
+        "year": "تعلیمی سال",
+        "book": "کتاب",
+        "chapter": "باب (اختیاری)",
+        "lesson": "سبق (اختیاری)",
+        "objective": "تعلیمی مقصد (اردو، اختیاری)",
+        "explanationAuto": "وضاحتِ جواب (اردو) — امتحان کے بعد طالبِ علم کو دکھائی جاتی ہے",
+        "rubricGuidance": "ہدایتِ تصحیح (اردو) — استاد اس کے مطابق جواب جانچے گا",
+        "options": "متبادل",
+        "addOption": "متبادل شامل کیجیے",
+        "removeOption": "حذف کیجیے",
+        "optionTextUr": "متنِ متبادل (اردو)",
+        "optionTextAr": "متنِ متبادل (عربی، اختیاری)",
+        "isCorrect": "درست",
+        "role": "کردار",
+        "roleLeft": "بایاں (L)",
+        "roleRight": "دایاں (R)",
+        "pairFor": "ہر بائیں جوڑے کا درست دایاں جوڑا منتخب کیجیے",
+        "correctText": "درست جواب (متن)",
+        "protocolTitle": "پروٹوکولِ شکلِ جواب (حسبِ قسم)",
+        "protocolMcq": "متعدد الاختیار / درست غلط — کنجی: درست متبادل کا اشاریہ (اسے درست نشان زد کیجیے)۔",
+        "protocolMulti": "کثیر الانتخاب — کنجی: ہر درست متبادل کے اشاریے (سب کو درست نشان زد کیجیے)۔",
+        "protocolText": "خالی خانہ / ترجمہ (عربی سے اردو) / مفرداتِ قرآنی — کنجی: واضح متوقع متن۔",
+        "protocolMatching": "جوڑے ملائیے — متبادل پر کردار کی علامت (L بایاں، R دایاں)؛ کنجی میں بائیں سے دائیں جوڑے محفوظ ہوتے ہیں۔",
+        "protocolRubric": "ہر وضاحتی قسم — استاد کی تصحیح (RUBRIC): کوئی کنجی نہیں؛ اس کی جگہ ہدایتِ تصحیح لکھیے۔",
+        "matchingNote": "متبادلوں کی id تخلیق کے وقت API خود بناتا ہے، اس لیے محفوظ جوڑے اوپر دی گئی فہرست کے مقام کے مطابق محفوظ ہوتے ہیں۔",
+        "autoNote": "اس قسم کی تصحیح خودکار ہوتی ہے — ڈھانچہ بند درست جواب ضرور دیجیے۔",
+        "rubricNote": "یہ وضاحتی قسم ہے — اس کی تصحیح ہمیشہ استاد کرے گا؛ نیچے ہدایتِ تصحیح لکھیے۔",
+        "submit": "سوال بینک میں شامل کیجیے",
+        "success": "سوال بینک میں شامل ہو گیا — حالت: زیرِ مراجعہ"
+      }
+    },
+    "exams": {
+      "title": "امتحانات",
+      "description": "منظور شدہ سوالات سے امتحانات کی ترتیب — حیطہ، نمبر، وقت اور حالت۔",
+      "loading": "…امتحانات لوڈ ہو رہے ہیں",
+      "lead": "امتحان صرف منظور شدہ بینک سوالات سے ترتیب پایا جاتا ہے۔ حیطہ، کل اور نقبولی نمبر، وقت کی حد اور دوبارہ کوشش کی پالیسی مقرر کیجیے؛ فی سوال نمبر بطورِ قرینہ کل نمبروں کی مساوی تقسیم سے طے ہوتے ہیں، اور نقبولی کے نمبر کل نمبروں سے بڑھ کر نہیں ہو سکتے۔",
+      "countHeading": "امتحانات ({count})",
+      "listCaption": "ترتیب شدہ امتحانات — حیطہ، حالت، نمبر اور کوششیں۔",
+      "empty": "ابھی کوئی امتحان نہیں بنا — نیچے پہلا امتحان ترتیب دیجیے۔",
+      "columns": {
+        "exam": "امتحان",
+        "scope": "حیطہ",
+        "subject": "مضمون / پروگرام",
+        "slug": "سلگ",
+        "status": "حالت",
+        "time": "وقت",
+        "marks": "نمبر",
+        "attempts": "کوششیں",
+        "questions": "سوالات",
+        "actions": "اقدام"
+      },
+      "minutesShort": "{minutes} منٹ",
+      "passingShort": "نقبولی: {score}",
+      "attemptsUsed": "{count} کوششیں",
+      "questionsCount": "{count} سوالات",
+      "noSlug": "— کوئی سلگ نہیں —",
+      "statusForm": {
+        "label": "حالت",
+        "hint": "امتحان کی حالت تبدیل کیجیے — مسودہ، فعال یا محفوظ۔",
+        "success": "امتحان کی حالت تبدیل ہو گئی۔"
+      },
+      "builder": {
+        "title": "نیا امتحان",
+        "scope": "حیطۂ امتحان",
+        "scopeHint": "حیطہ بتاتا ہے کہ یہ امتحان کس تعلیمی اکائی کا ہے۔",
+        "target": "ہدف (منتخب حیطے کے مطابق)",
+        "academicYear": "تعلیمی سال",
+        "subjectOptional": "مضمون (اختیاری)",
+        "subjectRequired": "مضمون",
+        "titleUr": "عنوانِ امتحان (اردو)",
+        "slug": "سلگ (چھوٹے حروف، اعداد اور خطِ تیر — عوامی ربط، اختیاری)",
+        "timeLimit": "وقت کی حد (منٹ، ۱ تا ۶۰۰)",
+        "totalMarks": "کل نمبر (۱ تا ۱۰۰۰)",
+        "passingScore": "نقبولی کے نمبر (کل کے برابر یا کم)",
+        "maxAttempts": "زیادہ سے زیادہ کوششیں",
+        "maxAttemptsHint": "۰ کا مطلب: بے حد",
+        "retakePolicy": "پالیسیِ دوبارہ کوشش (اردو، اختیاری)",
+        "shuffleQuestions": "سوالوں کی ترتیب بدلی جائے",
+        "shuffleOptions": "متبادلوں کی ترتیب بدلی جائے",
+        "picker": "انتخابِ سوالات — صرف منظور شدہ",
+        "pickerEmpty": "بینک میں ابھی کوئی منظور شدہ سوال موجود نہیں — پہلے سوال منظور کیجیے۔",
+        "filterSubject": "مضمون",
+        "filterChapter": "باب",
+        "filterType": "قسم",
+        "filterDifficulty": "صعوبت",
+        "selected": "منتخب ({count})",
+        "marksEditor": "فی سوال نمبر (خالی چھوڑیے تو کل نمبروں کی مساوی تقسیم)",
+        "marksSum": "منتخب نمبر: {sum} از کل {total}",
+        "invalidPassing": "نقبولی کے نمبر کل نمبروں سے بڑھ کر نہیں ہو سکتے۔",
+        "submit": "امتحان ترتیب دیجیے",
+        "success": "امتحان بن گیا — حالت: فعال"
+      }
+    },
+    "grading": {
+      "title": "میزِ تصحیح",
+      "description": "وضاحتی جوابات کے لیے اساتذہ کی قطارِ تصحیح۔",
+      "loading": "…قطارِ تصحیح لوڈ ہو رہی ہے",
+      "lead": "موضوعی جوابات کوشش جمع ہوتے ہی خودکار طور پر نمرے لے لیتے ہیں؛ وضاحتی جوابات یہاں استاد جانچتا ہے۔ جیسے ہی آخری وضاحتی جواب استاد کے نمبرات لے لیتا ہے، کوشش قطعی ہو جاتی ہے — کل اسکور اور نتیجۂ قبولیت کے ساتھ۔",
+      "queueHeading": "تصحیح کے منتظر ({count})",
+      "emptyQueue": "اس وقت کوئی وضاحتی جواب تصحیح کے منتظر نہیں۔",
+      "attemptBadge": "کوشش {number}",
+      "summary": {
+        "auto": "خودکار تصحیح اب تک: {score} نمبر",
+        "teacher": "استاد کی تصحیح اب تک: {score} نمبر",
+        "pending": "{count} جوابات تصحیح کے منتظر"
+      },
+      "questionMeta": {
+        "marks": "از {max} نمبر"
+      },
+      "studentAnswer": "طالبِ علم کا جواب",
+      "rubricHeading": "ہدایتِ تصحیح",
+      "noAnswerText": "طالبِ علم نے کوئی جواب نہیں دیا۔",
+      "form": {
+        "score": "نمبر (۰ تا {max})",
+        "feedback": "تبصرہ (اردو، اختیاری)",
+        "feedbackPlaceholder": "…طالبِ علم کے لیے تبصرہ",
+        "submit": "نمبر محفوظ کیجیے",
+        "success": "نمبر محفوظ ہو گئے — آخری وضاحتی جواب کے ساتھ کوشش مکمل ہو جاتی ہے۔"
+      },
+      "gradedHeading": "حالیہ مکمل شدہ کوششیں ({count})",
+      "gradedEmpty": "ابھی کوئی کوشش قطعی نہیں ہوئی۔",
+      "gradedCaption": "مکمل شدہ کوششیں — کل اسکور اور نتیجہ۔",
+      "columns": {
+        "student": "طالبِ علم",
+        "exam": "امتحان",
+        "score": "اسکور",
+        "passed": "نتیجہ",
+        "status": "حالت"
+      },
+      "scorePair": "{score} از {total}",
+      "passedLabel": "کامیاب",
+      "failedLabel": "ناکام",
+      "autoTeacherSplit": "خودکار {auto} · استاد {teacher}"
+    },
+    "reports": {
+      "title": "امتحانی رپورٹس",
+      "description": "درج شدہ کوششوں سے جماعت، طلبہ اور مضامین کی رپورٹس۔",
+      "loading": "…رپورٹس لوڈ ہو رہی ہیں",
+      "lead": "نیچے کا ہر عدد ڈیٹا بیس میں درج شدہ کوششوں سے نکالا گیا ہے — کچھ بھی اندازہ سے نہیں۔ رپورٹ ایک امتحان تک محدود کیجیے یا پوری اکیڈمی دیکھیے۔",
+      "filter": {
+        "exam": "امتحان",
+        "all": "تمام امتحانات",
+        "apply": "لاگو کیجیے",
+        "reset": "صاف کیجیے"
+      },
+      "emptyAll": "ابھی کوئی امتحانی نتیجہ درج نہیں ہوا — طلبہ کی کوششیں جمع ہونے پر اعداد نظر آئیں گے۔",
+      "classTable": {
+        "title": "جماعت وار کارکردگی",
+        "caption": "ہر امتحان پر کوششیں، منفرد طلبہ، اوسط اور شرحِ کامیابی۔",
+        "columns": {
+          "exam": "امتحان",
+          "attempts": "کوششیں",
+          "students": "منفرد طلبہ",
+          "average": "اوسط",
+          "passRate": "شرحِ کامیابی"
+        },
+        "empty": "کوئی معتبر ڈیٹا موجود نہیں۔"
+      },
+      "studentTable": {
+        "title": "طلبہ وار نتائج",
+        "caption": "ہر طالبِ علم کی کوششیں، دیے گئے امتحانات، بہترین اور تازہ اسکور۔",
+        "columns": {
+          "student": "طالبِ علم",
+          "attempts": "کوششیں",
+          "exams": "دیے گئے امتحانات",
+          "best": "بہترین اسکور",
+          "latest": "تازہ اسکور",
+          "latestResult": "تازہ نتیجہ"
+        },
+        "empty": "کوئی نتیجہ درج نہیں۔"
+      },
+      "subjectTable": {
+        "title": "مضمون وار کارکردگی",
+        "caption": "فعال امتحانات کی مضمونی اوسط اور شرحِ کامیابی۔",
+        "columns": {
+          "exam": "امتحان",
+          "subject": "مضمون",
+          "attempts": "کوششیں",
+          "average": "اوسط",
+          "passRate": "شرحِ کامیابی"
+        },
+        "empty": "کوئی معتبر ڈیٹا موجود نہیں۔"
+      },
+      "questionStats": {
+        "title": "اعدادِ صعوبتِ سوالات",
+        "caption": "ہر سوال پر شرحِ درستی، درجۂ صعوبت اور عام غلطیاں۔",
+        "columns": {
+          "question": "سوال",
+          "appearances": "مرتبہ پوچھا گیا",
+          "correctRate": "شرحِ درستی",
+          "difficulty": "صعوبت",
+          "mistakes": "عام غلطیاں (ٹاپ ۳)"
+        },
+        "empty": "کوئی سوال اعداد کے لیے موجود نہیں۔",
+        "noData": "—"
+      },
+      "difficulty": {
+        "hard": "دشوار",
+        "medium": "درمیانہ",
+        "easy": "آسان"
+      },
+      "weakTopics": {
+        "title": "کمزور موضوعات",
+        "caption": "جن موضوعات کی شرحِ درستی پچاس فیصد سے کم ہے (کم از کم دو مرتبہ)۔",
+        "columns": {
+          "topic": "موضوع",
+          "kind": "قسم",
+          "appearances": "مرتبہ",
+          "correctRate": "شرحِ درستی"
+        },
+        "empty": "کوئی نمایاں کمزوری نہیں ملی۔"
+      },
+      "topicKind": {
+        "CHAPTER": "باب",
+        "LESSON": "سبق",
+        "OBJECTIVE": "تعلیمی مقصد"
+      },
+      "recommendations": {
+        "title": "سفارشاتِ دوبارہ مطالعہ",
+        "item": "دوبارہ پڑھائیے: {topic} — موجودہ شرحِ درستی {rate}",
+        "empty": "کوئی سفارش دستیاب نہیں۔"
+      }
+    },
+    "certificates": {
+      "title": "سرٹیفکیٹس",
+      "description": "پلیٹ فارم کی مکمل تعلیم کے سرٹیفکیٹس کا صدور اور تنسیخ۔",
+      "loading": "…سرٹیفکیٹس لوڈ ہو رہے ہیں",
+      "lead": "کامیاب اہل امتحانات پر یا مجاز عملے کی جانب سے دستی طور پر سرٹیفکیٹ جاری ہوتا ہے۔ ہر سیریل عوامی طور پر قابلِ تصدیق ہے۔",
+      "disclaimer": "یہ سرٹیفکیٹس اسی پلیٹ فارم پر مکمل کی گئی تعلیم کا ریکارڈ ہیں اور درسِ نظامی آن لائن اکیڈمی جاری کرتی ہے۔ یہ تسلیم شدہ ادارہ جاتی سند، ڈگری یا اجازت نہیں ہیں، اور اکیڈمی کسی ایسی تسلیم کا دعویٰ نہیں کرتی جو اس کے پاس نہیں — یہ وضاحت ہر سرٹیفکیٹ اور عوامی تصدیقی صفحے پر درج ہے۔",
+      "verifyNote": "عوامی تصدیق: /verify/{serial}",
+      "listHeading": "جاری شدہ سرٹیفکیٹس ({count})",
+      "listCaption": "جاری شدہ سرٹیفکیٹس — سیریل، طالبِ علم، حیطہ اور حالت۔",
+      "empty": "ابھی کوئی سرٹیفکیٹ جاری نہیں ہوا۔",
+      "columns": {
+        "serial": "سیریل",
+        "student": "طالبِ علم",
+        "scope": "حیطہ",
+        "target": "پروگرام / مضمون / کتاب",
+        "issuedAt": "تاریخِ صدور",
+        "status": "حالت",
+        "actions": "اقدام"
+      },
+      "statusValid": "معتبر",
+      "statusRevoked": "منسوخ",
+      "issueForm": {
+        "title": "سرٹیفکیٹ جاری کیجیے",
+        "student": "طالبِ علم",
+        "scopeType": "حیطہ",
+        "programme": "پروگرام",
+        "subject": "مضمون",
+        "book": "کتاب",
+        "examination": "اہل امتحان (اختیاری)",
+        "titleUr": "عنوانِ سرٹیفکیٹ (اردو)",
+        "titleEn": "عنوانِ سرٹیفکیٹ (انگریزی)",
+        "submit": "سرٹیفکیٹ جاری کیجیے",
+        "success": "سرٹیفکیٹ جاری ہو گیا۔",
+        "successExisting": "ایسا معتبر سرٹیفکیٹ پہلے سے موجود ہے — نیا جاری نہیں ہوا۔"
+      },
+      "revokeForm": {
+        "label": "منسوخ کیجیے",
+        "success": "سرٹیفکیٹ منسوخ ہو گیا۔"
+      }
     }
   },
   "auth": {
@@ -622,6 +1037,72 @@
       "invalid": "درست نہیں: {issue}",
       "haveAccount": "پہلے سے اکاؤنٹ ہے؟",
       "loginLink": "داخل ہوں"
+    }
+  },
+  "certificates": {
+    "meta": {
+      "title": "میرے سرٹیفکیٹ",
+      "description": "اکیڈمی کے آپ کو عطا کردہ تعلیمی تکمیل کے سرٹیفکیٹ، عوامی تصدیق کے ساتھ۔"
+    },
+    "list": {
+      "title": "میرے سرٹیفکیٹ",
+      "lead": "پروگرام، مضمون یا کتاب مکمل کرنے پر اکیڈمی کی جانب سے آپ کو عطا کردہ سرٹیفکیٹ۔ ہر سرٹیفکیٹ میں عوامی تصدیق کا سیریل نمبر موجود ہے۔",
+      "emptyTitle": "ابھی کوئی سرٹیفکیٹ نہیں",
+      "emptyBody": "جب آپ کوئی اہل امتحان کامیابی سے پاس کریں گے تو اکیڈمی آپ کا سرٹیفکیٹ جاری کرے گی اور وہ یہاں ظاہر ہوگا۔",
+      "colSerial": "سیریل",
+      "colTitle": "سرٹیفکیٹ",
+      "colProgramme": "پروگرام",
+      "colScope": "حلقہ",
+      "colIssued": "تاریخِ اجرا",
+      "colActions": "کارروائیاں",
+      "view": "دیکھیے",
+      "verify": "تصدیق",
+      "issuedOn": "اجرا: {date}"
+    },
+    "scope": {
+      "PROGRAM": "تکمیلِ پروگرام",
+      "SUBJECT": "تکمیلِ مضمون",
+      "BOOK": "تکمیلِ کتاب"
+    },
+    "disclaimer": {
+      "title": "توجہ دیجیے",
+      "body": "یہ صرف اکیڈمی کے تعلیمی تکمیل کے ریکارڈ ہیں۔ یہ کسی تسلیم شدہ ادارے کی سند، ڈگری یا اجازت (اجازت نامہ) نہیں ہیں۔"
+    },
+    "view": {
+      "title": "سرٹیفکیٹ",
+      "print": "سرٹیفکیٹ پرنٹ کیجیے",
+      "serial": "سیریل: {serial}",
+      "issuedOn": "تاریخِ اجرا: {date}",
+      "programme": "پروگرام: {title}",
+      "printNote": "پرنٹ کا بٹن دبا کر ایک کاپی حاصل کیجیے۔"
+    },
+    "cert": {
+      "academyUr": "درسِ نظامی آن لائن اکیڈمی",
+      "academyEn": "Dars-e-Nizami Online Academy",
+      "ofCompletionUr": "تعلیمی تکمیل کا سرٹیفکیٹ",
+      "ofCompletionEn": "Certificate of Completion",
+      "awardedToUr": "یہ سرٹیفکیٹ عطا کیا جاتا ہے",
+      "awardedToEn": "This certificate is awarded to",
+      "forCompletingUr": "نے کامیابی سے مکمل کیا",
+      "forCompletingEn": "for successfully completing",
+      "disclaimerUr": "یہ اکیڈمی کا تعلیمی مکمل سرٹیفکیٹ ہے — یہ کسی تسلیم شدہ ادارے کی سند، ڈگری یا اجازت نہیں۔",
+      "disclaimerEn": "This is an Academy educational completion certificate — it is not a sanad, degree or authorization issued by any recognised institution."
+    },
+    "verify": {
+      "title": "تصدیقِ سرٹیفکیٹ",
+      "lead": "اکیڈمی کے ہر سرٹیفکیٹ میں ایک عوامی سیریل (DNA-سال-تسلسل) موجود ہے۔ تصدیق کے لیے /verify/<سیریل> کھولیے۔",
+      "validTitle": "درست سرٹیفکیٹ",
+      "validBody": "یہ سیریل اکیڈمی کے ایک درست اور غیر منسوخ سرٹیفکیٹ سے تعلق رکھتا ہے۔",
+      "revokedTitle": "منسوخ سرٹیفکیٹ",
+      "revokedBody": "یہ سرٹیفکیٹ اکیڈمی نے منسوخ کر دیا ہے اور یہ اب قابلِ اعتبار نہیں۔",
+      "unknownTitle": "سرٹیفکیٹ موجود نہیں",
+      "unknownBody": "اس سیریل نمبر کا کوئی سرٹیفکیٹ موجود نہیں۔ براہِ کرم سیریل درست کر کے دوبارہ کوشش کیجیے۔",
+      "labelSerial": "سیریل",
+      "labelTitle": "سرٹیفکیٹ",
+      "labelStudent": "طالبِ علم",
+      "labelProgramme": "پروگرام",
+      "labelScope": "حلقہ",
+      "labelIssued": "تاریخِ اجرا"
     }
   },
   "common": {
@@ -779,30 +1260,175 @@
     "notFoundSearch": "تلاش کیجیے"
   },
   "exams": {
+    "meta": {
+      "title": "امتحانات",
+      "description": "اکیڈمی کے آن لائن امتحانات — مقررہ وقت، خودکار محفوظ جوابات اور تفصیلی نتائج۔"
+    },
     "fallbackTitle": "امتحان",
-    "questionCount": "سوالات: {count}",
-    "duration": "وقت: {minutes} منٹ",
-    "subjectLabel": "علم: ",
-    "result": "نتیجہ",
-    "scoreLabel": "آپ نے {total} میں سے {score} جواب درست کیے",
-    "allCorrect": "ماشاءاللہ! تمام جوابات درست ہیں۔",
-    "goodTry": "اچھی کوشش — غلط جوابات کی وضاحتیں نیچے پڑھیے۔",
-    "tryAgainAdvice": "دوبارہ سبق پڑھ کر کوشش کیجیے — وضاحتیں نیچے موجود ہیں۔",
+    "loading": "امتحان لوڈ ہو رہا ہے…",
+    "loadError": "امتحان لوڈ نہیں ہو سکا۔",
     "retry": "دوبارہ کوشش کیجیے",
-    "yourAnswer": "آپ کا جواب: ",
-    "correctAnswer": "درست جواب: ",
-    "questionOf": "سوال {current} از {total}",
-    "questionNumber": "سوال {number}",
-    "timeRemainingAria": "وقت باقی",
-    "answeredAria": "جواب دیا گیا",
-    "answerPlaceholder": "اپنا جواب یہاں لکھیے…",
-    "finishAndViewResult": "مکمل کیجیے — نتیجہ دیکھیے",
-    "questionMap": "سوالات کا نقشہ",
-    "questionMapAria": "سوال {number}",
-    "answersSummary": "جوابات: {answered} / {total}",
-    "finishExam": "امتحان مکمل کیجیے",
-    "completeAnswersFirst": "جوابات مکمل کیجیے",
-    "sampleNotice": "یہ نمونہ امتحان ہے — نتیجہ محض رہنمائی کے لیے ہے؛ باقاعدہ درجہ بندی امتحانی نظام (مرحلۂ ۹) میں آئے گی۔"
+    "scope": {
+      "LESSON": "سبق کا امتحان",
+      "CHAPTER": "باب کا امتحان",
+      "MODULE": "ماڈیول کا امتحان",
+      "SUBJECT": "مضمون کا امتحان",
+      "BOOK": "کتاب کا امتحان",
+      "YEAR": "سالانہ امتحان",
+      "FINAL": "آخری امتحان"
+    },
+    "metaCard": {
+      "questionCount": "سوالات: {count}",
+      "timeLimit": "وقت: {minutes} منٹ",
+      "totalMarks": "کل نمبر: {marks}",
+      "passingScore": "کامیابی کے نمبر: {marks}",
+      "attemptsLimited": "کوششیں: {used} از {max}",
+      "attemptsUnlimited": "کوششیں: {used} — کوئی حد نہیں",
+      "gradingNote": "عین سوالات کی تصحیح خودکار ہے، تحریری جوابات استاد ربرک کے مطابق جانچتے ہیں۔"
+    },
+    "start": "امتحان شروع کیجیے",
+    "resume": "کوشش جاری رکھیے",
+    "viewLastResult": "آخری نتیجہ دیکھیے",
+    "hideLastResult": "نتیجہ چھپائیے",
+    "openAttemptNote": "آپ کی کوشش ابھی جاری ہے — آپ کے غیر حاضری میں بھی وقت گرتا رہتا ہے۔",
+    "attemptsTitle": "آپ کی کوششیں",
+    "attemptsEmpty": "آپ نے یہ امتحان ابھی نہیں دیا۔",
+    "attempts": {
+      "colAttempt": "کوشش",
+      "colDate": "تاریخ",
+      "colStatus": "حالت",
+      "colScore": "نمبر",
+      "colResult": "نتائج"
+    },
+    "attemptStatus": {
+      "IN_PROGRESS": "جاری",
+      "SUBMITTED": "تصحیح زیرِ التوا",
+      "GRADED": "تصحیح شدہ"
+    },
+    "timer": {
+      "timeRemaining": "باقی وقت",
+      "low": "وقت ختم ہونے والا ہے — امتحان خودکار طور پر جمع ہو جائے گا۔"
+    },
+    "autosave": {
+      "saving": "محفوظ ہو رہا ہے…",
+      "saved": "محفوظ ہو گیا",
+      "savedAt": "{time} پر محفوظ",
+      "error": "محفوظ نہیں ہو سکا — دوبارہ کوشش کی جائے گی۔",
+      "note": "آپ کے جوابات خودکار طور پر محفوظ ہوتے رہتے ہیں۔"
+    },
+    "player": {
+      "questionOf": "سوال {current} از {total}",
+      "progress": "پیش رفت",
+      "questionMap": "سوالات کا نقشہ",
+      "questionMapAria": "سوال {number}",
+      "answeredAria": "جواب دیا گیا",
+      "unansweredAria": "جواب نہیں دیا گیا",
+      "answersSummary": "{total} میں سے {answered} جوابات"
+    },
+    "questionTypes": {
+      "MCQ": "متعدد الجوابات",
+      "MULTI_SELECT": "کثیر انتخاب",
+      "TRUE_FALSE": "درست یا غلط",
+      "FILL_BLANK": "خانہ پُر کیجیے",
+      "MATCHING": "جوڑے ملائیے",
+      "SHORT_ANSWER": "مختصر جواب",
+      "LONG_ANSWER": "تفصیلی جواب",
+      "TRANSLATION_AR_UR": "عربی سے اردو ترجمہ",
+      "TRANSLATION_UR_AR": "اردو سے عربی ترجمہ",
+      "ARABIC_GRAMMATICAL_ANALYSIS": "عربی گرامر کی تحلیل",
+      "IRAB": "اِعراب",
+      "SARF_CONJUGATION": "صرف کی تصریف",
+      "FIQH_PROBLEM_SOLVING": "مسئلۂ فقہ",
+      "HADITH_EXPLANATION": "شرحِ حدیث",
+      "QURANIC_VOCABULARY": "قرآنی الفاظ",
+      "ESSAY": "مضمون"
+    },
+    "input": {
+      "answerPlaceholder": "اپنا جواب یہاں لکھیے…",
+      "textPlaceholder": "مطلوبہ لفظ یہاں لکھیے…",
+      "multiSelectHint": "تمام درست مشاعات منتخب کیجیے۔",
+      "matchingHint": "پہلے کالم میں کوئی چیز منتخب کیجیے، پھر دوسرے کالم میں اس کا جوڑا۔",
+      "matchingClear": "مٹائیے",
+      "keyboardHint": "اشارہ: کلید ۱ تا ۹ سے مشاقت منتخب ہو سکتی ہیں۔",
+      "rubricNote": "یہ جواب استاد ربرک کے مطابق جانچیں گے۔",
+      "structuredNote": "مطلوبہ خانے پُر کیجیے۔"
+    },
+    "irabLabels": {
+      "raf": "علامتِ رفع",
+      "nasb": "علامتِ نصب",
+      "jarr": "علامتِ جر"
+    },
+    "sarfLabels": {
+      "past": "ماضی",
+      "present": "مضارع",
+      "imperative": "امر",
+      "masdar": "مصدر"
+    },
+    "grammarLabels": {
+      "sentenceType": "نوعیتِ جملہ",
+      "subject": "فاعل",
+      "predicate": "مبتدا/خبر"
+    },
+    "submit": {
+      "button": "امتحان جمع کیجیے",
+      "confirmTitle": "امتحان جمع کر دیجیے؟",
+      "confirmBody": "آپ نے {total} میں سے {answered} سوالوں کے جوابات دیے ہیں۔ جمع کرنے کے بعد جوابات تبدیل نہیں ہو سکتے۔",
+      "confirm": "جمع کیجیے",
+      "keepAnswering": "جوابات جاری رکھیے",
+      "sending": "جمع ہو رہا ہے…",
+      "timeExpired": "وقت مکمل ہو گیا — آپ کے محفوظ جوابات جمع کر دیے گئے ہیں۔",
+      "error": "امتحان جمع نہیں ہو سکا۔ دوبارہ کوشش کیجیے۔"
+    },
+    "result": {
+      "title": "نتیجۂ امتحان",
+      "awaitingTitle": "استاد کی تصحیح زیرِ التوا",
+      "awaitingBody": "اس کوشش کے تحریری جوابات استاد ربرک کے مطابق جانچ رہے ہیں۔ تصحیح مکمل ہونے پر حتمی نتیجہ یہاں ظاہر ہوگا۔",
+      "passed": "کامیاب",
+      "failed": "ناکام",
+      "scoreLine": "نمبر: {total} میں سے {score}",
+      "passLine": "کامیابی کے نمبر: {marks}",
+      "submittedAt": "جمع شدہ: {date}",
+      "reviewTitle": "سوال بہ سوال جائزہ",
+      "questionNumber": "سوال {number}",
+      "marksLine": "{max} میں سے {got} نمبر",
+      "yourAnswer": "آپ کا جواب",
+      "noAnswer": "جواب نہیں دیا گیا",
+      "correctAnswer": "درست جواب",
+      "explanation": "وضاحت",
+      "awaitingScore": "استاد کی تصحیح زیرِ التوا",
+      "teacherFeedback": "استاد کے تبصرے",
+      "autoGraded": "خودکار تصحیح",
+      "rubricGraded": "استاد کی تصحیح",
+      "newAttempt": "نئی کوشش شروع کیجیے",
+      "backToList": "میرے امتحانات کی طرف واپس"
+    },
+    "list": {
+      "title": "میرے امتحانات",
+      "lead": "اکیڈمی کے فعال امتحانات — مقررہ وقت، خودکار محفوظ جوابات اور استاد کی تصحیح شدہ نتائج۔",
+      "emptyTitle": "ابھی کوئی امتحان موجود نہیں",
+      "emptyBody": "جب آپ کے استاد کوئی امتحان فعال کریں گے تو وہ یہاں ظاہر ہوگا۔",
+      "questionCount": "{count} سوالات",
+      "timeLimit": "{minutes} منٹ",
+      "totalMarks": "{marks} نمبر",
+      "passingScore": "کامیابی: {marks}",
+      "attemptsUsed": "کوششیں: {used} از {max}",
+      "unlimitedAttempts": "کوششیں: {used} — کوئی حد نہیں",
+      "bestScore": "بہترین نمبر: {score}",
+      "passedBadge": "کامیاب",
+      "openBadge": "جاری",
+      "resume": "جاری رکھیے",
+      "start": "شروع کیجیے",
+      "open": "کھولیے"
+    },
+    "history": {
+      "title": "تاریخِ کوششیں",
+      "empty": "ابھی کوئی کوشش نہیں۔",
+      "colExam": "امتحان",
+      "colAttempt": "کوشش",
+      "colDate": "تاریخ",
+      "colScore": "نمبر",
+      "colResult": "نتیجہ"
+    }
   },
   "faq": {
     "description": "درسِ نظامی آن لائن اکیڈمی کے بارے میں عام سوالات اور ان کے جوابات۔",
