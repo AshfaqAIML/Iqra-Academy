@@ -1,0 +1,17 @@
+{
+  "navy": {
+    "short": "Navy",
+    "label": "Navy & Cream — modern scholarly",
+    "description": "Ocean-navy surfaces, cream-white reading, teal highlights"
+  },
+  "parchment": {
+    "short": "Parchment",
+    "label": "Parchment & Brown — scholarly heritage",
+    "description": "Warm parchment like old manuscripts, deep brown, antique gold detailing"
+  },
+  "emerald": {
+    "short": "Emerald",
+    "label": "Emerald & Gold — traditional Islamic",
+    "description": "Deep emerald, gold border, cream surface, Islamic geometric ornament"
+  }
+}

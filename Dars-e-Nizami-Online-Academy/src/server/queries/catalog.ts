@@ -88,10 +88,13 @@ export async function selectorProgrammes() {
   return programs.map((p) => ({
     slug: programmeSlug(p.familyKey, p.variantKey),
     titleUr: p.titleUr,
+    titleEn: p.titleEn,
     years: p.years.map((y) => ({
       number: y.yearNumber,
       titleUr: y.titleUr,
+      titleEn: y.titleEn,
       stageLabelUr: y.stage?.titleUr ?? null,
+      stageLabelEn: y.stage?.titleEn ?? null,
     })),
   }));
 }
@@ -126,13 +129,13 @@ export async function getSubject(slug: string) {
       },
       lessons: {
         where: { deletedAt: null, publicationStatus: "PUBLISHED" },
-        include: { book: { select: { titleUr: true, slug: true } } },
+        include: { book: { select: { titleUr: true, titleEn: true, slug: true } } },
         orderBy: { orderIndex: "asc" },
       },
       programMappings: {
         include: {
           academicYear: {
-            include: { program: { select: { familyKey: true, variantKey: true, titleUr: true } } },
+            include: { program: { select: { familyKey: true, variantKey: true, titleUr: true, titleEn: true } } },
           },
         },
         take: 24,
@@ -149,7 +152,7 @@ export async function listBooks() {
     where: { deletedAt: null },
     include: {
       author: true,
-      subject: { select: { nameUr: true, slug: true, groupKey: true, sortOrder: true } },
+      subject: { select: { nameUr: true, nameEn: true, slug: true, groupKey: true, sortOrder: true } },
       _count: { select: { chapters: { where: { deletedAt: null } } } },
     },
     orderBy: [{ subject: { sortOrder: "asc" } }, { titleUr: "asc" }],
@@ -187,7 +190,7 @@ export async function listPublishedLessons(take = 12) {
     where: { publicationStatus: "PUBLISHED", deletedAt: null },
     include: {
       book: { include: { author: true } },
-      subject: { select: { nameUr: true, slug: true } },
+      subject: { select: { nameUr: true, nameEn: true, slug: true } },
     },
     orderBy: { updatedAt: "desc" },
     take,
@@ -236,10 +239,11 @@ export async function lessonCurriculumContext(bookId: string) {
             select: {
               yearNumber: true,
               titleUr: true,
-              program: { select: { familyKey: true, variantKey: true, titleUr: true } },
+              titleEn: true,
+              program: { select: { familyKey: true, variantKey: true, titleUr: true, titleEn: true } },
             },
           },
-          subject: { select: { slug: true, nameUr: true } },
+          subject: { select: { slug: true, nameUr: true, nameEn: true } },
         },
       },
     },
@@ -257,10 +261,12 @@ export async function lessonCurriculumContext(bookId: string) {
       programme: {
         slug: programmeSlug(academicYear.program.familyKey, academicYear.program.variantKey),
         titleUr: academicYear.program.titleUr,
+        titleEn: academicYear.program.titleEn,
       },
       yearNumber: academicYear.yearNumber,
       yearTitleUr: academicYear.titleUr,
-      subject: { slug: subject.slug, nameUr: subject.nameUr },
+      yearTitleEn: academicYear.titleEn,
+      subject: { slug: subject.slug, nameUr: subject.nameUr, nameEn: subject.nameEn },
     });
   }
   return placements;
@@ -386,8 +392,8 @@ export async function getYearDetail(slug: string, yearNumber: number) {
         include: {
           prerequisiteMapping: {
             include: {
-              subject: { select: { nameUr: true, slug: true } },
-              academicYear: { select: { yearNumber: true, titleUr: true } },
+              subject: { select: { nameUr: true, nameEn: true, slug: true } },
+              academicYear: { select: { yearNumber: true, titleUr: true, titleEn: true } },
             },
           },
         },
@@ -435,8 +441,8 @@ export async function listProgrammeComparison() {
         include: {
           mappings: {
             include: {
-              subject: { select: { nameUr: true, slug: true } },
-              bookMappings: { include: { book: { select: { slug: true, titleUr: true } } } },
+              subject: { select: { nameUr: true, nameEn: true, slug: true } },
+              bookMappings: { include: { book: { select: { slug: true, titleUr: true, titleEn: true } } } },
             },
           },
         },
@@ -458,6 +464,7 @@ export async function listProgrammeComparison() {
       titleEn: p.titleEn,
       durationYears: p.durationYears,
       recognitionStatusUr: p.recognitionStatusUr,
+      recognitionStatusEn: p.recognitionStatusEn,
       entryRequirementsUr: p.entryRequirementsUr,
       depthOfStudyUr: p.depthOfStudyUr,
       completionRequirementsUr: p.completionRequirementsUr,

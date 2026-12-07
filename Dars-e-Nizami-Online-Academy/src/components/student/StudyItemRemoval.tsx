@@ -1,17 +1,18 @@
 "use client";
 
-import { useRouter } from "next/navigation";
+import { useRouter } from "@/i18n/navigation";
 import { useState } from "react";
 
-/** Remove one of the user's OWN saved items (bookmark, note, vocabulary word). */
+/** Remove one of the user's OWN saved items (bookmark, note, vocabulary word).
+ *  The label is interface text — translated by the parent's dictionary module. */
 export function StudyItemRemoval({
   endpoint,
   id,
-  labelUr = "حذف کیجیے",
+  label,
 }: {
   endpoint: "/api/bookmarks" | "/api/notes" | "/api/vocabulary";
   id: string;
-  labelUr?: string;
+  label: string;
 }) {
   const router = useRouter();
   const [busy, setBusy] = useState(false);
@@ -33,7 +34,7 @@ export function StudyItemRemoval({
       onClick={remove}
       className="rounded-md border border-line px-3 py-1.5 text-xs text-ink-muted transition-colors hover:border-danger/50 hover:text-danger disabled:opacity-50"
     >
-      {busy ? "…" : labelUr}
+      {busy ? "…" : label}
     </button>
   );
 }

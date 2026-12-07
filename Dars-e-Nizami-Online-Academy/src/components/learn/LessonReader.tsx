@@ -1,27 +1,20 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { useLocale, useTranslations } from "next-intl";
 import { useTheme } from "@/components/theme/ThemeProvider";
 import { LessonBlockRenderer } from "@/components/learn/LessonBlockRenderer";
 import { VideoEmbed } from "@/components/learn/VideoEmbed";
 import { LessonNavigation } from "@/components/learn/LessonNavigation";
 import { dbBlocksToLessonBlocks, groupIntoSections, type DbBlockRow } from "@/lib/lessonSections";
 import { COPY_PERMISSION_NOTICES_UR } from "@/lib/constants/content";
+import type { AppLocale } from "@/i18n/content";
 
 /**
- * The full-text digital madrasa reader (Prompt 7):
- *  - §2 Arabic source text: Naskh, full diacritics, paragraph numbering,
- *    source/volume/page attribution, copy per permissions;
- *  - §3 every Arabic passage followed immediately by its Urdu translation,
- *    visually distinct (translation / explanation / editor's note);
- *  - §4 the 19-section structure, grouped per subject template;
- *  - §7 reader experience: resume, complete, bookmark, highlight, note,
- *    text size, line spacing, distraction-free mode, print;
- *  - §8 provenance card for every sourced passage;
- *  - §9 lazy rendering in order-preserving chunks.
- *
- * Study state persists to the server for signed-in students and falls back
- * to localStorage for anonymous visitors.
+ * The full-text digital madrasa reader (Prompt 7). Reader chrome (controls,
+ * TOC, resume, notes, completion, provenance) is interface and follows the
+ * interface locale; the scholarly blocks themselves are CONTENT and keep
+ * their recorded Arabic/Urdu in both locales (§4).
  */
 
 const CHUNK = 40; // §9 — first render chunk; more stream in as you scroll
@@ -40,7 +33,9 @@ export interface LessonReaderProps {
   titleUr: string;
   subjectGroupKey: string;
   subjectNameUr: string;
+  subjectNameEn?: string | null;
   bookTitleUr: string;
+  bookTitleEn?: string | null;
   bookTitleAr: string;
   copyrightStatus: string;
   verificationStatus: string;
@@ -75,6 +70,9 @@ const EMPTY_STATE: ReaderState = {
 
 export function LessonReader(props: LessonReaderProps) {
   const { reading, setReading } = useTheme();
+  const t = useTranslations("reader");
+  const tCommon = useTranslations("common");
+  const locale = useLocale() as AppLocale;
   const [size, setSize] = useState(1);
   const [leading, setLeading] = useState(1);
   const [focusMode, setFocusMode] = useState(false);
@@ -89,6 +87,8 @@ export function LessonReader(props: LessonReaderProps) {
   const secondsRef = useRef(0);
 
   const { rows } = props;
+  const subjectName = locale === "en" && props.subjectNameEn ? props.subjectNameEn : props.subjectNameUr;
+  const bookTitle = locale === "en" && props.bookTitleEn ? props.bookTitleEn : props.bookTitleUr;
 
   // --- server study state (anonymous → silent skip, §7 "persist securely") ---
   useEffect(() => {
@@ -272,20 +272,26 @@ export function LessonReader(props: LessonReaderProps) {
 
   const copyPassage = useCallback(
     async (order: number, text: string, source?: string) => {
+      const sep = locale === "en" ? ", " : "، ";
       const attribution =
-        `— ${props.bookTitleAr} (${props.bookTitleUr})` +
-        (source ? `، ${source}` : "") +
-        `، درسِ نظامی آن لائن اکیڈمی`;
+        `— ${props.bookTitleAr} (${bookTitle})` +
+        (source ? `${sep}${source}` : "") +
+        `${sep}${tCommon("siteName")}`;
       const { volume, page } = (() => {
         const row = rows.find((r) => r.orderIndex === order);
         const d = (row?.data ?? {}) as { volume?: string; page?: string };
         return { volume: d.volume, page: d.page };
       })();
-      const loc = [volume ? `جزء ${volume}` : null, page ? `صفحہ ${page}` : null].filter(Boolean).join("، ");
+      const loc = [
+        volume ? t("volume", { number: volume }) : null,
+        page ? t("page", { number: page }) : null,
+      ]
+        .filter(Boolean)
+        .join(sep);
       try {
         await navigator.clipboard.writeText(
           props.copyrightStatus === "PUBLIC_DOMAIN"
-            ? `${text}\n${attribution}${loc ? `، ${loc}` : ""}`
+            ? `${text}\n${attribution}${loc ? `${sep}${loc}` : ""}`
             : text,
         );
         setCopiedBlock(order);
@@ -294,7 +300,7 @@ export function LessonReader(props: LessonReaderProps) {
         /* clipboard denied */
       }
     },
-    [props.bookTitleAr, props.bookTitleUr, props.copyrightStatus, rows],
+    [props.bookTitleAr, props.copyrightStatus, rows, bookTitle, locale, t, tCommon],
   );
 
   const jumpTo = (order: number) => {
@@ -310,8 +316,6 @@ export function LessonReader(props: LessonReaderProps) {
 
   return (
     <div
-      dir="rtl"
-      lang="ur"
       data-focus={focusMode ? "on" : undefined}
       style={{ fontSize: `${size}rem` }}
       className="mx-auto max-w-6xl px-4 pb-16"
@@ -319,10 +323,10 @@ export function LessonReader(props: LessonReaderProps) {
       {/* ---- reading controls (§7) ---- */}
       <div className="sticky top-0 z-20 -mx-4 mb-6 flex flex-wrap items-center gap-2 border-b border-line bg-surface/95 px-4 py-2 backdrop-blur print:hidden">
         <label className="flex items-center gap-1 text-xs text-ink-muted">
-          متن
+          {t("textSize")}
           <button
             type="button"
-            aria-label="متن چھوٹا کریں"
+            aria-label={t("textSmaller")}
             onClick={() => setSize((s) => Math.max(0.85, s - 0.08))}
             className={controlBtn}
           >
@@ -330,7 +334,7 @@ export function LessonReader(props: LessonReaderProps) {
           </button>
           <button
             type="button"
-            aria-label="متن بڑا کریں"
+            aria-label={t("textLarger")}
             onClick={() => setSize((s) => Math.min(1.6, s + 0.08))}
             className={controlBtn}
           >
@@ -338,10 +342,10 @@ export function LessonReader(props: LessonReaderProps) {
           </button>
         </label>
         <label className="flex items-center gap-1 text-xs text-ink-muted">
-          سطری فاصلہ
+          {t("lineHeight")}
           <button
             type="button"
-            aria-label="سطری فاصلہ کم"
+            aria-label={t("lineHeightLess")}
             onClick={() => setLeading((l) => Math.max(1, l - 0.15))}
             className={controlBtn}
           >
@@ -349,7 +353,7 @@ export function LessonReader(props: LessonReaderProps) {
           </button>
           <button
             type="button"
-            aria-label="سطری فاصلہ زیادہ"
+            aria-label={t("lineHeightMore")}
             onClick={() => setLeading((l) => Math.min(2.2, l + 0.15))}
             className={controlBtn}
           >
@@ -357,26 +361,26 @@ export function LessonReader(props: LessonReaderProps) {
           </button>
         </label>
         <button type="button" className={controlBtn} onClick={() => setReading(reading === "night" ? "day" : "night")}>
-          {reading === "night" ? "☀️ دن" : "🌙 رات"}
+          {reading === "night" ? `☀️ ${tCommon("dayReading")}` : `🌙 ${tCommon("nightReading")}`}
         </button>
         <button type="button" className={controlBtn} onClick={() => setFocusMode((f) => !f)}>
-          {focusMode ? "⟵ مکمل صفحہ" : "⚙ بے توجہی سے پڑھیں"}
+          {focusMode ? t("fullPageMode") : t("focusMode")}
         </button>
         <button type="button" className={controlBtn} onClick={() => window.print()}>
-          🖨️ طباعت
+          🖨️ {t("print")}
         </button>
         <button
           type="button"
           className={controlBtn}
           aria-pressed={inRevision}
-          title="ریویژن لسٹ میں شامل کیجیے — بعد میں دہرائیے"
+          title={t("revisionTitle")}
           onClick={toggleRevision}
         >
-          {inRevision ? "★ ریویژن میں" : "☆ ریویژن"}
+          {inRevision ? t("revisionActive") : t("revisionAdd")}
         </button>
         <span className="ms-auto text-xs text-ink-muted">
-          {props.subjectNameUr} · {props.bookTitleUr}
-          {completed ? " ✓ مکمل" : ""}
+          {subjectName} · {bookTitle}
+          {completed ? ` · ${t("completedMark")}` : ""}
         </span>
       </div>
 
@@ -384,7 +388,7 @@ export function LessonReader(props: LessonReaderProps) {
       {resumeBanner !== null && (
         <div className="mb-4 flex flex-wrap items-center justify-between gap-2 rounded-lg border border-accent/40 bg-accent/10 px-4 py-2.5 print:hidden">
           <span className="text-sm font-bold text-ink">
-            آگربھی {resumeBanner} نمبر بلاک پر پڑھتے تھے — وہیں سے جاری رکھیں؟
+            {t("resumePrompt", { block: resumeBanner })}
           </span>
           <span className="flex gap-2">
             <button
@@ -395,10 +399,10 @@ export function LessonReader(props: LessonReaderProps) {
                 setResumeBanner(null);
               }}
             >
-              جاری رکھیں
+              {t("resume")}
             </button>
             <button type="button" className={controlBtn} onClick={() => setResumeBanner(null)}>
-              شروع سے
+              {t("startOver")}
             </button>
           </span>
         </div>
@@ -408,20 +412,26 @@ export function LessonReader(props: LessonReaderProps) {
         {/* ---- in-lesson table of contents (§4) ---- */}
         <aside className="hidden lg:block print:hidden">
           <nav
-            aria-label="سبق کے حصے"
+            aria-label={t("toc")}
             className="sticky top-16 max-h-[70vh] space-y-1 overflow-y-auto rounded-lg border border-line bg-surface-raised p-3 shadow-card"
           >
-            <p className="mb-2 border-b border-line/70 pb-2 text-sm font-bold text-primary">سبق کے حصے</p>
+            <p className="mb-2 border-b border-line/70 pb-2 text-sm font-bold text-primary">{t("toc")}</p>
             {sectioned.sections.map((s) => (
               <a
                 key={s.key}
                 href={`#s-${s.key}`}
                 className="block rounded px-2 py-1 text-sm leading-7 text-ink-muted hover:bg-primary/5 hover:text-primary"
               >
-                {s.labelUr}
+                <span className="font-urdu" dir="rtl" lang="ur">
+                  {s.labelUr}
+                </span>
               </a>
             ))}
-            <p className="mt-2 border-t border-line/70 pt-2 text-xs leading-6 text-ink-muted">{copyNotice}</p>
+            <p className="mt-2 border-t border-line/70 pt-2 text-xs leading-6 text-ink-muted">
+              <span className="font-urdu" dir="rtl" lang="ur">
+                {copyNotice}
+              </span>
+            </p>
           </nav>
         </aside>
 
@@ -441,7 +451,9 @@ export function LessonReader(props: LessonReaderProps) {
                 className="mb-4 flex items-center gap-3 text-xl font-bold text-primary"
               >
                 <span aria-hidden className="gold-rule inline-block w-8" />
-                {section.labelUr}
+                <span className="font-urdu" dir="rtl" lang="ur">
+                  {section.labelUr}
+                </span>
               </h2>
 
               {section.blocks.map(({ order, block }) => {
@@ -459,8 +471,8 @@ export function LessonReader(props: LessonReaderProps) {
                       <div className="absolute -start-14 top-1 hidden flex-col gap-1 opacity-0 transition group-hover:opacity-100 lg:flex print:hidden">
                         <button
                           type="button"
-                          aria-label="نشانی لگائیں"
-                          title="نشانی"
+                          aria-label={t("bookmarkAria")}
+                          title={t("bookmarkLabel")}
                           onClick={() => mark("BOOKMARK", order)}
                           className={`rounded px-1.5 py-0.5 text-sm ${isMarked("bookmarks", order) ? "bg-warning/20 text-warning" : "bg-surface-alt text-ink-muted hover:bg-warning/10"}`}
                         >
@@ -468,8 +480,8 @@ export function LessonReader(props: LessonReaderProps) {
                         </button>
                         <button
                           type="button"
-                          aria-label="نمایاں کریں"
-                          title="نمایاں (ہائی لائٹ)"
+                          aria-label={t("highlightAria")}
+                          title={t("highlightLabel")}
                           onClick={() => mark("HIGHLIGHT", order)}
                           className={`rounded px-1.5 py-0.5 text-sm ${isMarked("highlights", order) ? "bg-accent/20 text-accent" : "bg-surface-alt text-ink-muted hover:bg-accent/10"}`}
                         >
@@ -477,8 +489,8 @@ export function LessonReader(props: LessonReaderProps) {
                         </button>
                         <button
                           type="button"
-                          aria-label="ذاتی نوٹ"
-                          title="ذاتی نوٹ"
+                          aria-label={t("noteLabel")}
+                          title={t("noteLabel")}
                           onClick={() => setNoteTarget(order)}
                           className="rounded bg-surface-alt px-1.5 py-0.5 text-sm text-ink-muted hover:bg-primary/10"
                         >
@@ -500,7 +512,7 @@ export function LessonReader(props: LessonReaderProps) {
                         <div className="space-y-1.5">
                           <div className="flex items-start gap-3">
                             <span className="mt-1 shrink-0 rounded-full bg-surface-alt px-2 py-0.5 text-xs font-bold tabular-nums text-ink-muted">
-                              فقرہ {para}
+                              {t("paragraph", { number: para })}
                             </span>
                             <div className="min-w-0 flex-1">
                               <p dir="rtl" lang="ar" className="font-arabic arabic-passage text-ink">
@@ -511,11 +523,11 @@ export function LessonReader(props: LessonReaderProps) {
                           {/* provenance card (§8) */}
                           <div className="ms-2 flex flex-wrap items-center gap-x-3 gap-y-1 border-t border-line/60 pt-1.5 text-xs text-ink-muted">
                             <span>
-                              — {props.bookTitleUr}
+                              — {bookTitle}
                               {d.source ? ` (${d.source})` : ""}
                             </span>
-                            {d.volume && <span>جزء {d.volume}</span>}
-                            {d.page && <span>صفحہ {d.page}</span>}
+                            {d.volume && <span>{t("volume", { number: d.volume })}</span>}
+                            {d.page && <span>{t("page", { number: d.page })}</span>}
                             {edition && (
                               <span>
                                 {edition.editionLabel}
@@ -529,22 +541,24 @@ export function LessonReader(props: LessonReaderProps) {
                                   : "bg-warning/10 text-warning"
                               }`}
                             >
-                              {props.verificationStatus === "VERIFIED" ? "تصدیق شدہ متن" : "تحقیق جاری"}
+                              {props.verificationStatus === "VERIFIED" ? t("verifiedText") : t("researchOngoing")}
                             </span>
                             <button
                               type="button"
                               onClick={() => copyPassage(order, d.textAr ?? "", d.source)}
                               className="text-accent hover:underline print:hidden"
                             >
-                              {copiedBlock === order ? "✓ نقل ہو گیا (مع حوالہ)" : "نقل کریں"}
+                              {copiedBlock === order ? t("copiedWithAttribution") : t("copy")}
                             </button>
                           </div>
                         </div>
                       ) : isTranslation ? (
                         // §3 — visually distinct translation, immediately beneath its Arabic
-                        <div dir="rtl" className="rounded-lg border-s-4 border-accent/60 bg-accent/5 px-4 py-3">
-                          <p className="text-base leading-loose text-ink">{d.textUr}</p>
-                          <p className="mt-1 text-xs font-bold text-ink-muted">اردو ترجمہ</p>
+                        <div dir="rtl" lang="ur" className="rounded-lg border-s-4 border-accent/60 bg-accent/5 px-4 py-3">
+                          <p className="font-urdu text-base leading-loose text-ink">{d.textUr}</p>
+                          <p className="mt-1 text-xs font-bold text-ink-muted" dir={locale === "en" ? "ltr" : "rtl"}>
+                            {t("urduTranslation")}
+                          </p>
                         </div>
                       ) : (
                         <LessonBlockRenderer blocks={[block]} />
@@ -556,7 +570,10 @@ export function LessonReader(props: LessonReaderProps) {
                       <div className="mt-2 space-y-1 print:hidden">
                         {noteList.map((nt) => (
                           <p key={nt.id} className="rounded-md bg-primary/5 px-3 py-1.5 text-sm text-ink">
-                                            📝 {nt.bodyUr}
+                            📝{" "}
+                            <span className="font-urdu" dir="rtl" lang="ur">
+                              {nt.bodyUr}
+                            </span>
                           </p>
                         ))}
                       </div>
@@ -575,7 +592,7 @@ export function LessonReader(props: LessonReaderProps) {
 
           {rows.length > visibleCount && (
             <p className="rounded-lg border border-dashed border-line px-4 py-3 text-center text-sm text-ink-muted">
-              …مزید حصے آپ کے اسکرول کے ساتھ بڑی عربی کتاب کی طرح ترتیب سے آ رہے ہیں ({visibleCount}/{rows.length})
+              {t("lazyLoading", { visible: visibleCount, total: rows.length })}
             </p>
           )}
           <div ref={sentinelRef} aria-hidden className="h-1" />
@@ -584,25 +601,25 @@ export function LessonReader(props: LessonReaderProps) {
           {noteTarget !== null && (
             <div className="fixed inset-0 z-40 grid place-items-center bg-black/30 px-4 print:hidden">
               <div className="w-full max-w-md rounded-lg border border-line bg-surface-raised p-5 shadow-card">
-                <h3 className="mb-2 text-lg font-bold text-primary">ذاتی نوٹ — بلاک {noteTarget}</h3>
+                <h3 className="mb-2 text-lg font-bold text-primary">{t("noteEditorTitle", { block: noteTarget })}</h3>
                 <textarea
                   dir="rtl"
                   rows={4}
                   className="w-full rounded-md border border-line bg-surface px-3 py-2 text-base focus:border-primary focus:outline-none"
                   value={noteText}
                   onChange={(e) => setNoteText(e.target.value)}
-                  placeholder="یہ نوٹ صرف آپ کو نظر آتا ہے…"
+                  placeholder={t("notePlaceholder")}
                 />
                 <div className="mt-3 flex justify-end gap-2">
                   <button type="button" className={controlBtn} onClick={() => setNoteTarget(null)}>
-                    منسوخ
+                    {tCommon("cancel")}
                   </button>
                   <button
                     type="button"
                     className="rounded-md bg-primary px-4 py-1.5 text-sm font-bold text-on-primary"
                     onClick={saveNote}
                   >
-                    محفوظ کریں
+                    {tCommon("save")}
                   </button>
                 </div>
               </div>
@@ -616,7 +633,7 @@ export function LessonReader(props: LessonReaderProps) {
         {authenticated && (
           <div className="mb-6 flex flex-wrap items-center justify-between gap-2 rounded-lg border border-line bg-surface-raised px-4 py-3">
             <span className="text-sm text-ink-muted">
-              {completed ? "یہ سبق مکمل کر لیا گیا — اللہ آپ کو اجر دے۔" : "پڑھ لیا؟ حتمی تصدیق آپ کی پیش رفت محفوظ کر دیگی۔"}
+              {completed ? t("completedMessage") : t("markCompletePrompt")}
             </span>
             <button
               type="button"
@@ -624,7 +641,7 @@ export function LessonReader(props: LessonReaderProps) {
               onClick={markComplete}
               className="rounded-md bg-accent px-5 py-2 text-sm font-bold text-white hover:bg-accent-strong disabled:opacity-50"
             >
-              ✓ سبق مکمل ہوا
+              {t("markCompleteButton")}
             </button>
           </div>
         )}

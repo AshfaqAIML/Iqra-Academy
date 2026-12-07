@@ -1,0 +1,10 @@
+{
+  "title": "My personal notes",
+  "metaDescription": "Your personal writings, lesson by lesson — kept only for you.",
+  "lead": "Your private notes, saved lesson by lesson — these notes are visible only in your account.",
+  "emptyTitle": "No notes yet",
+  "emptyBody": "While reading a lesson, use the «Note» button to record your words — notes are stored on the server, visible only to you.",
+  "total": "Total {total} notes",
+  "crumb": "My notes",
+  "libraryCrumb": "My study library"
+}

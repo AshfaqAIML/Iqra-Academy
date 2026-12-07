@@ -1,16 +1,20 @@
 "use client";
 
-import Link from "next/link";
-import { usePathname } from "next/navigation";
-import type { NavItem } from "@/data/site";
+import { Link, usePathname } from "@/i18n/navigation";
 
-/** Section sidebar — sits on the start side (right in RTL). */
+export interface SidebarItem {
+  label: string;
+  href: string;
+}
+
+/** Section sidebar — sits on the START side of the layout (right in RTL,
+ *  left in LTR, §3). Callers pass dictionary-localised labels. */
 export function Sidebar({
   title,
   items,
 }: {
   title: string;
-  items: readonly NavItem[];
+  items: readonly SidebarItem[];
 }) {
   const pathname = usePathname();
   return (

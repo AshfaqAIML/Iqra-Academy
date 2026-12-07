@@ -1,4 +1,7 @@
-/** Search form — a plain GET form so search works without JavaScript. */
+import { useTranslations } from "next-intl";
+
+/** Search form — a plain GET form so search works without JavaScript
+ *  (the proxy normalises the /search target into the active locale). */
 export function SearchBar({
   defaultValue = "",
   autoFocus = false,
@@ -10,6 +13,7 @@ export function SearchBar({
   size?: "md" | "lg";
   className?: string;
 }) {
+  const t = useTranslations("common");
   const box =
     size === "lg"
       ? "px-4 py-3 text-lg"
@@ -22,15 +26,15 @@ export function SearchBar({
         defaultValue={defaultValue}
         autoFocus={autoFocus}
         required
-        aria-label="تلاش کا لفظ"
-        placeholder="کتاب، علم، سبق یا اصطلاح تلاش کیجیے…"
+        aria-label={t("searchTerm")}
+        placeholder={t("searchPlaceholderLong")}
         className={`min-w-0 flex-1 rounded-md border border-line bg-surface-raised text-ink placeholder:text-ink-muted/60 focus:border-primary focus:outline-none ${box}`}
       />
       <button
         type="submit"
         className={`shrink-0 rounded-md bg-primary text-on-primary transition-colors hover:bg-primary-soft ${box}`}
       >
-        تلاش
+        {t("search")}
       </button>
     </form>
   );

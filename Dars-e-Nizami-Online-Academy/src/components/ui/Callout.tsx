@@ -1,3 +1,4 @@
+import { useTranslations } from "next-intl";
 import type { ReactNode } from "react";
 
 type CalloutVariant = "definition" | "important" | "revision";
@@ -30,8 +31,10 @@ export function Callout({
   title?: string;
   children: ReactNode;
 }) {
+  const t = useTranslations("common.callout");
   const s = STYLES[variant];
-  const defaultTitle = variant === "definition" ? "تعریف" : variant === "important" ? "اہم نکتہ" : "دہرائی";
+  const defaultTitle =
+    variant === "definition" ? t("definition") : variant === "important" ? t("important") : t("revision");
   return (
     <aside className={`rounded-md border-s-4 border ${s.wrap} px-4 py-3`}>
       <p className={`mb-1 flex items-center gap-2 text-base font-bold ${s.title}`}>

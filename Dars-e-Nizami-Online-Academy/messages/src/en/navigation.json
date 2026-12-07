@@ -1,0 +1,61 @@
+{
+  "skipToContent": "Skip to main content",
+  "mainMenu": "Main menu",
+  "mobileMenu": "Mobile menu",
+  "openMenu": "Open menu",
+  "searchAria": "Search",
+  "languageSwitcher": "Interface language",
+  "items": {
+    "home": "Home",
+    "about": "About the Academy",
+    "curricula": "Dars-e-Nizami Curricula",
+    "subjects": "Islamic Sciences",
+    "library": "Library",
+    "teachers": "Teachers",
+    "resources": "Learning Resources",
+    "contact": "Contact"
+  },
+  "account": {
+    "login": "Sign in",
+    "register": "Register",
+    "logout": "Sign out",
+    "logoutAs": "Sign out ({name})",
+    "dashboard": "Dashboard"
+  },
+  "mobileExtras": {
+    "myDashboard": "My dashboard",
+    "myStudyLibrary": "My study library",
+    "myNotes": "My notes",
+    "myVocabulary": "Saved vocabulary",
+    "adminDashboard": "Admin dashboard"
+  },
+  "mobileSearch": "Search…",
+  "footer": {
+    "education": "Education",
+    "students": "Students",
+    "institution": "Institution",
+    "legal": "Policies",
+    "items": {
+      "programmes": "Curriculum programmes",
+      "subjects": "Islamic Sciences",
+      "library": "Library",
+      "faq": "Frequently asked questions",
+      "search": "Search",
+      "studentDashboard": "Student dashboard",
+      "myStudyLibrary": "My study library",
+      "myNotes": "My notes",
+      "myVocabulary": "Saved vocabulary",
+      "loginRegister": "Sign in / Register",
+      "about": "About the Academy",
+      "teachers": "Teachers",
+      "resources": "Learning Resources",
+      "contact": "Contact",
+      "privacy": "Privacy policy",
+      "terms": "Terms of use",
+      "academicDisclaimer": "Academic disclaimer"
+    },
+    "copyright": "© <year>2026</year> Dars-e-Nizami Online Academy — all rights reserved.",
+    "intro": "A complete online religious educational institution — following the Ahl-e-Sunnat wal-Jama'at (Barelvi) tradition, with Arabic classical texts and their Urdu translations."
+  },
+  "breadcrumbs": "Breadcrumb trail"
+}

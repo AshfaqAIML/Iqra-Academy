@@ -1,54 +1,47 @@
 "use client";
 
 import { useState } from "react";
-import { useRouter } from "next/navigation";
+import { useLocale, useTranslations } from "next-intl";
+import { pickName, pickTitle } from "@/i18n/content";
+import { useRouter } from "@/i18n/navigation";
+import { apiErrorMessage } from "@/lib/api-error";
 
 /**
  * Curriculum creation forms (Prompt 6 §2): stage, year, class,
  * subject-to-year assignment, book-to-subject assignment and prerequisites —
  * all through the real admin APIs. Existing rows are never silently
- * overwritten (duplicate errors surface from the API).
+ * overwritten (duplicate errors surface from the API). Interface labels are
+ * localised; the Urdu record fields remain RTL content surfaces.
  */
 
 export interface FormYear {
   id: string;
   yearNumber: number;
   titleUr: string;
+  titleEn?: string | null;
   stageId: string | null;
-  mappings: { id: string; subjectId: string; subjectNameUr: string }[];
+  mappings: { id: string; subjectId: string; subjectNameUr: string; subjectNameEn?: string | null }[];
 }
 export interface FormStage {
   id: string;
   stageKey: string;
   titleUr: string;
+  titleEn?: string | null;
 }
 export interface FormSubject {
   id: string;
   nameUr: string;
+  nameEn?: string | null;
 }
 export interface FormBook {
   id: string;
   titleUr: string;
+  titleEn?: string | null;
 }
 
 type Tab = "stage" | "year" | "class" | "subject" | "book" | "prereq";
 
-const TABS: { key: Tab; label: string }[] = [
-  { key: "stage", label: "مرحلہ" },
-  { key: "year", label: "تعلیمی سال" },
-  { key: "class", label: "کلاس" },
-  { key: "subject", label: "مضمون" },
-  { key: "book", label: "کتاب" },
-  { key: "prereq", label: "پیش نصابی" },
-];
-
-const STAGE_KEYS = [
-  { key: "PREPARATORY", label: "تعدیب (Preparatory)" },
-  { key: "PRIMARY", label: "ابتدائی (Primary)" },
-  { key: "SECONDARY", label: "ثانوی (Secondary)" },
-  { key: "ALIMIYYAH", label: "عالمیت (Alimiyyah)" },
-  { key: "FAZILAT", label: "فضیلت (Fazilat)" },
-];
+const STAGE_KEYS = ["PREPARATORY", "PRIMARY", "SECONDARY", "ALIMIYYAH", "FAZILAT"] as const;
 
 export function CurriculumForms({
   programId,
@@ -65,7 +58,19 @@ export function CurriculumForms({
   subjects: FormSubject[];
   books: FormBook[];
 }) {
+  const locale = useLocale();
   const router = useRouter();
+  const t = useTranslations("admin.curriculum.form");
+  const tCommon = useTranslations("admin.common");
+  const tErrors = useTranslations("errors");
+  const tabs: { key: Tab; label: string }[] = [
+    { key: "stage", label: t("tabs.stage") },
+    { key: "year", label: t("academicYear") },
+    { key: "class", label: t("tabs.class") },
+    { key: "subject", label: t("tabs.subject") },
+    { key: "book", label: tCommon("bookLabel") },
+    { key: "prereq", label: t("tabs.prereq") },
+  ];
   const [tab, setTab] = useState<Tab>("stage");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -85,7 +90,13 @@ export function CurriculumForms({
   const [prereq, setPrereq] = useState({ mappingId: "", prerequisiteMappingId: "", noteUr: "" });
 
   const allMappings = years.flatMap((y) =>
-    y.mappings.map((m) => ({ ...m, yearLabel: `سال ${y.yearNumber} — ${m.subjectNameUr}` })),
+    y.mappings.map((m) => ({
+      ...m,
+      yearLabel: t("mappingOption", {
+        number: y.yearNumber,
+        subject: pickName(locale, { nameUr: m.subjectNameUr, nameEn: m.subjectNameEn }),
+      }),
+    })),
   );
 
   const call = async (url: string, method: string, body: unknown, successMessage: string) => {
@@ -100,13 +111,13 @@ export function CurriculumForms({
       });
       const data = await res.json();
       if (!res.ok || !data.ok) {
-        setError(data.errorUr ?? data.error ?? "محفوظ نہیں ہوا");
+        setError(apiErrorMessage(data) ?? tErrors("network"));
         return;
       }
       setSuccess(successMessage);
       router.refresh();
     } catch {
-      setError("رابطہ ناکام رہا");
+      setError(tErrors("network"));
     } finally {
       setBusy(false);
     }
@@ -115,22 +126,23 @@ export function CurriculumForms({
   const input =
     "w-full rounded-md border border-line bg-surface-raised px-3 py-2 text-base focus:border-primary focus:outline-none";
   const label = "block text-sm font-bold";
+  const urduInput = `${input} font-urdu`;
 
   return (
     <section className="rounded-lg border border-line bg-surface-raised p-5 shadow-card">
-      <h2 className="text-lg font-bold text-primary">نصابی تشکیل</h2>
+      <h2 className="text-lg font-bold text-primary">{t("title")}</h2>
       <div className="mt-3 flex flex-wrap gap-2" role="tablist">
-        {TABS.map((t) => (
+        {tabs.map((tItem) => (
           <button
-            key={t.key}
+            key={tItem.key}
             role="tab"
-            aria-selected={tab === t.key}
-            onClick={() => setTab(t.key)}
+            aria-selected={tab === tItem.key}
+            onClick={() => setTab(tItem.key)}
             className={`rounded-full px-4 py-1.5 text-sm font-bold ${
-              tab === t.key ? "bg-primary text-on-primary" : "bg-surface-alt text-ink hover:bg-primary/10"
+              tab === tItem.key ? "bg-primary text-on-primary" : "bg-surface-alt text-ink hover:bg-primary/10"
             }`}
           >
-            {t.label}
+            {tItem.label}
           </button>
         ))}
       </div>
@@ -155,45 +167,49 @@ export function CurriculumForms({
               "/api/admin/curriculum/stages",
               "POST",
               { programId, ...stage, orderIndex: stages.length + 1 },
-              "نیا مرحلہ بن گیا",
+              t("success.stage"),
             );
           }}
         >
           <label className="space-y-1">
-            <span className={label}>مرحلہ کی کلید</span>
+            <span className={label}>{t("fields.stageKey")}</span>
             <select
               className={input}
               value={stage.stageKey}
               onChange={(e) => setStage((s) => ({ ...s, stageKey: e.target.value }))}
             >
               {STAGE_KEYS.map((k) => (
-                <option key={k.key} value={k.key}>
-                  {k.label}
+                <option key={k} value={k}>
+                  {t(`stages.${k}`)}
                 </option>
               ))}
             </select>
           </label>
           <label className="space-y-1">
-            <span className={label}>عنوان (اردو)</span>
+            <span className={label}>{t("fields.titleUr")}</span>
             <input
               required
               minLength={3}
-              className={input}
+              dir="rtl"
+              lang="ur"
+              className={urduInput}
               value={stage.titleUr}
               onChange={(e) => setStage((s) => ({ ...s, titleUr: e.target.value }))}
             />
           </label>
           <label className="space-y-1 md:col-span-1">
-            <span className={label}>تفصیل</span>
+            <span className={label}>{t("fields.description")}</span>
             <input
-              className={input}
+              dir="rtl"
+              lang="ur"
+              className={urduInput}
               value={stage.descriptionUr}
               onChange={(e) => setStage((s) => ({ ...s, descriptionUr: e.target.value }))}
             />
           </label>
           <div className="md:col-span-3">
             <button disabled={busy} className="rounded-md bg-primary px-5 py-2 font-bold text-on-primary hover:bg-primary-soft disabled:opacity-50">
-              مرحلہ بنائیں
+              {t("buttons.createStage")}
             </button>
           </div>
         </form>
@@ -214,12 +230,12 @@ export function CurriculumForms({
                 stageId: year.stageId || undefined,
                 focusUr: year.focusUr || undefined,
               },
-              "نیا تعلیمی سال بن گیا",
+              t("success.year"),
             );
           }}
         >
           <label className="space-y-1">
-            <span className={label}>سال نمبر</span>
+            <span className={label}>{t("fields.yearNumber")}</span>
             <input
               required
               type="number"
@@ -231,41 +247,45 @@ export function CurriculumForms({
             />
           </label>
           <label className="space-y-1">
-            <span className={label}>عنوان</span>
+            <span className={label}>{t("fields.title")}</span>
             <input
               required
               minLength={2}
-              className={input}
+              dir="rtl"
+              lang="ur"
+              className={urduInput}
               value={year.titleUr}
               onChange={(e) => setYear((y) => ({ ...y, titleUr: e.target.value }))}
             />
           </label>
           <label className="space-y-1">
-            <span className={label}>مرحلہ</span>
+            <span className={label}>{t("fields.stage")}</span>
             <select
               className={input}
               value={year.stageId}
               onChange={(e) => setYear((y) => ({ ...y, stageId: e.target.value }))}
             >
-              <option value="">— کوئی نہیں —</option>
+              <option value="">{tCommon("noneOption")}</option>
               {stages.map((s) => (
                 <option key={s.id} value={s.id}>
-                  {s.titleUr}
+                  {pickTitle(locale, s)}
                 </option>
               ))}
             </select>
           </label>
           <label className="space-y-1">
-            <span className={label}>نصابی مرکز</span>
+            <span className={label}>{t("fields.focus")}</span>
             <input
-              className={input}
+              dir="rtl"
+              lang="ur"
+              className={urduInput}
               value={year.focusUr}
               onChange={(e) => setYear((y) => ({ ...y, focusUr: e.target.value }))}
             />
           </label>
           <div className="md:col-span-4">
             <button disabled={busy} className="rounded-md bg-primary px-5 py-2 font-bold text-on-primary hover:bg-primary-soft disabled:opacity-50">
-              سال بنائیں
+              {t("buttons.createYear")}
             </button>
           </div>
         </form>
@@ -284,38 +304,40 @@ export function CurriculumForms({
                 nameUr: cls.nameUr,
                 sectionLabel: cls.sectionLabel || undefined,
               },
-              "نئی کلاس بن گئی",
+              t("success.class"),
             );
           }}
         >
           <label className="space-y-1">
-            <span className={label}>تعلیمی سال</span>
+            <span className={label}>{t("academicYear")}</span>
             <select
               required
               className={input}
               value={cls.academicYearId}
               onChange={(e) => setCls((c) => ({ ...c, academicYearId: e.target.value }))}
             >
-              <option value="">— منتخب کریں —</option>
+              <option value="">{tCommon("selectPrompt")}</option>
               {years.map((y) => (
                 <option key={y.id} value={y.id}>
-                  {y.yearNumber}. {y.titleUr}
+                  {y.yearNumber}. {pickTitle(locale, y)}
                 </option>
               ))}
             </select>
           </label>
           <label className="space-y-1">
-            <span className={label}>کلاس کا نام</span>
+            <span className={label}>{t("fields.className")}</span>
             <input
               required
               minLength={2}
-              className={input}
+              dir="rtl"
+              lang="ur"
+              className={urduInput}
               value={cls.nameUr}
               onChange={(e) => setCls((c) => ({ ...c, nameUr: e.target.value }))}
             />
           </label>
           <label className="space-y-1">
-            <span className={label}>سیکشن</span>
+            <span className={label}>{t("fields.section")}</span>
             <input
               className={input}
               value={cls.sectionLabel}
@@ -324,7 +346,7 @@ export function CurriculumForms({
           </label>
           <div className="md:col-span-3">
             <button disabled={busy} className="rounded-md bg-primary px-5 py-2 font-bold text-on-primary hover:bg-primary-soft disabled:opacity-50">
-              کلاس بنائیں
+              {t("buttons.createClass")}
             </button>
           </div>
         </form>
@@ -345,53 +367,55 @@ export function CurriculumForms({
                 learningHours: Number(mapping.learningHours) || undefined,
                 assessmentRequirementsUr: mapping.assessmentRequirementsUr || undefined,
               },
-              "مضمون سال سے منسلک ہو گیا",
+              t("success.subject"),
             );
           }}
         >
           <label className="space-y-1">
-            <span className={label}>تعلیمی سال</span>
+            <span className={label}>{t("academicYear")}</span>
             <select
               required
               className={input}
               value={mapping.academicYearId}
               onChange={(e) => setMapping((m) => ({ ...m, academicYearId: e.target.value }))}
             >
-              <option value="">— منتخب کریں —</option>
+              <option value="">{tCommon("selectPrompt")}</option>
               {years.map((y) => (
                 <option key={y.id} value={y.id}>
-                  {y.yearNumber}. {y.titleUr}
+                  {y.yearNumber}. {pickTitle(locale, y)}
                 </option>
               ))}
             </select>
           </label>
           <label className="space-y-1">
-            <span className={label}>علم</span>
+            <span className={label}>{tCommon("subjectLabel")}</span>
             <select
               required
               className={input}
               value={mapping.subjectId}
               onChange={(e) => setMapping((m) => ({ ...m, subjectId: e.target.value }))}
             >
-              <option value="">— منتخب کریں —</option>
+              <option value="">{tCommon("selectPrompt")}</option>
               {subjects.map((s) => (
                 <option key={s.id} value={s.id}>
-                  {s.nameUr}
+                  {pickName(locale, s)}
                 </option>
               ))}
             </select>
           </label>
           <label className="space-y-1 md:col-span-2">
-            <span className={label}>مقاصد (اردو)</span>
+            <span className={label}>{t("fields.objectivesUr")}</span>
             <textarea
               rows={2}
-              className={input}
+              dir="rtl"
+              lang="ur"
+              className={`${input} font-urdu`}
               value={mapping.objectivesUr}
               onChange={(e) => setMapping((m) => ({ ...m, objectivesUr: e.target.value }))}
             />
           </label>
           <label className="space-y-1">
-            <span className={label}>تعلیمی گھنٹے</span>
+            <span className={label}>{t("fields.learningHours")}</span>
             <input
               type="number"
               min={1}
@@ -402,16 +426,18 @@ export function CurriculumForms({
             />
           </label>
           <label className="space-y-1">
-            <span className={label}>جانچ</span>
+            <span className={label}>{t("fields.assessment")}</span>
             <input
-              className={input}
+              dir="rtl"
+              lang="ur"
+              className={urduInput}
               value={mapping.assessmentRequirementsUr}
               onChange={(e) => setMapping((m) => ({ ...m, assessmentRequirementsUr: e.target.value }))}
             />
           </label>
           <div className="md:col-span-2">
             <button disabled={busy} className="rounded-md bg-primary px-5 py-2 font-bold text-on-primary hover:bg-primary-soft disabled:opacity-50">
-              مضمون منسلک کریں
+              {t("buttons.linkSubject")}
             </button>
           </div>
         </form>
@@ -426,19 +452,19 @@ export function CurriculumForms({
               "/api/admin/curriculum/mappings/book",
               "POST",
               { subjectMappingId: bookMap.mappingId, bookId: bookMap.bookId, objectivesUr: bookMap.scopeUr },
-              "کتاب مضمون کے نصاب سے منسلک ہو گئی",
+              t("success.book"),
             );
           }}
         >
           <label className="space-y-1">
-            <span className={label}>مضمونی نقشہ</span>
+            <span className={label}>{t("fields.subjectMapping")}</span>
             <select
               required
               className={input}
               value={bookMap.mappingId}
               onChange={(e) => setBookMap((b) => ({ ...b, mappingId: e.target.value }))}
             >
-              <option value="">— منتخب کریں —</option>
+              <option value="">{tCommon("selectPrompt")}</option>
               {allMappings.map((m) => (
                 <option key={m.id} value={m.id}>
                   {m.yearLabel}
@@ -447,32 +473,34 @@ export function CurriculumForms({
             </select>
           </label>
           <label className="space-y-1">
-            <span className={label}>کتاب</span>
+            <span className={label}>{tCommon("bookLabel")}</span>
             <select
               required
               className={input}
               value={bookMap.bookId}
               onChange={(e) => setBookMap((b) => ({ ...b, bookId: e.target.value }))}
             >
-              <option value="">— منتخب کریں —</option>
+              <option value="">{tCommon("selectPrompt")}</option>
               {books.map((b) => (
                 <option key={b.id} value={b.id}>
-                  {b.titleUr}
+                  {pickTitle(locale, b)}
                 </option>
               ))}
             </select>
           </label>
           <label className="space-y-1">
-            <span className={label}>دائرہ مطالعہ</span>
+            <span className={label}>{t("fields.scope")}</span>
             <input
-              className={input}
+              dir="rtl"
+              lang="ur"
+              className={urduInput}
               value={bookMap.scopeUr}
               onChange={(e) => setBookMap((b) => ({ ...b, scopeUr: e.target.value }))}
             />
           </label>
           <div className="md:col-span-3">
             <button disabled={busy} className="rounded-md bg-primary px-5 py-2 font-bold text-on-primary hover:bg-primary-soft disabled:opacity-50">
-              کتاب مقرر کریں
+              {t("buttons.assignBook")}
             </button>
           </div>
         </form>
@@ -492,19 +520,19 @@ export function CurriculumForms({
                 type: "SUBJECT",
                 noteUr: prereq.noteUr || undefined,
               },
-              "پیش نصابی رشتہ محفوظ ہو گیا",
+              t("success.prereq"),
             );
           }}
         >
           <label className="space-y-1">
-            <span className={label}>علم (جس کی شرط لگانی ہے)</span>
+            <span className={label}>{t("fields.prereqSubject")}</span>
             <select
               required
               className={input}
               value={prereq.mappingId}
               onChange={(e) => setPrereq((p) => ({ ...p, mappingId: e.target.value }))}
             >
-              <option value="">— منتخب کریں —</option>
+              <option value="">{tCommon("selectPrompt")}</option>
               {allMappings.map((m) => (
                 <option key={m.id} value={m.id}>
                   {m.yearLabel}
@@ -513,14 +541,14 @@ export function CurriculumForms({
             </select>
           </label>
           <label className="space-y-1">
-            <span className={label}>پیش نصابی علم</span>
+            <span className={label}>{t("fields.prereqPrerequisite")}</span>
             <select
               required
               className={input}
               value={prereq.prerequisiteMappingId}
               onChange={(e) => setPrereq((p) => ({ ...p, prerequisiteMappingId: e.target.value }))}
             >
-              <option value="">— منتخب کریں —</option>
+              <option value="">{tCommon("selectPrompt")}</option>
               {allMappings
                 .filter((m) => m.id !== prereq.mappingId)
                 .map((m) => (
@@ -531,16 +559,18 @@ export function CurriculumForms({
             </select>
           </label>
           <label className="space-y-1">
-            <span className={label}>نوٹ</span>
+            <span className={label}>{t("fields.note")}</span>
             <input
-              className={input}
+              dir="rtl"
+              lang="ur"
+              className={urduInput}
               value={prereq.noteUr}
               onChange={(e) => setPrereq((p) => ({ ...p, noteUr: e.target.value }))}
             />
           </label>
           <div className="md:col-span-3">
             <button disabled={busy} className="rounded-md bg-primary px-5 py-2 font-bold text-on-primary hover:bg-primary-soft disabled:opacity-50">
-              پیش نصابی محفوظ کریں
+              {t("buttons.savePrereq")}
             </button>
           </div>
         </form>

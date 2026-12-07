@@ -1,0 +1,14 @@
+{
+  "displayName": "Name",
+  "preferredLanguage": "Preferred language",
+  "languageHint": "Your current interface language is highlighted below — switching it also saves it to your profile, and it is restored the next time you sign in.",
+  "readingMode": "Reading mode",
+  "day": "Day",
+  "night": "Night",
+  "defaultProgramme": "Selected curriculum programme",
+  "noneOption": "None",
+  "preferences": "Learning preferences",
+  "preferencesPlaceholder": "Describe how you like to study…",
+  "saveChanges": "Save changes",
+  "saved": "Changes saved"
+}

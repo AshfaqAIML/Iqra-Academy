@@ -1,9 +1,11 @@
 "use client";
 
-import { useRouter } from "next/navigation";
+import { useTranslations } from "next-intl";
+import { useRouter } from "@/i18n/navigation";
 import { useState } from "react";
 import { Card, CardBody, CardHeader } from "@/components/ui/Card";
 import { ProgressBar } from "@/components/ui/ProgressBar";
+import { apiErrorMessage, apiValidationIssue } from "@/lib/api-error";
 
 export interface GoalStats {
   hasGoal: boolean;
@@ -23,6 +25,9 @@ export interface GoalStats {
  */
 export function GoalPlanner({ stats }: { stats: GoalStats }) {
   const router = useRouter();
+  const t = useTranslations("study.goal");
+  const tAuth = useTranslations("auth.register");
+  const tErrors = useTranslations("errors");
   const [daily, setDaily] = useState<string>(stats.targetLessonsPerDay?.toString() ?? "");
   const [weekly, setWeekly] = useState<string>(stats.targetLessonsPerWeek?.toString() ?? "");
   const [busy, setBusy] = useState(false);
@@ -42,13 +47,13 @@ export function GoalPlanner({ stats }: { stats: GoalStats }) {
       });
       const data = await res.json();
       if (!res.ok || !data.ok) {
-        const issue = data.issues?.[0]?.message;
-        setError(issue ? `درست نہیں: ${issue}` : (data.errorUr ?? "ہدف محفوظ نہیں ہو سکا"));
+        const issue = apiValidationIssue(data);
+        setError(issue ? tAuth("invalid", { issue }) : (apiErrorMessage(data) ?? tErrors("network")));
         return;
       }
       router.refresh();
     } catch {
-      setError("رابطہ ناکام رہا — دوبارہ کوشش کیجیے");
+      setError(tErrors("network"));
     } finally {
       setBusy(false);
     }
@@ -73,44 +78,44 @@ export function GoalPlanner({ stats }: { stats: GoalStats }) {
 
   return (
     <Card>
-      <CardHeader
-        title="اہدافِ مطالعہ"
-        description="روزانہ اور ہفتہ وار ہدف مقرر کیجیے — مطالعے کی رفتار آپ کی، موازنہ کسی سے نہیں۔"
-      />
+      <CardHeader title={t("title")} description={t("description")} />
       <CardBody className="space-y-5">
         <div className="grid grid-cols-3 gap-3 text-center">
           <div className="rounded-lg border border-line bg-surface-alt/40 px-2 py-3">
             <p className="text-3xl font-bold tabular-nums text-primary">{stats.streak}</p>
-            <p className="mt-1 text-xs leading-5 text-ink-muted">مسلسل مطالعہ (دن)</p>
+            <p className="mt-1 text-xs leading-5 text-ink-muted">{t("streak")}</p>
           </div>
           <div className="rounded-lg border border-line bg-surface-alt/40 px-2 py-3">
             <p className="text-3xl font-bold tabular-nums text-primary">{stats.todayCompleted}</p>
-            <p className="mt-1 text-xs leading-5 text-ink-muted">آج مکمل اسباق</p>
+            <p className="mt-1 text-xs leading-5 text-ink-muted">{t("todayCompleted")}</p>
           </div>
           <div className="rounded-lg border border-line bg-surface-alt/40 px-2 py-3">
             <p className="text-3xl font-bold tabular-nums text-primary">{stats.weekCompleted}</p>
-            <p className="mt-1 text-xs leading-5 text-ink-muted">اس ہفتے مکمل</p>
+            <p className="mt-1 text-xs leading-5 text-ink-muted">{t("weekCompleted")}</p>
           </div>
         </div>
 
         {stats.hasGoal && (
           <div className="space-y-3">
             {stats.targetLessonsPerDay ? (
-              <ProgressBar value={dayPct} label="آج کا ہدف" />
+              <ProgressBar value={dayPct} label={t("dailyTarget")} />
             ) : null}
             {stats.targetLessonsPerWeek ? (
-              <ProgressBar value={weekPct} label="ہفتہ وار ہدف" />
+              <ProgressBar value={weekPct} label={t("weeklyTarget")} />
             ) : null}
             <p className="text-xs leading-6 text-ink-muted">
-              کل مطالعہ: {stats.totalCompleted} اسباق · تقریباً {stats.totalMinutes} منٹ ·
-              اس ہفتے {stats.weekSessions} مرتبہ مطالعہ شروع کیا۔
+              {t("totalsLine", {
+                lessons: stats.totalCompleted,
+                minutes: stats.totalMinutes,
+                sessions: stats.weekSessions,
+              })}
             </p>
           </div>
         )}
 
         <div className="grid gap-3 sm:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_auto]">
           <label className="space-y-1.5">
-            <span className="block text-sm font-bold">روزانہ اسباق</span>
+            <span className="block text-sm font-bold">{t("dailyLessons")}</span>
             <input
               type="number"
               min={1}
@@ -118,12 +123,12 @@ export function GoalPlanner({ stats }: { stats: GoalStats }) {
               inputMode="numeric"
               value={daily}
               onChange={(e) => setDaily(e.target.value)}
-              placeholder="مثلاً 2"
+              placeholder={t("dailyPlaceholder")}
               className="w-full rounded-md border border-line bg-surface-raised px-3 py-2 text-base focus:border-primary focus:outline-none"
             />
           </label>
           <label className="space-y-1.5">
-            <span className="block text-sm font-bold">ہفتہ وار اسباق</span>
+            <span className="block text-sm font-bold">{t("weeklyLessons")}</span>
             <input
               type="number"
               min={1}
@@ -131,7 +136,7 @@ export function GoalPlanner({ stats }: { stats: GoalStats }) {
               inputMode="numeric"
               value={weekly}
               onChange={(e) => setWeekly(e.target.value)}
-              placeholder="مثلاً 12"
+              placeholder={t("weeklyPlaceholder")}
               className="w-full rounded-md border border-line bg-surface-raised px-3 py-2 text-base focus:border-primary focus:outline-none"
             />
           </label>
@@ -142,7 +147,7 @@ export function GoalPlanner({ stats }: { stats: GoalStats }) {
               onClick={save}
               className="rounded-md bg-primary px-5 py-2.5 text-base font-bold text-on-primary transition-colors hover:bg-primary-soft disabled:opacity-50"
             >
-              {busy ? "…انتظار" : stats.hasGoal ? "تجدید کیجیے" : "ہدف مقرر کیجیے"}
+              {busy ? "…" : stats.hasGoal ? t("renewGoal") : t("setGoal")}
             </button>
             {stats.hasGoal && (
               <button
@@ -151,7 +156,7 @@ export function GoalPlanner({ stats }: { stats: GoalStats }) {
                 onClick={pause}
                 className="rounded-md border border-line px-3 py-2.5 text-sm hover:bg-surface-raised"
               >
-                موقوف
+                {t("pauseGoal")}
               </button>
             )}
           </div>
@@ -161,10 +166,7 @@ export function GoalPlanner({ stats }: { stats: GoalStats }) {
             {error}
           </p>
         )}
-        <p className="text-xs leading-6 text-ink-muted">
-          مسلسل مطالعہ بہت اچھی عادت ہے، مگر وقفہ اور آرام بھی تعلیم کا حصہ ہیں — تھکاوٹ میں مطالعہ چھوڑ دینا
-          کوتاہی نہیں، دانشمندی ہے۔
-        </p>
+        <p className="text-xs leading-6 text-ink-muted">{t("note")}</p>
       </CardBody>
     </Card>
   );

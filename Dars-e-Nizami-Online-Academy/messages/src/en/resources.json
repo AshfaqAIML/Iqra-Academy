@@ -1,0 +1,30 @@
+{
+  "description": "Optional learning resources — videos, study tools and supporting material. Written lessons are the primary resource.",
+  "lead": "The academy's primary teaching resource is its complete written lessons — videos and the like are only an optional aid and can never take the place of a written lesson.",
+  "toolsTitle": "Study tools (available in every lesson)",
+  "tools": {
+    "textSize": {
+      "title": "Text size and line spacing",
+      "body": "While studying, adjust the size and line spacing of the Arabic and Urdu text to suit your needs."
+    },
+    "nightMode": {
+      "title": "Night reading (Night Mode)",
+      "body": "A night reading style is available in every theme."
+    },
+    "bookmarks": {
+      "title": "Bookmarks and personal notes",
+      "body": "Bookmarks and personal notes are saved on every lesson with your account —"
+    },
+    "focus": {
+      "title": "Distraction-free reading",
+      "body": "In distraction-free mode only the text remains; everything else is hidden."
+    }
+  },
+  "videosTitle": "Video resources (optional)",
+  "videosEmptyTitle": "No video resources published yet",
+  "videosEmptyBody": "Video resources are published only after the written lessons are complete, once their correspondence with the text has been verified.",
+  "lessonsEmptyTitle": "No lessons published yet",
+  "lessonsEmptyBody": "Lessons are published in stages after review.",
+  "calloutTitle": "The difference between primary and supporting resources",
+  "calloutBody": "Written lessons are the foundation of a complete education; video is only an aid to understanding. No lesson is considered complete by watching the video alone."
+}

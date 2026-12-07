@@ -1,0 +1,64 @@
+{
+  "heroLead": "A complete online religious educational institution following the Ahl-e-Sunnat wal-Jama'at tradition, built on comprehensive written teaching — four curriculum programme families, Arabic texts with immediate Urdu translations, detailed lessons, examinations and a classical library.",
+  "ctaCurricula": "View the curricula",
+  "ctaStart": "Begin your studies",
+  "sections": {
+    "programmes": "Curriculum programmes",
+    "subjects": "Islamic Sciences",
+    "libraryFeatured": "Classical library — featured books",
+    "howLearning": "How learning works",
+    "lessons": "Published lessons",
+    "popularSubjects": "Popular subjects",
+    "resources": "Learning resources",
+    "faq": "Frequently asked questions"
+  },
+  "programmeCard": {
+    "durationYears": "{years} years",
+    "educationalYears": "{count} academic years",
+    "targetLearner": "Ideal learner:",
+    "academicLevel": "Academic level:",
+    "viewProgramme": "View programme",
+    "sevenEightTitle": "Seven / Eight-Year Dars-e-Nizami",
+    "sevenEightDuration": "7 / 8 years",
+    "sevenEightDescription": "Two independent variants on the traditional Dars-e-Nizami structure — two separate curricula within one family, each with entirely distinct years, subjects and books.",
+    "twoVariants": "Two independent variants: {a} + {b} years",
+    "eightYearVariant": "Eight-year variant",
+    "yearsAndStages": "{years} academic years · five stages",
+    "academyDesigned": "Academy-designed condensed syllabus",
+    "academyDetailed": "Academy-designed detailed syllabus",
+    "traditionalStructure": "Based on the traditional Dars-e-Nizami structure",
+    "academyStaged": "The academy's staged curriculum"
+  },
+  "libraryStats": "The library holds {books} verified classical books by {authors} authors — every book is linked to its subject.",
+  "lessonsEmpty": "Lessons are published in stages after academic and linguistic review.",
+  "readLesson": "Read the lesson",
+  "resourcesEmpty": "Written lessons are the primary resource — the selection of optional video resources is ongoing.",
+  "resourcesEmptyLink": "The full resources page is here.",
+  "faqSeeAll": "See all frequently asked questions",
+  "howItWorks": [
+    {
+      "title": "1. Study the written lessons",
+      "body": "Every lesson is a complete written study — never a brief summary. Read at your own pace, come back, and continue from where you marked."
+    },
+    {
+      "title": "2. Read the Arabic text",
+      "body": "The original Arabic text of the classical books, with full vocalisation, is the core part of every lesson."
+    },
+    {
+      "title": "3. Understand the Urdu translation",
+      "body": "Each Arabic passage is followed immediately by its Urdu translation and then a detailed explanation — the translation and the text are never separated."
+    },
+    {
+      "title": "4. Complete the exercises",
+      "body": "Every lesson ends with question-and-answer exercises — moving on without them is not considered complete study."
+    },
+    {
+      "title": "5. Sit the examinations",
+      "body": "Lesson, chapter and annual examinations confirm learning — every question with its explanation and result."
+    },
+    {
+      "title": "6. Track your progress",
+      "body": "The dashboard records real progress for every book, chapter and lesson — marked complete only from reviewed results."
+    }
+  ]
+}

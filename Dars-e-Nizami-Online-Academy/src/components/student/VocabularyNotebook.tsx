@@ -1,9 +1,10 @@
 "use client";
 
-import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { useTranslations } from "next-intl";
+import { Link, useRouter } from "@/i18n/navigation";
 import { useState } from "react";
 import { StudyItemRemoval } from "@/components/student/StudyItemRemoval";
+import { apiErrorMessage, apiValidationIssue } from "@/lib/api-error";
 
 export interface VocabRow {
   id: string;
@@ -25,9 +26,12 @@ export interface LessonOption {
   bookTitleUr: string | null;
 }
 
+/** Grammatical categories of Arabic grammar — scholarly terminology kept
+ *  as recorded (the stored value IS the Urdu grammatical term). */
 const GRAMMATICAL_CATEGORIES = ["اسم", "فعل", "حرف", "ضمیر", "اسم فاعل", "اسم مفعول", "مصدر", "مبالغہ", "صفت مشبہہ"];
 
-/** Prompt 8 §6 — the Arabic vocabulary notebook (add, edit, remove). */
+/** Prompt 8 §6 — the Arabic vocabulary notebook (add, edit, remove).
+ *  Saved words are user content (Arabic/Urdu) and are never translated. */
 export function VocabularyNotebook({
   initialRows,
   lessons,
@@ -36,6 +40,10 @@ export function VocabularyNotebook({
   lessons: readonly LessonOption[];
 }) {
   const router = useRouter();
+  const t = useTranslations("vocabulary");
+  const tStudy = useTranslations("study");
+  const tCommon = useTranslations("common");
+  const tErrors = useTranslations("errors");
   const [rows, setRows] = useState<readonly VocabRow[]>(initialRows);
   const [form, setForm] = useState({
     wordAr: "",
@@ -73,8 +81,8 @@ export function VocabularyNotebook({
       });
       const data = await res.json();
       if (!res.ok || !data.ok) {
-        const issue = data.issues?.[0]?.message;
-        setError(issue ? `درست نہیں: ${issue}` : (data.errorUr ?? "محفوظ نہیں ہوا"));
+        const issue = apiValidationIssue(data);
+        setError(issue ? t("invalid", { issue }) : (apiErrorMessage(data) ?? tErrors("network")));
         return;
       }
       setForm({
@@ -104,7 +112,7 @@ export function VocabularyNotebook({
       };
       setRows((rs) => [mapped, ...rs.filter((r) => r.id !== mapped.id)]);
     } catch {
-      setError("رابطہ ناکام رہا — دوبارہ کوشش کیجیے");
+      setError(tErrors("network"));
     } finally {
       setBusy(false);
     }
@@ -128,7 +136,7 @@ export function VocabularyNotebook({
     <div className="space-y-8">
       {/* ---- add / edit form ---- */}
       <div className="rounded-lg border border-line bg-surface-raised p-5 shadow-card">
-        <h2 className="text-lg font-bold text-primary">{editing ? "لفظ میں ترمیم" : "نیا لفظ محفوظ کیجیے"}</h2>
+        <h2 className="text-lg font-bold text-primary">{editing ? t("editTitle") : t("newTitle")}</h2>
         <form
           onSubmit={(e) => {
             e.preventDefault();
@@ -137,56 +145,58 @@ export function VocabularyNotebook({
           className="mt-4 grid gap-4 sm:grid-cols-2"
         >
           <label className="space-y-1.5">
-            <span className="block text-sm font-bold">عربی لفظ *</span>
+            <span className="block text-sm font-bold">{t("wordAr")}</span>
             <input
               dir="rtl"
               lang="ar"
               required
               value={form.wordAr}
               onChange={(e) => setForm((f) => ({ ...f, wordAr: e.target.value }))}
-              placeholder="مثلاً: عِلْم"
+              placeholder={t("wordPlaceholder")}
               className={`${field} font-arabic`}
             />
           </label>
           <label className="space-y-1.5">
-            <span className="block text-sm font-bold">اردو معنی *</span>
+            <span className="block text-sm font-bold">{t("meaningUr")}</span>
             <input
+              dir="rtl"
+              lang="ur"
               required
               value={form.meaningUr}
               onChange={(e) => setForm((f) => ({ ...f, meaningUr: e.target.value }))}
-              placeholder="مثلاً: علم، جاننا"
-              className={field}
+              placeholder={t("meaningUrPlaceholder")}
+              className={`${field} font-urdu`}
             />
           </label>
           <label className="space-y-1.5">
-            <span className="block text-sm font-bold">انگریزی معنی (اختیاری)</span>
+            <span className="block text-sm font-bold">{t("meaningEn")}</span>
             <input
               dir="ltr"
               value={form.meaningEn}
               onChange={(e) => setForm((f) => ({ ...f, meaningEn: e.target.value }))}
-              placeholder="e.g. knowledge"
+              placeholder={t("meaningEnPlaceholder")}
               className={`${field} font-latin`}
             />
           </label>
           <label className="space-y-1.5">
-            <span className="block text-sm font-bold">جذر (حروفِ مادہ)</span>
+            <span className="block text-sm font-bold">{t("rootLetters")}</span>
             <input
               dir="rtl"
               lang="ar"
               value={form.rootLetters}
               onChange={(e) => setForm((f) => ({ ...f, rootLetters: e.target.value }))}
-              placeholder="مثلاً: ع-ل-م"
+              placeholder={t("rootPlaceholder")}
               className={`${field} font-arabic`}
             />
           </label>
           <label className="space-y-1.5">
-            <span className="block text-sm font-bold">قواعدی قسم</span>
+            <span className="block text-sm font-bold">{t("grammaticalCategory")}</span>
             <select
               value={form.grammaticalCategory}
               onChange={(e) => setForm((f) => ({ ...f, grammaticalCategory: e.target.value }))}
               className={field}
             >
-              <option value="">منتخب کیجیے</option>
+              <option value="">{t("selectPlaceholder")}</option>
               {GRAMMATICAL_CATEGORIES.map((c) => (
                 <option key={c} value={c}>
                   {c}
@@ -195,13 +205,13 @@ export function VocabularyNotebook({
             </select>
           </label>
           <label className="space-y-1.5">
-            <span className="block text-sm font-bold">مآخذ سبق</span>
+            <span className="block text-sm font-bold">{t("sourceLesson")}</span>
             <select
               value={form.sourceLessonId}
               onChange={(e) => setForm((f) => ({ ...f, sourceLessonId: e.target.value }))}
               className={field}
             >
-              <option value="">کوئی نہیں</option>
+              <option value="">{t("noneOption")}</option>
               {lessons.map((l) => (
                 <option key={l.id} value={l.id}>
                   {l.titleUr}
@@ -211,12 +221,12 @@ export function VocabularyNotebook({
             </select>
           </label>
           <label className="space-y-1.5 sm:col-span-2">
-            <span className="block text-sm font-bold">ذاتی نوٹ (اختیاری)</span>
+            <span className="block text-sm font-bold">{t("personalNote")}</span>
             <textarea
               rows={2}
               value={form.personalNoteUr}
               onChange={(e) => setForm((f) => ({ ...f, personalNoteUr: e.target.value }))}
-              placeholder="مثلاً: کتاب میں کہاں آیا، یاد رکھنے کی ترکیب…"
+              placeholder={t("personalNotePlaceholder")}
               className={`${field} leading-8`}
             />
           </label>
@@ -231,7 +241,7 @@ export function VocabularyNotebook({
               disabled={busy}
               className="rounded-md bg-primary px-6 py-2.5 text-base font-bold text-on-primary transition-colors hover:bg-primary-soft disabled:opacity-50"
             >
-              {busy ? "…محفوظ ہو رہا ہے" : editing ? "ترمیم محفوظ کیجیے" : "لفظ محفوظ کیجیے"}
+              {busy ? tCommon("saving") : editing ? t("saveEdit") : t("saveNew")}
             </button>
             {editing && (
               <button
@@ -250,7 +260,7 @@ export function VocabularyNotebook({
                 }}
                 className="rounded-md border border-line px-5 py-2.5 text-base hover:bg-surface-alt"
               >
-                منسوخ
+                {tCommon("cancel")}
               </button>
             )}
           </div>
@@ -260,7 +270,7 @@ export function VocabularyNotebook({
       {/* ---- saved words ---- */}
       {rows.length === 0 ? (
         <p className="rounded-lg border border-dashed border-line px-5 py-8 text-center text-base text-ink-muted">
-          ابھی کوئی لفظ محفوظ نہیں — مطالعے میں آنے والا مشکل لفظ اوپر سے محفوظ کیجیے۔
+          {t("empty")}
         </p>
       ) : (
         <ul className="grid gap-4 sm:grid-cols-2">
@@ -273,7 +283,8 @@ export function VocabularyNotebook({
                   </p>
                   {r.rootLetters && (
                     <p className="mt-1 text-xs text-ink-muted" dir="rtl">
-                      جذر: <span lang="ar" className="font-arabic">{r.rootLetters}</span>
+                      {t("rootLabel")}{" "}
+                      <span lang="ar" className="font-arabic">{r.rootLetters}</span>
                     </p>
                   )}
                 </div>
@@ -283,29 +294,32 @@ export function VocabularyNotebook({
                     onClick={() => edit(r)}
                     className="rounded-md border border-line px-3 py-1.5 text-xs hover:bg-surface-alt"
                   >
-                    ترمیم
+                    {tCommon("edit")}
                   </button>
-                  <StudyItemRemoval endpoint="/api/vocabulary" id={r.id} labelUr="حذف" />
+                  <StudyItemRemoval endpoint="/api/vocabulary" id={r.id} label={tStudy("deleteBtn")} />
                 </div>
               </div>
-              <p className="mt-2 text-base leading-8">{r.meaningUr}</p>
+              <p dir="rtl" lang="ur" className="font-urdu mt-2 text-base leading-8">{r.meaningUr}</p>
               {r.meaningEn && (
-                <p dir="ltr" className="mt-1 text-left text-sm text-ink-muted font-latin">
+                <p dir="ltr" className="mt-1 text-start text-sm text-ink-muted font-latin">
                   {r.meaningEn}
                 </p>
               )}
               <div className="mt-3 flex flex-wrap items-center gap-2 text-xs text-ink-muted">
                 {r.grammaticalCategory && (
-                  <span className="rounded-full bg-surface-alt px-2.5 py-0.5">{r.grammaticalCategory}</span>
+                  <span className="rounded-full bg-surface-alt px-2.5 py-0.5" dir="rtl" lang="ur">{r.grammaticalCategory}</span>
                 )}
                 {r.sourceLessonTitleUr && r.sourceLessonCode && (
                   <Link href={`/read/${r.sourceLessonCode}`} className="text-accent hover:underline">
-                    مآخذ: {r.sourceLessonTitleUr} →
+                    {t("sourceLabel")}{" "}
+                    <span dir="rtl" lang="ur" className="font-urdu">{r.sourceLessonTitleUr}</span>
+                    <span aria-hidden className="rtl:hidden"> →</span>
+                    <span aria-hidden className="ltr:hidden"> ←</span>
                   </Link>
                 )}
               </div>
               {r.personalNoteUr && (
-                <p className="mt-2 rounded-md bg-surface-alt/60 px-3 py-2 text-sm leading-7 text-ink">
+                <p dir="rtl" lang="ur" className="font-urdu mt-2 rounded-md bg-surface-alt/60 px-3 py-2 text-sm leading-7 text-ink">
                   {r.personalNoteUr}
                 </p>
               )}

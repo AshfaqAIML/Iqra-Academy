@@ -1,0 +1,11 @@
+{
+  "title": "My profile",
+  "metaDescription": "Manage your account, language, theme and study preferences.",
+  "account": "Account",
+  "accountDescription": "Email and roles can only be changed by the administration",
+  "email": "Email",
+  "role": "Role",
+  "studentRole": "Student",
+  "preferences": "My preferences",
+  "preferencesDescription": "Name, language, theme and study preferences"
+}

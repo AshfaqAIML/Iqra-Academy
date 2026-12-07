@@ -1,0 +1,61 @@
+{
+  "skipToContent": "براہِ راست مواد پر جائیے",
+  "mainMenu": "مرکزی مینو",
+  "mobileMenu": "موبائل مینو",
+  "openMenu": "مینو کھولیں",
+  "searchAria": "تلاش",
+  "languageSwitcher": "انٹرفیس زبان",
+  "items": {
+    "home": "صفحۂ اول",
+    "about": "تعارفِ اکیڈمی",
+    "curricula": "درسِ نظامی کے نصاب",
+    "subjects": "علومِ اسلامیہ",
+    "library": "کتب خانہ",
+    "teachers": "اساتذہ",
+    "resources": "تعلیمی وسائل",
+    "contact": "رابطہ"
+  },
+  "account": {
+    "login": "داخل ہوں",
+    "register": "رجسٹریشن",
+    "logout": "برآمد",
+    "logoutAs": "برآمد ({name})",
+    "dashboard": "ڈیش بورڈ"
+  },
+  "mobileExtras": {
+    "myDashboard": "میرا ڈیش بورڈ",
+    "myStudyLibrary": "میری مطالعہ لائبریری",
+    "myNotes": "میرے نوٹس",
+    "myVocabulary": "محفوظ لغت",
+    "adminDashboard": "انتظامی ڈیش بورڈ"
+  },
+  "mobileSearch": "تلاش کیجیے…",
+  "footer": {
+    "education": "تعلیم",
+    "students": "طلبہ",
+    "institution": "ادارہ",
+    "legal": "قوانین و ضوابط",
+    "items": {
+      "programmes": "نصابی پروگرام",
+      "subjects": "علومِ اسلامیہ",
+      "library": "کتب خانہ",
+      "faq": "عام سوالات",
+      "search": "تلاش",
+      "studentDashboard": "طالب علم ڈیش بورڈ",
+      "myStudyLibrary": "میری مطالعہ لائبریری",
+      "myNotes": "میرے نوٹس",
+      "myVocabulary": "محفوظ لغت",
+      "loginRegister": "داخل ہوں / رجسٹریشن",
+      "about": "تعارفِ اکیڈمی",
+      "teachers": "اساتذہ",
+      "resources": "تعلیمی وسائل",
+      "contact": "رابطہ",
+      "privacy": "پرائیویسی پالیسی",
+      "terms": "شرائطِ استعمال",
+      "academicDisclaimer": "علمی وضاحت نامہ"
+    },
+    "copyright": "© <year>۲۰۲۶</year> درسِ نظامی آن لائن اکیڈمی — جملہ حقوق محفوظ ہیں۔",
+    "intro": "مکمل آن لائن دینی تعلیمی ادارہ — اہلِ سنت وجماعت کے مسلک پر، اردو تعلیم کے ساتھ عربی متون اور اردو ترجمہ۔"
+  },
+  "breadcrumbs": "راستہ"
+}

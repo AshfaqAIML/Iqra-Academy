@@ -1,0 +1,546 @@
+{
+  "nav": {
+    "root": "Admin section",
+    "dashboard": "Admin dashboard",
+    "curriculum": "Curriculum management",
+    "lessons": "Lessons management",
+    "editor": "Lesson builder",
+    "library": "Library management",
+    "reviews": "Review desk",
+    "import": "Bulk import"
+  },
+  "common": {
+    "statusLabel": "Status",
+    "statusLabelColon": "Status: ",
+    "actionsLabel": "Actions",
+    "lessonLabel": "Lesson",
+    "bookLabel": "Book",
+    "orderLabel": "Order",
+    "typeLabel": "Type",
+    "subjectLabel": "Subject",
+    "licenseLabel": "License",
+    "lessonTitleLabel": "Lesson title",
+    "selectPrompt": "— Select —",
+    "noneOption": "— None —",
+    "savedMark": "✓ Saved",
+    "yearsCount": "{count} years",
+    "status": {
+      "DRAFT": "Draft",
+      "SUBMITTED_FOR_REVIEW": "Submitted for review",
+      "ACADEMIC_REVIEW": "Academic review",
+      "LANGUAGE_REVIEW": "Language review",
+      "APPROVED": "Approved",
+      "PUBLISHED": "Published",
+      "RETIRED": "Retired"
+    },
+    "assignmentStatus": {
+      "PENDING": "Pending",
+      "ASSIGNED": "Assigned",
+      "COMPLETED": "Completed"
+    },
+    "reviewType": {
+      "ACADEMIC": "Academic review",
+      "LANGUAGE_AR": "Language review (Arabic)",
+      "LANGUAGE_UR": "Language review (Urdu)"
+    },
+    "outcome": {
+      "APPROVED": "Approved",
+      "REJECTED": "Rejected",
+      "CORRECTIONS_REQUESTED": "Corrections requested"
+    },
+    "copyright": {
+      "PUBLIC_DOMAIN": "Public domain",
+      "LICENSED": "Licensed",
+      "RESEARCHING": "Research in progress"
+    },
+    "verification": {
+      "VERIFIED": "Verified",
+      "RESEARCHING": "Research in progress",
+      "PENDING": "Under review"
+    },
+    "authority": {
+      "INSTITUTIONAL": "Institutional",
+      "ACADEMY_DESIGNED": "Academy-designed"
+    }
+  },
+  "dashboard": {
+    "title": "Admin dashboard",
+    "description": "Live figures from the academy database, content statuses, the review queue and quick actions.",
+    "loading": "Loading the dashboard…",
+    "deniedTitle": "Access restricted",
+    "deniedBody": "This area is for authorised staff only. Please sign in and try again — permission is verified on the server, not only on the page.",
+    "lead": "These figures come directly from the academy database. Content can only reach the «complete» state after scholarly and linguistic review.",
+    "stats": {
+      "programmes": "Curriculum programmes",
+      "programmesHint": "four families — five variants",
+      "years": "Academic years",
+      "yearsHint": "across all programmes",
+      "subjects": "Subjects",
+      "subjectsHint": "scholarly catalogue",
+      "books": "Books",
+      "booksHint": "verified authors",
+      "chapters": "Chapters",
+      "chaptersHint": "within curriculum books",
+      "lessons": "Lessons",
+      "lessonsHint": "total records",
+      "published": "Published lessons",
+      "publishedHint": "after full review",
+      "draft": "Draft lessons",
+      "draftHint": "under writing",
+      "awaitingReview": "Awaiting review",
+      "awaitingReviewHint": "academic/language review",
+      "students": "Enrolled students",
+      "studentsHint": "active enrolments",
+      "teachers": "Active teachers",
+      "teachersHint": "teaching role",
+      "exams": "Examination statistics",
+      "examsHint": "{count} attempts (average score)"
+    },
+    "statuses": {
+      "title": "Content statuses",
+      "description": "Nothing becomes «published» without verification and review",
+      "inReviewLabel": "Academic & language review",
+      "note": "Content pipeline: draft → submitted for review → academic review → language review → approved → published. A published lesson cannot be changed — a correction creates a new version."
+    },
+    "bySubject": {
+      "title": "Lessons by subject",
+      "description": "The subjects with the most content",
+      "empty": "No lessons recorded yet.",
+      "note": "Lesson count per subject (top 8 subjects)."
+    },
+    "quickActions": {
+      "title": "Quick actions",
+      "editor": "Create a lesson"
+    },
+    "recent": {
+      "title": "Recent lessons",
+      "caption": "The database’s latest writing — every change becomes a version."
+    }
+  },
+  "curriculum": {
+    "title": "Curriculum management",
+    "description": "An administrative view of curriculum programmes, versions and source records.",
+    "lead": "Five permanent programmes, their active curriculum versions and each curriculum’s source record. Teaching objectives, hours, examinations and subject maps are managed from each programme’s page.",
+    "programmesSection": "Curriculum programmes",
+    "fields": {
+      "academicYears": "Academic years",
+      "subjects": "Subjects",
+      "prescribedBooks": "Prescribed books",
+      "totalHours": "Total hours",
+      "version": "Version",
+      "authority": "Curriculum type",
+      "verification": "Verification status"
+    },
+    "manage": "Manage curriculum",
+    "sources": {
+      "title": "Source & verification records",
+      "sourceWithYear": "Source: {publication} ({year})",
+      "sourceOnly": "Source: {publication}",
+      "institutionalRecordLabel": "Institutional record:"
+    },
+    "comparePrefix": "The public comparison is available on",
+    "compareLink": "this page",
+    "compareSuffix": ".",
+    "pageTitle": "Curriculum management — {title}",
+    "detail": {
+      "lead": "{count} academic years — manage objectives, books, hours, examinations and completion criteria.",
+      "viewPublic": "View public page",
+      "viewDocument": "Curriculum document"
+    },
+    "form": {
+      "title": "Curriculum creation",
+      "academicYear": "Academic year",
+      "tabs": {
+        "stage": "Stage",
+        "class": "Class",
+        "subject": "Subject",
+        "prereq": "Prerequisite"
+      },
+      "stages": {
+        "PREPARATORY": "Preparatory (Ta’dib)",
+        "PRIMARY": "Primary",
+        "SECONDARY": "Secondary",
+        "ALIMIYYAH": "Alimiyyah",
+        "FAZILAT": "Fazilat"
+      },
+      "fields": {
+        "stageKey": "Stage key",
+        "titleUr": "Title (Urdu)",
+        "description": "Description",
+        "yearNumber": "Year number",
+        "title": "Title",
+        "stage": "Stage",
+        "focus": "Curriculum focus",
+        "className": "Class name",
+        "section": "Section",
+        "objectivesUr": "Objectives (Urdu)",
+        "learningHours": "Learning hours",
+        "assessment": "Assessment",
+        "subjectMapping": "Subject mapping",
+        "scope": "Scope of study",
+        "prereqSubject": "Subject (to which the prerequisite applies)",
+        "prereqPrerequisite": "Prerequisite subject",
+        "note": "Note"
+      },
+      "buttons": {
+        "createStage": "Create stage",
+        "createYear": "Create year",
+        "createClass": "Create class",
+        "linkSubject": "Link subject",
+        "assignBook": "Assign book",
+        "savePrereq": "Save prerequisite"
+      },
+      "success": {
+        "stage": "New stage created",
+        "year": "New academic year created",
+        "class": "New class created",
+        "subject": "Subject linked to the year",
+        "book": "Book linked to the subject’s curriculum",
+        "prereq": "Prerequisite relationship saved"
+      },
+      "mappingOption": "Year {number} — {subject}"
+    },
+    "yearEditor": {
+      "saveYear": "Save year",
+      "objectives": "Annual objectives",
+      "revisionUnits": "Revision units",
+      "examinations": "Internal and annual examinations",
+      "completionCriteria": "Completion criteria",
+      "totalHours": "Total learning hours",
+      "mappingsHeading": "Subject mappings ({count})",
+      "booksPrefix": "Books: ",
+      "objectivesShort": "Objectives",
+      "hours": "Hours",
+      "assessment": "Assessment"
+    }
+  },
+  "lessons": {
+    "title": "Lessons management",
+    "description": "The lesson list, publication statuses, order and the creation of new lessons.",
+    "loading": "Loading lessons…",
+    "lead": "Creating a new lesson, the order number and the publication pipeline: draft → submitted for review → academic review → language review → approved → published. Every save creates a new version.",
+    "sectionHeading": "Lessons ({count})",
+    "caption": "The lesson records in the database — open one to edit.",
+    "openEditor": "Open editor",
+    "codeLabel": "Code",
+    "viewPublic": "View public page",
+    "editorTitle": "Lesson editor",
+    "editorDescription": "Writing blocks, order, versions and the publication pipeline.",
+    "editorLoading": "Loading the editor…",
+    "form": {
+      "title": "New lesson",
+      "lessonCode": "Lesson code (uppercase letters and -)",
+      "chapterOptional": "Chapter (optional)",
+      "orderIndex": "Order number",
+      "submit": "Create lesson",
+      "success": "New lesson created — open it in the editor and write the blocks"
+    }
+  },
+  "editor": {
+    "title": "Lesson builder",
+    "description": "A structured block editor — Arabic text, Urdu translation, explanation and exercises.",
+    "crumb": "Lesson editor",
+    "leadA": "A structured educational editor — the Arabic text and its Urdu translation are always separate, type-identified blocks. Saving, version history and the full review pipeline arrive in phases 3 and 6; this is the design-phase editor interface. ",
+    "leadLink": "See the result here",
+    "leadSuffix": ".",
+    "lessonDetails": "Lesson details",
+    "statusHint": "Nothing can become «published» without review.",
+    "demoStatus": {
+      "draft": "Draft",
+      "inReview": "In review",
+      "demo": "Demonstration",
+      "published": "Published"
+    },
+    "addBlockTitle": "Add a new block",
+    "addBlock": "Add block",
+    "submitForReview": "Submit for review",
+    "saveDraft": "Save draft",
+    "moveUp": "Move up",
+    "moveDown": "Move down",
+    "deleteBlock": "Delete block",
+    "kinds": {
+      "arabic": "Arabic text",
+      "explanation": "Detailed explanation",
+      "exercise": "Exercise"
+    },
+    "kindHints": {
+      "arabic": "Arabic text with its book reference — add the Urdu translation immediately below",
+      "translation": "Urdu translation of the Arabic text above",
+      "explanation": "Detailed explanation in Urdu, with examples and clarifications",
+      "exercise": "A question and its answer (the answer stays hidden from students)"
+    },
+    "demo": {
+      "blockAdded": "New block added (demo — not saved)",
+      "answerPlaceholder": "Write the answer here",
+      "submitInfo": "This is a demo editor — saving and submitting for review become active in phases 3 and 6.",
+      "saveInfo": "Demo — saving arrives in phase 6"
+    },
+    "urduTranslation": "Urdu translation",
+    "blockTypes": {
+      "ARABIC_PASSAGE": "Arabic passage",
+      "URDU_TRANSLATION": "Urdu translation",
+      "EXPLANATION_UR": "Urdu explanation",
+      "EXAMPLE": "Examples",
+      "TABLE": "Table",
+      "DEFINITION": "Definition",
+      "EXERCISE": "Exercise",
+      "GLOSSARY": "Glossary",
+      "SUMMARY": "Summary",
+      "CALLOUT": "Note/Callout",
+      "FOOTNOTE": "Footnote",
+      "REFERENCE": "Scholarly reference",
+      "EDITOR_NOTE": "Editor note",
+      "VIDEO": "YouTube video",
+      "IMAGE": "Image/Diagram",
+      "ATTACHMENT": "Attachment",
+      "MATH": "Mathematical notation",
+      "NARRATORS": "Chain of narrators"
+    },
+    "sections": {
+      "TITLE": "Lesson title",
+      "INTRODUCTION": "Introduction",
+      "OBJECTIVES": "Learning objectives",
+      "PREREQUISITES": "Prior knowledge",
+      "ARABIC_TEXT": "Original Arabic text",
+      "TRANSLATION": "Urdu translation",
+      "EXPLANATION": "Detailed Urdu explanation",
+      "TERMS": "Key terms",
+      "VOCABULARY": "Vocabulary notes",
+      "ANALYSIS": "Grammar and scholarly analysis",
+      "EXAMPLES": "Examples",
+      "APPLICATIONS": "Practical applications",
+      "DISCUSSIONS": "Key scholarly discussions",
+      "SUMMARY": "Lesson summary",
+      "QUESTIONS": "Questions",
+      "EXERCISES": "Exercises",
+      "REFERENCES": "References",
+      "FURTHER_READING": "Further reading",
+      "OPTIONAL_VIDEO": "Optional video"
+    },
+    "lessonCard": "Lesson",
+    "newBlock": "New block",
+    "noBlocks": "No blocks yet — add a new block from the side panel.",
+    "blockIndex": "{number}.",
+    "sectionAria": "Section",
+    "noSectionSelected": "— No section selected —",
+    "versionHistory": "Version history",
+    "noVersions": "No versions yet — the first is created on the first save.",
+    "versionLabel": "Version {number}",
+    "restoreVersion": "Restore this version",
+    "statusChanged": "Status changed",
+    "savedVersion": "Saved — version {number} created",
+    "restored": "Version {number} restored (a new version was created)",
+    "publishedWarning": "A published lesson cannot be edited directly — to correct it, first run the retirement pipeline.",
+    "calloutVariants": {
+      "note": "Note",
+      "definition": "Definition",
+      "warning": "Warning",
+      "tip": "Tip"
+    },
+    "fields": {
+      "kind": "Type",
+      "text": "Text",
+      "arabicText": "Arabic text (with full vowel marks)",
+      "sourceRef": "Reference (author/book)",
+      "volume": "Volume",
+      "page": "Page",
+      "title": "Title",
+      "titleOptional": "Title (optional)",
+      "urduExplanation": "Urdu explanation",
+      "examplesItems": "Examples — one per line: Arabic | Urdu",
+      "tableCaption": "Table caption (optional)",
+      "tableColumns": "Columns (separated by |)",
+      "tableRows": "Rows — each line: cell | cell | …",
+      "termAr": "Term (Arabic)",
+      "termUr": "Term (Urdu)",
+      "definition": "Definition",
+      "question": "Question",
+      "answerHidden": "Answer (stays hidden from students)",
+      "glossaryItems": "Glossary — one per line: Arabic | Urdu | note",
+      "summaryPoints": "Points — one point per line",
+      "citationUr": "Scholarly reference (Urdu)",
+      "urlOptional": "URL (optional)",
+      "videoId": "YouTube video ID (optional content)",
+      "imageUrl": "Image link",
+      "altUr": "Alt text (Urdu)",
+      "captionOptional": "Caption (optional)",
+      "licenseOptional": "License (optional)",
+      "fileUrl": "File link",
+      "labelUr": "Attachment label (Urdu)",
+      "notation": "Notation (left to right)",
+      "noteUrOptional": "Note (Urdu, optional)",
+      "narratorsItems": "Narrator — one per line: Arabic name | Urdu name | role (optional)",
+      "conclusionOptional": "Conclusion (optional)",
+      "correctAnswer": "Correct answer…",
+      "translationOf": "Translation of which Arabic block (order number)",
+      "blockNumber": "Block {number}"
+    }
+  },
+  "library": {
+    "title": "Library management",
+    "description": "Managing books, chapters and editions — with complete records.",
+    "loading": "Loading the library…",
+    "lead": "The complete book record: original, Urdu and English titles, author, subject, historical period, original language, copyright, verification status — plus chapters and editions (publisher, volumes, license, source).",
+    "booksHeading": "Books ({count})",
+    "booksCaption": "The list of books with author, subject and chapters",
+    "columns": {
+      "author": "Author",
+      "language": "Language",
+      "copyright": "Copyright",
+      "chapters": "Chapters",
+      "verification": "Verification",
+      "edition": "Edition",
+      "volumes": "Volumes"
+    },
+    "editionsHeading": "Recent editions ({count})",
+    "forms": {
+      "tabs": {
+        "book": "New book",
+        "chapter": "New chapter",
+        "edition": "Edition"
+      },
+      "fields": {
+        "slug": "slug (English)",
+        "titleAr": "Original title (Arabic)",
+        "titleUr": "Urdu title",
+        "titleEn": "English title",
+        "originalLanguage": "Original language",
+        "historicalPeriod": "Historical period",
+        "descriptionMin": "Description (at least 20 characters)",
+        "chapterNumber": "Chapter number",
+        "chapterTitleUr": "Chapter title (Urdu)",
+        "editionLabel": "Edition name",
+        "yearGregorian": "Year of publication (Gregorian)",
+        "yearHijri": "Year of publication (Hijri)",
+        "volumeCount": "Number of volumes",
+        "sourceReference": "Source reference",
+        "editionNotes": "Edition notes"
+      },
+      "buttons": {
+        "saveBook": "Save book",
+        "saveChapter": "Save chapter",
+        "saveEdition": "Save edition"
+      },
+      "success": {
+        "book": "New book saved",
+        "chapter": "New chapter saved",
+        "edition": "Edition saved"
+      }
+    }
+  },
+  "reviews": {
+    "title": "Review desk",
+    "description": "The academic and language review queue, the verification checklist and decisions.",
+    "loading": "Loading the review desk…",
+    "lead": "Academic and language reviews are separate — no lesson can be published without both approvals. Every decision keeps the verification checklist (quotations, translations, references, copyright) and block-anchored comments.",
+    "queueHeading": "Under review ({count})",
+    "emptyPrefix": "No review is pending at the moment — lessons can be submitted for review ",
+    "emptyLink": "from here",
+    "emptySuffix": ".",
+    "recentHeading": "Recent decisions",
+    "recentEmpty": "No decision has been recorded yet.",
+    "recentCaption": "Recent review decisions with verification marks",
+    "columns": {
+      "decision": "Decision",
+      "verifications": "Verifications",
+      "reviewer": "Reviewer"
+    },
+    "checks": {
+      "quotation": "Quotation",
+      "translation": "Translation",
+      "citation": "Citation",
+      "copyright": "Copyright"
+    },
+    "commentsCount": "{count} comments",
+    "commentTypes": {
+      "GENERAL": "General",
+      "QUOTATION_CHECK": "Arabic quotation",
+      "TRANSLATION_CHECK": "Urdu translation"
+    },
+    "form": {
+      "blockCount": "{count} blocks",
+      "checklist": "Verification checklist",
+      "checklistItems": {
+        "arabicQuotation": "Arabic quotations verified against the original sources",
+        "urduTranslation": "Urdu translations accurate word for word",
+        "citations": "Scholarly references complete and correct",
+        "copyright": "Copyright and usage permission assessed"
+      },
+      "commentType": "Comment type",
+      "blockNumber": "Block number (optional)",
+      "blockNumberPlaceholder": "e.g. 3",
+      "commentLabel": "Comment (Urdu)",
+      "commentPlaceholder": "The place where a correction is needed…",
+      "success": "The review decision has been saved",
+      "submit": "Save decision"
+    }
+  },
+  "import": {
+    "title": "Bulk import",
+    "description": "JSON import of curriculum metadata — validate first, then write.",
+    "lead": "Import the metadata of subjects, authors, books and chapters via JSON. First run the «validation run» (dry-run) — every row’s error is shown — then only valid records are written. Existing records are never silently overwritten.",
+    "kinds": {
+      "subjects": "Subjects",
+      "authors": "Authors",
+      "books": "Books",
+      "chapters": "Chapters"
+    },
+    "recordKind": "Record type",
+    "jsonLabel": "JSON records (each record is one row of data — up to 500)",
+    "fillSample": "Fill sample",
+    "invalidJson": "The JSON is not valid — please check the structure",
+    "dryRun": "Validation run (nothing is written)",
+    "commit": "Complete import",
+    "resultTitle": "Result — {mode} ({kind})",
+    "modeDryRun": "validation run",
+    "modeCommit": "import completed",
+    "total": "Total: {count}",
+    "imported": "Imported: {count}",
+    "skipped": "Existing (skipped): {count}",
+    "failed": "Failed: {count}",
+    "reportCaption": "Row-by-row import report",
+    "row": "Row",
+    "rowError": "Error",
+    "rowSkipped": "Existing — skipped",
+    "note": "Existing records are never silently overwritten — on a collision the record is «skipped»."
+  },
+  "roles": {
+    "SUPER_ADMIN": "Super Administrator",
+    "ACADEMIC_DIRECTOR": "Academic Director",
+    "CURRICULUM_ADMIN": "Curriculum Administrator",
+    "SUBJECT_AUTHOR": "Subject Author",
+    "ARABIC_PROOFREADER": "Arabic Proofreader",
+    "URDU_EDITOR": "Urdu Editor",
+    "ACADEMIC_REVIEWER": "Academic Reviewer",
+    "TEACHER": "Teacher",
+    "STUDENT": "Student"
+  },
+  "permissions": {
+    "users.view": "View users",
+    "users.manage": "Manage users (roles and status)",
+    "curriculum.create": "Create curriculum",
+    "curriculum.update": "Update curriculum",
+    "curriculum.delete": "Delete curriculum",
+    "subject.create": "Add subject",
+    "subject.update": "Update subject",
+    "book.create": "Add book",
+    "book.update": "Update book",
+    "book.delete": "Delete book",
+    "chapter.create": "Add chapter",
+    "chapter.update": "Update chapter",
+    "lesson.create": "Write lessons",
+    "lesson.update": "Edit lessons",
+    "lesson.delete": "Delete lessons",
+    "lesson.publish": "Publish lessons",
+    "video.create": "Add video resources",
+    "video.delete": "Delete video resources",
+    "enrollment.manage": "Manage enrolments",
+    "progress.view.others": "View students’ progress",
+    "exam.create": "Create examinations",
+    "exam.grade": "Grade examinations",
+    "review.assign": "Assign reviews",
+    "review.academic": "Academic review",
+    "review.language": "Language review",
+    "audit.view": "View the audit log"
+  }
+}

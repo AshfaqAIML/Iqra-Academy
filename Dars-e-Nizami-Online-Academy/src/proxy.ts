@@ -1,31 +1,55 @@
+import createMiddleware from "next-intl/middleware";
 import { NextResponse, type NextRequest } from "next/server";
+import { routing } from "@/i18n/routing";
 
 /**
- * Protected routes — cookie-presence gate for UX (redirect to /login).
- * The REAL authorization happens server-side: every API route handler
- * enforces requirePermission/requireUser, and /admin pages re-check the
- * session server-side (defense in depth — never only frontend conditions).
- * (Next 16 proxy convention — formerly middleware.)
+ * Next 16 proxy (formerly middleware) — two composed concerns:
+ *
+ * 1. Locale routing (next-intl): adds/normalises the /ur|/en prefix on every
+ *    page path, preserves the current path and negotiates the locale
+ *    (NEXT_LOCALE cookie → Accept-Language → default ur). §1, §6, §7.
+ *
+ * 2. Private-area session gate (cookie presence for UX only — the REAL
+ *    authorization happens server-side in every API route handler and admin
+ *    page; defense in depth). Private paths are detected WITH or WITHOUT the
+ *    locale prefix; unauthenticated visits go to the locale-aware /login
+ *    with a ?next= return path.
  */
+
+const handleI18nRouting = createMiddleware(routing);
+
+const PRIVATE_PREFIXES = ["/admin", "/dashboard", "/study", "/vocabulary", "/notes", "/profile"];
+
+/** Path without its /ur|/en prefix (empty prefix → unchanged). */
+function stripLocale(pathname: string): string {
+  const match = /^\/(ur|en)(\/|$)/.exec(pathname);
+  return match ? pathname.slice(match[0].length - 1) || "/" : pathname;
+}
+
 export function proxy(request: NextRequest) {
-  const hasSession = request.cookies.has("dna_session");
-  if (!hasSession) {
-    const url = request.nextUrl.clone();
-    url.pathname = "/login";
-    url.searchParams.set("next", request.nextUrl.pathname);
-    return NextResponse.redirect(url);
+  const { pathname } = request.nextUrl;
+  const hasLocalePrefix = /^\/(ur|en)(\/|$)/.test(pathname);
+  const barePath = stripLocale(pathname);
+  const isPrivate = PRIVATE_PREFIXES.some(
+    (p) => barePath === p || barePath.startsWith(`${p}/`),
+  );
+
+  if (isPrivate && !request.cookies.has("dna_session")) {
+    // Gate private areas only once the locale prefix is present; unprefixed
+    // private paths are first normalised by the locale routing redirect.
+    if (hasLocalePrefix) {
+      const locale = pathname.split("/")[1];
+      const url = request.nextUrl.clone();
+      url.pathname = `/${locale}/login`;
+      url.searchParams.set("next", pathname);
+      return NextResponse.redirect(url);
+    }
   }
-  return NextResponse.next();
+
+  return handleI18nRouting(request);
 }
 
 export const config = {
-  matcher: [
-    "/admin/:path*",
-    // Prompt 8 §8 — private student areas need a session for anything to show
-    "/dashboard/:path*",
-    "/study/:path*",
-    "/vocabulary/:path*",
-    "/notes/:path*",
-    "/profile/:path*",
-  ],
+  // Everything except API routes, Next internals and files with extensions.
+  matcher: ["/((?!api|_next|_vercel|.*\\..*).*)"],
 };

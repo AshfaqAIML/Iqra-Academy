@@ -1,8 +1,9 @@
 "use client";
 
 import { useEffect, type ReactNode } from "react";
+import { useTranslations } from "next-intl";
 
-/** Accessible modal dialog (RTL). */
+/** Accessible modal dialog — direction follows the interface locale (§3). */
 export function Modal({
   open,
   onClose,
@@ -16,6 +17,7 @@ export function Modal({
   children: ReactNode;
   footer?: ReactNode;
 }) {
+  const t = useTranslations("common");
   useEffect(() => {
     if (!open) return;
     const onKey = (e: KeyboardEvent) => {
@@ -43,7 +45,7 @@ export function Modal({
           <button
             type="button"
             onClick={onClose}
-            aria-label="بند کریں"
+            aria-label={t("close")}
             className="grid size-9 place-items-center rounded-md text-ink-muted hover:bg-surface-alt"
           >
             <span aria-hidden>✕</span>

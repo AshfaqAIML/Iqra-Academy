@@ -703,3 +703,21 @@
 2026-12-07 02:35:48.001 UTC [1655] LOG:  checkpoint complete: time: wrote 91 buffers (0.6%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=9.136 s, sync=0.001 s, total=9.136 s; sync files=71, longest=0.001 s, average=0.000 s; distance=114 kB, estimate=4900 kB; lsn=0/1639E610, redo lsn=0/1639E580
 2026-12-07 02:40:38.097 UTC [1655] LOG:  checkpoint starting: time
 2026-12-07 02:40:45.011 UTC [1655] LOG:  checkpoint complete: time: wrote 69 buffers (0.4%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=6.914 s, sync=0.001 s, total=6.914 s; sync files=65, longest=0.001 s, average=0.000 s; distance=146 kB, estimate=4424 kB; lsn=0/163C2DF0, redo lsn=0/163C2D98
+2026-12-07 02:55:44.295 UTC [13843] ERROR:  column "descriptionEn" does not exist at character 377
+2026-12-07 02:55:44.295 UTC [13843] HINT:  Perhaps you meant to reference the column "CurriculumProgram.descriptionUr".
+2026-12-07 02:55:44.295 UTC [13843] STATEMENT:  SELECT (SELECT count(*) FROM "Book") total_books, (SELECT count(*) FROM "Book" WHERE "titleEn" IS NOT NULL AND "titleEn" <> $$\$$) books_en, (SELECT count(*) FROM "Author") authors, (SELECT count(*) FROM "Author" WHERE "nameEn" IS NOT NULL AND "nameEn" <> $$\$$) authors_en, (SELECT count(*) FROM "CurriculumProgram") programs, (SELECT count(*) FROM "CurriculumProgram" WHERE "descriptionEn" IS NOT NULL) programs_desc_en, (SELECT count(*) FROM "Subject") subjects;
+2026-12-07 02:55:44.298 UTC [13843] LOG:  could not receive data from client: Connection reset by peer
+2026-12-07 02:55:44.344 UTC [13853] ERROR:  column "titleEn" does not exist at character 19
+2026-12-07 02:55:44.344 UTC [13853] HINT:  Perhaps you meant to reference the column "AcademicStage.titleUr".
+2026-12-07 02:55:44.344 UTC [13853] STATEMENT:  SELECT "titleUr", "titleEn" FROM "AcademicStage" ORDER BY "orderIndex";
+2026-12-07 02:55:44.346 UTC [13853] LOG:  could not receive data from client: Connection reset by peer
+2026-12-07 03:12:37.826 UTC [14374] ERROR:  syntax error at or near "\" at character 61
+2026-12-07 03:12:37.826 UTC [14374] STATEMENT:  SELECT "familyKey","titleUr","titleEn","left(\"descriptionUr\",60) AS descr,"recognitionStatusUr" FROM "CurriculumProgram" ORDER BY "familyKey","variantKey";
+2026-12-07 03:17:33.170 UTC [1655] LOG:  checkpoint starting: fast force wait
+2026-12-07 03:17:33.171 UTC [1655] LOG:  checkpoint complete: fast force wait: wrote 4 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.001 s; sync files=5, longest=0.001 s, average=0.000 s; distance=6679 kB, estimate=6679 kB; lsn=0/16A48C10, redo lsn=0/16A48BB8
+2026-12-07 03:17:33.494 UTC [1655] LOG:  checkpoint starting: fast force wait
+2026-12-07 03:17:33.495 UTC [1655] LOG:  checkpoint complete: fast force wait: wrote 4 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 1 recycled; write=0.001 s, sync=0.001 s, total=0.001 s; sync files=5, longest=0.001 s, average=0.000 s; distance=6676 kB, estimate=6679 kB; lsn=0/170CDFF8, redo lsn=0/170CDFA0
+2026-12-07 03:22:33.589 UTC [1655] LOG:  checkpoint starting: time
+2026-12-07 03:22:38.600 UTC [1655] LOG:  checkpoint complete: time: wrote 50 buffers (0.3%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=5.011 s, sync=0.001 s, total=5.011 s; sync files=33, longest=0.001 s, average=0.001 s; distance=332 kB, estimate=6044 kB; lsn=0/17121098, redo lsn=0/17121040
+2026-12-07 03:47:33.989 UTC [1655] LOG:  checkpoint starting: time
+2026-12-07 03:47:34.095 UTC [1655] LOG:  checkpoint complete: time: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.102 s, sync=0.001 s, total=0.106 s; sync files=1, longest=0.001 s, average=0.001 s; distance=3 kB, estimate=5440 kB; lsn=0/17122070, redo lsn=0/17122018

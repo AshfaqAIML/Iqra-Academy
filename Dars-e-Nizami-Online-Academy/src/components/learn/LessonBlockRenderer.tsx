@@ -1,4 +1,5 @@
 import type { LessonBlock } from "@/lib/types";
+import { useTranslations } from "next-intl";
 import {
   ArabicTextBlock,
   UrduTranslationBlock,
@@ -70,6 +71,12 @@ function RtlTable({
 
 /** Renders the structured lesson blocks — Arabic and Urdu ALWAYS paired. */
 export function LessonBlockRenderer({ blocks }: { blocks: readonly LessonBlock[] }) {
+  const t = useTranslations("reader");
+  // License-status labels are interface; the attachment itself is content.
+  const licenseLabels: Record<string, string> = {
+    PUBLIC_DOMAIN: t("licensePublicDomain"),
+    LICENSED: t("licenseLicensed"),
+  };
   // Exercise numbering derived up front — render stays pure.
   const exerciseNumbers = new Map<number, number>();
   let n = 0;
@@ -195,10 +202,10 @@ export function LessonBlockRenderer({ blocks }: { blocks: readonly LessonBlock[]
                 <span>📎 {block.labelUr}</span>
                 <span className="text-xs font-normal text-ink-muted">
                   {block.licenseStatus === "PUBLIC_DOMAIN"
-                    ? "عام — ڈاؤنلوڈ کی اجازت"
+                    ? licenseLabels.PUBLIC_DOMAIN
                     : block.licenseStatus === "LICENSED"
-                      ? "لائسنس یافتہ — ذاتی مطالعہ"
-                      : "حقوق کی تحقیق جاری"}
+                      ? licenseLabels.LICENSED
+                      : t("licenseResearching")}
                 </span>
               </a>
             );

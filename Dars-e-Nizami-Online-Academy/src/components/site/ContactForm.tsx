@@ -1,10 +1,18 @@
 "use client";
 
 import { useState } from "react";
-import { CONTACT_TOPICS } from "@/data/site";
+import { useTranslations } from "next-intl";
+import { apiErrorMessage } from "@/lib/api-error";
 
-/** Public contact form — posts to /api/contact (rate-limited, validated). */
+/** Topic keys accepted by the /api/contact schema (labels from the dictionary). */
+const TOPIC_KEYS = ["ADMISSIONS", "CURRICULUM", "TEACHING", "TECHNICAL", "GENERAL"] as const;
+
+/** Public contact form — posts to /api/contact (rate-limited, validated).
+ *  The select's value always stays the raw topic KEY sent to the API;
+ *  only the displayed label follows the interface locale. */
 export function ContactForm() {
+  const t = useTranslations("contact");
+  const tErrors = useTranslations("errors");
   const [form, setForm] = useState({
     name: "",
     email: "",
@@ -34,14 +42,13 @@ export function ContactForm() {
       });
       const data = await res.json();
       if (!res.ok || !data.ok) {
-        const issue = data.issues?.[0]?.message;
-        setError(issue ? `درست نہیں: ${issue}` : (data.errorUr ?? "پیغام بھیجا نہیں جا سکا"));
+        setError(apiErrorMessage(data) ?? tErrors("network"));
         return;
       }
       setReference(data.data.reference);
       setForm({ name: "", email: "", topic: "GENERAL", subjectUr: "", bodyUr: "" });
     } catch {
-      setError("رابطہ ناکام رہا — دوبارہ کوشش کیجیے");
+      setError(tErrors("network"));
     } finally {
       setBusy(false);
     }
@@ -54,9 +61,9 @@ export function ContactForm() {
         className="rounded-lg border border-success/40 bg-success/5 px-6 py-8 text-center"
       >
         <p className="text-3xl text-success">✓</p>
-        <h2 className="mt-2 text-xl font-bold text-primary">پیغام موصول ہو گیا</h2>
+        <h2 className="mt-2 text-xl font-bold text-primary">{t("success.title")}</h2>
         <p className="mt-2 text-base leading-8 text-ink-muted">
-          آپ کے پیغام کا حوالہ نمبر:{" "}
+          {t("success.reference")}{" "}
           <span dir="ltr" className="font-latin font-bold text-ink">
             {reference}
           </span>
@@ -66,7 +73,7 @@ export function ContactForm() {
           onClick={() => setReference(null)}
           className="mt-4 rounded-md bg-primary px-5 py-2 text-base font-bold text-on-primary hover:bg-primary-soft"
         >
-          نیا پیغام بھیجیے
+          {t("success.new")}
         </button>
       </div>
     );
@@ -79,7 +86,7 @@ export function ContactForm() {
     >
       <div className="grid gap-4 sm:grid-cols-2">
         <label className="space-y-1.5">
-          <span className="block text-base font-bold">نام</span>
+          <span className="block text-base font-bold">{t("form.name")}</span>
           <input
             type="text"
             required
@@ -89,7 +96,7 @@ export function ContactForm() {
           />
         </label>
         <label className="space-y-1.5">
-          <span className="block text-base font-bold">ای میل</span>
+          <span className="block text-base font-bold">{t("form.email")}</span>
           <input
             type="email"
             required
@@ -101,21 +108,21 @@ export function ContactForm() {
         </label>
       </div>
       <label className="block space-y-1.5">
-        <span className="block text-base font-bold">موضوعِ رابطہ</span>
+        <span className="block text-base font-bold">{t("form.topic")}</span>
         <select
           value={form.topic}
           onChange={set("topic")}
           className="w-full rounded-md border border-line bg-surface-raised px-3 py-2 text-base focus:border-primary focus:outline-none"
         >
-          {CONTACT_TOPICS.map((t) => (
-            <option key={t.key} value={t.key}>
-              {t.labelUr}
+          {TOPIC_KEYS.map((key) => (
+            <option key={key} value={key}>
+              {t(`topics.${key}`)}
             </option>
           ))}
         </select>
       </label>
       <label className="block space-y-1.5">
-        <span className="block text-base font-bold">سرخی</span>
+        <span className="block text-base font-bold">{t("form.subject")}</span>
         <input
           type="text"
           required
@@ -125,7 +132,7 @@ export function ContactForm() {
         />
       </label>
       <label className="block space-y-1.5">
-        <span className="block text-base font-bold">پیغام</span>
+        <span className="block text-base font-bold">{t("form.body")}</span>
         <textarea
           required
           rows={6}
@@ -144,7 +151,7 @@ export function ContactForm() {
         disabled={busy}
         className="rounded-md bg-primary px-6 py-2.5 text-base font-bold text-on-primary transition-colors hover:bg-primary-soft disabled:opacity-50"
       >
-        {busy ? "…بھیجا جا رہا ہے" : "پیغام بھیجیے"}
+        {busy ? t("form.sending") : t("form.submit")}
       </button>
     </form>
   );

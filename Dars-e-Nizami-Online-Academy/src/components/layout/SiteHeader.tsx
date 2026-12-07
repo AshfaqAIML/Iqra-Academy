@@ -1,10 +1,12 @@
 "use client";
 
-import Link from "next/link";
-import { usePathname, useRouter } from "next/navigation";
+import { useLocale, useTranslations } from "next-intl";
+import { Link, usePathname, useRouter } from "@/i18n/navigation";
 import { useEffect, useState } from "react";
 import { NAV_ITEMS } from "@/data/site";
 import { ThemeSwitcher } from "@/components/theme/ThemeSwitcher";
+import { LanguageSwitcher } from "@/components/layout/LanguageSwitcher";
+import { useNavLabel } from "@/components/layout/navLabels";
 
 interface Me {
   displayName: string;
@@ -15,15 +17,30 @@ function LogoMark() {
   return (
     <span
       aria-hidden
-      className="grid size-9 place-items-center rounded-md border border-accent/70 bg-primary text-accent-strong text-xl font-bold"
+      className="grid size-9 place-items-center rounded-md border border-accent/70 bg-primary text-xl font-bold text-accent-strong font-urdu"
     >
       د
     </span>
   );
 }
 
+function NavLink({ item, className, active }: { item: (typeof NAV_ITEMS)[number]; className?: string; active?: boolean }) {
+  const label = useNavLabel(item);
+  return (
+    <Link
+      href={item.href}
+      aria-current={active ? "page" : undefined}
+      className={className}
+    >
+      {label}
+    </Link>
+  );
+}
+
 export function SiteHeader() {
-  const pathname = usePathname();
+  const locale = useLocale();
+  const t = useTranslations("navigation");
+  const tMeta = useTranslations("meta");
   const router = useRouter();
   const [open, setOpen] = useState(false);
   const [me, setMe] = useState<Me | null>(null);
@@ -35,12 +52,13 @@ export function SiteHeader() {
       .then((r) => r.json())
       .then((d) => {
         if (!cancelled && d?.ok && d?.data?.user) setMe(d.data.user);
+        else if (!cancelled) setMe(null);
       })
       .catch(() => {});
     return () => {
       cancelled = true;
     };
-  }, [pathname]);
+  }, []);
 
   const logout = async () => {
     await fetch("/api/auth/logout", { method: "POST" });
@@ -51,6 +69,7 @@ export function SiteHeader() {
 
   // Close the drawer when the route changes (derived during render — the
   // documented pattern for adjusting state on prop change, no effect needed).
+  const pathname = usePathname();
   const [prevPath, setPrevPath] = useState(pathname);
   if (prevPath !== pathname) {
     setPrevPath(pathname);
@@ -60,13 +79,23 @@ export function SiteHeader() {
   const isActive = (href: string) =>
     href === "/" ? pathname === "/" : pathname.startsWith(href);
 
+  // Brand: the interface-language name first, the other language underneath.
+  const brandPrimary = tMeta("title");
+  const brandSecondary = tMeta("titleAlt");
+  const secondaryFont = locale === "en" ? "font-urdu" : "font-latin";
+
+  const navClass = (active: boolean) =>
+    `rounded-md px-3 py-2 text-base transition-colors hover:bg-white/10 ${
+      active ? "bg-white/10 text-accent-strong" : ""
+    }`;
+
   return (
     <header className="site-header sticky top-0 z-40 border-b border-line/40 bg-primary-deep text-header-ink shadow-raised">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-4">
         <div className="flex items-center gap-3">
           <button
             type="button"
-            aria-label="مینو کھولیں"
+            aria-label={t("openMenu")}
             aria-expanded={open}
             onClick={() => setOpen((v) => !v)}
             className="grid size-10 place-items-center rounded-md hover:bg-white/10 xl:hidden"
@@ -76,41 +105,31 @@ export function SiteHeader() {
           <Link href="/" className="flex items-center gap-2.5">
             <LogoMark />
             <span className="text-lg leading-tight">
-              درسِ نظامی آن لائن اکیڈمی
-              <span className="block text-xs opacity-70 font-latin tracking-wide">
-                Dars-e-Nizami Online Academy
-              </span>
+              {brandPrimary}
+              <span className={`block text-xs opacity-70 tracking-wide ${secondaryFont}`}>{brandSecondary}</span>
             </span>
           </Link>
         </div>
 
         {/* 8-item nav needs the full desktop width — the hamburger serves
             tablet sizes (responsive mobile navigation, Prompt 4 §1). */}
-        <nav aria-label="مرکزی مینو" className="hidden items-center gap-1 xl:flex">
+        <nav aria-label={t("mainMenu")} className="hidden items-center gap-1 xl:flex">
           {NAV_ITEMS.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              aria-current={isActive(item.href) ? "page" : undefined}
-              className={`rounded-md px-3 py-2 text-base transition-colors hover:bg-white/10 ${
-                isActive(item.href) ? "bg-white/10 text-accent-strong" : ""
-              }`}
-            >
-              {item.label}
-            </Link>
+            <NavLink key={item.href} item={item} className={navClass(isActive(item.href))} active={isActive(item.href)} />
           ))}
         </nav>
 
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-1.5">
           <Link
             href="/search"
-            aria-label="تلاش"
-            title="تلاش"
+            aria-label={t("searchAria")}
+            title={t("searchAria")}
             className="grid size-10 place-items-center rounded-md text-xl hover:bg-white/10"
           >
             <span aria-hidden>⌕</span>
           </Link>
           <ThemeSwitcher compact />
+          <LanguageSwitcher authenticated={Boolean(me)} />
           {me ? (
             <div className="hidden items-center gap-2 xl:flex">
               <Link
@@ -124,14 +143,14 @@ export function SiteHeader() {
                 href="/dashboard"
                 className="rounded-md border border-white/20 px-3 py-1.5 text-sm hover:bg-white/10"
               >
-                ڈیش بورڈ
+                {t("account.dashboard")}
               </Link>
               <button
                 type="button"
                 onClick={logout}
                 className="rounded-md border border-white/20 px-3 py-1.5 text-sm hover:bg-white/10"
               >
-                برآمد
+                {t("account.logout")}
               </button>
             </div>
           ) : (
@@ -139,7 +158,7 @@ export function SiteHeader() {
               href="/login"
               className="hidden rounded-md bg-accent px-4 py-1.5 text-base font-bold text-white hover:bg-accent-strong md:block"
             >
-              داخل ہوں
+              {t("account.login")}
             </Link>
           )}
         </div>
@@ -147,32 +166,30 @@ export function SiteHeader() {
 
       {open && (
         <div className="border-t border-white/10 bg-primary-deep xl:hidden">
-          <nav aria-label="موبائل مینو" className="mx-auto grid max-w-6xl gap-1 px-4 py-4">
+          <nav aria-label={t("mobileMenu")} className="mx-auto grid max-w-6xl gap-1 px-4 py-4">
             {NAV_ITEMS.map((item) => (
-              <Link
+              <NavLink
                 key={item.href}
-                href={item.href}
+                item={item}
                 className={`rounded-md px-3 py-2.5 text-base ${
                   isActive(item.href) ? "bg-white/10 text-accent-strong" : "hover:bg-white/10"
                 }`}
-              >
-                {item.label}
-              </Link>
+              />
             ))}
             <Link href="/dashboard" className="rounded-md px-3 py-2.5 text-base hover:bg-white/10">
-              میرا ڈیش بورڈ
+              {t("mobileExtras.myDashboard")}
             </Link>
             <Link href="/study" className="rounded-md px-3 py-2.5 text-base hover:bg-white/10">
-              میری مطالعہ لائبریری
+              {t("mobileExtras.myStudyLibrary")}
             </Link>
             <Link href="/notes" className="rounded-md px-3 py-2.5 text-base hover:bg-white/10">
-              میرے نوٹس
+              {t("mobileExtras.myNotes")}
             </Link>
             <Link href="/vocabulary" className="rounded-md px-3 py-2.5 text-base hover:bg-white/10">
-              محفوظ لغت
+              {t("mobileExtras.myVocabulary")}
             </Link>
             <Link href="/admin" className="rounded-md px-3 py-2.5 text-base hover:bg-white/10">
-              انتظامی ڈیش بورڈ
+              {t("mobileExtras.adminDashboard")}
             </Link>
             {me ? (
               <button
@@ -180,15 +197,15 @@ export function SiteHeader() {
                 onClick={logout}
                 className="rounded-md bg-white/10 px-3 py-2.5 text-start text-base"
               >
-                برآمد ({me.displayName})
+                {t("account.logoutAs", { name: me.displayName })}
               </button>
             ) : (
               <>
                 <Link href="/login" className="rounded-md bg-accent px-3 py-2.5 text-base font-bold text-white">
-                  داخل ہوں
+                  {t("account.login")}
                 </Link>
                 <Link href="/register" className="rounded-md px-3 py-2.5 text-base hover:bg-white/10">
-                  رجسٹریشن
+                  {t("account.register")}
                 </Link>
               </>
             )}
@@ -196,15 +213,15 @@ export function SiteHeader() {
               <input
                 name="q"
                 type="search"
-                placeholder="تلاش کیجیے…"
-                aria-label="تلاش"
+                placeholder={t("mobileSearch")}
+                aria-label={t("searchAria")}
                 className="min-w-0 flex-1 rounded-md border border-white/20 bg-white/10 px-3 py-2 text-base text-header-ink placeholder:text-header-ink/50 focus:border-accent focus:outline-none"
               />
               <button
                 type="submit"
                 className="rounded-md bg-primary px-4 py-2 text-base text-on-primary"
               >
-                تلاش
+                {t("searchAria")}
               </button>
             </form>
           </nav>

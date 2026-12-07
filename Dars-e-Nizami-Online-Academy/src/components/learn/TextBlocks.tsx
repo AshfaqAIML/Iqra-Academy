@@ -1,7 +1,10 @@
+import { useLocale, useTranslations } from "next-intl";
+
 /**
  * Arabic source block — Naskh typography, full diacritics, RTL, with its
  * source attribution line. The Urdu translation is ALWAYS rendered
- * immediately underneath via <UrduTranslationBlock>.
+ * immediately underneath via <UrduTranslationBlock>. Content blocks keep
+ * their own script direction and language in every interface locale (§4).
  */
 export function ArabicTextBlock({ text, source }: { text: string; source?: string }) {
   return (
@@ -18,15 +21,19 @@ export function ArabicTextBlock({ text, source }: { text: string; source?: strin
 
 /** Urdu translation — visually paired with the Arabic block above it. */
 export function UrduTranslationBlock({ text }: { text: string }) {
+  const t = useTranslations("reader");
+  const locale = useLocale();
   return (
     <div dir="rtl" lang="ur" className="rounded-lg border-s-4 border-accent/60 bg-surface-raised px-5 py-4 -mt-1 shadow-card">
-      <p className="mb-1 text-xs font-bold text-accent">اردو ترجمہ</p>
+      <p className="mb-1 text-xs font-bold text-accent" dir={locale === "en" ? "ltr" : "rtl"}>
+        {t("urduTranslation")}
+      </p>
       <p className="font-urdu urdu-passage text-ink">{text}</p>
     </div>
   );
 }
 
-/** Detailed Urdu explanation of the passage above. */
+/** Detailed Urdu explanation of the passage above (content block). */
 export function ExplanationBlock({
   title = "تفصیلی تشریح",
   text,
@@ -45,7 +52,7 @@ export function ExplanationBlock({
   );
 }
 
-/** Editor's note — clearly distinguished commentary. */
+/** Editor's note — clearly distinguished commentary (content block). */
 export function EditorNoteBlock({ text }: { text: string }) {
   return (
     <aside dir="rtl" lang="ur" className="rounded-md border border-dashed border-ink-muted/40 bg-surface-alt/40 px-4 py-3 text-base leading-8 text-ink-muted">

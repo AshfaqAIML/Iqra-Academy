@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState, type ReactNode } from "react";
+import { useTranslations } from "next-intl";
 import { useTheme } from "@/components/theme/ThemeProvider";
 import { Modal } from "@/components/ui/Modal";
 import { useToast } from "@/components/ui/Toast";
@@ -16,8 +17,9 @@ import {
 /**
  * The lesson reader shell — the platform's most carefully designed surface.
  * Controls: adjustable text size, adjustable line height, night reading,
- * distraction-free mode, print, bookmark and personal note. Study state is
- * local in this phase (see lib/progress.ts).
+ * distraction-free mode, print, bookmark and personal note. All reader
+ * chrome is interface (translated); the lesson content passed as children
+ * keeps its own language. Study state is local in this phase (lib/progress).
  */
 export function ReaderShell({
   slug,
@@ -32,6 +34,8 @@ export function ReaderShell({
 }) {
   const { reading, setReading } = useTheme();
   const { notify } = useToast();
+  const t = useTranslations("reader");
+  const tCommon = useTranslations("common");
   const [size, setSize] = useState(1);
   const [leading, setLeading] = useState(1);
   const [focusMode, setFocusMode] = useState(false);
@@ -65,7 +69,7 @@ export function ReaderShell({
   const onBookmark = () => {
     const added = toggleBookmark({ slug, titleUr });
     setBookmarked(added);
-    notify(added ? "سبق نشانیوں میں محفوظ ہو گیا" : "نشانی ہٹا دی گئی", "success");
+    notify(added ? t("toastBookmarked") : t("toastBookmarkRemoved"), "success");
   };
 
   const onSaveNote = () => {
@@ -73,13 +77,13 @@ export function ReaderShell({
     addNote(slug, titleUr, noteText.trim());
     setNoteText("");
     setNoteOpen(false);
-    notify("ذاتی نوٹ محفوظ ہو گیا", "success");
+    notify(t("toastNoteSaved"), "success");
   };
 
   const onMarkComplete = () => {
     markComplete(slug);
     setDone(true);
-    notify("سبق مکمل قرار دیا گیا — پیش رفت ڈیش بورڈ میں نظر آئے گی", "success");
+    notify(t("toastCompleted"), "success");
   };
 
   return (
@@ -90,7 +94,7 @@ export function ReaderShell({
           <div className="flex items-center gap-1 rounded-md border border-line bg-surface-raised p-1">
             <button
               type="button"
-              aria-label="متن چھوٹا کیجیے"
+              aria-label={t("textSmaller")}
               onClick={() => setSize((s) => Math.max(0, s - 1))}
               className="rounded px-2 py-1 text-sm hover:bg-surface-alt"
             >
@@ -101,7 +105,7 @@ export function ReaderShell({
             </span>
             <button
               type="button"
-              aria-label="متن بڑا کیجیے"
+              aria-label={t("textLarger")}
               onClick={() => setSize((s) => Math.min(3, s + 1))}
               className="rounded px-2 py-1 text-sm hover:bg-surface-alt"
             >
@@ -112,7 +116,7 @@ export function ReaderShell({
           <div className="flex items-center gap-1 rounded-md border border-line bg-surface-raised p-1">
             <button
               type="button"
-              aria-label="سطری فاصلہ کم کیجیے"
+              aria-label={t("lineHeightLess")}
               onClick={() => setLeading((l) => Math.max(0, l - 1))}
               className="rounded px-2 py-1 text-sm hover:bg-surface-alt"
             >
@@ -120,7 +124,7 @@ export function ReaderShell({
             </button>
             <button
               type="button"
-              aria-label="سطری فاصلہ بڑھائیے"
+              aria-label={t("lineHeightMore")}
               onClick={() => setLeading((l) => Math.min(2, l + 1))}
               className="rounded px-2 py-1 text-sm hover:bg-surface-alt"
             >
@@ -136,7 +140,7 @@ export function ReaderShell({
               reading === "night" ? "border-accent bg-accent/10 text-accent" : "border-line bg-surface-raised text-ink-muted hover:text-ink"
             }`}
           >
-            {reading === "night" ? "☀ روز مطالعہ" : "🌙 شب مطالعہ"}
+            {reading === "night" ? `☀ ${tCommon("dayReading")}` : `🌙 ${tCommon("nightReading")}`}
           </button>
 
           <button
@@ -147,7 +151,7 @@ export function ReaderShell({
               focusMode ? "border-accent bg-accent/10 text-accent" : "border-line bg-surface-raised text-ink-muted hover:text-ink"
             }`}
           >
-            {focusMode ? "⤢ عام مطالعہ" : "⤢ بے توجہی سے پڑھیں"}
+            {focusMode ? `⤢ ${t("regularReading")}` : `⤢ ${t("focusMode")}`}
           </button>
 
           <button
@@ -155,7 +159,7 @@ export function ReaderShell({
             onClick={() => window.print()}
             className="rounded-md border border-line bg-surface-raised px-3 py-1.5 text-sm text-ink-muted hover:text-ink"
           >
-            🖨 پرنٹ
+            🖨 {t("print")}
           </button>
 
           <span className="flex-1" aria-hidden />
@@ -168,7 +172,7 @@ export function ReaderShell({
               bookmarked ? "border-accent bg-accent/10 text-accent" : "border-line bg-surface-raised text-ink-muted hover:text-ink"
             }`}
           >
-            {bookmarked ? "★ نشانی محفوظ" : "☆ نشانی لگائیں"}
+            {bookmarked ? t("bookmarkSaved") : t("bookmarkAdd")}
           </button>
 
           <button
@@ -176,14 +180,17 @@ export function ReaderShell({
             onClick={() => setNoteOpen(true)}
             className="rounded-md border border-line bg-surface-raised px-3 py-1.5 text-sm text-ink-muted hover:text-ink"
           >
-            ✎ نوٹ
+            {t("noteButton")}
           </button>
         </div>
       </div>
 
       {/* Demo status banner — honest, per academic integrity rules */}
       <p className="reader-shell mx-auto mb-6 max-w-3xl rounded-md border border-warning/50 bg-warning/5 px-4 py-3 text-sm leading-7 text-ink-muted">
-        ⚠ {statusLabelUr}
+        ⚠{" "}
+        <span className="font-urdu" dir="rtl" lang="ur">
+          {statusLabelUr}
+        </span>
       </p>
 
       {/* Reading column */}
@@ -201,7 +208,7 @@ export function ReaderShell({
             disabled={done}
             className="rounded-md bg-primary px-6 py-3 text-base text-on-primary transition-colors hover:bg-primary-soft disabled:opacity-50"
           >
-            {done ? "✓ یہ سبق مکمل ہو گیا" : "سبق مکمل کریں"}
+            {done ? t("completedButton") : t("markComplete")}
           </button>
         </div>
       </article>
@@ -209,7 +216,7 @@ export function ReaderShell({
       <Modal
         open={noteOpen}
         onClose={() => setNoteOpen(false)}
-        title="ذاتی نوٹ — اس سبق میں"
+        title={t("noteModalTitle")}
         footer={
           <>
             <button
@@ -217,27 +224,25 @@ export function ReaderShell({
               onClick={onSaveNote}
               className="rounded-md bg-primary px-4 py-2 text-base text-on-primary hover:bg-primary-soft"
             >
-              محفوظ کیجیے
+              {tCommon("save")}
             </button>
             <button
               type="button"
               onClick={() => setNoteOpen(false)}
               className="rounded-md border border-line px-4 py-2 text-base hover:bg-surface-alt"
             >
-              منسوخ
+              {tCommon("cancel")}
             </button>
           </>
         }
       >
-        <p className="mb-2 text-sm text-ink-muted">
-          آپ کے نوٹ صرف آپ کے لیے ہیں — اکاؤنٹ کے نظام کی تکمیل تک یہ اسی براؤزر میں محفوظ رہیں گے۔
-        </p>
+        <p className="mb-2 text-sm text-ink-muted">{t("notePrivacy")}</p>
         <textarea
           value={noteText}
           onChange={(e) => setNoteText(e.target.value)}
           rows={5}
           dir="rtl"
-          placeholder="یہاں اپنا نوٹ لکھیے…"
+          placeholder={t("noteEditorPlaceholder")}
           className="w-full rounded-md border border-line bg-surface-raised px-3 py-2 text-base leading-8 focus:border-primary focus:outline-none"
         />
       </Modal>

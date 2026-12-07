@@ -1,0 +1,32 @@
+{
+  "title": "Dars-e-Nizami Curricula",
+  "description": "Four curriculum families, five independent programmes — a complete overview of the three-year, five-year, seven/eight-year and fifteen-year Dars-e-Nizami.",
+  "breadcrumb": "Curricula",
+  "lead": "Five independent programmes across four curriculum families. Each programme has its own years, subjects and books — the seven-year and eight-year curricula are selected as completely independent and separate variants.",
+  "compareCta": "View the comparison of all programmes",
+  "durationYears": "{years} years",
+  "recognitionLabel": "Curriculum classification",
+  "academicLevelLabel": "Academic level",
+  "targetLearnerLabel": "Ideal learner",
+  "viewProgramme": "View programme",
+  "compare": {
+    "title": "Curriculum comparison",
+    "description": "A complete comparison of the three-year, five-year, seven-year, eight-year and fifteen-year Dars-e-Nizami programmes — duration, entry requirements, subjects, books, depth of study, examinations and completion requirements.",
+    "breadcrumb": "Comparison",
+    "heading": "Comparison of the curriculum programmes",
+    "lead": "Four curriculum families across four durations — five independent programmes, including two separate variants of the seven/eight-year family. The seven-year and eight-year curricula are completely independent of each other: their yearly sequence, the pace of their books and the placement of the Daura-e-Hadith all differ.",
+    "tableCaption": "Detailed comparison of the five curriculum programmes",
+    "compareColumn": "Comparison",
+    "rowDuration": "Curriculum duration",
+    "rowSubjects": "Subjects (each with its own yearly sequence)",
+    "rowBooks": "Prescribed books",
+    "rowExams": "Examination structure",
+    "rowRecognition": "Academic recognition",
+    "subjectsCount": "{count} subjects",
+    "academicYearsCount": "{count} academic years",
+    "hoursCount": "{count} hours",
+    "booksSuffix": "… ({count} books)",
+    "fullDocument": "Full curriculum document for {title}",
+    "disclaimer": "All yearly outlines are currently proposed (Academy-designed) — the official classification verification of the fifteen-year curriculum published by Al-Jamiatul Ashrafiya is research in progress, and after verification the institutional version will be determined separately. No programme is called complete before a full curriculum review."
+  }
+}

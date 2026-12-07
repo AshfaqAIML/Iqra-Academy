@@ -201,13 +201,17 @@ model CurriculumProgram {
   durationYears       Int
   classification      String // INSTITUTIONAL_VERIFIED | BOARD_PRESCRIBED | ACADEMY_DESIGNED
   recognitionStatusUr String?
+  recognitionStatusEn String?
   targetLearnerUr     String? // public programme card (Prompt 4 §2)
+  targetLearnerEn     String?
   academicLevelUr     String? // public programme card (Prompt 4 §2)
+  academicLevelEn     String?
   /// Prompt 5 §Curriculum comparison rows
   entryRequirementsUr    String?
   depthOfStudyUr         String?
   completionRequirementsUr String?
   descriptionUr       String
+  descriptionEn       String? // bilingual platform: interface-level English summary
   structureStatusUr   String?
   createdAt           DateTime  @default(now())
   updatedAt           DateTime  @updatedAt
@@ -267,6 +271,7 @@ model AcademicStage {
   programId     String
   stageKey      String // PREPARATORY | PRIMARY | SECONDARY | ALIMIYYAH | FAZILAT
   titleUr       String
+  titleEn       String?
   orderIndex    Int
   descriptionUr String?
 
@@ -283,6 +288,7 @@ model AcademicYear {
   stageId              String?
   yearNumber           Int
   titleUr              String
+  titleEn              String?
   focusUr              String?
   objectivesUr         String?
   completionCriteriaUr String?

@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Link from "next/link";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 
 /**
  * Book study panel (Prompt 7 §5): search inside a book, continue where you
@@ -17,6 +18,8 @@ interface SearchHit {
 }
 
 export function BookStudyPanel({ slug, firstLessonCode }: { slug: string; firstLessonCode: string | null }) {
+  const t = useTranslations("library");
+  const tCommon = useTranslations("common");
   const [query, setQuery] = useState("");
   const [hits, setHits] = useState<SearchHit[] | null>(null);
   const [searching, setSearching] = useState(false);
@@ -70,28 +73,28 @@ export function BookStudyPanel({ slug, firstLessonCode }: { slug: string; firstL
   return (
     <div className="space-y-4">
       <div className="rounded-lg border border-line bg-surface-raised p-5 shadow-card">
-        <h3 className="mb-2 text-base font-bold text-primary">کتاب میں تلاش</h3>
+        <h3 className="mb-2 text-base font-bold text-primary">{t("searchInBook")}</h3>
         <form className="flex gap-2" onSubmit={search} role="search">
           <input
             dir="rtl"
             className={input}
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="کوئی لفظ یا جملہ تلاش کیجیے…"
-            aria-label="کتاب میں تلاش"
+            placeholder={t("searchInBookPlaceholder")}
+            aria-label={t("searchInBook")}
           />
           <button
             type="submit"
             disabled={searching}
             className="shrink-0 rounded-md bg-primary px-4 py-2 text-sm font-bold text-on-primary hover:bg-primary-soft disabled:opacity-50"
           >
-            تلاش
+            {tCommon("search")}
           </button>
         </form>
         {hits !== null && (
           <div className="mt-3 space-y-2">
             {hits.length === 0 && (
-              <p className="text-sm text-ink-muted">«{query}» اس کتاب کے شائع شدہ اسباق میں نہیں ملا۔</p>
+              <p className="text-sm text-ink-muted">{t("searchNoHits", { query })}</p>
             )}
             {hits.map((h) => (
               <Link
@@ -99,9 +102,17 @@ export function BookStudyPanel({ slug, firstLessonCode }: { slug: string; firstL
                 href={`/read/${h.uniqueLessonCode}`}
                 className="block rounded-md border border-line/70 bg-surface-alt/40 px-3 py-2 hover:border-primary/40"
               >
-                <span className="text-sm font-bold text-primary">{h.titleUr}</span>
-                {h.chapterTitleUr && <span className="ms-1 text-xs text-ink-muted">· {h.chapterTitleUr}</span>}
-                <span className="mt-0.5 block text-xs leading-6 text-ink-muted">{h.excerpt}</span>
+                <span className="text-sm font-bold text-primary font-urdu" dir="rtl" lang="ur">
+                  {h.titleUr}
+                </span>
+                {h.chapterTitleUr && (
+                  <span className="ms-1 text-xs text-ink-muted font-urdu" dir="rtl" lang="ur">
+                    · {h.chapterTitleUr}
+                  </span>
+                )}
+                <span className="mt-0.5 block text-xs leading-6 text-ink-muted font-urdu" dir="rtl" lang="ur">
+                  {h.excerpt}
+                </span>
               </Link>
             ))}
           </div>
@@ -110,30 +121,30 @@ export function BookStudyPanel({ slug, firstLessonCode }: { slug: string; firstL
 
       {progress && total > 0 && (
         <div className="rounded-lg border border-line bg-surface-raised p-5 shadow-card">
-          <h3 className="mb-2 text-base font-bold text-primary">آپ کی پیش رفت</h3>
+          <h3 className="mb-2 text-base font-bold text-primary">{t("yourProgress")}</h3>
           <div className="mb-2 h-2.5 overflow-hidden rounded-full bg-surface-alt">
             <div
               className="h-full rounded-full bg-accent transition-all"
               style={{ width: `${total ? (done / total) * 100 : 0}%` }}
-              aria-label={`${done} از ${total}`}
+              aria-label={t("progressAria", { done, total })}
             />
           </div>
-          <p className="text-sm text-ink-muted">
-            {done} از {total} اسباق مکمل
-          </p>
+          <p className="text-sm text-ink-muted">{t("lessonsCompleted", { done, total })}</p>
           {progress.lastLessonCode ? (
             <Link
               href={`/read/${progress.lastLessonCode}`}
               className="mt-3 block rounded-md bg-primary px-4 py-2 text-center text-sm font-bold text-on-primary hover:bg-primary-soft"
             >
-              جاری رکھیں: {progress.lastLessonTitleUr}
+              {t("continueReading", {
+                title: progress.lastLessonTitleUr ?? progress.lastLessonCode,
+              })}
             </Link>
           ) : firstLessonCode ? (
             <Link
               href={`/read/${firstLessonCode}`}
               className="mt-3 block rounded-md bg-primary px-4 py-2 text-center text-sm font-bold text-on-primary hover:bg-primary-soft"
             >
-              پہلا سبق پڑھیں
+              {t("readFirstLesson")}
             </Link>
           ) : null}
         </div>

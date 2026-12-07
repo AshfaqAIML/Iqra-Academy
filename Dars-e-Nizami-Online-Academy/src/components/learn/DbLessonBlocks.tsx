@@ -63,7 +63,8 @@ export function dbBlocksToRenderBlocks(
         out.push({
           kind: "callout",
           variant: "definition",
-          title: (d.termUr as unknown as string) ?? "تعریف",
+          // No recorded term → the Callout renders its translated default title.
+          title: d.termUr as unknown as string | undefined,
           text: d.text as unknown as string,
         });
         break;

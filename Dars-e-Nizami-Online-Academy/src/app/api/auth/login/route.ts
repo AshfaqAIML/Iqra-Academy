@@ -43,6 +43,9 @@ export async function POST(request: Request) {
     await audit({ actorId: user.id, action: "user.login", entityType: "User", entityId: user.id, ip });
 
     const permissions = [...new Set(user.roles.flatMap((r) => r.role.permissions.map((p) => p.permission.key)))];
+    // §6 — the account's preferred interface language travels with the
+    // response so the client can land the user in their own locale.
+    const preferredLanguage = user.profile?.preferredLanguage ?? null;
     const response: NextResponse = ok({
       user: {
         id: user.id,
@@ -51,9 +54,18 @@ export async function POST(request: Request) {
         emailVerified: Boolean(user.emailVerifiedAt),
         roles: user.roles.map((r) => r.role.key),
         permissions,
+        preferredLanguage,
       },
     });
     response.cookies.set(SESSION_COOKIE, token, sessionCookieOptions());
+    // §6 — restore the preferred locale on the next visit as well.
+    if (preferredLanguage) {
+      response.cookies.set("NEXT_LOCALE", preferredLanguage, {
+        path: "/",
+        maxAge: 31536000,
+        sameSite: "lax",
+      });
+    }
     return response;
   });
 }

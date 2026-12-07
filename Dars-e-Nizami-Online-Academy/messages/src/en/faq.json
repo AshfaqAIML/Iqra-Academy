@@ -1,0 +1,24 @@
+{
+  "description": "Frequently asked questions about Dars-e-Nizami Online Academy, with their answers.",
+  "leadIntro": "General questions about the academy, the curriculum and the teaching method. For anything further,",
+  "leadLink": "the contact page",
+  "leadTail": "is available.",
+  "items": [
+    {
+      "q": "Is this a generic LMS (learning management system)?",
+      "a": "No. This is a complete online religious educational institution — four permanent curriculum programmes, a classical book library, an examination system and a scholarly publishing structure."
+    },
+    {
+      "q": "In which language are the lessons?",
+      "a": "Urdu is the primary instructional language. The original Arabic text is preserved exactly, with its Urdu translation immediately underneath. English is supplementary, for technical terminology."
+    },
+    {
+      "q": "Will the teaching be through videos?",
+      "a": "No. Written lessons are the primary resource. YouTube videos are optional supporting aids and can never replace a complete written lesson."
+    },
+    {
+      "q": "What is the difference between the seven-year and eight-year curricula?",
+      "a": "Both are permanent, independent curricula — their years, subjects and books are separate and are selected separately. A detailed comparison is available on the curriculum pages."
+    }
+  ]
+}

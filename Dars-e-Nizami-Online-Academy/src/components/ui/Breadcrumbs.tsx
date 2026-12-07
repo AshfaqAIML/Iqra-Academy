@@ -1,14 +1,20 @@
-import Link from "next/link";
+"use client";
+
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 
 export interface Crumb {
   label: string;
   href?: string;
 }
 
-/** RTL breadcrumb trail — home first (right side), current page last. */
+/** Breadcrumb trail — the separator follows the reading direction
+ *  (RTL: ‹ pointing back, LTR: › pointing forward); home first, current
+ *  page last. Fully locale-aware links (§3). */
 export function Breadcrumbs({ items }: { items: readonly Crumb[] }) {
+  const t = useTranslations("navigation");
   return (
-    <nav aria-label="راستہ" className="mb-4">
+    <nav aria-label={t("breadcrumbs")} className="mb-4">
       <ol className="flex flex-wrap items-center gap-x-1.5 gap-y-1 text-sm text-ink-muted">
         {items.map((item, i) => {
           const last = i === items.length - 1;
@@ -24,9 +30,10 @@ export function Breadcrumbs({ items }: { items: readonly Crumb[] }) {
                 </span>
               )}
               {!last && (
-                <span aria-hidden className="text-ink-muted/60">
-                  ‹
-                </span>
+                <>
+                  <span aria-hidden className="text-ink-muted/60 rtl:inline ltr:hidden">‹</span>
+                  <span aria-hidden className="text-ink-muted/60 ltr:inline rtl:hidden">›</span>
+                </>
               )}
             </li>
           );

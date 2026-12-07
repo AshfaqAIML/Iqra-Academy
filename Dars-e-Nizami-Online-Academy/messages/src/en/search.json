@@ -1,0 +1,16 @@
+{
+  "description": "Search across the curricula, sciences, books, lessons and the Arabic and Urdu text.",
+  "lead": "Programmes, sciences, books and lessons — search works in both the Arabic and Urdu scripts.",
+  "resultCount": "{count} results for “{query}”",
+  "startTitle": "Start searching",
+  "startBody": "Type a word above — for example: Mizan-us-Sarf, Fiqh, Balagha or Dars-e-Nizami.",
+  "noneTitle": "No results found",
+  "noneBody": "Try a different search term — the curriculum structure, the book catalogue and the demo lessons are currently included in the search.",
+  "loading": "Loading search results…",
+  "types": {
+    "lesson": "Lesson",
+    "book": "Book",
+    "subject": "Subject",
+    "programme": "Curriculum programme"
+  }
+}

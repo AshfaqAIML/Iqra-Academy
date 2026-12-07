@@ -1,59 +1,84 @@
+/**
+ * Site navigation STRUCTURE (keys + hrefs only).
+ *
+ * All display labels live in the centralised dictionaries
+ * (messages/src/{en,ur}/navigation.json — §5: no hard-coded translated
+ * strings in components). Look up labels with the typed helpers in
+ * components/layout/navLabels.ts.
+ */
+
 export interface NavItem {
-  label: string;
+  key: string;
   href: string;
 }
 
 /** Primary navigation — the eight required items (Prompt 4 §1). */
 export const NAV_ITEMS: readonly NavItem[] = [
-  { label: "صفحۂ اول", href: "/" },
-  { label: "تعارفِ اکیڈمی", href: "/about" },
-  { label: "درسِ نظامی کے نصاب", href: "/curricula" },
-  { label: "علومِ اسلامیہ", href: "/subjects" },
-  { label: "کتب خانہ", href: "/library" },
-  { label: "اساتذہ", href: "/teachers" },
-  { label: "تعلیمی وسائل", href: "/resources" },
-  { label: "رابطہ", href: "/contact" },
+  { key: "home", href: "/" },
+  { key: "about", href: "/about" },
+  { key: "curricula", href: "/curricula" },
+  { key: "subjects", href: "/subjects" },
+  { key: "library", href: "/library" },
+  { key: "teachers", href: "/teachers" },
+  { key: "resources", href: "/resources" },
+  { key: "contact", href: "/contact" },
 ];
 
-export const FOOTER_SECTIONS: readonly { title: string; links: readonly NavItem[] }[] = [
+export type NavKey = (typeof NAV_ITEMS)[number]["key"];
+
+/** Footer sections — structure only; labels from navigation.footer.items. */
+export interface FooterSection {
+  titleKey: "education" | "students" | "institution" | "legal";
+  links: readonly NavItem[];
+}
+
+export const FOOTER_SECTIONS: readonly FooterSection[] = [
   {
-    title: "تعلیم",
+    titleKey: "education",
     links: [
-      { label: "نصابی پروگرام", href: "/curricula" },
-      { label: "علومِ اسلامیہ", href: "/subjects" },
-      { label: "کتب خانہ", href: "/library" },
-      { label: "عام سوالات", href: "/faq" },
-      { label: "تلاش", href: "/search" },
+      { key: "programmes", href: "/curricula" },
+      { key: "subjects", href: "/subjects" },
+      { key: "library", href: "/library" },
+      { key: "faq", href: "/faq" },
+      { key: "search", href: "/search" },
     ],
   },
   {
-    title: "طلبہ",
+    titleKey: "students",
     links: [
-      { label: "طالب علم ڈیش بورڈ", href: "/dashboard" },
-      { label: "میری مطالعہ لائبریری", href: "/study" },
-      { label: "میرے نوٹس", href: "/notes" },
-      { label: "محفوظ لغت", href: "/vocabulary" },
-      { label: "داخل ہوں / رجسٹریشن", href: "/login" },
+      { key: "studentDashboard", href: "/dashboard" },
+      { key: "myStudyLibrary", href: "/study" },
+      { key: "myNotes", href: "/notes" },
+      { key: "myVocabulary", href: "/vocabulary" },
+      { key: "loginRegister", href: "/login" },
     ],
   },
   {
-    title: "ادارہ",
+    titleKey: "institution",
     links: [
-      { label: "تعارفِ اکیڈمی", href: "/about" },
-      { label: "اساتذہ", href: "/teachers" },
-      { label: "تعلیمی وسائل", href: "/resources" },
-      { label: "رابطہ", href: "/contact" },
+      { key: "about", href: "/about" },
+      { key: "teachers", href: "/teachers" },
+      { key: "resources", href: "/resources" },
+      { key: "contact", href: "/contact" },
     ],
   },
   {
-    title: "قوانین و ضوابط",
+    titleKey: "legal",
     links: [
-      { label: "پرائیویسی پالیسی", href: "/privacy" },
-      { label: "شرائطِ استعمال", href: "/terms" },
-      { label: "علمی وضاحت نامہ", href: "/academic-disclaimer" },
+      { key: "privacy", href: "/privacy" },
+      { key: "terms", href: "/terms" },
+      { key: "academicDisclaimer", href: "/academic-disclaimer" },
     ],
   },
 ];
+
+export type FooterLinkKey = (typeof FOOTER_SECTIONS)[number]["links"][number]["key"];
+
+// ---------------------------------------------------------------------------
+// LEGACY CONTENT COPY — still consumed by pages pending their i18n migration.
+// Each consumer moves its copy into the dictionaries (messages/src/) and then
+// removes the import here; these exports are deleted once no page imports them.
+// ---------------------------------------------------------------------------
 
 export const ACADEMIC_DISCLAIMER =
   "یہ اکیڈمی اہلِ سنت وجماعت (بریلوی) مسلک پر قائم ہے۔ تمام دینی و نصابی مواد باقاعدہ علمی جائزے کے بعد شائع کیا جاتا ہے۔";

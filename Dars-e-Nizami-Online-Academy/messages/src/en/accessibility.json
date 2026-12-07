@@ -1,0 +1,8 @@
+{
+  "themeSwitcherLabel": "Visual theme",
+  "nightMode": "Switch to night reading",
+  "dayMode": "Switch to day reading",
+  "languageSwitcherLabel": "Interface language",
+  "currentLanguage": "{language} — current interface language",
+  "switchTo": "Switch the interface to {language}"
+}

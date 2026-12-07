@@ -150,6 +150,15 @@ body {
   overflow-wrap: break-word;
 }
 
+/* English interface (§3): professional Latin typography for the interface.
+   Urdu and Arabic CONTENT blocks keep their script fonts below, in every
+   locale — a student may navigate in English while reading an Arabic text
+   with its Urdu translation (§4). */
+html[lang="en"] body {
+  font-family: var(--font-inter), "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.7;
+}
+
 ::selection {
   background: var(--pk-accent);
   color: var(--pk-surface);
@@ -175,6 +184,16 @@ body {
 .font-latin {
   font-family: var(--font-inter), "Inter", system-ui, sans-serif;
   line-height: 1.6;
+}
+
+/* Content passages keep their script fonts regardless of the interface
+   locale (§4 — interface language never changes content language). */
+.urdu-passage {
+  font-family: var(--font-nastaliq), "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", serif;
+}
+
+.arabic-passage {
+  font-family: var(--font-naskh), "Noto Naskh Arabic", Amiri, Scheherazade, serif;
 }
 
 /* Latin runs inside Urdu sentences stay correctly ordered */

@@ -1,0 +1,27 @@
+{
+  "title": "Islamic Sciences",
+  "description": "The complete directory of the Islamic sciences — from the Quran to the research methodology.",
+  "breadcrumb": "Subjects",
+  "heading": "Directory of Islamic Sciences",
+  "lead": "The academy's scholarly catalogue — {count} subjects, each detailed separately year by year in every programme. No subject is considered part of a year without a curricular link.",
+  "groups": {
+    "QURAN": "Quran and Quranic Sciences",
+    "ARABIC": "Arabic Sciences",
+    "AQEEDAH": "Aqeedah and Kalam",
+    "FIQH": "Fiqh and Usul",
+    "HADITH": "Hadith and Usul",
+    "LOGIC": "Logic and Thought",
+    "HISTORY": "History and Sirah",
+    "ETHICS": "Tasawwuf and Ethics"
+  },
+  "notFoundTitle": "Subject",
+  "usedInTitle": "Programmes including this subject (proposed outline)",
+  "booksTitle": "Curriculum books ({count})",
+  "booksEmptyTitle": "The books of this subject are under research",
+  "booksEmptyBody": "The details of fully verified books will be added after the curricular stage — no book is published without verification.",
+  "lessonsTitle": "Available lessons ({count})",
+  "minutes": "{minutes} min",
+  "lessonsEmptyTitle": "No lesson has been published in this subject yet",
+  "lessonsEmptyBody": "Complete lessons are published in stages after academic and linguistic review — no lesson is considered complete without review.",
+  "lessonsEmptyAction": "Read the first published lesson — Ilm-us-Sarf"
+}

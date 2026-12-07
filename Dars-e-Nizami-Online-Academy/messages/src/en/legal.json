@@ -1,0 +1,87 @@
+{
+  "privacy": {
+    "description": "The privacy policy of Dars-e-Nizami Online Academy — how your data is kept safe.",
+    "lastUpdated": "Last updated: in force since the academy's founding — any major change will be recorded here.",
+    "sections": {
+      "dataStored": {
+        "title": "1. What information is stored",
+        "body": "On registration: your name (display name), email address and password (stored only as an Argon2id hash — the original password is never stored). During use: your own progress, personal notes, bookmarks, saved vocabulary and examination attempts — all of these are linked only to your account and are available to you alone."
+      },
+      "studentPrivacy": {
+        "title": "2. Protection of students' private information",
+        "body": "Personal notes, bookmarks, progress and results are protected at the ownership level: no other student can reach them at all. Administrators can view administrative work only under their specific permissions, and a record of sensitive actions is kept in the audit log. No student's private data is ever displayed on public pages."
+      },
+      "sessions": {
+        "title": "3. Sessions and cookies",
+        "body": "Sign-in uses an httpOnly session cookie whose underlying token is stored only on the server, in hashed form. No third-party tracking cookies are used."
+      },
+      "contactMessages": {
+        "title": "4. Contact messages",
+        "body": "A message sent through the contact form (name, email, topic and text) is stored only so that the academy's staff can reply, and it is never displayed anywhere public."
+      },
+      "noTransfer": {
+        "title": "5. No transfer of data",
+        "body": "Your educational data is never sold or supplied to any third party. Systematic backups are taken only for the purpose of data recovery."
+      },
+      "dataControl": {
+        "title": "6. View your data or have it deleted",
+        "body": "To view your account data or request its deletion, write through the contact page — a record of how requests are carried out is kept."
+      }
+    }
+  },
+  "terms": {
+    "description": "The terms of use of Dars-e-Nizami Online Academy — accounts, content and academic conduct rules.",
+    "intro": "Please read these terms before creating an account — registration signifies your agreement with them.",
+    "sections": {
+      "account": {
+        "title": "1. Account responsibility",
+        "body": "Keep your account password safe and do not share it with anyone. Responsibility for all activity on the account lies with the account holder."
+      },
+      "content": {
+        "title": "2. Use of content",
+        "body": "The academy's curricular material is intended for personal study. Commercial publication, resale or unattributed copying of the material without permission is prohibited. Full details of copyright relating to the classical texts are given on each book's page — we respect copyright fully."
+      },
+      "conduct": {
+        "title": "3. Academic conduct",
+        "body": "Dishonesty in examinations (obtaining answers improperly, using another person's account) is a violation of the academic rules, and it can result in the cancellation of attempts or the suspension of the account."
+      },
+      "curriculumAdmin": {
+        "title": "4. Curriculum administration",
+        "body": "The curricular structure may be improved over time in the light of academic reviews; the status of and references for published material remain recorded on every lesson's page."
+      },
+      "tradition": {
+        "title": "5. Bibliographies and tradition",
+        "bodyLead": "The academy follows the Ahl-e-Sunnat wal-Jama'at (Barelvi) tradition — see the",
+        "linkLabel": "academic disclaimer",
+        "bodyTail": "for further details."
+      }
+    }
+  },
+  "disclaimer": {
+    "description": "The nature of the curricula, the principles of verification, and a clear separation from any claim of recognised scholarship — the academic disclaimer.",
+    "sections": {
+      "nature": {
+        "title": "1. Honesty about the nature of the curricula",
+        "body": "The nature of the academy's curriculum programmes is stated plainly on each programme's page: any curriculum not verified by a recognised institution is labelled «academy-designed». A programme is called the curriculum of a recognised institution only when a verified reference for it exists on record."
+      },
+      "scholarship": {
+        "title": "2. Separation from claims of scholarly authority",
+        "body": "The three-year condensed programme is not a substitute for traditional scholarship and is not declared its equal. The educational scope of every programme is clear on its page — no exaggerated equivalence is ever presented."
+      },
+      "verification": {
+        "title": "3. Verification of references and texts",
+        "body": "Arabic passages are recorded only from verified editions; where the attribution to an author is traditional, it is written as tradition. Invented references, fabricated Hadith, or incorrect page and edition references are never published — academic and linguistic review is required before a lesson can be published."
+      },
+      "complete": {
+        "title": "4. What «complete» means",
+        "body": "A lesson or a book is called «complete» only when its reviewed material has been published in full. Anything under review or in draft appears together with that status — partially complete material is never presented as complete."
+      },
+      "questions": {
+        "title": "5. Questions and answers",
+        "bodyLead": "If you have a question about these academic clarifications, please send it through",
+        "linkLabel": "the contact page",
+        "bodyTail": "."
+      }
+    }
+  }
+}

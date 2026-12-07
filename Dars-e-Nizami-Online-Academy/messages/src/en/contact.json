@@ -1,0 +1,25 @@
+{
+  "description": "Contact Dars-e-Nizami Online Academy — send a message about admissions, the curriculum, teaching or technical matters.",
+  "lead": "Send a message about admissions, the curriculum, joining the teaching team or technical help. Your message will be answered at the email address you provide — the academy currently has no separate phone number.",
+  "form": {
+    "name": "Name",
+    "email": "Email",
+    "topic": "Topic",
+    "subject": "Subject line",
+    "body": "Message",
+    "submit": "Send message",
+    "sending": "Sending…"
+  },
+  "topics": {
+    "ADMISSIONS": "Admissions and programmes",
+    "CURRICULUM": "Curriculum and sciences",
+    "TEACHING": "Teaching at the academy",
+    "TECHNICAL": "Technical issue",
+    "GENERAL": "General enquiry"
+  },
+  "success": {
+    "title": "Message received",
+    "reference": "Your message reference number:",
+    "new": "Send another message"
+  }
+}

@@ -1,0 +1,1609 @@
+{
+  "about": {
+    "disclaimer": "This academy follows the Ahl-e-Sunnat wal-Jama'at (Barelvi) tradition. All religious and curricular material is published only after formal academic review.",
+    "philosophyTitle": "Educational vision",
+    "philosophy": [
+      "The Dars-e-Nizami is the traditional scholarly curriculum of the Indian subcontinent, taught for centuries in the madrasas of the Ahl-e-Sunnat. This academy aims to make that same curriculum available online in complete written form — never as brief summaries.",
+      "The core teaching method is detailed written lessons: the Arabic text is preserved exactly as it stands, with its Urdu translation recorded immediately underneath. Video resources are an optional aid — never the foundation.",
+      "The institution strictly refuses to present a fabricated syllabus, invented references or brief summaries as complete textbook lessons — only a complete, verified curriculum is published."
+    ],
+    "description": "An introduction to Dars-e-Nizami Online Academy — its purpose, teaching method, scholarly principles and curricular structure.",
+    "heroLead": "Dars-e-Nizami Online Academy is a complete online religious educational institution — not a generic learning management system (LMS). The traditional Dars-e-Nizami curriculum is presented here in complete written form: original Arabic texts, immediate Urdu translations, detailed explanations, exercises and examinations.",
+    "missionTitle": "Our mission",
+    "missionP1": "To make the scholarly heritage of the traditional madrasas of the Indian subcontinent — taught for centuries in the Dars-e-Nizami of the Ahl-e-Sunnat wal-Jama'at — available online in a complete, authentic and comprehensible form, so that every student who cannot enrol in a madrasa can still attain the same scholarly standard and arrangement.",
+    "missionP2": "Urdu is the primary instructional language. The original Arabic texts are preserved exactly as they stand, with their Urdu translation recorded immediately underneath. English is only a supplementary language.",
+    "structureTitle": "The academic structure at a glance",
+    "structure": {
+      "programmesCount": "{count} permanent curriculum programmes",
+      "programmesNote": "— three, five, seven, eight and fifteen years (the seven- and eight-year programmes are two separate variants).",
+      "subjectsCount": "{count} Islamic sciences",
+      "subjectsNote": "— a global catalogue, listed separately year by year within every programme.",
+      "booksCount": "{count} verified classical books",
+      "booksNote": "— a shared book catalogue, with each programme following its own yearly arrangement.",
+      "examsLabel": "An examination system",
+      "examsNote": "— question papers in sixteen instalments, with automatic and teacher marking."
+    },
+    "structureLink": "See the full detail on the curriculum page",
+    "disclaimerTitle": "Academic allegiance"
+  },
+  "accessibility": {
+    "themeSwitcherLabel": "Visual theme",
+    "nightMode": "Switch to night reading",
+    "dayMode": "Switch to day reading",
+    "languageSwitcherLabel": "Interface language",
+    "currentLanguage": "{language} — current interface language",
+    "switchTo": "Switch the interface to {language}"
+  },
+  "admin": {
+    "nav": {
+      "root": "Admin section",
+      "dashboard": "Admin dashboard",
+      "curriculum": "Curriculum management",
+      "lessons": "Lessons management",
+      "editor": "Lesson builder",
+      "library": "Library management",
+      "reviews": "Review desk",
+      "import": "Bulk import"
+    },
+    "common": {
+      "statusLabel": "Status",
+      "statusLabelColon": "Status: ",
+      "actionsLabel": "Actions",
+      "lessonLabel": "Lesson",
+      "bookLabel": "Book",
+      "orderLabel": "Order",
+      "typeLabel": "Type",
+      "subjectLabel": "Subject",
+      "licenseLabel": "License",
+      "lessonTitleLabel": "Lesson title",
+      "selectPrompt": "— Select —",
+      "noneOption": "— None —",
+      "savedMark": "✓ Saved",
+      "yearsCount": "{count} years",
+      "status": {
+        "DRAFT": "Draft",
+        "SUBMITTED_FOR_REVIEW": "Submitted for review",
+        "ACADEMIC_REVIEW": "Academic review",
+        "LANGUAGE_REVIEW": "Language review",
+        "APPROVED": "Approved",
+        "PUBLISHED": "Published",
+        "RETIRED": "Retired"
+      },
+      "assignmentStatus": {
+        "PENDING": "Pending",
+        "ASSIGNED": "Assigned",
+        "COMPLETED": "Completed"
+      },
+      "reviewType": {
+        "ACADEMIC": "Academic review",
+        "LANGUAGE_AR": "Language review (Arabic)",
+        "LANGUAGE_UR": "Language review (Urdu)"
+      },
+      "outcome": {
+        "APPROVED": "Approved",
+        "REJECTED": "Rejected",
+        "CORRECTIONS_REQUESTED": "Corrections requested"
+      },
+      "copyright": {
+        "PUBLIC_DOMAIN": "Public domain",
+        "LICENSED": "Licensed",
+        "RESEARCHING": "Research in progress"
+      },
+      "verification": {
+        "VERIFIED": "Verified",
+        "RESEARCHING": "Research in progress",
+        "PENDING": "Under review"
+      },
+      "authority": {
+        "INSTITUTIONAL": "Institutional",
+        "ACADEMY_DESIGNED": "Academy-designed"
+      }
+    },
+    "dashboard": {
+      "title": "Admin dashboard",
+      "description": "Live figures from the academy database, content statuses, the review queue and quick actions.",
+      "loading": "Loading the dashboard…",
+      "deniedTitle": "Access restricted",
+      "deniedBody": "This area is for authorised staff only. Please sign in and try again — permission is verified on the server, not only on the page.",
+      "lead": "These figures come directly from the academy database. Content can only reach the «complete» state after scholarly and linguistic review.",
+      "stats": {
+        "programmes": "Curriculum programmes",
+        "programmesHint": "four families — five variants",
+        "years": "Academic years",
+        "yearsHint": "across all programmes",
+        "subjects": "Subjects",
+        "subjectsHint": "scholarly catalogue",
+        "books": "Books",
+        "booksHint": "verified authors",
+        "chapters": "Chapters",
+        "chaptersHint": "within curriculum books",
+        "lessons": "Lessons",
+        "lessonsHint": "total records",
+        "published": "Published lessons",
+        "publishedHint": "after full review",
+        "draft": "Draft lessons",
+        "draftHint": "under writing",
+        "awaitingReview": "Awaiting review",
+        "awaitingReviewHint": "academic/language review",
+        "students": "Enrolled students",
+        "studentsHint": "active enrolments",
+        "teachers": "Active teachers",
+        "teachersHint": "teaching role",
+        "exams": "Examination statistics",
+        "examsHint": "{count} attempts (average score)"
+      },
+      "statuses": {
+        "title": "Content statuses",
+        "description": "Nothing becomes «published» without verification and review",
+        "inReviewLabel": "Academic & language review",
+        "note": "Content pipeline: draft → submitted for review → academic review → language review → approved → published. A published lesson cannot be changed — a correction creates a new version."
+      },
+      "bySubject": {
+        "title": "Lessons by subject",
+        "description": "The subjects with the most content",
+        "empty": "No lessons recorded yet.",
+        "note": "Lesson count per subject (top 8 subjects)."
+      },
+      "quickActions": {
+        "title": "Quick actions",
+        "editor": "Create a lesson"
+      },
+      "recent": {
+        "title": "Recent lessons",
+        "caption": "The database’s latest writing — every change becomes a version."
+      }
+    },
+    "curriculum": {
+      "title": "Curriculum management",
+      "description": "An administrative view of curriculum programmes, versions and source records.",
+      "lead": "Five permanent programmes, their active curriculum versions and each curriculum’s source record. Teaching objectives, hours, examinations and subject maps are managed from each programme’s page.",
+      "programmesSection": "Curriculum programmes",
+      "fields": {
+        "academicYears": "Academic years",
+        "subjects": "Subjects",
+        "prescribedBooks": "Prescribed books",
+        "totalHours": "Total hours",
+        "version": "Version",
+        "authority": "Curriculum type",
+        "verification": "Verification status"
+      },
+      "manage": "Manage curriculum",
+      "sources": {
+        "title": "Source & verification records",
+        "sourceWithYear": "Source: {publication} ({year})",
+        "sourceOnly": "Source: {publication}",
+        "institutionalRecordLabel": "Institutional record:"
+      },
+      "comparePrefix": "The public comparison is available on",
+      "compareLink": "this page",
+      "compareSuffix": ".",
+      "pageTitle": "Curriculum management — {title}",
+      "detail": {
+        "lead": "{count} academic years — manage objectives, books, hours, examinations and completion criteria.",
+        "viewPublic": "View public page",
+        "viewDocument": "Curriculum document"
+      },
+      "form": {
+        "title": "Curriculum creation",
+        "academicYear": "Academic year",
+        "tabs": {
+          "stage": "Stage",
+          "class": "Class",
+          "subject": "Subject",
+          "prereq": "Prerequisite"
+        },
+        "stages": {
+          "PREPARATORY": "Preparatory (Ta’dib)",
+          "PRIMARY": "Primary",
+          "SECONDARY": "Secondary",
+          "ALIMIYYAH": "Alimiyyah",
+          "FAZILAT": "Fazilat"
+        },
+        "fields": {
+          "stageKey": "Stage key",
+          "titleUr": "Title (Urdu)",
+          "description": "Description",
+          "yearNumber": "Year number",
+          "title": "Title",
+          "stage": "Stage",
+          "focus": "Curriculum focus",
+          "className": "Class name",
+          "section": "Section",
+          "objectivesUr": "Objectives (Urdu)",
+          "learningHours": "Learning hours",
+          "assessment": "Assessment",
+          "subjectMapping": "Subject mapping",
+          "scope": "Scope of study",
+          "prereqSubject": "Subject (to which the prerequisite applies)",
+          "prereqPrerequisite": "Prerequisite subject",
+          "note": "Note"
+        },
+        "buttons": {
+          "createStage": "Create stage",
+          "createYear": "Create year",
+          "createClass": "Create class",
+          "linkSubject": "Link subject",
+          "assignBook": "Assign book",
+          "savePrereq": "Save prerequisite"
+        },
+        "success": {
+          "stage": "New stage created",
+          "year": "New academic year created",
+          "class": "New class created",
+          "subject": "Subject linked to the year",
+          "book": "Book linked to the subject’s curriculum",
+          "prereq": "Prerequisite relationship saved"
+        },
+        "mappingOption": "Year {number} — {subject}"
+      },
+      "yearEditor": {
+        "saveYear": "Save year",
+        "objectives": "Annual objectives",
+        "revisionUnits": "Revision units",
+        "examinations": "Internal and annual examinations",
+        "completionCriteria": "Completion criteria",
+        "totalHours": "Total learning hours",
+        "mappingsHeading": "Subject mappings ({count})",
+        "booksPrefix": "Books: ",
+        "objectivesShort": "Objectives",
+        "hours": "Hours",
+        "assessment": "Assessment"
+      }
+    },
+    "lessons": {
+      "title": "Lessons management",
+      "description": "The lesson list, publication statuses, order and the creation of new lessons.",
+      "loading": "Loading lessons…",
+      "lead": "Creating a new lesson, the order number and the publication pipeline: draft → submitted for review → academic review → language review → approved → published. Every save creates a new version.",
+      "sectionHeading": "Lessons ({count})",
+      "caption": "The lesson records in the database — open one to edit.",
+      "openEditor": "Open editor",
+      "codeLabel": "Code",
+      "viewPublic": "View public page",
+      "editorTitle": "Lesson editor",
+      "editorDescription": "Writing blocks, order, versions and the publication pipeline.",
+      "editorLoading": "Loading the editor…",
+      "form": {
+        "title": "New lesson",
+        "lessonCode": "Lesson code (uppercase letters and -)",
+        "chapterOptional": "Chapter (optional)",
+        "orderIndex": "Order number",
+        "submit": "Create lesson",
+        "success": "New lesson created — open it in the editor and write the blocks"
+      }
+    },
+    "editor": {
+      "title": "Lesson builder",
+      "description": "A structured block editor — Arabic text, Urdu translation, explanation and exercises.",
+      "crumb": "Lesson editor",
+      "leadA": "A structured educational editor — the Arabic text and its Urdu translation are always separate, type-identified blocks. Saving, version history and the full review pipeline arrive in phases 3 and 6; this is the design-phase editor interface. ",
+      "leadLink": "See the result here",
+      "leadSuffix": ".",
+      "lessonDetails": "Lesson details",
+      "statusHint": "Nothing can become «published» without review.",
+      "demoStatus": {
+        "draft": "Draft",
+        "inReview": "In review",
+        "demo": "Demonstration",
+        "published": "Published"
+      },
+      "addBlockTitle": "Add a new block",
+      "addBlock": "Add block",
+      "submitForReview": "Submit for review",
+      "saveDraft": "Save draft",
+      "moveUp": "Move up",
+      "moveDown": "Move down",
+      "deleteBlock": "Delete block",
+      "kinds": {
+        "arabic": "Arabic text",
+        "explanation": "Detailed explanation",
+        "exercise": "Exercise"
+      },
+      "kindHints": {
+        "arabic": "Arabic text with its book reference — add the Urdu translation immediately below",
+        "translation": "Urdu translation of the Arabic text above",
+        "explanation": "Detailed explanation in Urdu, with examples and clarifications",
+        "exercise": "A question and its answer (the answer stays hidden from students)"
+      },
+      "demo": {
+        "blockAdded": "New block added (demo — not saved)",
+        "answerPlaceholder": "Write the answer here",
+        "submitInfo": "This is a demo editor — saving and submitting for review become active in phases 3 and 6.",
+        "saveInfo": "Demo — saving arrives in phase 6"
+      },
+      "urduTranslation": "Urdu translation",
+      "blockTypes": {
+        "ARABIC_PASSAGE": "Arabic passage",
+        "URDU_TRANSLATION": "Urdu translation",
+        "EXPLANATION_UR": "Urdu explanation",
+        "EXAMPLE": "Examples",
+        "TABLE": "Table",
+        "DEFINITION": "Definition",
+        "EXERCISE": "Exercise",
+        "GLOSSARY": "Glossary",
+        "SUMMARY": "Summary",
+        "CALLOUT": "Note/Callout",
+        "FOOTNOTE": "Footnote",
+        "REFERENCE": "Scholarly reference",
+        "EDITOR_NOTE": "Editor note",
+        "VIDEO": "YouTube video",
+        "IMAGE": "Image/Diagram",
+        "ATTACHMENT": "Attachment",
+        "MATH": "Mathematical notation",
+        "NARRATORS": "Chain of narrators"
+      },
+      "sections": {
+        "TITLE": "Lesson title",
+        "INTRODUCTION": "Introduction",
+        "OBJECTIVES": "Learning objectives",
+        "PREREQUISITES": "Prior knowledge",
+        "ARABIC_TEXT": "Original Arabic text",
+        "TRANSLATION": "Urdu translation",
+        "EXPLANATION": "Detailed Urdu explanation",
+        "TERMS": "Key terms",
+        "VOCABULARY": "Vocabulary notes",
+        "ANALYSIS": "Grammar and scholarly analysis",
+        "EXAMPLES": "Examples",
+        "APPLICATIONS": "Practical applications",
+        "DISCUSSIONS": "Key scholarly discussions",
+        "SUMMARY": "Lesson summary",
+        "QUESTIONS": "Questions",
+        "EXERCISES": "Exercises",
+        "REFERENCES": "References",
+        "FURTHER_READING": "Further reading",
+        "OPTIONAL_VIDEO": "Optional video"
+      },
+      "lessonCard": "Lesson",
+      "newBlock": "New block",
+      "noBlocks": "No blocks yet — add a new block from the side panel.",
+      "blockIndex": "{number}.",
+      "sectionAria": "Section",
+      "noSectionSelected": "— No section selected —",
+      "versionHistory": "Version history",
+      "noVersions": "No versions yet — the first is created on the first save.",
+      "versionLabel": "Version {number}",
+      "restoreVersion": "Restore this version",
+      "statusChanged": "Status changed",
+      "savedVersion": "Saved — version {number} created",
+      "restored": "Version {number} restored (a new version was created)",
+      "publishedWarning": "A published lesson cannot be edited directly — to correct it, first run the retirement pipeline.",
+      "calloutVariants": {
+        "note": "Note",
+        "definition": "Definition",
+        "warning": "Warning",
+        "tip": "Tip"
+      },
+      "fields": {
+        "kind": "Type",
+        "text": "Text",
+        "arabicText": "Arabic text (with full vowel marks)",
+        "sourceRef": "Reference (author/book)",
+        "volume": "Volume",
+        "page": "Page",
+        "title": "Title",
+        "titleOptional": "Title (optional)",
+        "urduExplanation": "Urdu explanation",
+        "examplesItems": "Examples — one per line: Arabic | Urdu",
+        "tableCaption": "Table caption (optional)",
+        "tableColumns": "Columns (separated by |)",
+        "tableRows": "Rows — each line: cell | cell | …",
+        "termAr": "Term (Arabic)",
+        "termUr": "Term (Urdu)",
+        "definition": "Definition",
+        "question": "Question",
+        "answerHidden": "Answer (stays hidden from students)",
+        "glossaryItems": "Glossary — one per line: Arabic | Urdu | note",
+        "summaryPoints": "Points — one point per line",
+        "citationUr": "Scholarly reference (Urdu)",
+        "urlOptional": "URL (optional)",
+        "videoId": "YouTube video ID (optional content)",
+        "imageUrl": "Image link",
+        "altUr": "Alt text (Urdu)",
+        "captionOptional": "Caption (optional)",
+        "licenseOptional": "License (optional)",
+        "fileUrl": "File link",
+        "labelUr": "Attachment label (Urdu)",
+        "notation": "Notation (left to right)",
+        "noteUrOptional": "Note (Urdu, optional)",
+        "narratorsItems": "Narrator — one per line: Arabic name | Urdu name | role (optional)",
+        "conclusionOptional": "Conclusion (optional)",
+        "correctAnswer": "Correct answer…",
+        "translationOf": "Translation of which Arabic block (order number)",
+        "blockNumber": "Block {number}"
+      }
+    },
+    "library": {
+      "title": "Library management",
+      "description": "Managing books, chapters and editions — with complete records.",
+      "loading": "Loading the library…",
+      "lead": "The complete book record: original, Urdu and English titles, author, subject, historical period, original language, copyright, verification status — plus chapters and editions (publisher, volumes, license, source).",
+      "booksHeading": "Books ({count})",
+      "booksCaption": "The list of books with author, subject and chapters",
+      "columns": {
+        "author": "Author",
+        "language": "Language",
+        "copyright": "Copyright",
+        "chapters": "Chapters",
+        "verification": "Verification",
+        "edition": "Edition",
+        "volumes": "Volumes"
+      },
+      "editionsHeading": "Recent editions ({count})",
+      "forms": {
+        "tabs": {
+          "book": "New book",
+          "chapter": "New chapter",
+          "edition": "Edition"
+        },
+        "fields": {
+          "slug": "slug (English)",
+          "titleAr": "Original title (Arabic)",
+          "titleUr": "Urdu title",
+          "titleEn": "English title",
+          "originalLanguage": "Original language",
+          "historicalPeriod": "Historical period",
+          "descriptionMin": "Description (at least 20 characters)",
+          "chapterNumber": "Chapter number",
+          "chapterTitleUr": "Chapter title (Urdu)",
+          "editionLabel": "Edition name",
+          "yearGregorian": "Year of publication (Gregorian)",
+          "yearHijri": "Year of publication (Hijri)",
+          "volumeCount": "Number of volumes",
+          "sourceReference": "Source reference",
+          "editionNotes": "Edition notes"
+        },
+        "buttons": {
+          "saveBook": "Save book",
+          "saveChapter": "Save chapter",
+          "saveEdition": "Save edition"
+        },
+        "success": {
+          "book": "New book saved",
+          "chapter": "New chapter saved",
+          "edition": "Edition saved"
+        }
+      }
+    },
+    "reviews": {
+      "title": "Review desk",
+      "description": "The academic and language review queue, the verification checklist and decisions.",
+      "loading": "Loading the review desk…",
+      "lead": "Academic and language reviews are separate — no lesson can be published without both approvals. Every decision keeps the verification checklist (quotations, translations, references, copyright) and block-anchored comments.",
+      "queueHeading": "Under review ({count})",
+      "emptyPrefix": "No review is pending at the moment — lessons can be submitted for review ",
+      "emptyLink": "from here",
+      "emptySuffix": ".",
+      "recentHeading": "Recent decisions",
+      "recentEmpty": "No decision has been recorded yet.",
+      "recentCaption": "Recent review decisions with verification marks",
+      "columns": {
+        "decision": "Decision",
+        "verifications": "Verifications",
+        "reviewer": "Reviewer"
+      },
+      "checks": {
+        "quotation": "Quotation",
+        "translation": "Translation",
+        "citation": "Citation",
+        "copyright": "Copyright"
+      },
+      "commentsCount": "{count} comments",
+      "commentTypes": {
+        "GENERAL": "General",
+        "QUOTATION_CHECK": "Arabic quotation",
+        "TRANSLATION_CHECK": "Urdu translation"
+      },
+      "form": {
+        "blockCount": "{count} blocks",
+        "checklist": "Verification checklist",
+        "checklistItems": {
+          "arabicQuotation": "Arabic quotations verified against the original sources",
+          "urduTranslation": "Urdu translations accurate word for word",
+          "citations": "Scholarly references complete and correct",
+          "copyright": "Copyright and usage permission assessed"
+        },
+        "commentType": "Comment type",
+        "blockNumber": "Block number (optional)",
+        "blockNumberPlaceholder": "e.g. 3",
+        "commentLabel": "Comment (Urdu)",
+        "commentPlaceholder": "The place where a correction is needed…",
+        "success": "The review decision has been saved",
+        "submit": "Save decision"
+      }
+    },
+    "import": {
+      "title": "Bulk import",
+      "description": "JSON import of curriculum metadata — validate first, then write.",
+      "lead": "Import the metadata of subjects, authors, books and chapters via JSON. First run the «validation run» (dry-run) — every row’s error is shown — then only valid records are written. Existing records are never silently overwritten.",
+      "kinds": {
+        "subjects": "Subjects",
+        "authors": "Authors",
+        "books": "Books",
+        "chapters": "Chapters"
+      },
+      "recordKind": "Record type",
+      "jsonLabel": "JSON records (each record is one row of data — up to 500)",
+      "fillSample": "Fill sample",
+      "invalidJson": "The JSON is not valid — please check the structure",
+      "dryRun": "Validation run (nothing is written)",
+      "commit": "Complete import",
+      "resultTitle": "Result — {mode} ({kind})",
+      "modeDryRun": "validation run",
+      "modeCommit": "import completed",
+      "total": "Total: {count}",
+      "imported": "Imported: {count}",
+      "skipped": "Existing (skipped): {count}",
+      "failed": "Failed: {count}",
+      "reportCaption": "Row-by-row import report",
+      "row": "Row",
+      "rowError": "Error",
+      "rowSkipped": "Existing — skipped",
+      "note": "Existing records are never silently overwritten — on a collision the record is «skipped»."
+    },
+    "roles": {
+      "SUPER_ADMIN": "Super Administrator",
+      "ACADEMIC_DIRECTOR": "Academic Director",
+      "CURRICULUM_ADMIN": "Curriculum Administrator",
+      "SUBJECT_AUTHOR": "Subject Author",
+      "ARABIC_PROOFREADER": "Arabic Proofreader",
+      "URDU_EDITOR": "Urdu Editor",
+      "ACADEMIC_REVIEWER": "Academic Reviewer",
+      "TEACHER": "Teacher",
+      "STUDENT": "Student"
+    },
+    "permissions": {
+      "users.view": "View users",
+      "users.manage": "Manage users (roles and status)",
+      "curriculum.create": "Create curriculum",
+      "curriculum.update": "Update curriculum",
+      "curriculum.delete": "Delete curriculum",
+      "subject.create": "Add subject",
+      "subject.update": "Update subject",
+      "book.create": "Add book",
+      "book.update": "Update book",
+      "book.delete": "Delete book",
+      "chapter.create": "Add chapter",
+      "chapter.update": "Update chapter",
+      "lesson.create": "Write lessons",
+      "lesson.update": "Edit lessons",
+      "lesson.delete": "Delete lessons",
+      "lesson.publish": "Publish lessons",
+      "video.create": "Add video resources",
+      "video.delete": "Delete video resources",
+      "enrollment.manage": "Manage enrolments",
+      "progress.view.others": "View students’ progress",
+      "exam.create": "Create examinations",
+      "exam.grade": "Grade examinations",
+      "review.assign": "Assign reviews",
+      "review.academic": "Academic review",
+      "review.language": "Language review",
+      "audit.view": "View the audit log"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Sign in",
+      "description": "Sign in to your account and continue your studies.",
+      "email": "Email",
+      "password": "Password",
+      "submit": "Sign in",
+      "busy": "Please wait…",
+      "noAccount": "Don't have an account?",
+      "registerLink": "Register"
+    },
+    "register": {
+      "title": "Register",
+      "metaDescription": "Create a new student account at Dars-e-Nizami Online Academy.",
+      "lead": "Create a new account — students are assigned the student role automatically.",
+      "stepsAria": "Registration steps",
+      "stepAccount": "1. Account",
+      "stepAcademic": "2. Academic details",
+      "displayName": "Name",
+      "email": "Email",
+      "password": "Password",
+      "passwordHint": "At least 10 characters, with one capital letter, one small letter and one digit",
+      "preferredLanguage": "Preferred language",
+      "next": "Continue",
+      "programme": "Curriculum programme (optional)",
+      "programmeLater": "I will choose later",
+      "yearsUnit": "years",
+      "startYear": "Academic starting level",
+      "preferences": "Learning preferences (optional)",
+      "preferencesPlaceholder": "e.g. morning study, slowly and steadily, religious sciences first…",
+      "createAccount": "Create account",
+      "creating": "Creating account…",
+      "validationError": "Please enter your name, email and a password of at least 10 characters",
+      "invalid": "Not valid: {issue}",
+      "haveAccount": "Already have an account?",
+      "loginLink": "Sign in"
+    }
+  },
+  "common": {
+    "siteName": "Dars-e-Nizami Online Academy",
+    "home": "Home",
+    "viewAll": "View all",
+    "back": "Back",
+    "save": "Save",
+    "saving": "Saving…",
+    "cancel": "Cancel",
+    "close": "Close",
+    "remove": "Remove",
+    "edit": "Edit",
+    "details": "Details",
+    "loading": "Loading…",
+    "search": "Search",
+    "searchPlaceholder": "Search…",
+    "next": "Next",
+    "previous": "Previous",
+    "page": "Page {current} of {total}",
+    "language": "Language",
+    "theme": "Theme",
+    "nightReading": "Night reading",
+    "dayReading": "Day reading",
+    "yearLabel": "Year {number}",
+    "yearsLabel": "Years",
+    "hoursLabel": "{hours} learning hours",
+    "originalUrduContent": "This academic text is published in its original Urdu.",
+    "originalArabicUrduContent": "This lesson presents the original Arabic text with its Urdu translation; the instructional language of the academy is Urdu.",
+    "publishedUnder": "Published under {status}",
+    "verifiedSource": "Institutionally verified source",
+    "proposedSyllabus": "Proposed syllabus — pending academic review",
+    "percentSign": "%",
+    "minutesApprox": "approx. {minutes} min",
+    "bookCount": "{count} books",
+    "lessonCount": "{count} lessons",
+    "bibliographyPending": "Bibliography under preparation",
+    "languages": {
+      "ARABIC": "Arabic",
+      "PERSIAN": "Persian",
+      "URDU": "Urdu"
+    },
+    "callout": {
+      "definition": "Definition",
+      "important": "Important note",
+      "revision": "Revision"
+    },
+    "progress": "Progress",
+    "searchTerm": "Search term",
+    "searchPlaceholderLong": "Search for a book, subject, lesson or term…",
+    "originalUrduNote": "Original Urdu",
+    "verifiedBadge": "Verified information"
+  },
+  "contact": {
+    "description": "Contact Dars-e-Nizami Online Academy — send a message about admissions, the curriculum, teaching or technical matters.",
+    "lead": "Send a message about admissions, the curriculum, joining the teaching team or technical help. Your message will be answered at the email address you provide — the academy currently has no separate phone number.",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "topic": "Topic",
+      "subject": "Subject line",
+      "body": "Message",
+      "submit": "Send message",
+      "sending": "Sending…"
+    },
+    "topics": {
+      "ADMISSIONS": "Admissions and programmes",
+      "CURRICULUM": "Curriculum and sciences",
+      "TEACHING": "Teaching at the academy",
+      "TECHNICAL": "Technical issue",
+      "GENERAL": "General enquiry"
+    },
+    "success": {
+      "title": "Message received",
+      "reference": "Your message reference number:",
+      "new": "Send another message"
+    }
+  },
+  "curricula": {
+    "title": "Dars-e-Nizami Curricula",
+    "description": "Four curriculum families, five independent programmes — a complete overview of the three-year, five-year, seven/eight-year and fifteen-year Dars-e-Nizami.",
+    "breadcrumb": "Curricula",
+    "lead": "Five independent programmes across four curriculum families. Each programme has its own years, subjects and books — the seven-year and eight-year curricula are selected as completely independent and separate variants.",
+    "compareCta": "View the comparison of all programmes",
+    "durationYears": "{years} years",
+    "recognitionLabel": "Curriculum classification",
+    "academicLevelLabel": "Academic level",
+    "targetLearnerLabel": "Ideal learner",
+    "viewProgramme": "View programme",
+    "compare": {
+      "title": "Curriculum comparison",
+      "description": "A complete comparison of the three-year, five-year, seven-year, eight-year and fifteen-year Dars-e-Nizami programmes — duration, entry requirements, subjects, books, depth of study, examinations and completion requirements.",
+      "breadcrumb": "Comparison",
+      "heading": "Comparison of the curriculum programmes",
+      "lead": "Four curriculum families across four durations — five independent programmes, including two separate variants of the seven/eight-year family. The seven-year and eight-year curricula are completely independent of each other: their yearly sequence, the pace of their books and the placement of the Daura-e-Hadith all differ.",
+      "tableCaption": "Detailed comparison of the five curriculum programmes",
+      "compareColumn": "Comparison",
+      "rowDuration": "Curriculum duration",
+      "rowSubjects": "Subjects (each with its own yearly sequence)",
+      "rowBooks": "Prescribed books",
+      "rowExams": "Examination structure",
+      "rowRecognition": "Academic recognition",
+      "subjectsCount": "{count} subjects",
+      "academicYearsCount": "{count} academic years",
+      "hoursCount": "{count} hours",
+      "booksSuffix": "… ({count} books)",
+      "fullDocument": "Full curriculum document for {title}",
+      "disclaimer": "All yearly outlines are currently proposed (Academy-designed) — the official classification verification of the fifteen-year curriculum published by Al-Jamiatul Ashrafiya is research in progress, and after verification the institutional version will be determined separately. No programme is called complete before a full curriculum review."
+    }
+  },
+  "errors": {
+    "network": "Connection failed — please try again.",
+    "byCode": {
+      "NOT_FOUND": "The requested item was not found.",
+      "UNAUTHENTICATED": "Please sign in to continue.",
+      "FORBIDDEN": "You do not have permission for this action.",
+      "INTERNAL": "Something went wrong — please try again.",
+      "VALIDATION": "Please correct the highlighted fields.",
+      "INVALID_JSON": "The submitted data could not be read.",
+      "RATE_LIMITED": "Too many attempts — please try again a little later.",
+      "EMAIL_TAKEN": "This email address is already registered.",
+      "INVALID_CREDENTIALS": "The email or password is not correct.",
+      "ACCOUNT_SUSPENDED": "Your account is suspended — please contact the administration.",
+      "SEED_MISSING": "Role data is missing — run the database seed.",
+      "YEAR_OUT_OF_RANGE": "That year does not exist in this programme.",
+      "INVALID_DATES": "The date range is not valid.",
+      "MISSING_ID": "The required identifier is missing.",
+      "SUBJECT_MISMATCH": "The selected subject does not match this record.",
+      "STAGE_EXISTS": "An academic stage with this key already exists.",
+      "EDITION_EXISTS": "This book edition already exists.",
+      "APPROVAL_MISSING": "Editorial approval for this content is missing.",
+      "ATTEMPT_OPEN": "An open examination attempt already exists.",
+      "EMPTY_EXAM": "This examination has no questions yet.",
+      "QUESTION_MISSING": "A required question is missing from the examination.",
+      "PASSING_EXCEEDS_TOTAL": "Passing marks cannot exceed total marks.",
+      "NOT_A_TEACHER": "This account is not registered as a teacher.",
+      "SELF_LOCKOUT": "You cannot suspend your own account.",
+      "SELF_PREREQUISITE": "A subject cannot be a prerequisite of itself.",
+      "VALIDATION_ERROR": "The submitted data is not valid.",
+      "ALREADY_EXISTS": "This record already exists.",
+      "FOREIGN_KEY_VIOLATION": "A related record is missing."
+    },
+    "zod": {
+      "too_small": "Too short or too low — the minimum is {minimum}.",
+      "too_big": "Too long or too high — the maximum is {maximum}.",
+      "invalid_string": "Please enter this field in the correct format.",
+      "invalid_email": "Please enter a valid email address.",
+      "invalid_type": "Please fill this field in correctly.",
+      "custom": "This value is not valid."
+    },
+    "notFoundTitle": "Page not found",
+    "notFoundBody": "The page you are looking for does not exist or has moved — you can return through the paths below.",
+    "notFoundHome": "Home page",
+    "notFoundCurricula": "View curricula",
+    "notFoundSearch": "Search"
+  },
+  "exams": {
+    "fallbackTitle": "Examination",
+    "questionCount": "Questions: {count}",
+    "duration": "Time: {minutes} minutes",
+    "subjectLabel": "Subject: ",
+    "result": "Result",
+    "scoreLabel": "You got {score} of {total}",
+    "allCorrect": "Masha'Allah! All answers are correct.",
+    "goodTry": "A good effort — read the explanations of the incorrect answers below.",
+    "tryAgainAdvice": "Read the lesson again and try again — the explanations are below.",
+    "retry": "Try again",
+    "yourAnswer": "Your answer: ",
+    "correctAnswer": "Correct answer: ",
+    "questionOf": "Question {current} of {total}",
+    "questionNumber": "Question {number}",
+    "timeRemainingAria": "Time remaining",
+    "answeredAria": "answered",
+    "answerPlaceholder": "Write your answer here…",
+    "finishAndViewResult": "Finish — view the result",
+    "questionMap": "Question map",
+    "questionMapAria": "Question {number}",
+    "answersSummary": "Answers: {answered} of {total}",
+    "finishExam": "Finish the examination",
+    "completeAnswersFirst": "Complete all answers first",
+    "sampleNotice": "This is a sample examination — the result is for guidance only; formal grading will arrive with the examination system (Phase 9)."
+  },
+  "faq": {
+    "description": "Frequently asked questions about Dars-e-Nizami Online Academy, with their answers.",
+    "leadIntro": "General questions about the academy, the curriculum and the teaching method. For anything further,",
+    "leadLink": "the contact page",
+    "leadTail": "is available.",
+    "items": [
+      {
+        "q": "Is this a generic LMS (learning management system)?",
+        "a": "No. This is a complete online religious educational institution — four permanent curriculum programmes, a classical book library, an examination system and a scholarly publishing structure."
+      },
+      {
+        "q": "In which language are the lessons?",
+        "a": "Urdu is the primary instructional language. The original Arabic text is preserved exactly, with its Urdu translation immediately underneath. English is supplementary, for technical terminology."
+      },
+      {
+        "q": "Will the teaching be through videos?",
+        "a": "No. Written lessons are the primary resource. YouTube videos are optional supporting aids and can never replace a complete written lesson."
+      },
+      {
+        "q": "What is the difference between the seven-year and eight-year curricula?",
+        "a": "Both are permanent, independent curricula — their years, subjects and books are separate and are selected separately. A detailed comparison is available on the curriculum pages."
+      }
+    ]
+  },
+  "home": {
+    "heroLead": "A complete online religious educational institution following the Ahl-e-Sunnat wal-Jama'at tradition, built on comprehensive written teaching — four curriculum programme families, Arabic texts with immediate Urdu translations, detailed lessons, examinations and a classical library.",
+    "ctaCurricula": "View the curricula",
+    "ctaStart": "Begin your studies",
+    "sections": {
+      "programmes": "Curriculum programmes",
+      "subjects": "Islamic Sciences",
+      "libraryFeatured": "Classical library — featured books",
+      "howLearning": "How learning works",
+      "lessons": "Published lessons",
+      "popularSubjects": "Popular subjects",
+      "resources": "Learning resources",
+      "faq": "Frequently asked questions"
+    },
+    "programmeCard": {
+      "durationYears": "{years} years",
+      "educationalYears": "{count} academic years",
+      "targetLearner": "Ideal learner:",
+      "academicLevel": "Academic level:",
+      "viewProgramme": "View programme",
+      "sevenEightTitle": "Seven / Eight-Year Dars-e-Nizami",
+      "sevenEightDuration": "7 / 8 years",
+      "sevenEightDescription": "Two independent variants on the traditional Dars-e-Nizami structure — two separate curricula within one family, each with entirely distinct years, subjects and books.",
+      "twoVariants": "Two independent variants: {a} + {b} years",
+      "eightYearVariant": "Eight-year variant",
+      "yearsAndStages": "{years} academic years · five stages",
+      "academyDesigned": "Academy-designed condensed syllabus",
+      "academyDetailed": "Academy-designed detailed syllabus",
+      "traditionalStructure": "Based on the traditional Dars-e-Nizami structure",
+      "academyStaged": "The academy's staged curriculum"
+    },
+    "libraryStats": "The library holds {books} verified classical books by {authors} authors — every book is linked to its subject.",
+    "lessonsEmpty": "Lessons are published in stages after academic and linguistic review.",
+    "readLesson": "Read the lesson",
+    "resourcesEmpty": "Written lessons are the primary resource — the selection of optional video resources is ongoing.",
+    "resourcesEmptyLink": "The full resources page is here.",
+    "faqSeeAll": "See all frequently asked questions",
+    "howItWorks": [
+      {
+        "title": "1. Study the written lessons",
+        "body": "Every lesson is a complete written study — never a brief summary. Read at your own pace, come back, and continue from where you marked."
+      },
+      {
+        "title": "2. Read the Arabic text",
+        "body": "The original Arabic text of the classical books, with full vocalisation, is the core part of every lesson."
+      },
+      {
+        "title": "3. Understand the Urdu translation",
+        "body": "Each Arabic passage is followed immediately by its Urdu translation and then a detailed explanation — the translation and the text are never separated."
+      },
+      {
+        "title": "4. Complete the exercises",
+        "body": "Every lesson ends with question-and-answer exercises — moving on without them is not considered complete study."
+      },
+      {
+        "title": "5. Sit the examinations",
+        "body": "Lesson, chapter and annual examinations confirm learning — every question with its explanation and result."
+      },
+      {
+        "title": "6. Track your progress",
+        "body": "The dashboard records real progress for every book, chapter and lesson — marked complete only from reviewed results."
+      }
+    ]
+  },
+  "legal": {
+    "privacy": {
+      "description": "The privacy policy of Dars-e-Nizami Online Academy — how your data is kept safe.",
+      "lastUpdated": "Last updated: in force since the academy's founding — any major change will be recorded here.",
+      "sections": {
+        "dataStored": {
+          "title": "1. What information is stored",
+          "body": "On registration: your name (display name), email address and password (stored only as an Argon2id hash — the original password is never stored). During use: your own progress, personal notes, bookmarks, saved vocabulary and examination attempts — all of these are linked only to your account and are available to you alone."
+        },
+        "studentPrivacy": {
+          "title": "2. Protection of students' private information",
+          "body": "Personal notes, bookmarks, progress and results are protected at the ownership level: no other student can reach them at all. Administrators can view administrative work only under their specific permissions, and a record of sensitive actions is kept in the audit log. No student's private data is ever displayed on public pages."
+        },
+        "sessions": {
+          "title": "3. Sessions and cookies",
+          "body": "Sign-in uses an httpOnly session cookie whose underlying token is stored only on the server, in hashed form. No third-party tracking cookies are used."
+        },
+        "contactMessages": {
+          "title": "4. Contact messages",
+          "body": "A message sent through the contact form (name, email, topic and text) is stored only so that the academy's staff can reply, and it is never displayed anywhere public."
+        },
+        "noTransfer": {
+          "title": "5. No transfer of data",
+          "body": "Your educational data is never sold or supplied to any third party. Systematic backups are taken only for the purpose of data recovery."
+        },
+        "dataControl": {
+          "title": "6. View your data or have it deleted",
+          "body": "To view your account data or request its deletion, write through the contact page — a record of how requests are carried out is kept."
+        }
+      }
+    },
+    "terms": {
+      "description": "The terms of use of Dars-e-Nizami Online Academy — accounts, content and academic conduct rules.",
+      "intro": "Please read these terms before creating an account — registration signifies your agreement with them.",
+      "sections": {
+        "account": {
+          "title": "1. Account responsibility",
+          "body": "Keep your account password safe and do not share it with anyone. Responsibility for all activity on the account lies with the account holder."
+        },
+        "content": {
+          "title": "2. Use of content",
+          "body": "The academy's curricular material is intended for personal study. Commercial publication, resale or unattributed copying of the material without permission is prohibited. Full details of copyright relating to the classical texts are given on each book's page — we respect copyright fully."
+        },
+        "conduct": {
+          "title": "3. Academic conduct",
+          "body": "Dishonesty in examinations (obtaining answers improperly, using another person's account) is a violation of the academic rules, and it can result in the cancellation of attempts or the suspension of the account."
+        },
+        "curriculumAdmin": {
+          "title": "4. Curriculum administration",
+          "body": "The curricular structure may be improved over time in the light of academic reviews; the status of and references for published material remain recorded on every lesson's page."
+        },
+        "tradition": {
+          "title": "5. Bibliographies and tradition",
+          "bodyLead": "The academy follows the Ahl-e-Sunnat wal-Jama'at (Barelvi) tradition — see the",
+          "linkLabel": "academic disclaimer",
+          "bodyTail": "for further details."
+        }
+      }
+    },
+    "disclaimer": {
+      "description": "The nature of the curricula, the principles of verification, and a clear separation from any claim of recognised scholarship — the academic disclaimer.",
+      "sections": {
+        "nature": {
+          "title": "1. Honesty about the nature of the curricula",
+          "body": "The nature of the academy's curriculum programmes is stated plainly on each programme's page: any curriculum not verified by a recognised institution is labelled «academy-designed». A programme is called the curriculum of a recognised institution only when a verified reference for it exists on record."
+        },
+        "scholarship": {
+          "title": "2. Separation from claims of scholarly authority",
+          "body": "The three-year condensed programme is not a substitute for traditional scholarship and is not declared its equal. The educational scope of every programme is clear on its page — no exaggerated equivalence is ever presented."
+        },
+        "verification": {
+          "title": "3. Verification of references and texts",
+          "body": "Arabic passages are recorded only from verified editions; where the attribution to an author is traditional, it is written as tradition. Invented references, fabricated Hadith, or incorrect page and edition references are never published — academic and linguistic review is required before a lesson can be published."
+        },
+        "complete": {
+          "title": "4. What «complete» means",
+          "body": "A lesson or a book is called «complete» only when its reviewed material has been published in full. Anything under review or in draft appears together with that status — partially complete material is never presented as complete."
+        },
+        "questions": {
+          "title": "5. Questions and answers",
+          "bodyLead": "If you have a question about these academic clarifications, please send it through",
+          "linkLabel": "the contact page",
+          "bodyTail": "."
+        }
+      }
+    }
+  },
+  "library": {
+    "pageTitle": "Library",
+    "pageDescription": "The digital library of classical Dars-e-Nizami books — browse by subject, author and level.",
+    "title": "Digital Library",
+    "lead": "Classical books of the Dars-e-Nizami — verified works only. Every book records its introduction, author, subject, level and verification status; publication details and the identification of editions will be completed during the curriculum phase.",
+    "searchPlaceholder": "Title or author…",
+    "subjectLabel": "Subject",
+    "levelLabel": "Level",
+    "allSubjects": "All subjects",
+    "allLevels": "All levels",
+    "levelGeneral": "General",
+    "emptyTitle": "No book matches the selected filters",
+    "emptyBody": "Change the filters or try a different search term.",
+    "groups": {
+      "QURAN": "Quran and Quranic sciences",
+      "ARABIC": "Arabic sciences",
+      "AQEEDAH": "Aqeedah and Kalam",
+      "FIQH": "Fiqh and Usul",
+      "HADITH": "Hadith and Usul",
+      "LOGIC": "Logic and thought",
+      "HISTORY": "History and Seerah",
+      "ETHICS": "Tasawwuf and ethics"
+    },
+    "groupsOther": "Other",
+    "fallbackTitle": "Book",
+    "chaptersHeading": "Table of contents",
+    "publishedLessons": "{count} published lessons",
+    "proposedDivisionNote": "Proposed division — the final list follows the verified edition",
+    "chaptersPending": "The chapter details of this book will be added during the curriculum phase.",
+    "verificationNoteLabel": "Note:",
+    "infoTitle": "Book information",
+    "infoLanguage": "Language",
+    "infoEra": "Author's era",
+    "infoPublishedLessons": "Published lessons",
+    "viewChapterList": "View the chapter list page",
+    "readFirstLesson": "Read the first lesson",
+    "copyrightTitle": "Copyright responsibility",
+    "copyrightBody": "The academy fully respects copyright — downloading and copying remain limited to permitted material. The record of publications and permissions will be completed during the curriculum phase.",
+    "searchInBook": "Search in this book",
+    "searchInBookPlaceholder": "Search for a word or phrase…",
+    "searchNoHits": "«{query}» was not found in this book's published lessons.",
+    "yourProgress": "Your progress",
+    "progressAria": "{done} of {total}",
+    "lessonsCompleted": "{done} of {total} lessons completed",
+    "continueReading": "Continue: {title}",
+    "chapterListTitle": "Chapter list",
+    "breadcrumbChapters": "Chapters",
+    "chaptersSummary": "{chapters} chapters (proposed division) · {lessons} published lessons",
+    "chaptersNote": "The final chapter list will be compiled from the verified edition; lessons are published stage by stage after academic and linguistic review.",
+    "proposedDivision": "Proposed division",
+    "publishedCount": "{count} published",
+    "lessonOrdinal": "Lesson {number}",
+    "minutes": "{minutes} min",
+    "chapterLessonsPending": "This chapter's lessons are in preparation — they will be published after review."
+  },
+  "meta": {
+    "title": "Dars-e-Nizami Online Academy",
+    "template": "%s | Dars-e-Nizami Online Academy",
+    "description": "A complete online Dars-e-Nizami educational institution grounded in the Ahl-e-Sunnat wal-Jama'at (Barelvi) tradition — four curriculum programme families, classical Arabic texts with Urdu translations, comprehensive written lessons, examinations and a digital library.",
+    "ogLocale": "en_US",
+    "titleAlt": "درسِ نظامی آن لائن اکیڈمی"
+  },
+  "navigation": {
+    "skipToContent": "Skip to main content",
+    "mainMenu": "Main menu",
+    "mobileMenu": "Mobile menu",
+    "openMenu": "Open menu",
+    "searchAria": "Search",
+    "languageSwitcher": "Interface language",
+    "items": {
+      "home": "Home",
+      "about": "About the Academy",
+      "curricula": "Dars-e-Nizami Curricula",
+      "subjects": "Islamic Sciences",
+      "library": "Library",
+      "teachers": "Teachers",
+      "resources": "Learning Resources",
+      "contact": "Contact"
+    },
+    "account": {
+      "login": "Sign in",
+      "register": "Register",
+      "logout": "Sign out",
+      "logoutAs": "Sign out ({name})",
+      "dashboard": "Dashboard"
+    },
+    "mobileExtras": {
+      "myDashboard": "My dashboard",
+      "myStudyLibrary": "My study library",
+      "myNotes": "My notes",
+      "myVocabulary": "Saved vocabulary",
+      "adminDashboard": "Admin dashboard"
+    },
+    "mobileSearch": "Search…",
+    "footer": {
+      "education": "Education",
+      "students": "Students",
+      "institution": "Institution",
+      "legal": "Policies",
+      "items": {
+        "programmes": "Curriculum programmes",
+        "subjects": "Islamic Sciences",
+        "library": "Library",
+        "faq": "Frequently asked questions",
+        "search": "Search",
+        "studentDashboard": "Student dashboard",
+        "myStudyLibrary": "My study library",
+        "myNotes": "My notes",
+        "myVocabulary": "Saved vocabulary",
+        "loginRegister": "Sign in / Register",
+        "about": "About the Academy",
+        "teachers": "Teachers",
+        "resources": "Learning Resources",
+        "contact": "Contact",
+        "privacy": "Privacy policy",
+        "terms": "Terms of use",
+        "academicDisclaimer": "Academic disclaimer"
+      },
+      "copyright": "© <year>2026</year> Dars-e-Nizami Online Academy — all rights reserved.",
+      "intro": "A complete online religious educational institution — following the Ahl-e-Sunnat wal-Jama'at (Barelvi) tradition, with Arabic classical texts and their Urdu translations."
+    },
+    "breadcrumbs": "Breadcrumb trail"
+  },
+  "notes": {
+    "title": "My personal notes",
+    "metaDescription": "Your personal writings, lesson by lesson — kept only for you.",
+    "lead": "Your private notes, saved lesson by lesson — these notes are visible only in your account.",
+    "emptyTitle": "No notes yet",
+    "emptyBody": "While reading a lesson, use the «Note» button to record your words — notes are stored on the server, visible only to you.",
+    "total": "Total {total} notes"
+  },
+  "profile": {
+    "title": "My profile",
+    "metaDescription": "Manage your account, language, theme and study preferences.",
+    "account": "Account",
+    "accountDescription": "Email and roles can only be changed by the administration",
+    "email": "Email",
+    "role": "Role",
+    "studentRole": "Student",
+    "preferences": "My preferences",
+    "preferencesDescription": "Name, language, theme and study preferences"
+  },
+  "programmes": {
+    "notFoundTitle": "Programme not found",
+    "durationBadge": "{years}-year programme",
+    "targetLearnerLabel": "Intended learner:",
+    "startFromYearOne": "Begin with Year 1",
+    "structureStatusTitle": "Current state of the curriculum structure",
+    "entryRequirements": "Entry requirements",
+    "depthAndScope": "Depth and scope of study",
+    "depthOfStudy": "Depth of study",
+    "completionRequirements": "Completion requirements",
+    "viewCurriculumDocument": "View the full curriculum document",
+    "compareProgrammes": "Compare all programmes",
+    "sourceAndVerification": "Curriculum source and verification",
+    "authorityTypeLabel": "Curriculum classification:",
+    "authorityInstitutional": "Institutionally verified curriculum",
+    "authorityAcademy": "Academy-designed outline",
+    "verificationStatusLabel": "Verification status:",
+    "verificationVerified": "Verified",
+    "verificationResearching": "Research in progress",
+    "verificationReview": "Under review",
+    "sourcePublicationLabel": "Source document:",
+    "evidenceLabel": "Explanation:",
+    "sourceLabel": "Source:",
+    "yearSelectionTitle": "Choose an academic year",
+    "academicYearLabel": "Academic year",
+    "subjectsCount": "{count} subjects (proposed)",
+    "subjectsShortCount": "{count} subjects",
+    "stagesTitle": "Academic stages",
+    "includedSubjectsTitle": "Included subjects (proposed outline)",
+    "booksTitle": "Related curriculum books",
+    "tableBook": "Book",
+    "tableAuthor": "Author",
+    "tableSubject": "Subject",
+    "tableLevel": "Level",
+    "prescribedBooksLabel": "Prescribed books",
+    "booksEmpty": "The detailed list of books for this programme will be added as the verified curriculum is completed.",
+    "year": {
+      "focusLabel": "Curricular focus of the year:",
+      "learningHours": "{hours} learning hours",
+      "hours": "{hours} hours",
+      "objectivesTitle": "Annual educational objectives",
+      "subjectsSectionTitle": "Subjects of this year — objectives, books and hours",
+      "prescribedBooks": "Prescribed books:",
+      "prerequisitesLabel": "Prerequisite:",
+      "assessmentLabel": "Assessment:",
+      "relatedBooksTitle": "Related curriculum books of this year",
+      "booksEmpty": "The detailed list of books for this year will be added as the verified curriculum is completed.",
+      "revisionTitle": "Revision units",
+      "examsTitle": "Internal and annual examinations",
+      "completionTitle": "Completion standard",
+      "yearNavLabel": "Year navigation",
+      "previousYear": "Previous year",
+      "nextYear": "Next year",
+      "lastYearNote": "This is the final year — the curriculum sequence completes after it"
+    },
+    "curriculum": {
+      "notFoundTitle": "Curriculum document not found",
+      "metaTitle": "{title} — full curriculum document",
+      "metaDescription": "All {years} years of {title}: objectives, subjects, prescribed books, hours, revision, examinations and the completion standard.",
+      "breadcrumb": "Curriculum document",
+      "eyebrow": "Full curriculum document — proposed outline",
+      "durationAndYears": "{years} years · {count} academic years",
+      "yearHeading": "Year {number}: {title}",
+      "hoursAndSubjects": "{hours} hours · {count} subjects",
+      "objectivesLabel": "Annual objectives:",
+      "prerequisitesShort": "Prerequisites:",
+      "viewYearPage": "View this year's full page",
+      "revisionLabel": "Revision:",
+      "examsLabel": "Examinations:",
+      "completionLabel": "Completion:",
+      "tableObjectives": "Objectives",
+      "tableHours": "Hours",
+      "tableCaption": "Subjects, objectives, books and hours of {title}",
+      "bottomNote": "This document is generated from the academy's system — its classification may change after the final review, but no year is called complete without review."
+    },
+    "selector": {
+      "programme": "Curriculum programme",
+      "selectProgramme": "Select a programme",
+      "selectYear": "Select a year"
+    }
+  },
+  "reader": {
+    "metadataNotFound": "Lesson not found",
+    "metadataDescription": "{book} — a lesson of {subject}: {title}",
+    "estimatedReading": "approx. {minutes} min reading",
+    "curriculumPlacement": "Curriculum placement",
+    "morePlacements": "+{count} more placements",
+    "textSize": "Text",
+    "textSmaller": "Make the text smaller",
+    "textLarger": "Make the text larger",
+    "lineHeight": "Line spacing",
+    "lineHeightLess": "Reduce the line spacing",
+    "lineHeightMore": "Increase the line spacing",
+    "focusMode": "Distraction-free reading",
+    "fullPageMode": "Full page",
+    "regularReading": "Regular reading",
+    "print": "Print",
+    "revisionAdd": "☆ Revision",
+    "revisionActive": "★ In revision",
+    "revisionTitle": "Add to the revision list — revise later",
+    "completedMark": "✓ Completed",
+    "resumePrompt": "You were last reading at block {block} — continue from there?",
+    "resume": "Continue",
+    "startOver": "From the beginning",
+    "toc": "Sections of this lesson",
+    "paragraph": "Para. {number}",
+    "volume": "Vol. {number}",
+    "page": "p. {number}",
+    "verifiedText": "Verified text",
+    "researchOngoing": "Verification in progress",
+    "copy": "Copy",
+    "copiedWithAttribution": "✓ Copied (with attribution)",
+    "urduTranslation": "Urdu translation",
+    "bookmarkAria": "Add a bookmark",
+    "bookmarkLabel": "Bookmark",
+    "highlightAria": "Highlight",
+    "highlightLabel": "Highlight (highlighter)",
+    "noteLabel": "Personal note",
+    "noteEditorTitle": "Personal note — block {block}",
+    "notePlaceholder": "This note is visible only to you…",
+    "lazyLoading": "…more sections are arriving in order as you scroll, like a large Arabic book ({visible} of {total})",
+    "markCompletePrompt": "Finished reading? The final confirmation saves your progress.",
+    "completedMessage": "This lesson has been completed — may Allah reward you.",
+    "markCompleteButton": "✓ Lesson completed",
+    "lessonNavAria": "Lesson navigation",
+    "previousLesson": "Previous lesson",
+    "nextLesson": "Next lesson",
+    "nextLessonPending": "Next lesson: in preparation",
+    "showAnswer": "Show answer",
+    "hideAnswer": "Hide answer",
+    "answerLabel": "Answer: ",
+    "vocabCaption": "Lesson vocabulary — Arabic with Urdu",
+    "vocabArabic": "Arabic",
+    "vocabMeaning": "Urdu meaning",
+    "vocabNote": "Note",
+    "vocabRoot": "(root: {root})",
+    "licensePublicDomain": "Public domain — download permitted",
+    "licenseLicensed": "Licensed — personal study",
+    "licenseResearching": "Rights under research",
+    "noVideoTitle": "No video is attached to this lesson",
+    "noVideoBody": "The written lesson is the primary educational resource — related video resources will be added by the administrators.",
+    "educationalVideo": "Educational video",
+    "optionalResource": "Optional resource",
+    "bookmarkSaved": "★ Saved to bookmarks",
+    "bookmarkAdd": "☆ Add a bookmark",
+    "noteButton": "✎ Note",
+    "toastBookmarked": "The lesson was saved to your bookmarks",
+    "toastBookmarkRemoved": "The bookmark was removed",
+    "toastNoteSaved": "The personal note was saved",
+    "toastCompleted": "The lesson has been marked complete — progress will appear in the dashboard",
+    "completedButton": "✓ This lesson is completed",
+    "markComplete": "Mark the lesson complete",
+    "noteModalTitle": "Personal note — in this lesson",
+    "notePrivacy": "Your notes are yours alone — until the account system is complete they will remain stored in this browser.",
+    "noteEditorPlaceholder": "Write your note here…"
+  },
+  "resources": {
+    "description": "Optional learning resources — videos, study tools and supporting material. Written lessons are the primary resource.",
+    "lead": "The academy's primary teaching resource is its complete written lessons — videos and the like are only an optional aid and can never take the place of a written lesson.",
+    "toolsTitle": "Study tools (available in every lesson)",
+    "tools": {
+      "textSize": {
+        "title": "Text size and line spacing",
+        "body": "While studying, adjust the size and line spacing of the Arabic and Urdu text to suit your needs."
+      },
+      "nightMode": {
+        "title": "Night reading (Night Mode)",
+        "body": "A night reading style is available in every theme."
+      },
+      "bookmarks": {
+        "title": "Bookmarks and personal notes",
+        "body": "Bookmarks and personal notes are saved on every lesson with your account —"
+      },
+      "focus": {
+        "title": "Distraction-free reading",
+        "body": "In distraction-free mode only the text remains; everything else is hidden."
+      }
+    },
+    "videosTitle": "Video resources (optional)",
+    "videosEmptyTitle": "No video resources published yet",
+    "videosEmptyBody": "Video resources are published only after the written lessons are complete, once their correspondence with the text has been verified.",
+    "lessonsEmptyTitle": "No lessons published yet",
+    "lessonsEmptyBody": "Lessons are published in stages after review.",
+    "calloutTitle": "The difference between primary and supporting resources",
+    "calloutBody": "Written lessons are the foundation of a complete education; video is only an aid to understanding. No lesson is considered complete by watching the video alone."
+  },
+  "search": {
+    "description": "Search across the curricula, sciences, books, lessons and the Arabic and Urdu text.",
+    "lead": "Programmes, sciences, books and lessons — search works in both the Arabic and Urdu scripts.",
+    "resultCount": "{count} results for “{query}”",
+    "startTitle": "Start searching",
+    "startBody": "Type a word above — for example: Mizan-us-Sarf, Fiqh, Balagha or Dars-e-Nizami.",
+    "noneTitle": "No results found",
+    "noneBody": "Try a different search term — the curriculum structure, the book catalogue and the demo lessons are currently included in the search.",
+    "loading": "Loading search results…",
+    "types": {
+      "lesson": "Lesson",
+      "book": "Book",
+      "subject": "Subject",
+      "programme": "Curriculum programme"
+    }
+  },
+  "settings": {
+    "displayName": "Name",
+    "preferredLanguage": "Preferred language",
+    "languageHint": "Your current interface language is highlighted below — switching it also saves it to your profile, and it is restored the next time you sign in.",
+    "readingMode": "Reading mode",
+    "day": "Day",
+    "night": "Night",
+    "defaultProgramme": "Selected curriculum programme",
+    "noneOption": "None",
+    "preferences": "Learning preferences",
+    "preferencesPlaceholder": "Describe how you like to study…",
+    "saveChanges": "Save changes",
+    "saved": "Changes saved"
+  },
+  "student": {
+    "meta": {
+      "title": "Student dashboard",
+      "description": "Continue your studies, track your progress and prepare for examinations."
+    },
+    "loading": "Loading dashboard…",
+    "breadcrumb": "My study",
+    "welcome": "Welcome, {name}",
+    "currentProgramme": "Current programme:",
+    "noProgramme": "No curriculum programme is selected yet — enrol below to get started.",
+    "myProfile": "My profile",
+    "continueTitle": "Continue learning",
+    "lastStudied": "Last studied {date}",
+    "continueBtn": "Continue",
+    "nextUp": "the next lesson in your curriculum",
+    "startBtn": "Start",
+    "continueEmptyTitle": "No lesson is open for study yet",
+    "continueEmptyBody": "Open your programme's books from the library — it will appear here as soon as you begin studying.",
+    "overallProgress": "Overall progress",
+    "chooseProgramme": "Select a programme",
+    "currentYearLabel": "Current year:",
+    "withinYearSuffix": "within the current year",
+    "lessonsCompleted": "Lessons completed",
+    "completedOfTotal": "Completed: {completed} of {total}",
+    "completedChaptersCount": "Completed chapters: {count}",
+    "inProgressCount": "In progress: {count}",
+    "viewCompleted": "Completed lessons list",
+    "subjectsTitle": "My subjects",
+    "subjectsOfYearPrefix": "Subjects and progress in",
+    "subjectsOfYearSuffix": "subjects and their progress",
+    "subjectsEmptyDesc": "They will appear once you enrol",
+    "subjectsEmptyTitle": "No subjects yet",
+    "subjectsEmptyBody": "First enrol in a curriculum programme.",
+    "hoursShort": "{hours} hours",
+    "subjectStatus": {
+      "NOT_STARTED": "Not started",
+      "IN_PROGRESS": "In progress",
+      "COMPLETED": "Completed",
+      "ASSESSMENT_PENDING": "Assessment pending"
+    },
+    "lessonsCompletedLine": "{completed} of {total} lessons completed",
+    "recentTitle": "Recent study",
+    "recentDesc": "Recently opened lessons",
+    "recentEmptyTitle": "No study yet",
+    "recentEmptyBody": "Open a lesson — your list will build up here.",
+    "open": "Open",
+    "fullHistory": "Full study history",
+    "chaptersTitle": "Completed chapters",
+    "chaptersEmptyTitle": "No chapter completed yet",
+    "chaptersEmptyBody": "A chapter is listed here once all its lessons are completed.",
+    "pendingTitle": "Lessons in progress",
+    "pendingDesc": "Started but not yet completed",
+    "pendingEmptyTitle": "No unfinished lessons",
+    "pendingEmptyBody": "Opening a lesson is not completing it — the decision to complete a lesson is always yours.",
+    "lastActivity": "Last activity {date}",
+    "completeBtn": "Complete",
+    "examsTitle": "Upcoming examinations",
+    "examsDesc": "Active examinations related to your current academic year",
+    "examsEmptyTitle": "No examination scheduled yet",
+    "examsEmptyBody": "They will be announced here once the examinations are set up.",
+    "examScope": {
+      "LESSON": "Lesson",
+      "CHAPTER": "Chapter",
+      "MODULE": "Module",
+      "SUBJECT": "Subject",
+      "BOOK": "Book",
+      "YEAR": "Year",
+      "FINAL": "Final"
+    },
+    "totalMarks": "Total marks {marks}",
+    "passingMarks": "Passing {marks}",
+    "passed": "Passed ({score}/{total})",
+    "retake": "Retake possible ({score}/{total})",
+    "prepareBtn": "Prepare",
+    "bookmarksTitle": "Bookmarked passages",
+    "bookmarksEmptyTitle": "No bookmarks yet",
+    "notesTitle": "Personal notes",
+    "notesEmptyTitle": "No notes yet",
+    "viewAllBookmarks": "All bookmarks",
+    "viewAllNotes": "All notes",
+    "enrol": {
+      "title": "My curriculum programme",
+      "description": "Choose from the five independent programmes — you may enrol in more than one at a time.",
+      "status": {
+        "ACTIVE": "Active",
+        "PAUSED": "Paused",
+        "COMPLETED": "Completed"
+      },
+      "startYearLine": "Academic start: year {year}",
+      "pauseBtn": "Pause",
+      "completeBtn": "Complete",
+      "resumeBtn": "Resume",
+      "reEnrolBtn": "Re-enrol",
+      "empty": "You are not enrolled in any programme yet. Choose one below to begin your educational journey.",
+      "programmeLabel": "Curriculum programme",
+      "programmePlaceholder": "Select a programme",
+      "startYearLabel": "Academic starting level",
+      "yearsUnit": "years",
+      "enrolBtn": "Enrol",
+      "busy": "Wait…",
+      "note": "The three-year programme is not equivalent to the Aalamiyah — each programme's academic standing is clearly stated on its own page."
+    }
+  },
+  "study": {
+    "title": "My study library",
+    "metaDescription": "Bookmarks, notes, study history, revision list, completed lessons, saved vocabulary and goals.",
+    "lead": "Your personal study — bookmarks, notes, history, revision, completed lessons, vocabulary and goals. All of it only for you.",
+    "sections": {
+      "bookmarks": {
+        "title": "My bookmarks",
+        "desc": "Bookmarks and highlights"
+      },
+      "notes": {
+        "title": "My notes",
+        "desc": "Personal notes, lesson by lesson"
+      },
+      "history": {
+        "title": "Study history",
+        "desc": "What you read, when and how far"
+      },
+      "revision": {
+        "title": "My revision list",
+        "desc": "Lessons selected for review"
+      },
+      "completed": {
+        "title": "My completed lessons",
+        "desc": "The lessons you have completed"
+      },
+      "vocabulary": {
+        "title": "My saved vocabulary",
+        "desc": "Difficult Arabic words with meanings and roots"
+      },
+      "goals": {
+        "title": "My study goals",
+        "desc": "Daily and weekly goals and continuous study"
+      }
+    },
+    "kind": {
+      "BOOKMARK": "Bookmark",
+      "HIGHLIGHT": "Highlight"
+    },
+    "block": "Block {index}",
+    "minutes": "{minutes} min",
+    "pagesAria": "Pages",
+    "deleteBtn": "Delete",
+    "bookmarksMetaDescription": "Saved bookmarks and highlights — only for you.",
+    "bookmarksLead": "Bookmarks and highlights — saved while you study.",
+    "bookmarksEmptyBody": "Bookmark a passage while studying — it will stay saved here.",
+    "totalBookmarks": "Total {total} bookmarks",
+    "completedMetaDescription": "The lessons you have completed yourself.",
+    "completedLead": "Only the lessons you yourself marked completed — opening a lesson does not complete it.",
+    "completedEmptyTitle": "No lesson completed yet",
+    "completedEmptyBody": "After reading a lesson, mark it complete yourself — opening it alone does not complete it.",
+    "totalCompleted": "Total {total} completed lessons",
+    "rereadBtn": "Read again",
+    "historyMetaDescription": "Which lesson you opened, when, and how far you read.",
+    "historyLead": "Opening a lesson is not completing it — this is only a record of activity, not a judgement.",
+    "historyEmptyTitle": "No study record yet",
+    "historyEmptyBody": "Open a lesson — the activity is saved automatically.",
+    "totalHistory": "Total {total} study records",
+    "lastSeenBlock": "Last block {index}",
+    "reopenBtn": "Open again",
+    "revisionMetaDescription": "Lessons selected for revision.",
+    "revisionLead": "The lessons you selected to read again — open a lesson and press «☆ Revision» to add it here.",
+    "revisionEmptyTitle": "The revision list is empty",
+    "revisionEmptyBody": "While reading a lesson, use the «☆ Revision» button to add it to this list — revise before the examination.",
+    "totalRevision": "Total {total} lessons",
+    "removeFromList": "Remove from list",
+    "addedOn": "Added on {date}",
+    "goalsMetaDescription": "Daily and weekly study goals and continuous-study figures.",
+    "goalsLead": "Your study pace is your own — the figures only guide you, they are not a pressure.",
+    "goal": {
+      "title": "Study goals",
+      "description": "Set daily and weekly goals — the pace of study is yours, never a comparison with anyone.",
+      "streak": "Study streak (days)",
+      "todayCompleted": "Lessons completed today",
+      "weekCompleted": "Completed this week",
+      "dailyTarget": "Today's goal",
+      "weeklyTarget": "Weekly goal",
+      "totalsLine": "Total study: {lessons} lessons · about {minutes} minutes · {sessions} study sessions started this week.",
+      "dailyLessons": "Daily lessons",
+      "weeklyLessons": "Weekly lessons",
+      "dailyPlaceholder": "e.g. 2",
+      "weeklyPlaceholder": "e.g. 12",
+      "setGoal": "Set a goal",
+      "renewGoal": "Update",
+      "pauseGoal": "Pause",
+      "note": "Continuous study is an excellent habit, but breaks and rest are also part of learning — leaving study when tired is not a shortcoming, it is wisdom."
+    },
+    "exam": {
+      "questions": "Questions: {count}",
+      "duration": "Duration: {minutes} min",
+      "subject": "Subject:",
+      "titleFallback": "Examination"
+    }
+  },
+  "subjects": {
+    "title": "Islamic Sciences",
+    "description": "The complete directory of the Islamic sciences — from the Quran to the research methodology.",
+    "breadcrumb": "Subjects",
+    "heading": "Directory of Islamic Sciences",
+    "lead": "The academy's scholarly catalogue — {count} subjects, each detailed separately year by year in every programme. No subject is considered part of a year without a curricular link.",
+    "groups": {
+      "QURAN": "Quran and Quranic Sciences",
+      "ARABIC": "Arabic Sciences",
+      "AQEEDAH": "Aqeedah and Kalam",
+      "FIQH": "Fiqh and Usul",
+      "HADITH": "Hadith and Usul",
+      "LOGIC": "Logic and Thought",
+      "HISTORY": "History and Sirah",
+      "ETHICS": "Tasawwuf and Ethics"
+    },
+    "notFoundTitle": "Subject",
+    "usedInTitle": "Programmes including this subject (proposed outline)",
+    "booksTitle": "Curriculum books ({count})",
+    "booksEmptyTitle": "The books of this subject are under research",
+    "booksEmptyBody": "The details of fully verified books will be added after the curricular stage — no book is published without verification.",
+    "lessonsTitle": "Available lessons ({count})",
+    "minutes": "{minutes} min",
+    "lessonsEmptyTitle": "No lesson has been published in this subject yet",
+    "lessonsEmptyBody": "Complete lessons are published in stages after academic and linguistic review — no lesson is considered complete without review.",
+    "lessonsEmptyAction": "Read the first published lesson — Ilm-us-Sarf"
+  },
+  "teachers": {
+    "description": "The teachers of Dars-e-Nizami Online Academy — with verified scholarly credentials and their specialist sciences.",
+    "listTitle": "Teaching faculty",
+    "lead": "Before a lesson is published at the academy it goes through formal academic and linguistic review. The detailed faculty list will be published together with the verification and appointment process — no name is published without verification.",
+    "fallbackName": "Teacher",
+    "emptyTitle": "The faculty list is in preparation",
+    "emptyBody": "Once appointments are verified, the faculty list will be published here with teachers' introductions, scholarly credentials and specialist sciences. For the sake of teaching quality, nothing is published without verification.",
+    "calloutBody": "If you are qualified to teach the recognised Islamic sciences, send us your introduction through the contact page — the appointment process is completed only after academic review."
+  },
+  "themes": {
+    "navy": {
+      "short": "Navy",
+      "label": "Navy & Cream — modern scholarly",
+      "description": "Ocean-navy surfaces, cream-white reading, teal highlights"
+    },
+    "parchment": {
+      "short": "Parchment",
+      "label": "Parchment & Brown — scholarly heritage",
+      "description": "Warm parchment like old manuscripts, deep brown, antique gold detailing"
+    },
+    "emerald": {
+      "short": "Emerald",
+      "label": "Emerald & Gold — traditional Islamic",
+      "description": "Deep emerald, gold border, cream surface, Islamic geometric ornament"
+    }
+  },
+  "vocabulary": {
+    "title": "My saved vocabulary",
+    "metaDescription": "Difficult Arabic words with meanings, roots and rules — your personal lexicon.",
+    "lead": "Collect the difficult Arabic words you meet in your studies — with Urdu meaning, English meaning, root, grammatical category, source lesson and personal note.",
+    "editTitle": "Edit word",
+    "newTitle": "Save a new word",
+    "wordAr": "Arabic word *",
+    "wordPlaceholder": "e.g. عِلْم",
+    "meaningUr": "Urdu meaning *",
+    "meaningUrPlaceholder": "e.g. علم، جاننا",
+    "meaningEn": "English meaning (optional)",
+    "meaningEnPlaceholder": "e.g. knowledge",
+    "rootLetters": "Root (root letters)",
+    "rootPlaceholder": "e.g. ع-ل-م",
+    "grammaticalCategory": "Grammatical category",
+    "selectPlaceholder": "Select",
+    "noneOption": "None",
+    "sourceLesson": "Source lesson",
+    "personalNote": "Personal note (optional)",
+    "personalNotePlaceholder": "e.g. where it occurs in the book, a way to remember it…",
+    "saveNew": "Save word",
+    "saveEdit": "Save changes",
+    "rootLabel": "Root:",
+    "sourceLabel": "Source:",
+    "empty": "No word saved yet — save a difficult word from your studies using the form above."
+  }
+}
