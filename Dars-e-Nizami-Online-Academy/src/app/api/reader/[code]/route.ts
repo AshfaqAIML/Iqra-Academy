@@ -25,7 +25,7 @@ export async function GET(_request: Request, { params }: Params) {
       },
       select: { id: true },
     });
-    if (!lesson) return ok({ lesson: null, progress: null, bookmarks: [], highlights: [], notes: [], lastSeenBlock: null });
+    if (!lesson) return ok({ lesson: null, progress: null, bookmarks: [], highlights: [], revision: [], notes: [], lastSeenBlock: null });
 
     const [progress, marks, notes, lastHistory] = await Promise.all([
       prisma.lessonProgress.findUnique({
@@ -53,6 +53,7 @@ export async function GET(_request: Request, { params }: Params) {
       progress,
       bookmarks: marks.filter((m) => m.kind === "BOOKMARK"),
       highlights: marks.filter((m) => m.kind === "HIGHLIGHT"),
+      revision: marks.filter((m) => m.kind === "REVISION"), // Prompt 8 §5 — My Revision List
       notes,
       lastSeenBlock: lastHistory?.lastSeenBlock ?? null,
     });

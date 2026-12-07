@@ -31,19 +31,54 @@ export async function POST(request: Request) {
       throw new ApiError(500, "SEED_MISSING", "کرداروں کا ڈیٹا موجود نہیں — seed چلائیں");
     }
 
-    const user = await prisma.user.create({
-      data: {
-        email: body.email.toLowerCase(),
-        passwordHash,
-        profile: {
-          create: {
-            displayName: body.displayName,
-            preferredLanguage: body.preferredLanguage ?? "ur",
+    // Prompt 8 §1–2: optional programme + academic starting level at signup.
+    if (body.initialEnrollment) {
+      const program = await prisma.curriculumProgram.findFirst({
+        where: { id: body.initialEnrollment.curriculumProgramId, deletedAt: null },
+      });
+      if (!program) throw new ApiError(404, "NOT_FOUND", "پروگرام موجود نہیں");
+      if (body.initialEnrollment.startYearNumber > program.durationYears) {
+        throw new ApiError(400, "YEAR_OUT_OF_RANGE", "یہ سال اس پروگرام میں موجود نہیں");
+      }
+    }
+
+    const user = await prisma.$transaction(async (tx) => {
+      const created = await tx.user.create({
+        data: {
+          email: body.email.toLowerCase(),
+          passwordHash,
+          profile: {
+            create: {
+              displayName: body.displayName,
+              preferredLanguage: body.preferredLanguage ?? "ur",
+            },
           },
+          ...(body.studyPreferencesUr || body.initialEnrollment
+            ? {
+                studentProfile: {
+                  create: {
+                    ...(body.studyPreferencesUr ? { studyPreferencesUr: body.studyPreferencesUr } : {}),
+                    ...(body.initialEnrollment
+                      ? { defaultProgramId: body.initialEnrollment.curriculumProgramId }
+                      : {}),
+                  },
+                },
+              }
+            : {}),
+          roles: { create: { roleId: studentRole.id } },
         },
-        roles: { create: { roleId: studentRole.id } },
-      },
-      include: { profile: true, roles: { include: { role: true } } },
+        include: { profile: true, roles: { include: { role: true } } },
+      });
+      if (body.initialEnrollment) {
+        await tx.enrollment.create({
+          data: {
+            userId: created.id,
+            curriculumProgramId: body.initialEnrollment.curriculumProgramId,
+            startYearNumber: body.initialEnrollment.startYearNumber,
+          },
+        });
+      }
+      return created;
     });
 
     await audit({

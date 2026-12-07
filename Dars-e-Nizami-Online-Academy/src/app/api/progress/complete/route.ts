@@ -20,7 +20,7 @@ export async function POST(request: Request) {
     if (!lesson) throw new ApiError(404, "NOT_FOUND", "شائع شدہ سبق موجود نہیں");
 
     const seconds = body.secondsSpent ?? 0;
-    await prisma.$transaction(async (tx) => {
+    const chapterResult = await prisma.$transaction(async (tx) => {
       await tx.lessonProgress.upsert({
         where: { userId_lessonId: { userId: user.id, lessonId: lesson.id } },
         create: {
@@ -39,35 +39,53 @@ export async function POST(request: Request) {
         },
       });
 
-      // chapter roll-up (persisted, not recomputed — DB doc §5)
-      if (lesson.chapterId) {
-        const siblings = await tx.lesson.count({
-          where: { chapterId: lesson.chapterId, publicationStatus: "PUBLISHED" },
+      // chapter roll-up (persisted, not recomputed — DB doc §5). Where an
+      // ACTIVE chapter examination is configured, it must be passed before
+      // the chapter can be marked COMPLETED (Prompt 8 §4).
+      if (!lesson.chapterId) return { status: null, requiresAssessment: null };
+      const siblings = await tx.lesson.count({
+        where: { chapterId: lesson.chapterId, publicationStatus: "PUBLISHED" },
+      });
+      const done = await tx.lessonProgress.count({
+        where: {
+          userId: user.id,
+          status: "COMPLETED",
+          lesson: { chapterId: lesson.chapterId, publicationStatus: "PUBLISHED" },
+        },
+      });
+
+      let requiresAssessment: string | null = null;
+      if (done >= siblings && siblings > 0) {
+        const gate = await prisma.examination.findFirst({
+          where: { status: "ACTIVE", scope: "CHAPTER", chapterId: lesson.chapterId },
+          select: { id: true, titleUr: true },
         });
-        const done = await tx.lessonProgress.count({
-          where: {
-            userId: user.id,
-            status: "COMPLETED",
-            lesson: { chapterId: lesson.chapterId, publicationStatus: "PUBLISHED" },
-          },
-        });
-        await tx.chapterProgress.upsert({
-          where: { userId_bookChapterId: { userId: user.id, bookChapterId: lesson.chapterId } },
-          create: {
-            userId: user.id,
-            bookChapterId: lesson.chapterId,
-            status: done >= siblings ? "COMPLETED" : "IN_PROGRESS",
-            lessonsCompleted: done,
-          },
-          update: {
-            status: done >= siblings ? "COMPLETED" : "IN_PROGRESS",
-            lessonsCompleted: done,
-          },
-        });
+        if (gate) {
+          const passed = await tx.studentAttempt.findFirst({
+            where: { userId: user.id, examinationId: gate.id, passed: true },
+          });
+          if (!passed) requiresAssessment = gate.titleUr;
+        }
       }
+
+      const status = requiresAssessment ? "IN_PROGRESS" : done >= siblings ? "COMPLETED" : "IN_PROGRESS";
+      await tx.chapterProgress.upsert({
+        where: { userId_bookChapterId: { userId: user.id, bookChapterId: lesson.chapterId } },
+        create: {
+          userId: user.id,
+          bookChapterId: lesson.chapterId,
+          status,
+          lessonsCompleted: done,
+        },
+        update: {
+          status,
+          lessonsCompleted: done,
+        },
+      });
+      return { status, requiresAssessment };
     });
 
-    return ok({ completed: true });
+    return ok({ completed: true, chapter: chapterResult });
   });
 }
 

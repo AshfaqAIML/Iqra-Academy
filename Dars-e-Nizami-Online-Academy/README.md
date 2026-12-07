@@ -57,10 +57,12 @@ node ../scripts/verify-ui.mjs   # full verification suite (build first)
 ## Structure
 
 ```
-src/app/          routes — public pages, student area, admin, reader, exam, search, notes
+src/app/          routes — public pages · student area (dashboard, study library,
+                  vocabulary, goals, profile) · admin · reader · exam · search
 src/components/   ui/ (primitives) · theme/ · layout/ · learn/ · reader/ · student/ · admin/
 src/data/         curriculum catalogue: programmes, subjects, books, chapters, lessons, exam
 src/lib/          types, theme metadata, progress (client study state)
+src/server/       queries/ (catalog + student) · services · auth · http helpers
 docs/             architecture documents + design references
 ```
 

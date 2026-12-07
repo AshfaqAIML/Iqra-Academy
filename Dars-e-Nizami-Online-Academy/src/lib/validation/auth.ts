@@ -16,6 +16,15 @@ export const registerSchema = z.object({
   password: passwordSchema,
   displayName: z.string().trim().min(3, "نام کم از کم ۳ حروف").max(80),
   preferredLanguage: z.enum(PREFERRED_LANGUAGES).optional(),
+  /** Prompt 8 §1–2 — programme + academic starting level at registration. */
+  initialEnrollment: z
+    .object({
+      curriculumProgramId: z.string().min(1),
+      startYearNumber: z.number().int().min(1).max(20).default(1),
+    })
+    .optional(),
+  /** Prompt 8 §1 — learning preferences (free-form, Urdu). */
+  studyPreferencesUr: z.string().trim().max(2000).optional(),
 });
 
 export const loginSchema = z.object({
@@ -39,6 +48,9 @@ export const profileUpdateSchema = z.object({
   readingMode: z.enum(READING_MODES).optional(),
   readerTextSize: z.number().int().min(0).max(3).optional(),
   readerLineHeight: z.number().int().min(0).max(2).optional(),
+  /** Prompt 8 §1 — learning preferences + selected programme (StudentProfile). */
+  studyPreferencesUr: z.string().trim().max(2000).optional(),
+  defaultProgramId: z.string().min(1).optional(),
 });
 
 /** Admin user management */

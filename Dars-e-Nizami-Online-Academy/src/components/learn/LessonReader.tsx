@@ -59,6 +59,7 @@ interface ReaderState {
   progress: { status: string; completedAt: string | null } | null;
   bookmarks: { id: string; blockOrderIndex: number }[];
   highlights: { id: string; blockOrderIndex: number }[];
+  revision: { id: string; blockOrderIndex: number }[];
   notes: { id: string; blockOrderIndex: number | null; bodyUr: string }[];
   lastSeenBlock: number | null;
 }
@@ -67,6 +68,7 @@ const EMPTY_STATE: ReaderState = {
   progress: null,
   bookmarks: [],
   highlights: [],
+  revision: [],
   notes: [],
   lastSeenBlock: null,
 };
@@ -102,6 +104,7 @@ export function LessonReader(props: LessonReaderProps) {
           progress: data.data.progress,
           bookmarks: data.data.bookmarks ?? [],
           highlights: data.data.highlights ?? [],
+          revision: data.data.revision ?? [],
           notes: data.data.notes ?? [],
           lastSeenBlock: data.data.lastSeenBlock,
         });
@@ -227,6 +230,27 @@ export function LessonReader(props: LessonReaderProps) {
     }
   };
 
+  // Prompt 8 §5 — add/remove this lesson on the revision list (kind=REVISION).
+  const inRevision = state.revision.length > 0;
+  const toggleRevision = async () => {
+    if (!authenticated) return;
+    if (inRevision) {
+      const id = state.revision[0].id;
+      setState((s) => ({ ...s, revision: s.revision.filter((r) => r.id !== id) }));
+      await fetch(`/api/bookmarks?id=${id}`, { method: "DELETE" });
+    } else {
+      const res = await fetch("/api/bookmarks", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ lessonId: props.lessonId, blockOrderIndex: 0, kind: "REVISION" }),
+      });
+      const data = await res.json();
+      if (res.ok && data.ok) {
+        setState((s) => ({ ...s, revision: [data.data.bookmark] }));
+      }
+    }
+  };
+
   const saveNote = async () => {
     if (!authenticated || !noteText.trim() || noteTarget === null) return;
     const res = await fetch("/api/notes", {
@@ -340,6 +364,15 @@ export function LessonReader(props: LessonReaderProps) {
         </button>
         <button type="button" className={controlBtn} onClick={() => window.print()}>
           🖨️ طباعت
+        </button>
+        <button
+          type="button"
+          className={controlBtn}
+          aria-pressed={inRevision}
+          title="ریویژن لسٹ میں شامل کیجیے — بعد میں دہرائیے"
+          onClick={toggleRevision}
+        >
+          {inRevision ? "★ ریویژن میں" : "☆ ریویژن"}
         </button>
         <span className="ms-auto text-xs text-ink-muted">
           {props.subjectNameUr} · {props.bookTitleUr}

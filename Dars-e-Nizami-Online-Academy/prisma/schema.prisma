@@ -629,6 +629,7 @@ model Lesson {
   questions   Question[]
   passages    ArabicPassage[]
   examinations Examination[]
+  vocabularySaved SavedVocabulary[] @relation("VocabularySource")
 
   @@unique([bookId, orderIndex])
   @@index([chapterId])
@@ -908,6 +909,8 @@ model SavedVocabulary {
   glossaryEntryId      String?
   wordAr               String
   meaningUr            String
+  /// Prompt 8 §6 — English meaning where useful
+  meaningEn            String?
   rootLetters          String?
   grammaticalCategory  String?
   sourceLessonId       String?
@@ -917,8 +920,10 @@ model SavedVocabulary {
 
   user         User           @relation(fields: [userId], references: [id], onDelete: Cascade)
   glossaryEntry GlossaryEntry? @relation(fields: [glossaryEntryId], references: [id], onDelete: SetNull)
+  sourceLesson Lesson?        @relation("VocabularySource", fields: [sourceLessonId], references: [id], onDelete: SetNull)
 
   @@index([userId, createdAt])
+  @@index([sourceLessonId])
 }
 
 // ============================================================================

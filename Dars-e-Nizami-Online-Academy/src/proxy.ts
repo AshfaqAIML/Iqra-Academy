@@ -19,5 +19,13 @@ export function proxy(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/admin/:path*"],
+  matcher: [
+    "/admin/:path*",
+    // Prompt 8 §8 — private student areas need a session for anything to show
+    "/dashboard/:path*",
+    "/study/:path*",
+    "/vocabulary/:path*",
+    "/notes/:path*",
+    "/profile/:path*",
+  ],
 };

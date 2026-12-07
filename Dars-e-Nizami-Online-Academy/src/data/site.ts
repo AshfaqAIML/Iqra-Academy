@@ -30,7 +30,9 @@ export const FOOTER_SECTIONS: readonly { title: string; links: readonly NavItem[
     title: "طلبہ",
     links: [
       { label: "طالب علم ڈیش بورڈ", href: "/dashboard" },
-      { label: "ذاتی نوٹس و نشانیاں", href: "/notes" },
+      { label: "میری مطالعہ لائبریری", href: "/study" },
+      { label: "میرے نوٹس", href: "/notes" },
+      { label: "محفوظ لغت", href: "/vocabulary" },
       { label: "داخل ہوں / رجسٹریشن", href: "/login" },
     ],
   },

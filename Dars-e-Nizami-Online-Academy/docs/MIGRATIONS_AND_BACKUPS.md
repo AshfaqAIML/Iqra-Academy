@@ -5,6 +5,11 @@
 | Migration | Contents |
 |---|---|
 | `prisma/migrations/20261205062650_init/` | Full initial schema — 61 tables, FK constraints, unique constraints, indexes |
+| `prisma/migrations/20261206141243_add_contact_messages/` | `ContactMessage` (public contact form storage) |
+| `prisma/migrations/20261206141341_add_programme_public_fields/` | public programme presentation fields (entry requirements, depth, completion) |
+| `prisma/migrations/20261206154139_add_curriculum_source_and_comparison_fields/` | curriculum source/validation + comparison fields |
+| `prisma/migrations/20261207093000_reader_sections_and_highlights/` | reader section structure + passage highlights |
+| `prisma/migrations/20261207021038_prompt8_student_learning/` | Prompt 8 — `SavedVocabulary.meaningEn` + `sourceLessonId` FK (SetNull) + index; reversible (drop FK, index, column) |
 
 - Managed by `prisma migrate` (`prisma.config` in `prisma7.config.ts`,
   `DATABASE_URL` from `.env`).

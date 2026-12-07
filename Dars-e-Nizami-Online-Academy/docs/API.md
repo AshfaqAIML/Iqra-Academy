@@ -73,17 +73,27 @@ messages, machine-readable codes). Validation errors return 400 with
 | Method & path | Purpose |
 |---|---|
 | GET/POST/PUT `/api/enrollments` | own enrolments; self-enrol (multi-programme, idempotent) |
-| POST `/api/progress/complete` | **explicit** completion only + chapter roll-up |
+| POST `/api/progress/complete` | **explicit** completion only + chapter roll-up; where an ACTIVE chapter examination is configured it must be passed first (Prompt 8 §4 — response carries `chapter.requiresAssessment`) |
 | PUT `/api/progress/complete` | reading progress (not completion, lastSeenBlock → resume) |
+| GET `/api/progress/overview` | the student's multi-level rollup — programme → year → subject → book → chapter → lesson, recent lessons, pending/next, exams, goal (Prompt 8 §3–4) |
+| GET `/api/progress/student?userId=` | teacher-facing progress summary — **requires `progress.view.others`**; progress counts only, never private note/vocabulary contents (Prompt 8 §8) |
 | GET/POST/DELETE `/api/notes` | private notes (own rows only) |
-| GET/POST/DELETE `/api/bookmarks` | private bookmarks (own rows only; `kind` = BOOKMARK \| HIGHLIGHT — passage highlights, Prompt 7 §7) |
-| GET `/api/reader/[code]` | one round trip: progress + bookmarks + highlights + notes + lastSeenBlock for a lesson |
+| GET/POST/DELETE `/api/bookmarks` | private bookmarks (own rows only; `kind` = BOOKMARK \| HIGHLIGHT \| REVISION — Prompt 7 §7 highlights, Prompt 8 §5 revision list) |
+| GET/POST/PUT/DELETE `/api/vocabulary` | Arabic vocabulary notebook — word, Urdu/English meaning, root letters, grammatical category, source lesson, personal note (Prompt 8 §6) |
+| GET/POST/PUT `/api/goals` | study planner — active goal upsert, computed streak + today/week statistics, deactivate (Prompt 8 §7) |
+| GET/PATCH `/api/auth/me` | session user; self-service profile management (name, language, theme, reading prefs, learning preferences, selected programme — Prompt 8 §1) |
+| GET `/api/reader/[code]` | one round trip: progress + bookmarks + highlights + revision + notes + lastSeenBlock for a lesson |
 | GET `/api/books/[slug]/search?q=` | **public** in-book search over published lessons (normalized column, excerpt) |
 | GET `/api/books/[slug]/progress` | completed lessons + total + last lesson (continue reading) for a book |
 | GET `/api/lessons/[id]` | PUBLISHED lessons only (drafts → 404) |
 | GET `/api/exams/[id]` | ACTIVE exam + own attempts |
 | POST `/api/exams/[id]` | start attempt (answer key never sent; one open attempt) |
 | PUT `/api/exams/[id]` | submit answers → auto-grading |
+
+- POST `/api/auth/register` accepts an optional `initialEnrollment`
+  (`curriculumProgramId` + `startYearNumber`) and `studyPreferencesUr`; account,
+  STUDENT role, StudentProfile and the enrolment are created in one
+  transaction (Prompt 8 §1–2).
 
 ## Public
 

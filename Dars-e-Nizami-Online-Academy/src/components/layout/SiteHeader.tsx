@@ -113,9 +113,19 @@ export function SiteHeader() {
           <ThemeSwitcher compact />
           {me ? (
             <div className="hidden items-center gap-2 xl:flex">
-              <span className="max-w-32 truncate text-sm" title={me.displayName}>
+              <Link
+                href="/dashboard"
+                className="max-w-32 truncate text-sm hover:text-accent-strong"
+                title={me.displayName}
+              >
                 {me.displayName}
-              </span>
+              </Link>
+              <Link
+                href="/dashboard"
+                className="rounded-md border border-white/20 px-3 py-1.5 text-sm hover:bg-white/10"
+              >
+                ڈیش بورڈ
+              </Link>
               <button
                 type="button"
                 onClick={logout}
@@ -149,8 +159,17 @@ export function SiteHeader() {
                 {item.label}
               </Link>
             ))}
+            <Link href="/dashboard" className="rounded-md px-3 py-2.5 text-base hover:bg-white/10">
+              میرا ڈیش بورڈ
+            </Link>
+            <Link href="/study" className="rounded-md px-3 py-2.5 text-base hover:bg-white/10">
+              میری مطالعہ لائبریری
+            </Link>
             <Link href="/notes" className="rounded-md px-3 py-2.5 text-base hover:bg-white/10">
-              ذاتی نوٹس و نشانیاں
+              میرے نوٹس
+            </Link>
+            <Link href="/vocabulary" className="rounded-md px-3 py-2.5 text-base hover:bg-white/10">
+              محفوظ لغت
             </Link>
             <Link href="/admin" className="rounded-md px-3 py-2.5 text-base hover:bg-white/10">
               انتظامی ڈیش بورڈ
