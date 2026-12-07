@@ -1,92 +1,76 @@
 # Pushing Dars-e-Nizami-Online-Academy to GitHub
 
-> **STATUS: Prompts 1–7 pushed — 2026-12-07 (commit `b4c3ba2`).**
-> **PROMPT 8 READY: incremental bundle `dars-e-nizami-academy-prompt8.git.bundle`
-> (commit `08fe422` on top of `b4c3ba2`, 230 files) — see "Prompt 8 update" below.**
+> **STATUS: prompts 1–7 are on GitHub (commit `b4c3ba2`).**
+> **READY TO PUSH: `dars-e-nizami-academy-prompt8-i18n.git.bundle` — contains
+> `b4c3ba2` + TWO new commits (`bd17166` Prompt 8, `8d01d48` bilingual platform),
+> 308 files — fast-forward, about one minute (Option 1 below).**
 
 Target repository: https://github.com/AshfaqAIML/Dars-e-Nizami-Online-Academy
 
-## Prompt 8 update (incremental, fast-forward)
+## Option 1 — Push it yourself (fast-forward, ~1 minute)
 
-The new bundle contains the full history:
-
-| Commit | Contents |
-|---|---|
-| `b4c3ba2` | prompts 1–7 snapshot (212 files) — **already on GitHub** |
-| `08fe422` | student dashboard + personal learning management (Prompt 8) — 230 files |
-
-### Option 1 — Push it yourself (about one minute)
-
-Download `dars-e-nizami-academy-prompt8.git.bundle`, then from a clone of your
-GitHub repository (or after cloning it fresh):
+Download `dars-e-nizami-academy-prompt8-i18n.git.bundle`, then:
 
 ```
 git clone https://github.com/AshfaqAIML/Dars-e-Nizami-Online-Academy.git
 cd Dars-e-Nizami-Online-Academy
-git fetch /path/to/dars-e-nizami-academy-prompt8.git.bundle main
+git fetch /path/to/dars-e-nizami-academy-prompt8-i18n.git.bundle main
 git merge --ff-only FETCH_HEAD
 git push origin main
 ```
 
-`git bundle verify` passes and a test-clone of the bundle is byte-identical to
-the source tree (only untracked build artifacts — `node_modules`, `.next`,
-`src/generated` — are excluded, per the project's `.gitignore`).
+`git bundle verify` passes ("The bundle records a complete history"). If you
+prefer a fresh clone straight from the bundle:
 
-### Option 2 — Grant the chat access, then the assistant pushes for you
+```
+git clone /path/to/dars-e-nizami-academy-prompt8-i18n.git.bundle repo
+cd repo
+git remote set-url origin https://github.com/AshfaqAIML/Dars-e-Nizami-Online-Academy.git
+git push origin main
+```
+
+(If your GitHub clone has moved past `b4c3ba2` in the meantime, replace the
+`--ff-only` merge with a normal merge and resolve, or push with `--force` if
+this history should become canonical.)
+
+## Option 2 — Grant the chat access, then the assistant pushes for you
 
 - **If `AshfaqAIML` is your account:** reconnect the GitHub plugin in this chat
   using the `AshfaqAIML` account (Plugins page → GitHub → switch/reconnect).
-- **If you keep the `Dar-Ishfaq-1` account connected:**
-  1. Add `Dar-Ishfaq-1` as a collaborator on the repository
-     (Settings → Collaborators → Add people).
-  2. GitHub → Settings → Applications → Installed GitHub Apps → open the App
-     used by this chat's GitHub plugin → make sure
-     `Dars-e-Nizami-Online-Academy` is in the App's repository access.
+- **If you keep the `Dar-Ishfaq-1` account connected:** add it as a
+  collaborator on the repository (Settings → Collaborators), or include the
+  repository in the installed GitHub App's repository access.
 
-Then send **"push now"** in the chat.
+A personal access token also works (repo → Settings → Developer settings →
+Fine-grained tokens → Contents: Read and write for this repository) — paste it
+and send **"push now"**. The earlier token used for prompts 1–7 no longer works
+(it was revoked, as recommended).
 
-## Why the assistant could not push prompts 1–7 directly
+## What the bundle adds (two commits on top of `b4c3ba2`)
 
-- The chat's GitHub integration is connected to the GitHub account
-  **Dar-Ishfaq-1**, which has **no write access** to the repository owned by
-  **AshfaqAIML**. GitHub rejected the write with
-  `403 Resource not accessible by integration`.
-- The sandbox holds no Git credentials for a direct `git push`
-  (no SSH keys, no stored token, no `gh` login).
+| Commit | Contents |
+| --- | --- |
+| `bd17166` | **Prompt 8** — student dashboard + personal learning management (230 files) |
+| `8d01d48` | **Complete bilingual Urdu/English platform** (308 files): next-intl interface i18n with `/ur` + `/en` locale routing for every page, header language switcher (path-preserving), true RTL/LTR architecture, 28 dictionary modules (1,293 keys, EN↔UR parity gate), typed translation keys, localized API errors, guest + member language persistence with login restore, hreflang sitemap + per-locale robots, curated bilingual catalogue data (migration `20261207031733_bilingual_interface_fields` + `prisma/backfill-english.ts`), all three themes × both locales, full QA (curl matrix 94/94, Playwright 22/22, production build 536 pages) |
 
 ## Prepared files
 
 | File | Contents |
 | --- | --- |
-| `dars-e-nizami-academy-prompt8.git.bundle` | Full history: `b4c3ba2` (prompts 1–7) + `08fe422` (Prompt 8), 230 files, test-clone verified byte-identical. |
-| `dars-e-nizami-academy-snapshot-prompt8.tar.gz` | Plain source snapshot of the Prompt 8 tree (no `.git`), 368 entries. |
-| `dars-e-nizami-academy.git.bundle` | Original prompts 1–7 bundle (single commit `b4c3ba2`) — reference/fallback. |
-| `dars-e-nizami-academy-snapshot-2026-12-07.tar.gz` | Original prompts 1–7 source snapshot — reference/fallback. |
+| `dars-e-nizami-academy-prompt8-i18n.git.bundle` | Full history: `b4c3ba2` + Prompt 8 + bilingual platform, 308 files, verified. |
+| `dars-e-nizami-academy-snapshot-bilingual.tar.gz` | Plain source snapshot of the bilingual tree (no `.git`). |
+| `dars-e-nizami-academy-prompt8.git.bundle` / `-prompt8.tar.gz` | Prompt 8-only bundle/snapshot — superseded by the bundle above (reference). |
+| `dars-e-nizami-academy.git.bundle` / `-snapshot-2026-12-07.tar.gz` | Original prompts 1–7 bundle/snapshot — reference/fallback. |
 
-## What the Prompt 8 commit adds (18 new files + updates)
-
-- `src/app/dashboard` — personalised academic dashboard (welcome, programme +
-  year, subjects, continue learning, recent lessons, overall + subject-wise
-  progress, completed chapters, pending lessons, upcoming exams, goals,
-  bookmarks, notes)
-- `src/app/study/**` — study library hub + bookmarks, revision, history,
-  completed, goals pages
-- `src/app/vocabulary`, `src/app/profile` — Arabic vocabulary notebook +
-  profile management
-- `src/components/student/*` — EnrollmentWidget, RegisterForm, GoalPlanner,
-  VocabularyNotebook, ProfileForm, StudyItemRemoval
-- `src/server/queries/student.ts` — ownership-scoped personalised queries
-  (never cached, privacy model)
-- `src/app/api/vocabulary|goals|progress/overview|progress/student` — new APIs;
-  `PATCH /api/auth/me`; extended register, enrolments, bookmarks, reader
-- `prisma/migrations/20261207021038_prompt8_student_learning/` —
-  `SavedVocabulary.meaningEn` + source-lesson FK
-- `next.config.ts` — `allowedDevOrigins` for sandbox preview HMR
-- Verification: `download/prompt-8-verification-report.md` (67/67 checks)
-
-After cloning, the app is installed with:
+After cloning, the app runs with:
 
 ```
 npm install
-npx prisma generate
+npx prisma generate            # generates src/generated/prisma
+npx prisma migrate deploy      # applies migrations incl. bilingual fields
+npx tsx prisma/backfill-english.ts   # curated English catalogue data (idempotent)
+npm run dev
 ```
+
+Verification: `download/bilingual-platform-verification-report.md` (all checks
+green), screenshots in `download/i18n-screenshots/`.

@@ -1,0 +1,94 @@
+{
+  "run": 1796620784775,
+  "base": "http://127.0.0.1:3000",
+  "results": [
+    [
+      "PASS",
+      "UR root: html lang=ur dir=rtl + Urdu nav"
+    ],
+    [
+      "PASS",
+      "EN root: html lang=en dir=ltr + English nav"
+    ],
+    [
+      "PASS",
+      "EN programme page shows backfilled English titles"
+    ],
+    [
+      "PASS",
+      "Switcher preserves current page (en/curricula → ur/curricula)"
+    ],
+    [
+      "PASS",
+      "Switcher preserves deep reading context (lesson page)"
+    ],
+    [
+      "PASS",
+      "Guest persistence: NEXT_LOCALE cookie redirects root to /en"
+    ],
+    [
+      "PASS",
+      "First visit: Accept-Language en → /en, ur → /ur"
+    ],
+    [
+      "PASS",
+      "Theme navy × ur: applies, no horizontal overflow"
+    ],
+    [
+      "PASS",
+      "Theme navy × en: applies, no horizontal overflow"
+    ],
+    [
+      "PASS",
+      "Theme parchment × ur: applies, no horizontal overflow"
+    ],
+    [
+      "PASS",
+      "Theme parchment × en: applies, no horizontal overflow"
+    ],
+    [
+      "PASS",
+      "Theme emerald × ur: applies, no horizontal overflow"
+    ],
+    [
+      "PASS",
+      "Theme emerald × en: applies, no horizontal overflow"
+    ],
+    [
+      "PASS",
+      "Changing locale keeps theme; changing theme keeps locale"
+    ],
+    [
+      "PASS",
+      "EN reader keeps Arabic passage + Urdu translation + English chrome"
+    ],
+    [
+      "PASS",
+      "404 page is translated per locale"
+    ],
+    [
+      "PASS",
+      "Register (preferredLanguage=en) → login lands on /en/dashboard"
+    ],
+    [
+      "PASS",
+      "Student dashboard EN → switch to UR keeps dashboard context"
+    ],
+    [
+      "PASS",
+      "Profile PATCH persists preferredLanguage (cross-session sync)"
+    ],
+    [
+      "PASS",
+      "Admin dashboard renders in EN and UR for SUPER_ADMIN"
+    ],
+    [
+      "PASS",
+      "Mobile 375px: hamburger visible, no horizontal overflow (both locales)"
+    ],
+    [
+      "PASS",
+      "Sitemap emits /ur URLs with /en alternates; robots blocks private areas"
+    ]
+  ]
+}

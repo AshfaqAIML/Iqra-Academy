@@ -721,3 +721,59 @@
 2026-12-07 03:22:38.600 UTC [1655] LOG:  checkpoint complete: time: wrote 50 buffers (0.3%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=5.011 s, sync=0.001 s, total=5.011 s; sync files=33, longest=0.001 s, average=0.001 s; distance=332 kB, estimate=6044 kB; lsn=0/17121098, redo lsn=0/17121040
 2026-12-07 03:47:33.989 UTC [1655] LOG:  checkpoint starting: time
 2026-12-07 03:47:34.095 UTC [1655] LOG:  checkpoint complete: time: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.102 s, sync=0.001 s, total=0.106 s; sync files=1, longest=0.001 s, average=0.001 s; distance=3 kB, estimate=5440 kB; lsn=0/17122070, redo lsn=0/17122018
+2026-12-07 04:07:45.963 UTC [1456] FATAL:  data directory "/home/z/my-project/pgenv/data" has invalid permissions
+2026-12-07 04:07:45.963 UTC [1456] DETAIL:  Permissions should be u=rwx (0700) or u=rwx,g=rx (0750).
+2026-12-07 04:07:56.430 UTC [1484] FATAL:  data directory "/home/z/my-project/pgenv/data" has invalid permissions
+2026-12-07 04:07:56.430 UTC [1484] DETAIL:  Permissions should be u=rwx (0700) or u=rwx,g=rx (0750).
+2026-12-07 04:08:04.036 UTC [1504] FATAL:  could not open directory "pg_notify": No such file or directory
+2026-12-07 04:08:04.038 UTC [1504] LOG:  database system is shut down
+2026-12-07 04:08:51.963 UTC [1556] LOG:  starting PostgreSQL 19.0 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0, 64-bit
+2026-12-07 04:08:51.963 UTC [1556] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-12-07 04:08:51.963 UTC [1556] LOG:  listening on Unix socket "/home/z/my-project/pgenv/sock/.s.PGSQL.5433"
+2026-12-07 04:08:51.966 UTC [1561] LOG:  database system was interrupted; last known up at 2026-12-07 03:47:34 UTC
+2026-12-07 04:08:51.966 UTC [1561] LOG:  creating missing WAL directory "pg_wal/archive_status"
+2026-12-07 04:08:51.966 UTC [1561] LOG:  creating missing WAL directory "pg_wal/summaries"
+2026-12-07 04:08:51.987 UTC [1561] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-07 04:08:51.989 UTC [1561] LOG:  redo starts at 0/17122018
+2026-12-07 04:08:51.989 UTC [1561] LOG:  invalid record length at 0/17122128: expected at least 24, got 0
+2026-12-07 04:08:51.989 UTC [1561] LOG:  redo done at 0/171220F0 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-07 04:08:51.991 UTC [1559] LOG:  checkpoint starting: end-of-recovery fast wait
+2026-12-07 04:08:51.991 UTC [1559] ERROR:  could not open directory "pg_logical/snapshots": No such file or directory
+2026-12-07 04:08:51.991 UTC [1561] FATAL:  checkpoint request failed
+2026-12-07 04:08:51.991 UTC [1561] HINT:  Consult recent messages in the server log for details.
+2026-12-07 04:08:51.991 UTC [1556] LOG:  startup process (PID 1561) exited with exit code 1
+2026-12-07 04:08:51.991 UTC [1556] LOG:  terminating any other active server processes
+2026-12-07 04:08:51.992 UTC [1556] LOG:  shutting down due to startup process failure
+2026-12-07 04:08:51.994 UTC [1556] LOG:  database system is shut down
+2026-12-07 04:09:07.321 UTC [1584] LOG:  starting PostgreSQL 19.0 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0, 64-bit
+2026-12-07 04:09:07.321 UTC [1584] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-12-07 04:09:07.321 UTC [1584] LOG:  listening on Unix socket "/home/z/my-project/pgenv/sock/.s.PGSQL.5433"
+2026-12-07 04:09:07.323 UTC [1589] LOG:  database system shutdown was interrupted; last known up at 2026-12-07 04:08:51 UTC
+2026-12-07 04:09:07.344 UTC [1589] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-07 04:09:07.345 UTC [1589] LOG:  redo starts at 0/17122018
+2026-12-07 04:09:07.345 UTC [1589] LOG:  invalid record length at 0/17122128: expected at least 24, got 0
+2026-12-07 04:09:07.345 UTC [1589] LOG:  redo done at 0/171220F0 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-07 04:09:07.346 UTC [1587] LOG:  checkpoint starting: end-of-recovery fast wait
+2026-12-07 04:09:07.347 UTC [1587] LOG:  checkpoint complete: end-of-recovery fast wait: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.001 s; sync files=2, longest=0.001 s, average=0.001 s; distance=0 kB, estimate=0 kB; lsn=0/17122128, redo lsn=0/17122128
+2026-12-07 04:09:07.347 UTC [1584] LOG:  database system is ready to accept connections
+2026-12-07 04:30:05.525 UTC [2232] ERROR:  relation "_UserRoles" does not exist at character 76
+2026-12-07 04:30:05.525 UTC [2232] STATEMENT:  SELECT u."email", string_agg(r."key", $$,$$) roles FROM "User" u LEFT JOIN "_UserRoles" ur ON ur."A" = u."id" LEFT JOIN "Role" r ON r."id" = ur."B" GROUP BY u."email" LIMIT 10;
+2026-12-07 04:30:05.528 UTC [2232] LOG:  could not receive data from client: Connection reset by peer
+2026-12-07 04:34:07.784 UTC [1587] LOG:  checkpoint starting: time
+2026-12-07 04:34:08.790 UTC [1587] LOG:  checkpoint complete: time: wrote 10 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.004 s, sync=0.001 s, total=1.007 s; sync files=11, longest=0.001 s, average=0.001 s; distance=27 kB, estimate=27 kB; lsn=0/17128ED8, redo lsn=0/17128E80
+2026-12-07 04:39:07.885 UTC [1587] LOG:  checkpoint starting: time
+2026-12-07 04:39:10.394 UTC [1587] LOG:  checkpoint complete: time: wrote 25 buffers (0.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=2.506 s, sync=0.001 s, total=2.509 s; sync files=24, longest=0.001 s, average=0.001 s; distance=53 kB, estimate=53 kB; lsn=0/171363A8, redo lsn=0/17136318
+2026-12-07 04:49:07.557 UTC [1587] LOG:  checkpoint starting: time
+2026-12-07 04:49:09.765 UTC [1587] LOG:  checkpoint complete: time: wrote 22 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=2.206 s, sync=0.001 s, total=2.209 s; sync files=23, longest=0.001 s, average=0.001 s; distance=41 kB, estimate=51 kB; lsn=0/171407A8, redo lsn=0/17140750
+2026-12-07 04:59:07.952 UTC [1587] LOG:  checkpoint starting: time
+2026-12-07 04:59:10.158 UTC [1587] LOG:  checkpoint complete: time: wrote 22 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=2.206 s, sync=0.001 s, total=2.206 s; sync files=23, longest=0.001 s, average=0.001 s; distance=53 kB, estimate=53 kB; lsn=0/1714DEE0, redo lsn=0/1714DE88
+2026-12-07 05:04:07.257 UTC [1587] LOG:  checkpoint starting: time
+2026-12-07 05:04:09.462 UTC [1587] LOG:  checkpoint complete: time: wrote 22 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=2.205 s, sync=0.001 s, total=2.206 s; sync files=23, longest=0.001 s, average=0.001 s; distance=52 kB, estimate=53 kB; lsn=0/1715AF38, redo lsn=0/1715AEE0
+2026-12-07 05:09:07.557 UTC [1587] LOG:  checkpoint starting: time
+2026-12-07 05:09:09.962 UTC [1587] LOG:  checkpoint complete: time: wrote 24 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=2.405 s, sync=0.001 s, total=2.406 s; sync files=24, longest=0.001 s, average=0.001 s; distance=68 kB, estimate=68 kB; lsn=0/1716C0B0, redo lsn=0/1716C058
+2026-12-07 05:14:08.058 UTC [1587] LOG:  checkpoint starting: time
+2026-12-07 05:14:10.263 UTC [1587] LOG:  checkpoint complete: time: wrote 22 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=2.205 s, sync=0.001 s, total=2.205 s; sync files=23, longest=0.001 s, average=0.001 s; distance=58 kB, estimate=67 kB; lsn=0/1717AA00, redo lsn=0/1717A9A8
+2026-12-07 05:19:08.357 UTC [1587] LOG:  checkpoint starting: time
+2026-12-07 05:19:11.765 UTC [1587] LOG:  checkpoint complete: time: wrote 34 buffers (0.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=3.407 s, sync=0.001 s, total=3.408 s; sync files=29, longest=0.001 s, average=0.001 s; distance=139 kB, estimate=139 kB; lsn=0/1719D9B0, redo lsn=0/1719D958
+2026-12-07 05:24:08.865 UTC [1587] LOG:  checkpoint starting: time
+2026-12-07 05:24:11.471 UTC [1587] LOG:  checkpoint complete: time: wrote 26 buffers (0.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=2.606 s, sync=0.001 s, total=2.607 s; sync files=25, longest=0.001 s, average=0.001 s; distance=91 kB, estimate=135 kB; lsn=0/171C3220, redo lsn=0/171B4628
