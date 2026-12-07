@@ -1,7 +1,7 @@
 # Pushing Dars-e-Nizami-Online-Academy to GitHub
 
 > **STATUS: prompts 1–7 are on GitHub (commit `b4c3ba2`).**
-> **READY TO PUSH: `dars-e-nizami-academy-prompt9-examination-system.git.bundle` —
+> **READY TO PUSH: `dars-e-nizami-academy-prompt10-library-resources.git.bundle` —
 > contains `b4c3ba2` + THREE new commits (`4f075c3` Prompt 8, `cfc7f0f` bilingual
 > platform, `ff83187` Prompt 9 examination system) — fast-forward, about one
 > minute (Option 1 below).**
@@ -10,12 +10,12 @@ Target repository: https://github.com/AshfaqAIML/Dars-e-Nizami-Online-Academy
 
 ## Option 1 — Push it yourself (fast-forward, ~1 minute)
 
-Download `dars-e-nizami-academy-prompt9-examination-system.git.bundle`, then:
+Download `dars-e-nizami-academy-prompt10-library-resources.git.bundle`, then:
 
 ```
 git clone https://github.com/AshfaqAIML/Dars-e-Nizami-Online-Academy.git
 cd Dars-e-Nizami-Online-Academy
-git fetch /path/to/dars-e-nizami-academy-prompt9-examination-system.git.bundle main
+git fetch /path/to/dars-e-nizami-academy-prompt10-library-resources.git.bundle main
 git merge --ff-only FETCH_HEAD
 git push origin main
 ```
@@ -24,7 +24,7 @@ git push origin main
 prefer a fresh clone straight from the bundle:
 
 ```
-git clone /path/to/dars-e-nizami-academy-prompt9-examination-system.git.bundle repo
+git clone /path/to/dars-e-nizami-academy-prompt10-library-resources.git.bundle repo
 cd repo
 git remote set-url origin https://github.com/AshfaqAIML/Dars-e-Nizami-Online-Academy.git
 git push origin main
@@ -47,7 +47,7 @@ Fine-grained tokens → Contents: Read and write for this repository) — paste 
 and send **"push now"**. The earlier token used for prompts 1–7 no longer works
 (it was revoked, as recommended).
 
-## What the bundle adds (three commits on top of `b4c3ba2`)
+## What the bundle adds (four commits on top of `b4c3ba2`)
 
 | Commit | Contents |
 | --- | --- |
@@ -59,8 +59,8 @@ and send **"push now"**. The earlier token used for prompts 1–7 no longer work
 
 | File | Contents |
 | --- | --- |
-| `dars-e-nizami-academy-prompt9-examination-system.git.bundle` | Full history: `b4c3ba2` + Prompt 8 + bilingual + Prompt 9, verified. **Recommended.** |
-| `dars-e-nizami-academy-snapshot-bilingual.tar.gz` | Plain source snapshot of the full current tree incl. Prompt 9 (no `.git`). |
+| `dars-e-nizami-academy-prompt10-library-resources.git.bundle` | Full history: `b4c3ba2` + Prompt 8 + bilingual + Prompt 9, verified. **Recommended.** |
+| `dars-e-nizami-academy-snapshot-current.tar.gz` | Plain source snapshot of the full current tree incl. Prompt 10 (no `.git`). |
 | `dars-e-nizami-academy.git.bundle` / `-snapshot-2026-12-07.tar.gz` | Original prompts 1–7 bundle/snapshot — reference/fallback. |
 
 After cloning, the app runs with:
@@ -74,6 +74,6 @@ npx tsx prisma/seed-exams.ts   # optional: re-seed the CH1 question bank (idempo
 npm run dev
 ```
 
-Verification: `download/prompt-9-verification-report.md` (36/36 checks green),
-raw results in `download/prompt-9-verification-results.json`, screenshots in
-`download/prompt-9-screenshots/`.
+Verification: `download/prompt-10-verification-report.md` (M9 complete —
+tsc clean, parity 2064 keys/31 modules, curl matrix all 200, Playwright 10/10,
+production build OK). Earlier rounds: `download/prompt-9-verification-report.md`.
