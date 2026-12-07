@@ -1,4 +1,5 @@
 import { prisma } from "@/server/db";
+import { uniqueAuthorSlug } from "@/lib/slug";
 import { handle, ok, readJson, ApiError } from "@/server/http";
 import { requirePermission } from "@/server/auth/guards";
 import { currentUser } from "@/server/auth/session";
@@ -16,10 +17,12 @@ export async function POST(request: Request) {
       throw new ApiError(400, "INVALID_DATES", "وفات کا سال پیدائش سے پہلے ممکن نہیں");
     }
 
+    const takenSlugs = new Set((await prisma.author.findMany({ select: { slug: true } })).map((a) => a.slug));
     const author = await prisma.author.create({
       data: {
         nameAr: body.nameAr,
         nameUr: body.nameUr,
+        slug: uniqueAuthorSlug(takenSlugs, body.nameEn, body.nameUr),
         nameEn: body.nameEn,
         bioUr: body.bioUr,
         birthYear: body.birthYear,

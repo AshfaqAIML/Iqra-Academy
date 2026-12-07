@@ -1,4 +1,5 @@
 import { prisma } from "@/server/db";
+import { uniqueAuthorSlug } from "@/lib/slug";
 import { handle, ok, readJson } from "@/server/http";
 import { requirePermission } from "@/server/auth/guards";
 import { currentUser } from "@/server/auth/session";
@@ -80,7 +81,12 @@ export async function POST(request: Request) {
             reports.push({ row, status: "skipped-existing", message: `مصنف «${parsed.data.nameUr}» پہلے سے موجود` });
             continue;
           }
-          if (body.mode === "commit") await prisma.author.create({ data: parsed.data });
+          if (body.mode === "commit") {
+            const batchTaken = new Set((await prisma.author.findMany({ select: { slug: true } })).map((a) => a.slug));
+            await prisma.author.create({
+              data: { ...parsed.data, slug: uniqueAuthorSlug(batchTaken, parsed.data.nameEn, parsed.data.nameUr) },
+            });
+          }
           imported++;
           reports.push({ row, status: "ok" });
         } else if (body.kind === "books") {

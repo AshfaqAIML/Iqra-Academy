@@ -12,7 +12,9 @@
     "exams": "Examinations",
     "grading": "Grading desk",
     "reports": "Examination reports",
-    "certificates": "Certificates"
+    "certificates": "Certificates",
+    "videos": "Video resources",
+    "glossary": "Glossary"
   },
   "common": {
     "statusLabel": "Status",
@@ -962,6 +964,198 @@
     "revokeForm": {
       "label": "Revoke",
       "success": "Certificate revoked."
+    }
+  },
+  "videos": {
+    "title": "Video resources",
+    "description": "Managing optional YouTube video resources and playlists",
+    "loading": "Loading video resources…",
+    "lead": "Optional YouTube resources for the curriculum — the written lesson always stays the primary educational resource. Add a video, link it to a subject, book, chapter, lesson or playlist, check the copyright status and publish it.",
+    "listHeading": "Video resources ({total})",
+    "listCaption": "Video resources with links, playlist position and publication status",
+    "loadingList": "Loading the video list…",
+    "listError": "The video list could not be loaded.",
+    "columns": {
+      "title": "Title",
+      "channel": "Channel",
+      "language": "Language",
+      "links": "Links",
+      "playlist": "Playlist / position",
+      "copyright": "Copyright",
+      "status": "Status",
+      "created": "Added",
+      "actions": "Actions"
+    },
+    "filters": {
+      "search": "Search (title / channel)",
+      "language": "Language",
+      "status": "Status",
+      "all": "— All —"
+    },
+    "emptyTitle": "No video resources have been added yet",
+    "emptyBody": "A teacher or an administrator can add the first video resource.",
+    "noMatches": "No video on this page matches the filters.",
+    "actions": {
+      "edit": "Edit",
+      "publish": "Publish",
+      "unpublish": "Unpublish",
+      "delete": "Delete"
+    },
+    "confirmDelete": "Really delete this video resource? This cannot be undone.",
+    "status": {
+      "DRAFT": "Draft",
+      "PUBLISHED": "Published"
+    },
+    "copyright": {
+      "PUBLIC_DOMAIN": "Public domain",
+      "LICENSED": "Licensed",
+      "RESEARCHING": "Copyright under research"
+    },
+    "languages": {
+      "UR": "Urdu",
+      "AR": "Arabic",
+      "EN": "English",
+      "UR_AR": "Urdu and Arabic"
+    },
+    "form": {
+      "titleNew": "Add a video resource",
+      "titleEdit": "Edit video resource",
+      "note": "Paste a YouTube link — watch, youtu.be, embed, shorts and live URLs are accepted. The preview uses the privacy-conscious youtube-nocookie embed.",
+      "fields": {
+        "youtubeUrl": "YouTube URL",
+        "titleUr": "Title (Urdu)",
+        "titleEn": "Title (English)",
+        "channelName": "Channel name",
+        "thumbnailUrl": "Thumbnail URL (optional)",
+        "language": "Language",
+        "descriptionUr": "Description (Urdu)",
+        "subject": "Subject",
+        "book": "Book",
+        "chapter": "Chapter",
+        "lesson": "Lesson",
+        "playlist": "Playlist",
+        "position": "Position in playlist (0–999)",
+        "externalUrl": "External link (optional)",
+        "copyrightStatus": "Copyright status",
+        "publicationStatus": "Publication status"
+      },
+      "externalUrlHint": "When the video cannot be embedded — send viewers to the external link",
+      "preview": "Live preview",
+      "previewHint": "The preview appears once a valid YouTube link is entered.",
+      "submitNew": "Add video",
+      "submitEdit": "Save changes",
+      "cancelEdit": "Cancel editing",
+      "successCreate": "The video resource has been added.",
+      "successUpdate": "The video resource has been updated.",
+      "successDelete": "The video resource has been deleted.",
+      "successPublish": "The video is now published.",
+      "successUnpublish": "The video is back to draft."
+    },
+    "pagination": {
+      "prev": "Previous",
+      "next": "Next",
+      "info": "Page {page} of {pages} — {total} total"
+    },
+    "playlists": {
+      "heading": "Playlists ({count})",
+      "caption": "Playlists with their subject and video count",
+      "emptyTitle": "No playlists yet",
+      "emptyBody": "Create the first playlist to group related videos.",
+      "columns": {
+        "title": "Playlist",
+        "subject": "Subject",
+        "videos": "Videos"
+      },
+      "formTitleNew": "New playlist",
+      "formTitleEdit": "Edit playlist",
+      "fields": {
+        "titleUr": "Playlist title (Urdu)",
+        "titleEn": "Playlist title (English)",
+        "descriptionUr": "Description (Urdu)",
+        "subject": "Subject"
+      },
+      "submitNew": "Create playlist",
+      "submitEdit": "Save playlist",
+      "cancelEdit": "Cancel editing",
+      "successCreate": "The playlist has been created.",
+      "successUpdate": "The playlist has been updated.",
+      "successDelete": "The playlist has been deleted.",
+      "confirmDelete": "Delete this playlist? Its videos are kept — they only lose their playlist link."
+    }
+  },
+  "glossary": {
+    "title": "Glossary of terms",
+    "description": "Managing the bilingual terminology glossary of the classical sciences",
+    "loading": "Loading the glossary…",
+    "lead": "Arabic terms with Urdu meanings and definitions, root letters, grammatical category and examples. Every entry is tied to its source lesson — nothing enters the glossary without an academic review.",
+    "listHeading": "Glossary terms ({total})",
+    "listCaption": "Glossary terms with category, subject and source",
+    "loadingList": "Loading the glossary…",
+    "listError": "The glossary could not be loaded.",
+    "columns": {
+      "term": "Term",
+      "meaning": "Urdu meaning",
+      "category": "Category",
+      "subject": "Subject",
+      "source": "Source",
+      "actions": "Actions"
+    },
+    "filters": {
+      "search": "Search (term / meaning)",
+      "searchPlaceholder": "Search the current page…",
+      "category": "Category",
+      "all": "— All —",
+      "pageNote": "Filters apply to the loaded page — {total} terms in total."
+    },
+    "emptyTitle": "No glossary terms yet",
+    "emptyBody": "Terms are added from the material of published lessons.",
+    "noMatches": "No term on this page matches the filters.",
+    "actions": {
+      "edit": "Edit",
+      "delete": "Delete"
+    },
+    "confirmDelete": "Really delete this term? Its references are also removed from other terms' related lists.",
+    "categories": {
+      "SARF": "Morphology (Sarf)",
+      "NAHW": "Grammar (Nahw)",
+      "FIQH": "Jurisprudence (Fiqh)",
+      "AQEEDAH": "Creed (Aqeedah)",
+      "HADITH": "Hadith",
+      "TAFSIR": "Quranic exegesis (Tafsir)",
+      "MANTIQ": "Logic (Mantiq)",
+      "BALAGHA": "Rhetoric (Balagha)",
+      "GENERAL": "General"
+    },
+    "form": {
+      "titleNew": "Add a glossary term",
+      "titleEdit": "Edit glossary term",
+      "fields": {
+        "termAr": "Term (Arabic)",
+        "urduMeaning": "Urdu meaning",
+        "urduDefinition": "Urdu definition",
+        "englishEquivalent": "English equivalent",
+        "rootLetters": "Root letters",
+        "grammaticalCategory": "Grammatical category",
+        "exampleAr": "Example (Arabic)",
+        "exampleUr": "Example (Urdu)",
+        "sourceUr": "Source",
+        "category": "Category",
+        "subject": "Subject",
+        "relatedTerms": "Related terms"
+      },
+      "relatedNote": "Cross-links between terms — at most 12 can be selected.",
+      "relatedEmpty": "No other terms on this page to link yet.",
+      "submitNew": "Add term",
+      "submitEdit": "Save changes",
+      "cancelEdit": "Cancel editing",
+      "successCreate": "The term has been added.",
+      "successUpdate": "The term has been updated.",
+      "successDelete": "The term has been deleted."
+    },
+    "pagination": {
+      "prev": "Previous",
+      "next": "Next",
+      "info": "Page {page} of {pages} — {total} total"
     }
   }
 }

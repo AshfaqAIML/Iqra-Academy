@@ -1,16 +1,36 @@
 {
-  "description": "Search across the curricula, sciences, books, lessons and the Arabic and Urdu text.",
-  "lead": "Programmes, sciences, books and lessons — search works in both the Arabic and Urdu scripts.",
+  "description": "Search across the subjects, books, authors, chapters, lessons, Arabic passages, glossary, references and videos.",
+  "lead": "Search the whole academy in both the Arabic and Urdu scripts — subjects, books, authors, lessons, terms and videos.",
   "resultCount": "{count} results for “{query}”",
+  "totalResults": "{count} results in total",
   "startTitle": "Start searching",
   "startBody": "Type a word above — for example: Mizan-us-Sarf, Fiqh, Balagha or Dars-e-Nizami.",
   "noneTitle": "No results found",
-  "noneBody": "Try a different search term — the curriculum structure, the book catalogue and the demo lessons are currently included in the search.",
+  "noneBody": "Try a different search term or widen the filters — the search covers subjects, books, authors, chapters, lessons, Arabic passages, glossary terms, references and videos.",
   "loading": "Loading search results…",
-  "types": {
-    "lesson": "Lesson",
-    "book": "Book",
+  "filters": {
+    "title": "Narrow the results",
+    "type": "Content type",
+    "programme": "Curriculum programme",
+    "year": "Academic year",
     "subject": "Subject",
+    "all": "All",
+    "apply": "Apply",
+    "reset": "Reset"
+  },
+  "types": {
+    "subject": "Subject",
+    "book": "Book",
+    "author": "Author",
+    "chapter": "Chapter",
+    "lesson": "Lesson",
+    "passage": "Arabic passage",
+    "glossary": "Glossary term",
+    "reference": "Reference",
+    "video": "Video",
     "programme": "Curriculum programme"
-  }
+  },
+  "pageOf": "Page {current} of {total}",
+  "nextPage": "Next page",
+  "previousPage": "Previous page"
 }

@@ -48,7 +48,9 @@
       "exams": "Examinations",
       "grading": "Grading desk",
       "reports": "Examination reports",
-      "certificates": "Certificates"
+      "certificates": "Certificates",
+      "videos": "Video resources",
+      "glossary": "Glossary"
     },
     "common": {
       "statusLabel": "Status",
@@ -999,6 +1001,198 @@
         "label": "Revoke",
         "success": "Certificate revoked."
       }
+    },
+    "videos": {
+      "title": "Video resources",
+      "description": "Managing optional YouTube video resources and playlists",
+      "loading": "Loading video resources…",
+      "lead": "Optional YouTube resources for the curriculum — the written lesson always stays the primary educational resource. Add a video, link it to a subject, book, chapter, lesson or playlist, check the copyright status and publish it.",
+      "listHeading": "Video resources ({total})",
+      "listCaption": "Video resources with links, playlist position and publication status",
+      "loadingList": "Loading the video list…",
+      "listError": "The video list could not be loaded.",
+      "columns": {
+        "title": "Title",
+        "channel": "Channel",
+        "language": "Language",
+        "links": "Links",
+        "playlist": "Playlist / position",
+        "copyright": "Copyright",
+        "status": "Status",
+        "created": "Added",
+        "actions": "Actions"
+      },
+      "filters": {
+        "search": "Search (title / channel)",
+        "language": "Language",
+        "status": "Status",
+        "all": "— All —"
+      },
+      "emptyTitle": "No video resources have been added yet",
+      "emptyBody": "A teacher or an administrator can add the first video resource.",
+      "noMatches": "No video on this page matches the filters.",
+      "actions": {
+        "edit": "Edit",
+        "publish": "Publish",
+        "unpublish": "Unpublish",
+        "delete": "Delete"
+      },
+      "confirmDelete": "Really delete this video resource? This cannot be undone.",
+      "status": {
+        "DRAFT": "Draft",
+        "PUBLISHED": "Published"
+      },
+      "copyright": {
+        "PUBLIC_DOMAIN": "Public domain",
+        "LICENSED": "Licensed",
+        "RESEARCHING": "Copyright under research"
+      },
+      "languages": {
+        "UR": "Urdu",
+        "AR": "Arabic",
+        "EN": "English",
+        "UR_AR": "Urdu and Arabic"
+      },
+      "form": {
+        "titleNew": "Add a video resource",
+        "titleEdit": "Edit video resource",
+        "note": "Paste a YouTube link — watch, youtu.be, embed, shorts and live URLs are accepted. The preview uses the privacy-conscious youtube-nocookie embed.",
+        "fields": {
+          "youtubeUrl": "YouTube URL",
+          "titleUr": "Title (Urdu)",
+          "titleEn": "Title (English)",
+          "channelName": "Channel name",
+          "thumbnailUrl": "Thumbnail URL (optional)",
+          "language": "Language",
+          "descriptionUr": "Description (Urdu)",
+          "subject": "Subject",
+          "book": "Book",
+          "chapter": "Chapter",
+          "lesson": "Lesson",
+          "playlist": "Playlist",
+          "position": "Position in playlist (0–999)",
+          "externalUrl": "External link (optional)",
+          "copyrightStatus": "Copyright status",
+          "publicationStatus": "Publication status"
+        },
+        "externalUrlHint": "When the video cannot be embedded — send viewers to the external link",
+        "preview": "Live preview",
+        "previewHint": "The preview appears once a valid YouTube link is entered.",
+        "submitNew": "Add video",
+        "submitEdit": "Save changes",
+        "cancelEdit": "Cancel editing",
+        "successCreate": "The video resource has been added.",
+        "successUpdate": "The video resource has been updated.",
+        "successDelete": "The video resource has been deleted.",
+        "successPublish": "The video is now published.",
+        "successUnpublish": "The video is back to draft."
+      },
+      "pagination": {
+        "prev": "Previous",
+        "next": "Next",
+        "info": "Page {page} of {pages} — {total} total"
+      },
+      "playlists": {
+        "heading": "Playlists ({count})",
+        "caption": "Playlists with their subject and video count",
+        "emptyTitle": "No playlists yet",
+        "emptyBody": "Create the first playlist to group related videos.",
+        "columns": {
+          "title": "Playlist",
+          "subject": "Subject",
+          "videos": "Videos"
+        },
+        "formTitleNew": "New playlist",
+        "formTitleEdit": "Edit playlist",
+        "fields": {
+          "titleUr": "Playlist title (Urdu)",
+          "titleEn": "Playlist title (English)",
+          "descriptionUr": "Description (Urdu)",
+          "subject": "Subject"
+        },
+        "submitNew": "Create playlist",
+        "submitEdit": "Save playlist",
+        "cancelEdit": "Cancel editing",
+        "successCreate": "The playlist has been created.",
+        "successUpdate": "The playlist has been updated.",
+        "successDelete": "The playlist has been deleted.",
+        "confirmDelete": "Delete this playlist? Its videos are kept — they only lose their playlist link."
+      }
+    },
+    "glossary": {
+      "title": "Glossary of terms",
+      "description": "Managing the bilingual terminology glossary of the classical sciences",
+      "loading": "Loading the glossary…",
+      "lead": "Arabic terms with Urdu meanings and definitions, root letters, grammatical category and examples. Every entry is tied to its source lesson — nothing enters the glossary without an academic review.",
+      "listHeading": "Glossary terms ({total})",
+      "listCaption": "Glossary terms with category, subject and source",
+      "loadingList": "Loading the glossary…",
+      "listError": "The glossary could not be loaded.",
+      "columns": {
+        "term": "Term",
+        "meaning": "Urdu meaning",
+        "category": "Category",
+        "subject": "Subject",
+        "source": "Source",
+        "actions": "Actions"
+      },
+      "filters": {
+        "search": "Search (term / meaning)",
+        "searchPlaceholder": "Search the current page…",
+        "category": "Category",
+        "all": "— All —",
+        "pageNote": "Filters apply to the loaded page — {total} terms in total."
+      },
+      "emptyTitle": "No glossary terms yet",
+      "emptyBody": "Terms are added from the material of published lessons.",
+      "noMatches": "No term on this page matches the filters.",
+      "actions": {
+        "edit": "Edit",
+        "delete": "Delete"
+      },
+      "confirmDelete": "Really delete this term? Its references are also removed from other terms' related lists.",
+      "categories": {
+        "SARF": "Morphology (Sarf)",
+        "NAHW": "Grammar (Nahw)",
+        "FIQH": "Jurisprudence (Fiqh)",
+        "AQEEDAH": "Creed (Aqeedah)",
+        "HADITH": "Hadith",
+        "TAFSIR": "Quranic exegesis (Tafsir)",
+        "MANTIQ": "Logic (Mantiq)",
+        "BALAGHA": "Rhetoric (Balagha)",
+        "GENERAL": "General"
+      },
+      "form": {
+        "titleNew": "Add a glossary term",
+        "titleEdit": "Edit glossary term",
+        "fields": {
+          "termAr": "Term (Arabic)",
+          "urduMeaning": "Urdu meaning",
+          "urduDefinition": "Urdu definition",
+          "englishEquivalent": "English equivalent",
+          "rootLetters": "Root letters",
+          "grammaticalCategory": "Grammatical category",
+          "exampleAr": "Example (Arabic)",
+          "exampleUr": "Example (Urdu)",
+          "sourceUr": "Source",
+          "category": "Category",
+          "subject": "Subject",
+          "relatedTerms": "Related terms"
+        },
+        "relatedNote": "Cross-links between terms — at most 12 can be selected.",
+        "relatedEmpty": "No other terms on this page to link yet.",
+        "submitNew": "Add term",
+        "submitEdit": "Save changes",
+        "cancelEdit": "Cancel editing",
+        "successCreate": "The term has been added.",
+        "successUpdate": "The term has been updated.",
+        "successDelete": "The term has been deleted."
+      },
+      "pagination": {
+        "prev": "Previous",
+        "next": "Next",
+        "info": "Page {page} of {pages} — {total} total"
+      }
     }
   },
   "auth": {
@@ -1038,6 +1232,34 @@
       "haveAccount": "Already have an account?",
       "loginLink": "Sign in"
     }
+  },
+  "authors": {
+    "pageTitle": "Author directory",
+    "pageDescription": "Authors of the classical Dars-e-Nizami books — verified names, works and biographical records.",
+    "title": "Authors and scholars",
+    "lead": "Every book is recorded with its author — a verified name, his works and, once academic review is complete, a biography. Only verified details are displayed; nothing is inferred.",
+    "breadcrumb": "Authors",
+    "booksLabel": "{count} books",
+    "verifiedRecord": "Verified record",
+    "lifeDates": "Life dates",
+    "datesPending": "Life dates pending verification",
+    "hijriYearSuffix": "AH",
+    "backgroundTitle": "Scholarly background",
+    "bioEmptyTitle": "Biography pending verification",
+    "bioEmptyBody": "Only verified biographical details are published; this scholar's biography has not completed academic review yet.",
+    "majorWorksTitle": "Major works",
+    "worksEmptyTitle": "No verified work recorded yet",
+    "relatedSubjectsTitle": "Related subjects",
+    "subjectsEmptyTitle": "Related subjects pending",
+    "subjectsEmptyBody": "This author's subject records will be completed together with the catalogue.",
+    "materialsTitle": "Associated learning materials",
+    "materialsEmptyTitle": "No published lesson yet",
+    "materialsEmptyBody": "Lessons from this author's books are published stage by stage after academic and linguistic review.",
+    "lessonsLabel": "{count} published lessons",
+    "referencesTitle": "Verified references",
+    "referencesEmptyTitle": "No verified reference yet",
+    "referencesEmptyBody": "Verified scholarly references concerning this author will be listed here.",
+    "notFoundTitle": "Author not found"
   },
   "certificates": {
     "meta": {
@@ -1454,6 +1676,36 @@
       }
     ]
   },
+  "glossary": {
+    "pageTitle": "Glossary of terms",
+    "pageDescription": "The terminology glossary of the classical sciences — Arabic terms with Urdu meanings, roots, categories and examples.",
+    "title": "Terminology glossary",
+    "lead": "The difficult terms of the classical sciences in one place — Arabic term, Urdu meaning, root, category and example. Every definition is recorded from the academy's published lessons.",
+    "breadcrumb": "Glossary",
+    "searchLabel": "Search terms",
+    "searchPlaceholder": "Term, meaning or English equivalent…",
+    "subjectLabel": "Subject",
+    "allSubjects": "All subjects",
+    "apply": "Apply",
+    "reset": "Reset",
+    "categoryAll": "All categories",
+    "resultCount": "{count} terms",
+    "emptyTitle": "No term found",
+    "emptyBody": "Change the category or search a different word — new terms are recorded as lessons are published.",
+    "emptyAllTitle": "The glossary is being compiled",
+    "emptyAllBody": "Terms are recorded from the published lessons after review; the glossary grows together with the curriculum.",
+    "meaningLabel": "Meaning",
+    "definitionLabel": "Definition",
+    "englishLabel": "English equivalent",
+    "rootLabel": "Root",
+    "categoryLabel": "Category",
+    "exampleLabel": "Example",
+    "sourceLabel": "Source",
+    "relatedTermsLabel": "Related terms",
+    "pageOf": "Page {current} of {total}",
+    "nextPage": "Next page",
+    "previousPage": "Previous page"
+  },
   "home": {
     "heroLead": "A complete online religious educational institution following the Ahl-e-Sunnat wal-Jama'at tradition, built on comprehensive written teaching — four curriculum programme families, Arabic texts with immediate Urdu translations, detailed lessons, examinations and a classical library.",
     "ctaCurricula": "View the curricula",
@@ -1630,6 +1882,56 @@
     },
     "groupsOther": "Other",
     "fallbackTitle": "Book",
+    "filters": {
+      "title": "Filter the catalogue",
+      "search": "Search text",
+      "searchPlaceholder": "Title or author…",
+      "subject": "Subject",
+      "author": "Author",
+      "period": "Historical period",
+      "language": "Original language",
+      "programme": "Curriculum programme",
+      "year": "Academic year",
+      "publisher": "Publisher",
+      "all": "All",
+      "apply": "Apply filters",
+      "reset": "Reset"
+    },
+    "resultCount": "{count} books found",
+    "chapterCount": "{count} chapters",
+    "pageOf": "Page {current} of {total}",
+    "nextPage": "Next page",
+    "previousPage": "Previous page",
+    "authorLabel": "Author",
+    "copyrightStatusLabel": "Copyright status",
+    "copyrightStatus": {
+      "PUBLIC_DOMAIN": "Public domain",
+      "LICENSED": "Licensed",
+      "RESEARCHING": "Copyright under research"
+    },
+    "authorBioHeading": "About the author",
+    "bioEmptyTitle": "Biography pending verification",
+    "bioEmptyBody": "Only verified biographical details are published; this author's biography has not completed academic review yet.",
+    "bookIntroduction": "Book introduction",
+    "relatedSubjectsTitle": "Related subjects",
+    "relatedSubjectsEmptyTitle": "Related subjects pending",
+    "relatedSubjectsEmptyBody": "This book's secondary subject records will be added during the curriculum phase.",
+    "academicImportanceLabel": "Academic importance",
+    "curriculumUsageTitle": "In the curriculum",
+    "curriculumUsageEmptyTitle": "Curriculum placement pending",
+    "curriculumUsageEmptyBody": "This book is part of the general catalogue; its placement in a curriculum programme will be recorded during the curriculum phase.",
+    "editionsTitle": "Authorised editions",
+    "editionsEmptyTitle": "Edition records pending",
+    "editionsEmptyBody": "Publication details and the identification of editions will be completed during the curriculum phase.",
+    "editionVolumes": "{count} volumes",
+    "editionPassages": "{count} verified passages",
+    "relatedLessonsTitle": "Published lessons",
+    "lessonsEmptyTitle": "No lesson published yet",
+    "lessonsEmptyBody": "Lessons are published stage by stage after academic and linguistic review.",
+    "bookVideosTitle": "Video resources (optional)",
+    "videosEmptyTitle": "No video published for this book",
+    "videosEmptyBody": "Videos are optional supplements; they are published only after their correspondence with the written lesson has been verified.",
+    "watchExternal": "Watch on YouTube",
     "chaptersHeading": "Table of contents",
     "publishedLessons": "{count} published lessons",
     "proposedDivisionNote": "Proposed division — the final list follows the verified edition",
@@ -1936,6 +2238,15 @@
       }
     },
     "videosTitle": "Video resources (optional)",
+    "playlistsTitle": "Video playlists",
+    "playlistsEmptyTitle": "No playlist published yet",
+    "playlistsEmptyBody": "Playlists are compiled when the video resources of a subject are complete and verified.",
+    "playlistVideos": "{count} videos",
+    "standaloneTitle": "Other video resources",
+    "languageLabel": "Language",
+    "copyrightLabel": "Copyright status",
+    "externalLink": "Open on YouTube",
+    "watchInline": "Watch the video",
     "videosEmptyTitle": "No video resources published yet",
     "videosEmptyBody": "Video resources are published only after the written lessons are complete, once their correspondence with the text has been verified.",
     "lessonsEmptyTitle": "No lessons published yet",
@@ -1944,20 +2255,40 @@
     "calloutBody": "Written lessons are the foundation of a complete education; video is only an aid to understanding. No lesson is considered complete by watching the video alone."
   },
   "search": {
-    "description": "Search across the curricula, sciences, books, lessons and the Arabic and Urdu text.",
-    "lead": "Programmes, sciences, books and lessons — search works in both the Arabic and Urdu scripts.",
+    "description": "Search across the subjects, books, authors, chapters, lessons, Arabic passages, glossary, references and videos.",
+    "lead": "Search the whole academy in both the Arabic and Urdu scripts — subjects, books, authors, lessons, terms and videos.",
     "resultCount": "{count} results for “{query}”",
+    "totalResults": "{count} results in total",
     "startTitle": "Start searching",
     "startBody": "Type a word above — for example: Mizan-us-Sarf, Fiqh, Balagha or Dars-e-Nizami.",
     "noneTitle": "No results found",
-    "noneBody": "Try a different search term — the curriculum structure, the book catalogue and the demo lessons are currently included in the search.",
+    "noneBody": "Try a different search term or widen the filters — the search covers subjects, books, authors, chapters, lessons, Arabic passages, glossary terms, references and videos.",
     "loading": "Loading search results…",
-    "types": {
-      "lesson": "Lesson",
-      "book": "Book",
+    "filters": {
+      "title": "Narrow the results",
+      "type": "Content type",
+      "programme": "Curriculum programme",
+      "year": "Academic year",
       "subject": "Subject",
+      "all": "All",
+      "apply": "Apply",
+      "reset": "Reset"
+    },
+    "types": {
+      "subject": "Subject",
+      "book": "Book",
+      "author": "Author",
+      "chapter": "Chapter",
+      "lesson": "Lesson",
+      "passage": "Arabic passage",
+      "glossary": "Glossary term",
+      "reference": "Reference",
+      "video": "Video",
       "programme": "Curriculum programme"
-    }
+    },
+    "pageOf": "Page {current} of {total}",
+    "nextPage": "Next page",
+    "previousPage": "Previous page"
   },
   "settings": {
     "displayName": "Name",

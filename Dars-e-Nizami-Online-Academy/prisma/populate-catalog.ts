@@ -13,6 +13,7 @@
  * Run: npx tsx prisma/populate-catalog.ts   (DATABASE_URL from .env)
  */
 import "dotenv/config";
+import { uniqueAuthorSlug } from "../src/lib/slug";
 import { PrismaClient } from "../src/generated/prisma/client";
 import { PrismaPg } from "@prisma/adapter-pg";
 import { PROGRAMMES } from "../src/data/programmes";
@@ -210,8 +211,9 @@ async function main() {
     // both columns carry the same verified string (nothing invented).
     let author = await prisma.author.findFirst({ where: { nameUr: b.authorUr, deletedAt: null } });
     if (!author) {
+      const takenSlugs = new Set((await prisma.author.findMany({ select: { slug: true }, where: { deletedAt: null } })).map((a) => a.slug));
       author = await prisma.author.create({
-        data: { nameAr: b.authorUr, nameUr: b.authorUr, verifiedAt: new Date() },
+        data: { nameAr: b.authorUr, nameUr: b.authorUr, slug: uniqueAuthorSlug(takenSlugs, null, b.authorUr), verifiedAt: new Date() },
       });
     }
 

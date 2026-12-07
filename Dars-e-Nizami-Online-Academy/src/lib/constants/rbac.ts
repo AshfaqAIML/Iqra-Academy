@@ -55,6 +55,8 @@ export const PERMISSION_KEYS = [
   // video resources
   "video.create",
   "video.delete",
+  // glossary (terminology dictionary curation)
+  "glossary.manage",
   // learning & teaching
   "enrollment.manage",
   "progress.view.others",
@@ -88,6 +90,7 @@ export const PERMISSION_NAMES_UR: Record<(typeof PERMISSION_KEYS)[number], strin
   "lesson.publish": "سبق کی اشاعت",
   "video.create": "ویڈیو وسائل کا اضافہ",
   "video.delete": "ویڈیو وسائل کا حذف",
+  "glossary.manage": "لغت (اصطلاحات) کا انتظام",
   "enrollment.manage": "داخلگیوں کا انتظام",
   "progress.view.others": "طلبہ کی پیش رفت کا مشاہدہ",
   "exam.create": "امتحان کی تشکیل",
@@ -123,6 +126,7 @@ export const ROLE_PERMISSIONS: Record<(typeof ROLE_KEYS)[number], (typeof PERMIS
     "exam.create",
     "review.assign",
     "review.academic",
+    "glossary.manage",
     "progress.view.others",
     "users.view",
     "audit.view",
@@ -140,12 +144,13 @@ export const ROLE_PERMISSIONS: Record<(typeof ROLE_KEYS)[number], (typeof PERMIS
     "lesson.update",
     "video.create",
     "video.delete",
+    "glossary.manage",
     "users.view",
   ],
-  SUBJECT_AUTHOR: ["lesson.create", "lesson.update", "video.create"],
+  SUBJECT_AUTHOR: ["lesson.create", "lesson.update", "video.create", "glossary.manage"],
   ARABIC_PROOFREADER: ["lesson.update", "review.language"],
   URDU_EDITOR: ["lesson.update", "review.language"],
   ACADEMIC_REVIEWER: ["review.academic", "lesson.update"],
-  TEACHER: ["progress.view.others", "exam.grade", "lesson.update"],
+  TEACHER: ["progress.view.others", "exam.grade", "lesson.update", "video.create", "video.delete"],
   STUDENT: [],
 };

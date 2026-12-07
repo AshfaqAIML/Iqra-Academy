@@ -350,6 +350,7 @@ model Subject {
   lessons         Lesson[]
   questions       Question[]
   videos          VideoResource[]
+  playlists       VideoPlaylist[]
   glossary        GlossaryEntry[]
   examinations    Examination[]
   certificates Certificate[]
@@ -436,6 +437,7 @@ model MappedChapter {
 
 model Author {
   id              String    @id @default(cuid())
+  slug            String    @unique // public author-directory URL (from nameEn)
   nameAr          String
   nameUr          String
   nameEn          String?
@@ -727,7 +729,10 @@ model GlossaryEntry {
   rootLetters          String?
   grammaticalCategory  String?
   exampleAr            String?
-  sourceUr             String?
+  exampleUr            String?
+  sourceUr             String? // where the definition comes from (lesson code + title)
+  category             String  @default("GENERAL") // SARF | NAHW | FIQH | AQEEDAH | HADITH | TAFSIR | MANTIQ | BALAGHA | GENERAL
+  relatedTermIds       String[] @default([]) // other GlossaryEntry ids, resolved in the service layer
   searchTextNormalized String?
   createdAt            DateTime  @default(now())
   updatedAt            DateTime  @updatedAt
@@ -737,6 +742,7 @@ model GlossaryEntry {
 
   @@unique([termAr, subjectId])
   @@index([subjectId])
+  @@index([category])
   @@index([searchTextNormalized])
 }
 
@@ -764,27 +770,54 @@ model ScholarlyReference {
   @@index([bookId])
 }
 
-model VideoResource {
-  id          String   @id @default(cuid())
-  youtubeUrl  String
-  titleUr     String
-  channelName String?
-  languageUr  String?
-  subjectId   String?
-  bookId      String?
-  chapterId   String?
-  lessonId    String?
-  addedById   String?
-  createdAt   DateTime @default(now())
+model VideoPlaylist {
+  id            String   @id @default(cuid())
+  titleUr       String
+  titleEn       String?
+  descriptionUr String?
+  subjectId     String?
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
 
-  subject Subject?     @relation(fields: [subjectId], references: [id], onDelete: SetNull)
-  book    Book?        @relation(fields: [bookId], references: [id], onDelete: SetNull)
-  chapter BookChapter? @relation(fields: [chapterId], references: [id], onDelete: SetNull)
-  lesson  Lesson?      @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+  subject Subject?       @relation(fields: [subjectId], references: [id], onDelete: SetNull)
+  videos  VideoResource[]
+
+  @@index([subjectId])
+}
+
+model VideoResource {
+  id                String   @id @default(cuid())
+  youtubeUrl        String
+  titleUr           String
+  titleEn           String?
+  channelName       String?
+  thumbnailUrl      String?
+  language          String   @default("UR") // UR | AR | EN | UR_AR
+  descriptionUr     String?
+  subjectId         String?
+  bookId            String?
+  chapterId         String?
+  lessonId          String?
+  playlistId        String?
+  position          Int      @default(0) // order inside a playlist / lesson section
+  externalUrl       String? // link out when embedding is unavailable
+  copyrightStatus   String   @default("RESEARCHING") // PUBLIC_DOMAIN | LICENSED | RESEARCHING (never scrape/reproduce)
+  publicationStatus String   @default("DRAFT") // DRAFT | PUBLISHED — teacher additions go live only after review
+  addedById         String?
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+
+  subject  Subject?       @relation(fields: [subjectId], references: [id], onDelete: SetNull)
+  book     Book?          @relation(fields: [bookId], references: [id], onDelete: SetNull)
+  chapter  BookChapter?   @relation(fields: [chapterId], references: [id], onDelete: SetNull)
+  lesson   Lesson?        @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+  playlist VideoPlaylist? @relation(fields: [playlistId], references: [id], onDelete: SetNull)
 
   @@index([youtubeUrl])
   @@index([subjectId])
   @@index([lessonId])
+  @@index([playlistId])
+  @@index([publicationStatus])
 }
 
 model LessonVersion {

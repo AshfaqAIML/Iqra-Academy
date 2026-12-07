@@ -7,6 +7,7 @@ import {
   lessonNeighbours,
   staticParams,
 } from "@/server/queries/catalog";
+import { listLessonVideos } from "@/server/queries/library";
 import { LessonReader } from "@/components/learn/LessonReader";
 import { cacheLife } from "next/cache";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
@@ -74,6 +75,10 @@ export default async function ReadLessonPage({ params }: Props) {
   const objectives = (lesson.learningObjectivesUr as string[] | null) ?? null;
   const prerequisitesUr = (lesson.prerequisitesUr as string[] | null) ?? null;
   const chapterTitle = lesson.chapter ? pickTitle(locale, lesson.chapter) : null;
+
+  // §4.19 OPTIONAL_VIDEO section — only PUBLISHED videos render (the
+  // per-request query gates drafts out of the reader).
+  const lessonVideos = await listLessonVideos(lesson.uniqueLessonCode);
 
   return (
     <div>
@@ -176,7 +181,7 @@ export default async function ReadLessonPage({ params }: Props) {
           volumeCount: e.volumeCount,
           licenseStatus: e.licenseStatus,
         }))}
-        videos={lesson.videos.map((v) => ({ titleUr: v.titleUr, youtubeUrl: v.youtubeUrl }))}
+        videos={lessonVideos.map((v) => ({ titleUr: v.titleUr, youtubeUrl: v.youtubeUrl }))}
         prev={
           siblings.prev
             ? { slug: siblings.prev.uniqueLessonCode, titleUr: siblings.prev.titleUr }

@@ -12,11 +12,12 @@
 | `prisma/migrations/20261207021038_prompt8_student_learning/` | Prompt 8 — `SavedVocabulary.meaningEn` + `sourceLessonId` FK (SetNull) + index; reversible (drop FK, index, column) |
 | `prisma/migrations/20261207031733_bilingual_interface_fields/` | Bilingual platform — `CurriculumProgram` English admin fields, `AcademicStage.titleEn`, `AcademicYear.titleEn` (nullable; backfill: `npx tsx prisma/backfill-english.ts`) |
 | `prisma/migrations/20261207060142_prompt9_exam_system_certificates/` | Prompt 9 — examination system + certificates: `Examination.slug` (unique) + `maxAttempts`, `Question.curriculumProgramId`/`academicYearId` (programme/year association), `StudentAttempt.questionOrder` (per-attempt randomisation snapshot) + `expiresAt` (server-enforced time limit), new `Certificate` model (public-verifiable serials); purely additive, reversible |
+| `prisma/migrations/20261207120000_prompt10_library_resources/` | Prompt 10 — library & resource centre: `Author.slug` (unique, backfilled from nameEn in-migration), `GlossaryEntry.category`/`exampleUr`/`relatedTermIds` (the 8 classical-science categories + cross-links), `VideoPlaylist` model, `VideoResource` full metadata (titleEn, thumbnail, language enum, description, playlist + position, externalUrl, copyright + publication status, updatedAt; `languageUr` replaced — 0 rows existed). RBAC: new `glossary.manage` permission + `video.create`/`video.delete` granted to TEACHER; purely additive, reversible |
 
 - Managed by `prisma migrate` (`prisma.config` in `prisma7.config.ts`,
   `DATABASE_URL` from `.env`).
-- Applied and verified on **real PostgreSQL 19** (sandbox) — 64 tables including
-  `_prisma_migrations` (63 user tables).
+- Applied and verified on **real PostgreSQL 19** (sandbox) — 65 tables including
+  `_prisma_migrations` (64 user tables).
 - Prisma shadow database is created automatically by the superuser of the
   embedded instance during `migrate dev`.
 
