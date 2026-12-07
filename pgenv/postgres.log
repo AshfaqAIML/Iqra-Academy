@@ -843,3 +843,25 @@
 2026-12-07 06:55:52.466 UTC [1285] LOG:  checkpoint complete: time: wrote 66 buffers (0.4%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=6.615 s, sync=0.001 s, total=6.618 s; sync files=51, longest=0.001 s, average=0.001 s; distance=424 kB, estimate=3951 kB; lsn=0/186D7D40, redo lsn=0/186D7CE8
 2026-12-07 07:00:45.506 UTC [1285] LOG:  checkpoint starting: time
 2026-12-07 07:00:50.818 UTC [1285] LOG:  checkpoint complete: time: wrote 53 buffers (0.3%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=5.311 s, sync=0.001 s, total=5.312 s; sync files=42, longest=0.001 s, average=0.001 s; distance=209 kB, estimate=3577 kB; lsn=0/1870C1E8, redo lsn=0/1870C190
+2026-12-07 08:07:56.702 UTC [1154] LOG:  starting PostgreSQL 19.0 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0, 64-bit
+2026-12-07 08:07:56.702 UTC [1154] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-12-07 08:07:56.703 UTC [1154] LOG:  listening on Unix socket "/home/z/my-project/pgenv/sock/.s.PGSQL.5433"
+2026-12-07 08:07:56.705 UTC [1159] LOG:  database system was interrupted; last known up at 2026-12-07 07:00:50 UTC
+2026-12-07 08:07:56.705 UTC [1159] LOG:  creating missing WAL directory "pg_wal/archive_status"
+2026-12-07 08:07:56.705 UTC [1159] LOG:  creating missing WAL directory "pg_wal/summaries"
+2026-12-07 08:07:56.728 UTC [1159] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-07 08:07:56.730 UTC [1159] LOG:  redo starts at 0/1870C190
+2026-12-07 08:07:56.730 UTC [1159] LOG:  invalid record length at 0/1870C2A0: expected at least 24, got 0
+2026-12-07 08:07:56.730 UTC [1159] LOG:  redo done at 0/1870C268 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-07 08:07:56.732 UTC [1157] LOG:  checkpoint starting: end-of-recovery fast wait
+2026-12-07 08:07:56.732 UTC [1157] LOG:  checkpoint complete: end-of-recovery fast wait: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.001 s; sync files=2, longest=0.001 s, average=0.001 s; distance=0 kB, estimate=0 kB; lsn=0/1870C2A0, redo lsn=0/1870C2A0
+2026-12-07 08:07:56.733 UTC [1154] LOG:  database system is ready to accept connections
+2026-12-07 08:12:56.795 UTC [1157] LOG:  checkpoint starting: time
+2026-12-07 08:13:02.110 UTC [1157] LOG:  checkpoint complete: time: wrote 53 buffers (0.3%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=5.312 s, sync=0.001 s, total=5.315 s; sync files=45, longest=0.001 s, average=0.001 s; distance=265 kB, estimate=265 kB; lsn=0/1874EA18, redo lsn=0/1874E988
+2026-12-07 08:17:56.192 UTC [1157] LOG:  checkpoint starting: time
+2026-12-07 08:18:03.127 UTC [1157] LOG:  checkpoint complete: time: wrote 65 buffers (0.4%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=6.932 s, sync=0.001 s, total=6.935 s; sync files=55, longest=0.001 s, average=0.001 s; distance=373 kB, estimate=373 kB; lsn=0/187C77D0, redo lsn=0/187ABEE0
+2026-12-07 08:18:22.496 UTC [2597] ERROR:  column "relkind" does not exist at character 261
+2026-12-07 08:18:22.496 UTC [2597] STATEMENT:  SELECT table_name FROM information_schema.tables WHERE table_schema=$$public$$ AND table_name NOT LIKE $$pg_$$ AND table_name <> $$_prisma_migrations$$ AND table_name NOT IN (SELECT tablename FROM pg_tables WHERE schemaname=$$public$$ AND hasindexes=false AND relkind=$$r$$ AND false) ORDER BY 1;
+2026-12-07 08:18:22.502 UTC [2597] LOG:  could not receive data from client: Connection reset by peer
+2026-12-07 08:22:56.227 UTC [1157] LOG:  checkpoint starting: time
+2026-12-07 08:22:58.233 UTC [1157] LOG:  checkpoint complete: time: wrote 20 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=2.005 s, sync=0.001 s, total=2.007 s; sync files=14, longest=0.001 s, average=0.001 s; distance=133 kB, estimate=349 kB; lsn=0/187CD548, redo lsn=0/187CD4F0
