@@ -1,17 +1,23 @@
 "use client";
 
 import { useState } from "react";
+import { useLocale, useTranslations } from "next-intl";
+import { pickName, pickTitle, type AppLocale } from "@/i18n/content";
+import { apiErrorMessage } from "@/lib/api-error";
 
 /**
  * Year editor (Prompt 5 — curriculum management interface): edits a year's
  * objectives, revision units, exam structure, hours and completion criteria,
  * plus each subject mapping's objectives, hours and assessment — through the
  * real admin APIs (PUT /api/admin/curriculum/years, PATCH .../mappings).
+ * Interface labels localised; the Urdu record fields stay RTL content
+ * surfaces.
  */
 
 export interface MappingRow {
   id: string;
   subjectNameUr: string;
+  subjectNameEn?: string | null;
   objectivesUr: string | null;
   learningHours: number | null;
   assessmentRequirementsUr: string | null;
@@ -26,6 +32,7 @@ export function YearEditor({
     id: string;
     yearNumber: number;
     titleUr: string;
+    titleEn?: string | null;
     objectivesUr: string | null;
     revisionUnitsUr: string | null;
     examinationsUr: string | null;
@@ -34,6 +41,10 @@ export function YearEditor({
   };
   mappings: MappingRow[];
 }) {
+  const locale = useLocale() as AppLocale;
+  const t = useTranslations("admin.curriculum.yearEditor");
+  const tCommon = useTranslations("admin.common");
+  const tErrors = useTranslations("errors");
   const [fields, setFields] = useState({
     objectivesUr: year.objectivesUr ?? "",
     revisionUnitsUr: year.revisionUnitsUr ?? "",
@@ -62,12 +73,12 @@ export function YearEditor({
       });
       const data = await res.json();
       if (!res.ok || !data.ok) {
-        setError(data.errorUr ?? "محفوظ نہیں ہوا");
+        setError(apiErrorMessage(data) ?? tErrors("network"));
         return;
       }
       setSaved(true);
     } catch {
-      setError("رابطہ ناکام رہا");
+      setError(tErrors("network"));
     } finally {
       setSaving(false);
     }
@@ -90,33 +101,36 @@ export function YearEditor({
       });
       const data = await res.json();
       if (!res.ok || !data.ok) {
-        setError(data.errorUr ?? "محفوظ نہیں ہوا");
+        setError(apiErrorMessage(data) ?? tErrors("network"));
         return;
       }
       setMappingSaved(mappingId);
     } catch {
-      setError("رابطہ ناکام رہا");
+      setError(tErrors("network"));
     }
   };
 
   const label = "block text-sm font-bold";
   const input =
     "w-full rounded-md border border-line bg-surface-raised px-3 py-2 text-base leading-7 focus:border-primary focus:outline-none";
+  const urduInput = `${input} font-urdu`;
 
   return (
     <article className="rounded-lg border border-line bg-surface-raised p-5 shadow-card">
       <header className="mb-4 flex flex-wrap items-center justify-between gap-2 border-b border-line/70 pb-3">
         <h3 className="text-lg font-bold text-primary">
-          {year.yearNumber}۔ {year.titleUr}
+          {year.yearNumber}
+          {locale === "ur" ? "۔ " : ". "}
+          {pickTitle(locale, year)}
         </h3>
         <div className="flex items-center gap-2">
-          {saved && <span className="text-sm text-success">✓ محفوظ</span>}
+          {saved && <span className="text-sm text-success">{tCommon("savedMark")}</span>}
           <button
             onClick={saveYear}
             disabled={saving}
             className="rounded-md bg-primary px-4 py-1.5 text-sm font-bold text-on-primary hover:bg-primary-soft disabled:opacity-50"
           >
-            {saving ? "…محفوظ ہو رہا ہے" : "سال محفوظ کریں"}
+            {saving ? t("saving") : t("saveYear")}
           </button>
         </div>
       </header>
@@ -129,43 +143,51 @@ export function YearEditor({
 
       <div className="grid gap-3 md:grid-cols-2">
         <label className="space-y-1 md:col-span-2">
-          <span className={label}>سالانہ مقاصد</span>
+          <span className={label}>{t("objectives")}</span>
           <textarea
             rows={2}
-            className={input}
+            dir="rtl"
+            lang="ur"
+            className={urduInput}
             value={fields.objectivesUr}
             onChange={(e) => setFields((f) => ({ ...f, objectivesUr: e.target.value }))}
           />
         </label>
         <label className="space-y-1">
-          <span className={label}>مراجعہ یونٹ</span>
+          <span className={label}>{t("revisionUnits")}</span>
           <textarea
             rows={2}
-            className={input}
+            dir="rtl"
+            lang="ur"
+            className={urduInput}
             value={fields.revisionUnitsUr}
             onChange={(e) => setFields((f) => ({ ...f, revisionUnitsUr: e.target.value }))}
           />
         </label>
         <label className="space-y-1">
-          <span className={label}>داخلی و سالانہ امتحانات</span>
+          <span className={label}>{t("examinations")}</span>
           <textarea
             rows={2}
-            className={input}
+            dir="rtl"
+            lang="ur"
+            className={urduInput}
             value={fields.examinationsUr}
             onChange={(e) => setFields((f) => ({ ...f, examinationsUr: e.target.value }))}
           />
         </label>
         <label className="space-y-1">
-          <span className={label}>تکمیلی معیار</span>
+          <span className={label}>{t("completionCriteria")}</span>
           <textarea
             rows={2}
-            className={input}
+            dir="rtl"
+            lang="ur"
+            className={urduInput}
             value={fields.completionCriteriaUr}
             onChange={(e) => setFields((f) => ({ ...f, completionCriteriaUr: e.target.value }))}
           />
         </label>
         <label className="space-y-1">
-          <span className={label}>مجموعی تعلیمی گھنٹے</span>
+          <span className={label}>{t("totalHours")}</span>
           <input
             type="number"
             min={1}
@@ -178,7 +200,7 @@ export function YearEditor({
 
       {/* Subject mappings */}
       <h4 className="mb-2 mt-5 text-sm font-bold text-ink">
-        مضمونی نقشے ({mappings.length})
+        {t("mappingsHeading", { count: mappings.length })}
       </h4>
       <div className="space-y-3">
         {mappings.map((m) => {
@@ -190,28 +212,35 @@ export function YearEditor({
           return (
             <div key={m.id} className="rounded-md border border-line/70 bg-surface-alt/40 p-3">
               <div className="flex flex-wrap items-center justify-between gap-2">
-                <span className="text-sm font-bold text-primary">{m.subjectNameUr}</span>
+                <span className="text-sm font-bold text-primary">
+                  {pickName(locale, { nameUr: m.subjectNameUr, nameEn: m.subjectNameEn })}
+                </span>
                 <div className="flex items-center gap-2">
                   {mappingSaved === m.id && (
-                    <span className="text-xs text-success">✓ محفوظ</span>
+                    <span className="text-xs text-success">{tCommon("savedMark")}</span>
                   )}
                   <button
                     onClick={() => saveMapping(m.id)}
                     className="rounded-md border border-primary/40 px-3 py-1 text-xs font-bold text-primary hover:bg-primary/5"
                   >
-                    محفوظ کریں
+                    {t("saveMapping")}
                   </button>
                 </div>
               </div>
               {m.bookListUr && (
-                <p className="mt-1 text-xs leading-6 text-ink-muted">کتابیں: {m.bookListUr}</p>
+                <p className="mt-1 text-xs leading-6 text-ink-muted">
+                  {t("booksPrefix")}
+                  <span dir="rtl" lang="ur" className="font-urdu">{m.bookListUr}</span>
+                </p>
               )}
               <div className="mt-2 grid gap-2 md:grid-cols-2">
                 <label className="space-y-1 md:col-span-2">
-                  <span className="text-xs font-bold">مقاصد</span>
+                  <span className="text-xs font-bold">{t("objectivesShort")}</span>
                   <textarea
                     rows={2}
-                    className="w-full rounded-md border border-line bg-surface-raised px-2.5 py-1.5 text-sm leading-7 focus:border-primary focus:outline-none"
+                    dir="rtl"
+                    lang="ur"
+                    className="w-full rounded-md border border-line bg-surface-raised px-2.5 py-1.5 font-urdu text-sm leading-7 focus:border-primary focus:outline-none"
                     value={edit.objectivesUr}
                     onChange={(e) =>
                       setMappingEdits((s) => ({ ...s, [m.id]: { ...edit, objectivesUr: e.target.value } }))
@@ -219,7 +248,7 @@ export function YearEditor({
                   />
                 </label>
                 <label className="space-y-1">
-                  <span className="text-xs font-bold">گھنٹے</span>
+                  <span className="text-xs font-bold">{t("hours")}</span>
                   <input
                     type="number"
                     min={1}
@@ -234,10 +263,12 @@ export function YearEditor({
                   />
                 </label>
                 <label className="space-y-1">
-                  <span className="text-xs font-bold">جانچ</span>
+                  <span className="text-xs font-bold">{t("assessment")}</span>
                   <input
                     type="text"
-                    className="w-full rounded-md border border-line bg-surface-raised px-2.5 py-1.5 text-sm focus:border-primary focus:outline-none"
+                    dir="rtl"
+                    lang="ur"
+                    className="w-full rounded-md border border-line bg-surface-raised px-2.5 py-1.5 font-urdu text-sm focus:border-primary focus:outline-none"
                     value={edit.assessmentRequirementsUr}
                     onChange={(e) =>
                       setMappingEdits((s) => ({

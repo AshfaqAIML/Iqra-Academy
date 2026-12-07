@@ -90,7 +90,7 @@ export function LessonBlockRenderer({ blocks }: { blocks: readonly LessonBlock[]
           case "objectives":
             return (
               <section key={i} className="rounded-lg border border-primary/25 bg-primary/5 px-5 py-4">
-                <h4 className="mb-2 text-lg font-bold text-primary">مقاصدِ سبق</h4>
+                <h4 className="mb-2 text-lg font-bold text-primary">{t("blockTitles.objectives")}</h4>
                 <ul className="list-none space-y-1.5">
                   {block.items.map((item) => (
                     <li key={item} className="flex items-start gap-2 text-base leading-8">
@@ -112,7 +112,7 @@ export function LessonBlockRenderer({ blocks }: { blocks: readonly LessonBlock[]
           case "examples":
             return (
               <div key={i} className="space-y-3">
-                <SectionTitle>مثالیں</SectionTitle>
+                <SectionTitle>{t("blockTitles.examples")}</SectionTitle>
                 {block.items.map((ex, j) => (
                   <div key={j} className="rounded-lg border border-line bg-surface-raised px-5 py-4">
                     <p dir="rtl" lang="ar" className="font-arabic text-lg text-ink">
@@ -126,14 +126,14 @@ export function LessonBlockRenderer({ blocks }: { blocks: readonly LessonBlock[]
           case "table":
             return (
               <div key={i} className="space-y-3">
-                <SectionTitle>{block.caption ?? "جدول"}</SectionTitle>
+                <SectionTitle>{block.caption ?? t("blockTitles.table")}</SectionTitle>
                 <RtlTable caption={block.caption} headers={block.headers} rows={block.rows} arabicColumn={block.arabicColumn} />
               </div>
             );
           case "vocabulary":
             return (
               <div key={i} className="space-y-3">
-                <SectionTitle>الفاظِ سبق</SectionTitle>
+                <SectionTitle>{t("blockTitles.vocabulary")}</SectionTitle>
                 <VocabularyList items={block.items} />
               </div>
             );

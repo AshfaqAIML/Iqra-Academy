@@ -1,17 +1,21 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { useRouter } from "next/navigation";
+import { useLocale, useTranslations } from "next-intl";
+import { useRouter } from "@/i18n/navigation";
+import { apiErrorMessage } from "@/lib/api-error";
+import type { AppLocale } from "@/i18n/content";
 import {
   LESSON_SECTION_KEYS,
-  LESSON_SECTION_LABELS_UR,
   type LessonSectionKey,
 } from "@/lib/constants/content";
 
 /**
  * Full lesson block editor (Prompt 6 §4): all 17 typed blocks, structured
  * per-type fields, mixed RTL/LTR, add/remove/reorder, save (versions every
- * save) and submit for review — through the real admin APIs.
+ * save) and submit for review — through the real admin APIs. Interface
+ * chrome is localised; every Urdu/Arabic content surface keeps its own
+ * dir/lang.
  */
 
 export type BlockType =
@@ -27,27 +31,6 @@ export interface EditorBlock {
   sectionKey?: LessonSectionKey; // Prompt 7 §4 — the 19-section structure
 }
 
-export const BLOCK_TYPE_LABELS: Record<BlockType, string> = {
-  ARABIC_PASSAGE: "عربی اقتباس",
-  URDU_TRANSLATION: "اردو ترجمہ",
-  EXPLANATION_UR: "اردو تشریح",
-  EXAMPLE: "مثالیں",
-  TABLE: "جدول",
-  DEFINITION: "تعریف",
-  EXERCISE: "مشق",
-  GLOSSARY: "لغت",
-  SUMMARY: "خلاصہ",
-  CALLOUT: "نوٹ/تنبیہ",
-  FOOTNOTE: "پراپا",
-  REFERENCE: "علمی حوالہ",
-  EDITOR_NOTE: "ایڈیٹر نوٹ",
-  VIDEO: "یوٹیوب ویڈیو",
-  IMAGE: "تصویر/خاکہ",
-  ATTACHMENT: "ملف",
-  MATH: "ریاضیاتی علامت",
-  NARRATORS: "سلسلۂ روایت",
-};
-
 export interface LessonVersionRow {
   id: string;
   versionNumber: number;
@@ -55,16 +38,6 @@ export interface LessonVersionRow {
   changeSummaryUr: string | null;
   createdAt: string;
 }
-
-const STATUS_LABELS: Record<string, string> = {
-  DRAFT: "مسودہ",
-  SUBMITTED_FOR_REVIEW: "جائزے کے لیے پیش",
-  ACADEMIC_REVIEW: "علمی جائزہ",
-  LANGUAGE_REVIEW: "لسانی جائزہ",
-  APPROVED: "منظور",
-  PUBLISHED: "شائع شدہ",
-  RETIRED: "ریٹائرڈ",
-};
 
 const input =
   "w-full rounded-md border border-line bg-surface-raised px-3 py-2 text-base leading-7 focus:border-primary focus:outline-none";
@@ -83,13 +56,70 @@ export function LessonEditor({
   initialBlocks: EditorBlock[];
   versions: LessonVersionRow[];
 }) {
+  const locale = useLocale() as AppLocale;
   const router = useRouter();
+  const t = useTranslations("admin.editor");
+  const tCommon = useTranslations("admin.common");
+  const tErrors = useTranslations("errors");
   const [title, setTitle] = useState(initialTitle);
   const [status] = useState(initialStatus);
   const [blocks, setBlocks] = useState<EditorBlock[]>(initialBlocks);
   const [newType, setNewType] = useState<BlockType>("EXPLANATION_UR");
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState<{ kind: "ok" | "err"; text: string } | null>(null);
+
+  const blockTypeLabels: Record<BlockType, string> = {
+    ARABIC_PASSAGE: t("blockTypes.ARABIC_PASSAGE"),
+    URDU_TRANSLATION: t("blockTypes.URDU_TRANSLATION"),
+    EXPLANATION_UR: t("blockTypes.EXPLANATION_UR"),
+    EXAMPLE: t("blockTypes.EXAMPLE"),
+    TABLE: t("blockTypes.TABLE"),
+    DEFINITION: t("blockTypes.DEFINITION"),
+    EXERCISE: t("blockTypes.EXERCISE"),
+    GLOSSARY: t("blockTypes.GLOSSARY"),
+    SUMMARY: t("blockTypes.SUMMARY"),
+    CALLOUT: t("blockTypes.CALLOUT"),
+    FOOTNOTE: t("blockTypes.FOOTNOTE"),
+    REFERENCE: t("blockTypes.REFERENCE"),
+    EDITOR_NOTE: t("blockTypes.EDITOR_NOTE"),
+    VIDEO: t("blockTypes.VIDEO"),
+    IMAGE: t("blockTypes.IMAGE"),
+    ATTACHMENT: t("blockTypes.ATTACHMENT"),
+    MATH: t("blockTypes.MATH"),
+    NARRATORS: t("blockTypes.NARRATORS"),
+  };
+
+  const sectionLabels: Record<LessonSectionKey, string> = {
+    TITLE: t("sections.TITLE"),
+    INTRODUCTION: t("sections.INTRODUCTION"),
+    OBJECTIVES: t("sections.OBJECTIVES"),
+    PREREQUISITES: t("sections.PREREQUISITES"),
+    ARABIC_TEXT: t("sections.ARABIC_TEXT"),
+    TRANSLATION: t("sections.TRANSLATION"),
+    EXPLANATION: t("sections.EXPLANATION"),
+    TERMS: t("sections.TERMS"),
+    VOCABULARY: t("sections.VOCABULARY"),
+    ANALYSIS: t("sections.ANALYSIS"),
+    EXAMPLES: t("sections.EXAMPLES"),
+    APPLICATIONS: t("sections.APPLICATIONS"),
+    DISCUSSIONS: t("sections.DISCUSSIONS"),
+    SUMMARY: t("sections.SUMMARY"),
+    QUESTIONS: t("sections.QUESTIONS"),
+    EXERCISES: t("sections.EXERCISES"),
+    REFERENCES: t("sections.REFERENCES"),
+    FURTHER_READING: t("sections.FURTHER_READING"),
+    OPTIONAL_VIDEO: t("sections.OPTIONAL_VIDEO"),
+  };
+
+  const statusLabels: Record<string, string> = {
+    DRAFT: tCommon("status.DRAFT"),
+    SUBMITTED_FOR_REVIEW: tCommon("status.SUBMITTED_FOR_REVIEW"),
+    ACADEMIC_REVIEW: tCommon("status.ACADEMIC_REVIEW"),
+    LANGUAGE_REVIEW: tCommon("status.LANGUAGE_REVIEW"),
+    APPROVED: tCommon("status.APPROVED"),
+    PUBLISHED: tCommon("status.PUBLISHED"),
+    RETIRED: tCommon("status.RETIRED"),
+  };
 
   const arabicOrders = useMemo(
     () => blocks.map((b, i) => (b.type === "ARABIC_PASSAGE" ? i + 1 : 0)).filter(Boolean),
@@ -158,13 +188,13 @@ export function LessonEditor({
       });
       const data = await res.json();
       if (!res.ok || !data.ok) {
-        setMessage({ kind: "err", text: data.errorUr ?? data.error ?? "محفوظ نہیں ہوا" });
+        setMessage({ kind: "err", text: apiErrorMessage(data) ?? tErrors("network") });
         return;
       }
-      setMessage({ kind: "ok", text: `محفوظ ہو گیا — ورژن ${data.data?.lessonVersion ?? "?"} بنا` });
+      setMessage({ kind: "ok", text: t("savedVersion", { number: data.data?.lessonVersion ?? "?" }) });
       router.refresh();
     } catch {
-      setMessage({ kind: "err", text: "رابطہ ناکام رہا" });
+      setMessage({ kind: "err", text: tErrors("network") });
     } finally {
       setBusy(false);
     }
@@ -181,13 +211,13 @@ export function LessonEditor({
       });
       const data = await res.json();
       if (!res.ok || !data.ok) {
-        setMessage({ kind: "err", text: data.errorUr ?? data.error ?? "تبدیلی ناکام رہی" });
+        setMessage({ kind: "err", text: apiErrorMessage(data) ?? tErrors("network") });
         return;
       }
-      setMessage({ kind: "ok", text: "حالت بدل گئی" });
+      setMessage({ kind: "ok", text: t("statusChanged") });
       router.refresh();
     } catch {
-      setMessage({ kind: "err", text: "رابطہ ناکام رہا" });
+      setMessage({ kind: "err", text: tErrors("network") });
     } finally {
       setBusy(false);
     }
@@ -204,13 +234,13 @@ export function LessonEditor({
       });
       const data = await res.json();
       if (!res.ok || !data.ok) {
-        setMessage({ kind: "err", text: data.errorUr ?? data.error ?? "بحالی ناکام رہی" });
+        setMessage({ kind: "err", text: apiErrorMessage(data) ?? tErrors("network") });
         return;
       }
-      setMessage({ kind: "ok", text: `نسخہ ${versionNumber} بحال ہو گیا (نیا ورژن بنا)` });
+      setMessage({ kind: "ok", text: t("restored", { number: versionNumber }) });
       router.refresh();
     } catch {
-      setMessage({ kind: "err", text: "رابطہ ناکام رہا" });
+      setMessage({ kind: "err", text: tErrors("network") });
     } finally {
       setBusy(false);
     }
@@ -248,17 +278,17 @@ export function LessonEditor({
     );
 
   return (
-    <div dir="rtl" lang="ur" className="grid gap-6 lg:grid-cols-[19rem_minmax(0,1fr)]">
+    <div className="grid gap-6 lg:grid-cols-[19rem_minmax(0,1fr)]">
       <aside className="space-y-5 lg:sticky lg:top-24 lg:self-start">
         <div className="space-y-3 rounded-lg border border-line bg-surface-raised p-5 shadow-card">
-          <h2 className="text-lg font-bold text-primary">سبق</h2>
+          <h2 className="text-lg font-bold text-primary">{t("lessonCard")}</h2>
           <label className="space-y-1">
-            <span className={label}>عنوانِ سبق</span>
-            <input className={input} value={title} onChange={(e) => setTitle(e.target.value)} />
+            <span className={label}>{tCommon("lessonTitleLabel")}</span>
+            <input dir="rtl" lang="ur" className={`${input} font-urdu`} value={title} onChange={(e) => setTitle(e.target.value)} />
           </label>
           <p className="text-sm">
-            <span className="text-ink-muted">حالت: </span>
-            <span className="font-bold text-primary">{STATUS_LABELS[status] ?? status}</span>
+            <span className="text-ink-muted">{tCommon("statusLabelColon")}</span>
+            <span className="font-bold text-primary">{statusLabels[status] ?? status}</span>
           </p>
           {status === "DRAFT" && (
             <button
@@ -267,7 +297,7 @@ export function LessonEditor({
               onClick={() => transition("SUBMITTED_FOR_REVIEW")}
               className="w-full rounded-md bg-accent px-4 py-2 text-base font-bold text-white hover:bg-accent-strong disabled:opacity-50"
             >
-              جائزے کے لیے پیش کریں
+              {t("submitForReview")}
             </button>
           )}
           <button
@@ -276,28 +306,27 @@ export function LessonEditor({
             onClick={save}
             className="w-full rounded-md bg-primary px-4 py-2 text-base font-bold text-on-primary hover:bg-primary-soft disabled:opacity-50"
           >
-            مسودہ محفوظ کریں
+            {t("saveDraft")}
           </button>
           {status === "PUBLISHED" && (
             <p className="rounded-md bg-warning/10 px-3 py-2 text-xs leading-6 text-warning">
-              شائع شدہ سبق براہِ راست تبدیل نہیں ہو سکتا — تصحیح کے لیے پہلے ریٹائرڈ سلسلہ
-              چلائیں۔
+              {t("publishedWarning")}
             </p>
           )}
         </div>
 
         <div className="space-y-3 rounded-lg border border-line bg-surface-raised p-5 shadow-card">
-          <h2 className="text-lg font-bold text-primary">نیا بلاک</h2>
+          <h2 className="text-lg font-bold text-primary">{t("newBlock")}</h2>
           <label className="space-y-1">
-            <span className={label}>قسم</span>
+            <span className={label}>{tCommon("typeLabel")}</span>
             <select
               className={input}
               value={newType}
               onChange={(e) => setNewType(e.target.value as BlockType)}
             >
-              {(Object.keys(BLOCK_TYPE_LABELS) as BlockType[]).map((t) => (
-                <option key={t} value={t}>
-                  {BLOCK_TYPE_LABELS[t]}
+              {(Object.keys(blockTypeLabels) as BlockType[]).map((bt) => (
+                <option key={bt} value={bt}>
+                  {blockTypeLabels[bt]}
                 </option>
               ))}
             </select>
@@ -307,33 +336,33 @@ export function LessonEditor({
             onClick={addBlock}
             className="w-full rounded-md border border-primary/40 px-4 py-2 text-base font-bold text-primary hover:bg-primary/5"
           >
-            بلاک شامل کریں
+            {t("addBlock")}
           </button>
         </div>
 
         {/* version history + restore (Prompt 6 §6) */}
         <div className="space-y-3 rounded-lg border border-line bg-surface-raised p-5 shadow-card">
-          <h2 className="text-lg font-bold text-primary">ورژن ہسٹری</h2>
+          <h2 className="text-lg font-bold text-primary">{t("versionHistory")}</h2>
           {versions.length === 0 && (
-            <p className="text-sm text-ink-muted">ابھی کوئی ورژن نہیں — پہلی محفوظ کرنے پر بنا۔</p>
+            <p className="text-sm text-ink-muted">{t("noVersions")}</p>
           )}
           <ol className="space-y-2">
             {versions.map((v) => (
               <li key={v.id} className="rounded-md border border-line/70 bg-surface-alt/40 px-3 py-2 text-sm">
                 <p className="font-bold text-primary">
-                  ورژن {v.versionNumber}
+                  {t("versionLabel", { number: v.versionNumber })}
                   <span className="ms-2 font-normal text-ink-muted">
-                    {new Date(v.createdAt).toLocaleDateString("ur-PK")} · {v.editorNameUr ?? "—"}
+                    {new Date(v.createdAt).toLocaleDateString(locale === "ur" ? "ur-PK" : "en-GB")} · {v.editorNameUr ?? "—"}
                   </span>
                 </p>
-                {v.changeSummaryUr && <p className="mt-0.5 text-xs text-ink-muted">{v.changeSummaryUr}</p>}
+                {v.changeSummaryUr && <p dir="rtl" lang="ur" className="mt-0.5 font-urdu text-xs text-ink-muted">{v.changeSummaryUr}</p>}
                 <button
                   type="button"
                   disabled={busy || status === "PUBLISHED"}
                   onClick={() => restore(v.versionNumber)}
                   className="mt-1.5 rounded-md border border-primary/40 px-3 py-1 text-xs font-bold text-primary hover:bg-primary/5 disabled:opacity-40"
                 >
-                  یہ نسخہ بحال کریں
+                  {t("restoreVersion")}
                 </button>
               </li>
             ))}
@@ -355,7 +384,7 @@ export function LessonEditor({
 
         {blocks.length === 0 && (
           <p className="rounded-lg border border-dashed border-line px-5 py-8 text-center text-ink-muted">
-            ابھی کوئی بلاک نہیں — بائیں طرف سے نیا بلاک شامل کیجیے۔
+            {t("noBlocks")}
           </p>
         )}
 
@@ -373,10 +402,10 @@ export function LessonEditor({
             <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
               <span className="flex flex-wrap items-center gap-2">
                 <span className="rounded-full bg-surface-alt px-3 py-1 text-xs font-bold text-ink-muted">
-                  {i + 1}۔ {BLOCK_TYPE_LABELS[block.type]}
+                  {t("blockIndex", { number: i + 1 })} {blockTypeLabels[block.type]}
                 </span>
                 <select
-                  aria-label="حصہ"
+                  aria-label={t("sectionAria")}
                   className="rounded-full border border-line bg-surface-raised px-2 py-1 text-xs text-ink-muted"
                   value={block.sectionKey ?? ""}
                   onChange={(e) =>
@@ -389,21 +418,21 @@ export function LessonEditor({
                     )
                   }
                 >
-                  <option value="">— کوئی حصہ منتخب نہیں —</option>
+                  <option value="">{t("noSectionSelected")}</option>
                   {LESSON_SECTION_KEYS.filter((k) => k !== "TITLE").map((k) => (
                     <option key={k} value={k}>
-                      {LESSON_SECTION_LABELS_UR[k]}
+                      {sectionLabels[k]}
                     </option>
                   ))}
                 </select>
               </span>
               <div className="flex items-center gap-1">
-                <button type="button" onClick={() => move(i, -1)} aria-label="اوپر" className="rounded px-2 py-1 text-sm hover:bg-surface-alt">↑</button>
-                <button type="button" onClick={() => move(i, 1)} aria-label="نیچے" className="rounded px-2 py-1 text-sm hover:bg-surface-alt">↓</button>
+                <button type="button" onClick={() => move(i, -1)} aria-label={t("moveUp")} className="rounded px-2 py-1 text-sm hover:bg-surface-alt">↑</button>
+                <button type="button" onClick={() => move(i, 1)} aria-label={t("moveDown")} className="rounded px-2 py-1 text-sm hover:bg-surface-alt">↓</button>
                 <button
                   type="button"
                   onClick={() => setBlocks((prev) => prev.filter((b) => b.key !== block.key))}
-                  aria-label="حذف"
+                  aria-label={t("deleteBlock")}
                   className="rounded px-2 py-1 text-sm text-danger hover:bg-danger/10"
                 >
                   ✕
@@ -427,27 +456,49 @@ function BlockFields({
   block: EditorBlock;
   setField: (field: string, value: unknown) => void;
 }) {
+  const t = useTranslations("admin.editor.fields");
+  const tEditor = useTranslations("admin.editor");
+  const tCommon = useTranslations("admin.common");
   const d = block.data;
-  const t = (field: string, value: unknown, onChange: (v: string) => void, rows = 3, dir?: "rtl" | "ltr", lang?: string, cls = "") => (
+  const field = (
+    label: string,
+    value: unknown,
+    onChange: (v: string) => void,
+    rows = 3,
+    dir?: "rtl" | "ltr",
+    lang?: string,
+    cls = "",
+    placeholder?: string,
+  ) => (
     <label className="mt-2 block space-y-1">
-      <span className="text-xs font-bold">{field}</span>
+      <span className="text-xs font-bold">{label}</span>
       <textarea
         rows={rows}
         dir={dir}
         lang={lang}
+        placeholder={placeholder}
         className={`${input} ${cls}`}
         value={String(value ?? "")}
         onChange={(e) => onChange(e.target.value)}
       />
     </label>
   );
-  const i = (field: string, value: unknown, onChange: (v: string) => void, dir?: "rtl" | "ltr", placeholder?: string) => (
+  const inp = (
+    label: string,
+    value: unknown,
+    onChange: (v: string) => void,
+    dir?: "rtl" | "ltr",
+    lang?: string,
+    cls = "",
+    placeholder?: string,
+  ) => (
     <label className="mt-2 block space-y-1">
-      <span className="text-xs font-bold">{field}</span>
+      <span className="text-xs font-bold">{label}</span>
       <input
         dir={dir}
+        lang={lang}
         placeholder={placeholder}
-        className={input}
+        className={`${input} ${cls}`}
         value={String(value ?? "")}
         onChange={(e) => onChange(e.target.value)}
       />
@@ -458,18 +509,18 @@ function BlockFields({
     case "ARABIC_PASSAGE":
       return (
         <div>
-          {t("متنِ عربی (مکمل اعراب کے ساتھ)", d.textAr, (v) => setField("textAr", v), 2, "rtl", "ar", "font-arabic text-lg")}
-          {i("حوالہ (مصنف/کتاب)", d.source, (v) => setField("source", v))}
-          {i("جزء", d.volume, (v) => setField("volume", v))}
-          {i("صفحہ", d.page, (v) => setField("page", v))}
+          {field(t("arabicText"), d.textAr, (v) => setField("textAr", v), 2, "rtl", "ar", "font-arabic text-lg")}
+          {field(t("sourceRef"), d.source, (v) => setField("source", v), 2, "rtl", "ur", "font-urdu")}
+          {inp(t("volume"), d.volume, (v) => setField("volume", v), "rtl", "ur", "font-urdu")}
+          {inp(t("page"), d.page, (v) => setField("page", v), "rtl", "ur", "font-urdu")}
         </div>
       );
     case "URDU_TRANSLATION":
       return (
         <div>
-          {t("اردو ترجمہ", d.textUr, (v) => setField("textUr", v), 3)}
+          {field(t("text"), d.textUr, (v) => setField("textUr", v), 3, "rtl", "ur", "font-urdu")}
           <label className="mt-2 block space-y-1">
-            <span className="text-xs font-bold">کس عربی بلاک کا ترجمہ (ترتیب نمبر)</span>
+            <span className="text-xs font-bold">{t("translationOf")}</span>
             <select
               className={input}
               value={String(d.arabicBlockOrder ?? "")}
@@ -477,7 +528,7 @@ function BlockFields({
             >
               {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((n) => (
                 <option key={n} value={n}>
-                  بلاک {n}
+                  {t("blockNumber", { number: n })}
                 </option>
               ))}
             </select>
@@ -487,88 +538,88 @@ function BlockFields({
     case "EXPLANATION_UR":
       return (
         <div>
-          {i("عنوان (اختیاری)", d.title, (v) => setField("title", v))}
-          {t("اردو تشریح", d.text, (v) => setField("text", v), 5)}
+          {inp(t("titleOptional"), d.title, (v) => setField("title", v), "rtl", "ur", "font-urdu")}
+          {field(t("urduExplanation"), d.text, (v) => setField("text", v), 5, "rtl", "ur", "font-urdu")}
         </div>
       );
     case "EXAMPLE":
-      return t("مثالیں — ہر سطر: عربی | اردو", d.items, (v) => setField("items", v), 4);
+      return field(t("examplesItems"), d.items, (v) => setField("items", v), 4, "rtl", "ur", "font-urdu");
     case "TABLE":
       return (
         <div>
-          {i("جدول کا عنوان (اختیاری)", d.caption, (v) => setField("caption", v))}
-          {t("کالم (| سے الگ)", d.headers, (v) => setField("headers", v), 1)}
-          {t("سطریں — ہر سطر: خلیہ | خلیہ | …", d.rows, (v) => setField("rows", v), 4)}
+          {inp(t("tableCaption"), d.caption, (v) => setField("caption", v), "rtl", "ur", "font-urdu")}
+          {field(t("tableColumns"), d.headers, (v) => setField("headers", v), 1, "rtl", "ur", "font-urdu")}
+          {field(t("tableRows"), d.rows, (v) => setField("rows", v), 4, "rtl", "ur", "font-urdu")}
         </div>
       );
     case "DEFINITION":
       return (
         <div>
-          {i("اصطلاح (عربی)", d.termAr, (v) => setField("termAr", v), "rtl", "ar")}
-          {i("اصطلاح (اردو)", d.termUr, (v) => setField("termUr", v))}
-          {t("تعریف", d.text, (v) => setField("text", v), 3)}
+          {inp(t("termAr"), d.termAr, (v) => setField("termAr", v), "rtl", "ar", "font-arabic")}
+          {inp(t("termUr"), d.termUr, (v) => setField("termUr", v), "rtl", "ur", "font-urdu")}
+          {field(t("definition"), d.text, (v) => setField("text", v), 3, "rtl", "ur", "font-urdu")}
         </div>
       );
     case "EXERCISE":
       return (
         <div>
-          {t("سوال", d.question, (v) => setField("question", v), 2)}
-          {t("جواب (طلبہ سے پوشیدہ رہتا ہے)", d.answer, (v) => setField("answer", v), 2)}
+          {field(t("question"), d.question, (v) => setField("question", v), 2, "rtl", "ur", "font-urdu")}
+          {field(t("answerHidden"), d.answer, (v) => setField("answer", v), 2, "rtl", "ur", "font-urdu")}
         </div>
       );
     case "GLOSSARY":
-      return t("لغت — ہر سطر: عربی | اردو | نوٹ", d.items, (v) => setField("items", v), 4);
+      return field(t("glossaryItems"), d.items, (v) => setField("items", v), 4, "rtl", "ur", "font-urdu");
     case "SUMMARY":
-      return t("نکات — ہر سطر ایک نکتہ", d.points, (v) => setField("points", v), 4);
+      return field(t("summaryPoints"), d.points, (v) => setField("points", v), 4, "rtl", "ur", "font-urdu");
     case "CALLOUT":
       return (
         <div>
           <label className="mt-2 block space-y-1">
-            <span className="text-xs font-bold">قسم</span>
+            <span className="text-xs font-bold">{tCommon("typeLabel")}</span>
             <select className={input} value={String(d.variant ?? "note")} onChange={(e) => setField("variant", e.target.value)}>
-              <option value="note">نوٹ</option>
-              <option value="definition">تعریف</option>
-              <option value="warning">تنبیہ</option>
-              <option value="tip">اشارہ</option>
+              <option value="note">{tEditor("calloutVariants.note")}</option>
+              <option value="definition">{tEditor("calloutVariants.definition")}</option>
+              <option value="warning">{tEditor("calloutVariants.warning")}</option>
+              <option value="tip">{tEditor("calloutVariants.tip")}</option>
             </select>
           </label>
-          {i("عنوان", d.title, (v) => setField("title", v))}
-          {t("متن", d.text, (v) => setField("text", v), 3)}
+          {inp(t("title"), d.title, (v) => setField("title", v), "rtl", "ur", "font-urdu")}
+          {field(t("text"), d.text, (v) => setField("text", v), 3, "rtl", "ur", "font-urdu")}
         </div>
       );
     case "FOOTNOTE":
-      return t("پراپا", d.text, (v) => setField("text", v), 2);
+      return field(t("text"), d.text, (v) => setField("text", v), 2, "rtl", "ur", "font-urdu");
     case "REFERENCE":
       return (
         <div>
-          {t("علمی حوالہ (اردو)", d.citationUr, (v) => setField("citationUr", v), 2)}
-          {i("URL (اختیاری)", d.sourceUrl, (v) => setField("sourceUrl", v), "ltr", "https://…")}
+          {field(t("citationUr"), d.citationUr, (v) => setField("citationUr", v), 2, "rtl", "ur", "font-urdu")}
+          {inp(t("urlOptional"), d.sourceUrl, (v) => setField("sourceUrl", v), "ltr", undefined, "", "https://…")}
         </div>
       );
     case "EDITOR_NOTE":
-      return t("ایڈیٹر نوٹ", d.text, (v) => setField("text", v), 2);
+      return field(t("text"), d.text, (v) => setField("text", v), 2, "rtl", "ur", "font-urdu");
     case "VIDEO":
-      return i("یوٹیوب ویڈیو ID (اختیاری مواد)", d.videoId, (v) => setField("videoId", v), "ltr", "dQw4w9WgXcQ");
+      return inp(t("videoId"), d.videoId, (v) => setField("videoId", v), "ltr", undefined, "", "dQw4w9WgXcQ");
     case "IMAGE":
       return (
         <div>
-          {i("تصویر کا لنک", d.url, (v) => setField("url", v), "ltr", "https://…")}
-          {i("متبادل متن (اردو)", d.altUr, (v) => setField("altUr", v))}
-          {i("تعلیق (اختیاری)", d.captionUr, (v) => setField("captionUr", v))}
-          {i("لائسنس (اختیاری)", d.licenseUr, (v) => setField("licenseUr", v))}
+          {inp(t("imageUrl"), d.url, (v) => setField("url", v), "ltr", undefined, "", "https://…")}
+          {inp(t("altUr"), d.altUr, (v) => setField("altUr", v), "rtl", "ur", "font-urdu")}
+          {inp(t("captionOptional"), d.captionUr, (v) => setField("captionUr", v), "rtl", "ur", "font-urdu")}
+          {inp(t("licenseOptional"), d.licenseUr, (v) => setField("licenseUr", v), "rtl", "ur", "font-urdu")}
         </div>
       );
     case "ATTACHMENT":
       return (
         <div>
-          {i("فائل کا لنک", d.url, (v) => setField("url", v), "ltr", "https://…")}
-          {i("ملف کا نام (اردو)", d.labelUr, (v) => setField("labelUr", v))}
+          {inp(t("fileUrl"), d.url, (v) => setField("url", v), "ltr", undefined, "", "https://…")}
+          {inp(t("labelUr"), d.labelUr, (v) => setField("labelUr", v), "rtl", "ur", "font-urdu")}
           <label className="mt-2 block space-y-1">
-            <span className="text-xs font-bold">لائسنس</span>
+            <span className="text-xs font-bold">{tCommon("licenseLabel")}</span>
             <select className={input} value={String(d.licenseStatus ?? "RESEARCHING")} onChange={(e) => setField("licenseStatus", e.target.value)}>
-              <option value="PUBLIC_DOMAIN">عام</option>
-              <option value="LICENSED">لائسنس یافتہ</option>
-              <option value="RESEARCHING">تحقیق جاری</option>
+              <option value="PUBLIC_DOMAIN">{tCommon("copyright.PUBLIC_DOMAIN")}</option>
+              <option value="LICENSED">{tCommon("copyright.LICENSED")}</option>
+              <option value="RESEARCHING">{tCommon("copyright.RESEARCHING")}</option>
             </select>
           </label>
         </div>
@@ -576,20 +627,15 @@ function BlockFields({
     case "MATH":
       return (
         <div>
-          {t("علامتی عبارت (بائیں سے دائیں)", d.notation, (v) => setField("notation", v), 2, "ltr", undefined as unknown as string)}
-          {i("نوٹ (اردو، اختیاری)", d.noteUr, (v) => setField("noteUr", v))}
+          {field(t("notation"), d.notation, (v) => setField("notation", v), 2, "ltr")}
+          {inp(t("noteUrOptional"), d.noteUr, (v) => setField("noteUr", v), "rtl", "ur", "font-urdu")}
         </div>
       );
     case "NARRATORS":
       return (
         <div>
-          {t(
-            "راوی — ہر سطر: عربی نام | اردو نام | مقام (اختیاری)",
-            d.items,
-            (v) => setField("items", v),
-            4,
-          )}
-          {i("خلاصہ (اختیاری)", d.conclusionUr, (v) => setField("conclusionUr", v))}
+          {field(t("narratorsItems"), d.items, (v) => setField("items", v), 4, "rtl", "ur", "font-urdu")}
+          {inp(t("conclusionOptional"), d.conclusionUr, (v) => setField("conclusionUr", v), "rtl", "ur", "font-urdu")}
         </div>
       );
     default:

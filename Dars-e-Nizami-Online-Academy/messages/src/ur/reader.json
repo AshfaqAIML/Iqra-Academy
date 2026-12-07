@@ -71,5 +71,13 @@
   "markComplete": "سبق مکمل کریں",
   "noteModalTitle": "ذاتی نوٹ — اس سبق میں",
   "notePrivacy": "آپ کے نوٹ صرف آپ کے لیے ہیں — اکاؤنٹ کے نظام کی تکمیل تک یہ اسی براؤزر میں محفوظ رہیں گے۔",
-  "noteEditorPlaceholder": "یہاں اپنا نوٹ لکھیے…"
+  "noteEditorPlaceholder": "یہاں اپنا نوٹ لکھیے…",
+  "blockTitles": {
+    "objectives": "مقاصدِ سبق",
+    "examples": "مثالیں",
+    "table": "جدول",
+    "vocabulary": "الفاظِ سبق",
+    "detailedExplanation": "تفصیلی تشریح",
+    "note": "نوٹ: "
+  }
 }

@@ -58,7 +58,7 @@ export default async function ReadLessonPage({ params }: Props) {
   const { locale: rawLocale, slug } = await params;
   const locale = rawLocale as AppLocale;
   const legacy = LEGACY_CODES[slug.toLowerCase()];
-  if (legacy) redirect(`/read/${legacy}`);
+  if (legacy) redirect({ href: `/read/${legacy}`, locale });
   setRequestLocale(locale);
   const lesson = await getPublishedLesson(slug);
   if (!lesson) notFound();

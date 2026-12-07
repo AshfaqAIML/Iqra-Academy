@@ -20,6 +20,7 @@
     "subjectLabel": "Subject",
     "licenseLabel": "License",
     "lessonTitleLabel": "Lesson title",
+    "edit": "Edit",
     "selectPrompt": "— Select —",
     "noneOption": "— None —",
     "savedMark": "✓ Saved",
@@ -202,6 +203,8 @@
     },
     "yearEditor": {
       "saveYear": "Save year",
+      "saving": "Saving…",
+      "saveMapping": "Save",
       "objectives": "Annual objectives",
       "revisionUnits": "Revision units",
       "examinations": "Internal and annual examinations",
@@ -455,7 +458,9 @@
     "commentTypes": {
       "GENERAL": "General",
       "QUOTATION_CHECK": "Arabic quotation",
-      "TRANSLATION_CHECK": "Urdu translation"
+      "TRANSLATION_CHECK": "Urdu translation",
+      "CITATION_CHECK": "Citation",
+      "COPYRIGHT_CHECK": "Copyright"
     },
     "form": {
       "blockCount": "{count} blocks",
@@ -502,6 +507,7 @@
     "row": "Row",
     "rowError": "Error",
     "rowSkipped": "Existing — skipped",
+    "detail": "Details",
     "note": "Existing records are never silently overwritten — on a collision the record is «skipped»."
   },
   "roles": {
@@ -516,31 +522,31 @@
     "STUDENT": "Student"
   },
   "permissions": {
-    "users.view": "View users",
-    "users.manage": "Manage users (roles and status)",
-    "curriculum.create": "Create curriculum",
-    "curriculum.update": "Update curriculum",
-    "curriculum.delete": "Delete curriculum",
-    "subject.create": "Add subject",
-    "subject.update": "Update subject",
-    "book.create": "Add book",
-    "book.update": "Update book",
-    "book.delete": "Delete book",
-    "chapter.create": "Add chapter",
-    "chapter.update": "Update chapter",
-    "lesson.create": "Write lessons",
-    "lesson.update": "Edit lessons",
-    "lesson.delete": "Delete lessons",
-    "lesson.publish": "Publish lessons",
-    "video.create": "Add video resources",
-    "video.delete": "Delete video resources",
-    "enrollment.manage": "Manage enrolments",
-    "progress.view.others": "View students’ progress",
-    "exam.create": "Create examinations",
-    "exam.grade": "Grade examinations",
-    "review.assign": "Assign reviews",
-    "review.academic": "Academic review",
-    "review.language": "Language review",
-    "audit.view": "View the audit log"
+    "users_view": "View users",
+    "users_manage": "Manage users (roles and status)",
+    "curriculum_create": "Create curriculum",
+    "curriculum_update": "Update curriculum",
+    "curriculum_delete": "Delete curriculum",
+    "subject_create": "Add subject",
+    "subject_update": "Update subject",
+    "book_create": "Add book",
+    "book_update": "Update book",
+    "book_delete": "Delete book",
+    "chapter_create": "Add chapter",
+    "chapter_update": "Update chapter",
+    "lesson_create": "Write lessons",
+    "lesson_update": "Edit lessons",
+    "lesson_delete": "Delete lessons",
+    "lesson_publish": "Publish lessons",
+    "video_create": "Add video resources",
+    "video_delete": "Delete video resources",
+    "enrollment_manage": "Manage enrolments",
+    "progress_view_others": "View students’ progress",
+    "exam_create": "Create examinations",
+    "exam_grade": "Grade examinations",
+    "review_assign": "Assign reviews",
+    "review_academic": "Academic review",
+    "review_language": "Language review",
+    "audit_view": "View the audit log"
   }
 }

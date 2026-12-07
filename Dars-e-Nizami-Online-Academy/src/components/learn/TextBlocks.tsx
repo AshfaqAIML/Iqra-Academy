@@ -35,17 +35,18 @@ export function UrduTranslationBlock({ text }: { text: string }) {
 
 /** Detailed Urdu explanation of the passage above (content block). */
 export function ExplanationBlock({
-  title = "تفصیلی تشریح",
+  title,
   text,
 }: {
   title?: string;
   text: string;
 }) {
+  const t = useTranslations("reader.blockTitles");
   return (
     <section dir="rtl" lang="ur" className="rounded-lg border border-line bg-surface-raised px-5 py-4">
       <h4 className="mb-2 flex items-center gap-2 text-lg font-bold text-primary">
         <span aria-hidden className="text-accent">✦</span>
-        {title}
+        {title ?? t("detailedExplanation")}
       </h4>
       <p className="font-urdu urdu-passage text-ink">{text}</p>
     </section>
@@ -54,9 +55,10 @@ export function ExplanationBlock({
 
 /** Editor's note — clearly distinguished commentary (content block). */
 export function EditorNoteBlock({ text }: { text: string }) {
+  const t = useTranslations("reader.blockTitles");
   return (
     <aside dir="rtl" lang="ur" className="rounded-md border border-dashed border-ink-muted/40 bg-surface-alt/40 px-4 py-3 text-base leading-8 text-ink-muted">
-      <span className="font-bold">نوٹ: </span>
+      <span className="font-bold">{t("note")}</span>
       {text}
     </aside>
   );

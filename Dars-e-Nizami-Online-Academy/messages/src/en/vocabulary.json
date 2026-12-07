@@ -22,5 +22,6 @@
   "saveEdit": "Save changes",
   "rootLabel": "Root:",
   "sourceLabel": "Source:",
-  "empty": "No word saved yet — save a difficult word from your studies using the form above."
+  "empty": "No word saved yet — save a difficult word from your studies using the form above.",
+  "invalid": "Please correct: {issue}"
 }

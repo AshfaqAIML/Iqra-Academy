@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { pickName, pickTitle } from "@/i18n/content";
+import type { AppLocale } from "@/i18n/content";
 import { useRouter } from "@/i18n/navigation";
 import { apiErrorMessage } from "@/lib/api-error";
 
@@ -39,7 +40,7 @@ export function BookForms({
   subjects: BookFormSubject[];
   books: BookFormBook[];
 }) {
-  const locale = useLocale();
+  const locale = useLocale() as AppLocale;
   const router = useRouter();
   const t = useTranslations("admin.library");
   const tCommon = useTranslations("admin.common");

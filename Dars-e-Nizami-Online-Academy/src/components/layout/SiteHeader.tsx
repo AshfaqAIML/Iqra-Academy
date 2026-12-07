@@ -98,7 +98,7 @@ export function SiteHeader() {
             aria-label={t("openMenu")}
             aria-expanded={open}
             onClick={() => setOpen((v) => !v)}
-            className="grid size-10 place-items-center rounded-md hover:bg-white/10 xl:hidden"
+            className="grid size-10 place-items-center rounded-md hover:bg-white/10 2xl:hidden"
           >
             <span aria-hidden className="text-2xl leading-none">{open ? "✕" : "☰"}</span>
           </button>
@@ -111,9 +111,10 @@ export function SiteHeader() {
           </Link>
         </div>
 
-        {/* 8-item nav needs the full desktop width — the hamburger serves
-            tablet sizes (responsive mobile navigation, Prompt 4 §1). */}
-        <nav aria-label={t("mainMenu")} className="hidden items-center gap-1 xl:flex">
+        {/* 8-item nav needs the full 2xl row in EN (labels are long); the
+            hamburger serves tablet and laptop widths — responsive navigation
+            in BOTH locales (Prompt 4 §1, bilingual §3). */}
+        <nav aria-label={t("mainMenu")} className="hidden items-center gap-1 2xl:flex">
           {NAV_ITEMS.map((item) => (
             <NavLink key={item.href} item={item} className={navClass(isActive(item.href))} active={isActive(item.href)} />
           ))}
@@ -131,7 +132,7 @@ export function SiteHeader() {
           <ThemeSwitcher compact />
           <LanguageSwitcher authenticated={Boolean(me)} />
           {me ? (
-            <div className="hidden items-center gap-2 xl:flex">
+            <div className="hidden items-center gap-2 2xl:flex">
               <Link
                 href="/dashboard"
                 className="max-w-32 truncate text-sm hover:text-accent-strong"
@@ -165,7 +166,7 @@ export function SiteHeader() {
       </div>
 
       {open && (
-        <div className="border-t border-white/10 bg-primary-deep xl:hidden">
+        <div className="border-t border-white/10 bg-primary-deep 2xl:hidden">
           <nav aria-label={t("mobileMenu")} className="mx-auto grid max-w-6xl gap-1 px-4 py-4">
             {NAV_ITEMS.map((item) => (
               <NavLink

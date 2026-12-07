@@ -1,12 +1,15 @@
 "use client";
 
 import { useState } from "react";
-import { useRouter } from "next/navigation";
+import { useTranslations } from "next-intl";
+import { useRouter } from "@/i18n/navigation";
+import { apiErrorMessage } from "@/lib/api-error";
 
 /**
  * Review decision form (Prompt 6 §5): approve / reject / request corrections,
  * the verification checklist (Arabic quotations, Urdu translations, citations,
- * copyright) and block-anchored comments — PUT /api/admin/reviews.
+ * copyright) and block-anchored comments — PUT /api/admin/reviews. Interface
+ * labels localised; the Urdu lesson title and comment stay RTL content.
  */
 
 export interface ReviewTarget {
@@ -17,34 +20,45 @@ export interface ReviewTarget {
   blockCount: number;
 }
 
-const OUTCOMES = [
-  { key: "APPROVED", label: "منظور" },
-  { key: "REJECTED", label: "مسترد" },
-  { key: "CORRECTIONS_REQUESTED", label: "تصحیح طلب" },
-] as const;
-
-const COMMENT_TYPES = [
-  { key: "GENERAL", label: "عمومی" },
-  { key: "QUOTATION_CHECK", label: "عربی اقتباس" },
-  { key: "TRANSLATION_CHECK", label: "اردو ترجمہ" },
-  { key: "CITATION_CHECK", label: "حوالہ" },
-  { key: "COPYRIGHT_CHECK", label: "کاپی رائٹ" },
-] as const;
-
 export function ReviewForm({ target }: { target: ReviewTarget }) {
   const router = useRouter();
-  const [outcome, setOutcome] = useState<(typeof OUTCOMES)[number]["key"]>("APPROVED");
+  const t = useTranslations("admin.reviews.form");
+  const tCommon = useTranslations("admin.common");
+  const tCommentTypes = useTranslations("admin.reviews.commentTypes");
+  const tErrors = useTranslations("errors");
+  const [outcome, setOutcome] = useState<"APPROVED" | "REJECTED" | "CORRECTIONS_REQUESTED">("APPROVED");
   const [checks, setChecks] = useState({
     arabicQuotationVerified: false,
     urduTranslationVerified: false,
     citationsVerified: false,
     copyrightVerified: false,
   });
-  const [commentType, setCommentType] = useState<(typeof COMMENT_TYPES)[number]["key"]>("GENERAL");
+  const [commentType, setCommentType] = useState<
+    "GENERAL" | "QUOTATION_CHECK" | "TRANSLATION_CHECK" | "CITATION_CHECK" | "COPYRIGHT_CHECK"
+  >("GENERAL");
   const [blockOrderIndex, setBlockOrderIndex] = useState("");
   const [commentUr, setCommentUr] = useState("");
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState<{ kind: "ok" | "err"; text: string } | null>(null);
+
+  const outcomeLabels: Record<typeof outcome, string> = {
+    APPROVED: tCommon("outcome.APPROVED"),
+    REJECTED: tCommon("outcome.REJECTED"),
+    CORRECTIONS_REQUESTED: tCommon("outcome.CORRECTIONS_REQUESTED"),
+  };
+  const commentTypeLabels: Record<typeof commentType, string> = {
+    GENERAL: tCommentTypes("GENERAL"),
+    QUOTATION_CHECK: tCommentTypes("QUOTATION_CHECK"),
+    TRANSLATION_CHECK: tCommentTypes("TRANSLATION_CHECK"),
+    CITATION_CHECK: tCommentTypes("CITATION_CHECK"),
+    COPYRIGHT_CHECK: tCommentTypes("COPYRIGHT_CHECK"),
+  };
+
+  const reviewTypeLabels: Record<ReviewTarget["reviewType"], string> = {
+    ACADEMIC: tCommon("reviewType.ACADEMIC"),
+    LANGUAGE_AR: tCommon("reviewType.LANGUAGE_AR"),
+    LANGUAGE_UR: tCommon("reviewType.LANGUAGE_UR"),
+  };
 
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -69,13 +83,13 @@ export function ReviewForm({ target }: { target: ReviewTarget }) {
       });
       const data = await res.json();
       if (!res.ok || !data.ok) {
-        setMessage({ kind: "err", text: data.errorUr ?? data.error ?? "فیصلہ محفوظ نہیں ہوا" });
+        setMessage({ kind: "err", text: apiErrorMessage(data) ?? tErrors("network") });
         return;
       }
-      setMessage({ kind: "ok", text: "جائزے کا فیصلہ محفوظ ہو گیا" });
+      setMessage({ kind: "ok", text: t("success") });
       router.refresh();
     } catch {
-      setMessage({ kind: "err", text: "رابطہ ناکام رہا" });
+      setMessage({ kind: "err", text: tErrors("network") });
     } finally {
       setBusy(false);
     }
@@ -89,45 +103,45 @@ export function ReviewForm({ target }: { target: ReviewTarget }) {
       onSubmit={submit}
       className="rounded-lg border border-line bg-surface-raised p-5 shadow-card"
     >
-      <h3 className="text-base font-bold text-primary">
-        {target.lessonTitleUr}{" "}
+      <h3 className="text-base font-bold text-primary" dir="rtl" lang="ur">
+        <span className="font-urdu">{target.lessonTitleUr}</span>{" "}
         <span className="font-latin text-xs font-normal text-ink-muted">({target.lessonCode})</span>
       </h3>
       <p className="mt-1 text-xs text-ink-muted">
-        {target.reviewType === "ACADEMIC" ? "علمی جائزہ" : "لسانی جائزہ"} · {target.blockCount} بلاکس
+        {reviewTypeLabels[target.reviewType]} · {t("blockCount", { count: target.blockCount })}
       </p>
 
       <div className="mt-3 flex flex-wrap gap-2">
-        {OUTCOMES.map((o) => (
+        {(Object.keys(outcomeLabels) as (keyof typeof outcomeLabels)[]).map((key) => (
           <button
-            key={o.key}
+            key={key}
             type="button"
-            onClick={() => setOutcome(o.key)}
+            onClick={() => setOutcome(key)}
             className={`rounded-full px-4 py-1.5 text-sm font-bold ${
-              outcome === o.key
-                ? o.key === "APPROVED"
+              outcome === key
+                ? key === "APPROVED"
                   ? "bg-success text-white"
-                  : o.key === "REJECTED"
+                  : key === "REJECTED"
                     ? "bg-danger text-white"
                     : "bg-warning text-white"
                 : "bg-surface-alt text-ink hover:bg-primary/10"
             }`}
           >
-            {o.label}
+            {outcomeLabels[key]}
           </button>
         ))}
       </div>
 
       {/* verification checklist */}
       <fieldset className="mt-4">
-        <legend className="text-sm font-bold">تصدیقی چیک لسٹ</legend>
+        <legend className="text-sm font-bold">{t("checklist")}</legend>
         <div className="mt-2 grid gap-2 sm:grid-cols-2">
           {(
             [
-              ["arabicQuotationVerified", "عربی اقتباسات اصل مصادر سے مطابقت شدہ"],
-              ["urduTranslationVerified", "اردو ترجمے لفظ بہ لفظ درست"],
-              ["citationsVerified", "علمی حوالے مکمل و درست"],
-              ["copyrightVerified", "کاپی رائٹ و استعمال کی اجازت تشخیص شدہ"],
+              ["arabicQuotationVerified", t("checklistItems.arabicQuotation")],
+              ["urduTranslationVerified", t("checklistItems.urduTranslation")],
+              ["citationsVerified", t("checklistItems.citations")],
+              ["copyrightVerified", t("checklistItems.copyright")],
             ] as const
           ).map(([key, text]) => (
             <label key={key} className="flex items-start gap-2 rounded-md bg-surface-alt/50 px-3 py-2 text-sm leading-6">
@@ -146,17 +160,17 @@ export function ReviewForm({ target }: { target: ReviewTarget }) {
       {/* block-anchored comment */}
       <div className="mt-4 grid gap-3 md:grid-cols-3">
         <label className="space-y-1">
-          <span className="block text-sm font-bold">تبصرے کی قسم</span>
+          <span className="block text-sm font-bold">{t("commentType")}</span>
           <select className={input} value={commentType} onChange={(e) => setCommentType(e.target.value as typeof commentType)}>
-            {COMMENT_TYPES.map((c) => (
-              <option key={c.key} value={c.key}>
-                {c.label}
+            {(Object.keys(commentTypeLabels) as (keyof typeof commentTypeLabels)[]).map((key) => (
+              <option key={key} value={key}>
+                {commentTypeLabels[key]}
               </option>
             ))}
           </select>
         </label>
         <label className="space-y-1">
-          <span className="block text-sm font-bold">بلاک نمبر (اختیاری)</span>
+          <span className="block text-sm font-bold">{t("blockNumber")}</span>
           <input
             type="number"
             min={1}
@@ -164,17 +178,19 @@ export function ReviewForm({ target }: { target: ReviewTarget }) {
             className={input}
             value={blockOrderIndex}
             onChange={(e) => setBlockOrderIndex(e.target.value)}
-            placeholder="مثلاً 3"
+            placeholder={t("blockNumberPlaceholder")}
           />
         </label>
         <label className="space-y-1 md:col-span-3">
-          <span className="block text-sm font-bold">تبصرہ (اردو)</span>
+          <span className="block text-sm font-bold">{t("commentLabel")}</span>
           <textarea
             rows={2}
-            className={input}
+            dir="rtl"
+            lang="ur"
+            className={`${input} font-urdu`}
             value={commentUr}
             onChange={(e) => setCommentUr(e.target.value)}
-            placeholder="وہ جگہ جہاں تصحیح درکار ہے…"
+            placeholder={t("commentPlaceholder")}
           />
         </label>
       </div>
@@ -193,7 +209,7 @@ export function ReviewForm({ target }: { target: ReviewTarget }) {
         disabled={busy}
         className="mt-4 rounded-md bg-primary px-5 py-2 font-bold text-on-primary hover:bg-primary-soft disabled:opacity-50"
       >
-        فیصلہ محفوظ کریں
+        {t("submit")}
       </button>
     </form>
   );

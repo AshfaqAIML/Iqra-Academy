@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+import { Link } from "@/i18n/navigation";
+import { pickName, pickTitle, type AppLocale } from "@/i18n/content";
 import { prisma } from "@/server/db";
 import {
   LessonEditor,
@@ -16,26 +18,30 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 export const instant = false;
 
 interface Props {
-  params: Promise<{ id: string }>;
+  params: Promise<{ locale: string; id: string }>;
 }
 
-export const metadata: Metadata = {
-  title: "سبق ایڈیٹر",
-  description: "بلاکس کی تحریر، ترتیب، ورژن اور اشاعتی سلسلہ۔",
-};
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "admin.lessons" });
+  return { title: t("editorTitle"), description: t("editorDescription") };
+}
 
 export default async function AdminLessonEditPage({ params }: Props) {
+  const locale = (await params).locale as AppLocale;
+  setRequestLocale(locale);
   const { id } = await params;
+  const tLessons = await getTranslations({ locale, namespace: "admin.lessons" });
 
   return (
     <Suspense
       fallback={
-        <div dir="rtl" lang="ur" className="mx-auto max-w-6xl px-4 py-24 text-center text-base text-ink-muted">
-          …ایڈیٹر لوڈ ہو رہا ہے
+        <div className="mx-auto max-w-6xl px-4 py-24 text-center text-base text-ink-muted">
+          {tLessons("editorLoading")}
         </div>
       }
     >
-      <LessonEdit id={id} />
+      <LessonEdit id={id} locale={locale} />
     </Suspense>
   );
 }
@@ -66,12 +72,17 @@ function toEditorBlock(
   return { key: `b${block.id}-${index}`, type, data, sectionKey: (block.sectionKey as LessonSectionKey | null) ?? undefined };
 }
 
-async function LessonEdit({ id }: { id: string }) {
+async function LessonEdit({ id, locale }: { id: string; locale: AppLocale }) {
+  const [t, tNav, tNavItems] = await Promise.all([
+    getTranslations({ locale, namespace: "admin.lessons" }),
+    getTranslations({ locale, namespace: "admin.nav" }),
+    getTranslations({ locale, namespace: "navigation.items" }),
+  ]);
   const lesson = await prisma.lesson.findFirst({
     where: { id, deletedAt: null },
     include: {
-      book: { select: { titleUr: true } },
-      subject: { select: { nameUr: true } },
+      book: { select: { titleUr: true, titleEn: true } },
+      subject: { select: { nameUr: true, nameEn: true } },
       blocks: { orderBy: { orderIndex: "asc" } },
       versions: { orderBy: { versionNumber: "desc" } },
     },
@@ -96,22 +107,27 @@ async function LessonEdit({ id }: { id: string }) {
     .filter((b): b is EditorBlock => b !== null);
 
   return (
-    <div dir="rtl" lang="ur" className="mx-auto max-w-7xl px-4 py-10">
+    <div className="mx-auto max-w-7xl px-4 py-10">
       <Breadcrumbs
         items={[
-          { label: "ہوم", href: "/" },
-          { label: "انتظامی سیکشن", href: "/admin" },
-          { label: "اسباق کا انتظام", href: "/admin/lessons" },
+          { label: tNavItems("home"), href: "/" },
+          { label: tNav("root"), href: "/admin" },
+          { label: tNav("lessons"), href: "/admin/lessons" },
           { label: lesson.titleUr },
         ]}
       />
 
       <header className="mb-6">
-        <h1 className="text-3xl font-bold text-primary">{lesson.titleUr}</h1>
+        <h1 dir="rtl" lang="ur" className="font-urdu text-3xl font-bold text-primary">
+          {lesson.titleUr}
+        </h1>
         <p className="mt-1 text-sm text-ink-muted">
-          {lesson.book.titleUr} · {lesson.subject.nameUr} · کوڈ {lesson.uniqueLessonCode} ·{" "}
+          <span dir="rtl" lang="ur" className="font-urdu">
+            {pickTitle(locale, lesson.book)} · {pickName(locale, lesson.subject)}
+          </span>{" "}
+          · {t("codeLabel")} {lesson.uniqueLessonCode} ·{" "}
           <Link href={`/read/${lesson.uniqueLessonCode}`} className="text-accent hover:underline">
-            عوامی صفحہ
+            {t("viewPublic")}
           </Link>
         </p>
       </header>

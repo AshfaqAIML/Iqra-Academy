@@ -71,5 +71,13 @@
   "markComplete": "Mark the lesson complete",
   "noteModalTitle": "Personal note — in this lesson",
   "notePrivacy": "Your notes are yours alone — until the account system is complete they will remain stored in this browser.",
-  "noteEditorPlaceholder": "Write your note here…"
+  "noteEditorPlaceholder": "Write your note here…",
+  "blockTitles": {
+    "objectives": "Lesson objectives",
+    "examples": "Examples",
+    "table": "Table",
+    "vocabulary": "Lesson vocabulary",
+    "detailedExplanation": "Detailed explanation",
+    "note": "Note: "
+  }
 }

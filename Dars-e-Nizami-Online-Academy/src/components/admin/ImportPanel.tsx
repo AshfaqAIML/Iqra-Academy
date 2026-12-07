@@ -1,12 +1,15 @@
 "use client";
 
 import { useState } from "react";
+import { useTranslations } from "next-intl";
+import { apiErrorMessage } from "@/lib/api-error";
 
 /**
  * Bulk import panel (Prompt 6 §7): paste structured JSON, dry-run first —
  * row-level errors are reported before anything is written — then commit.
  * Existing records (slug/name/chapter collisions) are skipped, never
- * silently overwritten.
+ * silently overwritten. Interface labels are localised; the JSON payload
+ * surface stays LTR technical content.
  */
 
 type Kind = "subjects" | "authors" | "books" | "chapters";
@@ -27,13 +30,6 @@ interface ImportResult {
   reports: ReportRow[];
 }
 
-const KIND_LABELS: Record<Kind, string> = {
-  subjects: "علوم",
-  authors: "مصنفین",
-  books: "کتب",
-  chapters: "ابواب",
-};
-
 const EXAMPLES: Record<Kind, string> = {
   subjects: `[
   { "slug": "ilm-ul-faraid", "nameUr": "علم الفرائض", "nameEn": "Ilm al-Faraid", "groupKey": "FIQH", "descriptionUr": "میراث کے شرعی احکام کا علم" }
@@ -50,11 +46,21 @@ const EXAMPLES: Record<Kind, string> = {
 };
 
 export function ImportPanel() {
+  const t = useTranslations("admin.import");
+  const tCommon = useTranslations("admin.common");
+  const tErrors = useTranslations("errors");
   const [kind, setKind] = useState<Kind>("subjects");
   const [text, setText] = useState("");
   const [busy, setBusy] = useState(false);
   const [result, setResult] = useState<ImportResult | null>(null);
   const [error, setError] = useState<string | null>(null);
+
+  const kindLabels: Record<Kind, string> = {
+    subjects: t("kinds.subjects"),
+    authors: t("kinds.authors"),
+    books: t("kinds.books"),
+    chapters: t("kinds.chapters"),
+  };
 
   const run = async (mode: "dry-run" | "commit") => {
     setBusy(true);
@@ -64,7 +70,7 @@ export function ImportPanel() {
     try {
       records = JSON.parse(text);
     } catch {
-      setError("JSON درست نہیں — براہِ کرم ساخت چیک کریں");
+      setError(t("invalidJson"));
       setBusy(false);
       return;
     }
@@ -76,12 +82,12 @@ export function ImportPanel() {
       });
       const data = await res.json();
       if (!res.ok || !data.ok) {
-        setError(data.errorUr ?? data.error ?? "درآمد ناکام رہی");
+        setError(apiErrorMessage(data) ?? tErrors("network"));
         return;
       }
       setResult(data.data as ImportResult);
     } catch {
-      setError("رابطہ ناکام رہا");
+      setError(tErrors("network"));
     } finally {
       setBusy(false);
     }
@@ -94,19 +100,17 @@ export function ImportPanel() {
     <div className="space-y-5">
       <section className="rounded-lg border border-line bg-surface-raised p-5 shadow-card">
         <label className="mb-2 block space-y-1">
-          <span className="block text-sm font-bold">ریکارڈ کی قسم</span>
+          <span className="block text-sm font-bold">{t("recordKind")}</span>
           <select className={input} value={kind} onChange={(e) => { setKind(e.target.value as Kind); setResult(null); }}>
-            {(Object.keys(KIND_LABELS) as Kind[]).map((k) => (
+            {(Object.keys(kindLabels) as Kind[]).map((k) => (
               <option key={k} value={k}>
-                {KIND_LABELS[k]}
+                {kindLabels[k]}
               </option>
             ))}
           </select>
         </label>
         <label className="block space-y-1">
-          <span className="block text-sm font-bold">
-            JSON ریکارڈز (ہر ریکارڈ ایک سطرِ ڈیٹا — ۵۰۰ تک)
-          </span>
+          <span className="block text-sm font-bold">{t("jsonLabel")}</span>
           <textarea
             dir="ltr"
             rows={10}
@@ -121,7 +125,7 @@ export function ImportPanel() {
           className="mt-2 text-xs font-bold text-accent hover:underline"
           onClick={() => setText(EXAMPLES[kind])}
         >
-          نمونہ بھریں
+          {t("fillSample")}
         </button>
 
         {error && (
@@ -137,7 +141,7 @@ export function ImportPanel() {
             onClick={() => run("dry-run")}
             className="rounded-md border border-primary/40 px-5 py-2 font-bold text-primary hover:bg-primary/5 disabled:opacity-50"
           >
-            تصدیقی دوڑ (کچھ تحریر نہیں ہوتا)
+            {t("dryRun")}
           </button>
           <button
             type="button"
@@ -145,7 +149,7 @@ export function ImportPanel() {
             onClick={() => run("commit")}
             className="rounded-md bg-primary px-5 py-2 font-bold text-on-primary hover:bg-primary-soft disabled:opacity-50"
           >
-            درآمد مکمل کریں
+            {t("commit")}
           </button>
         </div>
       </section>
@@ -153,29 +157,32 @@ export function ImportPanel() {
       {result && (
         <section className="rounded-lg border border-line bg-surface-raised p-5 shadow-card" aria-live="polite">
           <h2 className="text-lg font-bold text-primary">
-            نتیجہ — {result.mode === "dry-run" ? "تصدیدی دوڑ" : "درآمد مکمل"} ({KIND_LABELS[result.kind]})
+            {t("resultTitle", {
+              mode: result.mode === "dry-run" ? t("modeDryRun") : t("modeCommit"),
+              kind: kindLabels[result.kind],
+            })}
           </h2>
           <div className="mt-2 flex flex-wrap gap-2 text-sm">
-            <span className="rounded-full bg-surface-alt px-3 py-1">کل: {result.total}</span>
+            <span className="rounded-full bg-surface-alt px-3 py-1">{t("total", { count: result.total })}</span>
             <span className="rounded-full bg-success/10 px-3 py-1 font-bold text-success">
-              درست: {result.imported}
+              {t("imported", { count: result.imported })}
             </span>
             <span className="rounded-full bg-warning/10 px-3 py-1 font-bold text-warning">
-              موجود (چھوڑے): {result.skipped}
+              {t("skipped", { count: result.skipped })}
             </span>
             <span className="rounded-full bg-danger/10 px-3 py-1 font-bold text-danger">
-              خرابی: {result.failed}
+              {t("failed", { count: result.failed })}
             </span>
           </div>
           {result.reports.filter((r) => r.status !== "ok").length > 0 && (
             <div className="mt-4 overflow-x-auto rounded-md border border-line">
               <table className="w-full text-sm">
-                <caption className="sr-only">سطر بہ سطر درآمدی رپورٹ</caption>
+                <caption className="sr-only">{t("reportCaption")}</caption>
                 <thead className="bg-surface-alt">
                   <tr>
-                    <th scope="col" className="px-3 py-2 text-start font-bold">سطر</th>
-                    <th scope="col" className="px-3 py-2 text-start font-bold">حالت</th>
-                    <th scope="col" className="px-3 py-2 text-start font-bold">تفصیل</th>
+                    <th scope="col" className="px-3 py-2 text-start font-bold">{t("row")}</th>
+                    <th scope="col" className="px-3 py-2 text-start font-bold">{tCommon("statusLabel")}</th>
+                    <th scope="col" className="px-3 py-2 text-start font-bold">{t("detail")}</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -185,7 +192,7 @@ export function ImportPanel() {
                       <tr key={r.row} className="border-t border-line/80">
                         <td className="px-3 py-2 tabular-nums">{r.row}</td>
                         <td className="px-3 py-2">
-                          {r.status === "error" ? "خرابی" : "موجود — چھوڑ دیا"}
+                          {r.status === "error" ? t("rowError") : t("rowSkipped")}
                         </td>
                         <td className="px-3 py-2">{r.message ?? "—"}</td>
                       </tr>
@@ -195,7 +202,7 @@ export function ImportPanel() {
             </div>
           )}
           <p className="mt-3 text-xs leading-6 text-ink-muted">
-            موجودہ ریکارڈ کبھی خاموشی سے تبدیل نہیں ہوتے — تصادم پر ریکارڈ «چھوڑ دیا» جاتا ہے۔
+            {t("note")}
           </p>
         </section>
       )}

@@ -87,6 +87,10 @@ export default async function LocaleLayout({
       lang={locale}
       dir={dirOf(locale as "ur" | "en")}
       className={`${nastaliq.variable} ${naskh.variable} ${inter.variable}`}
+      /* The theme-init script intentionally sets data-theme/data-reading on
+         <html> BEFORE hydration (no flash of the wrong theme) — expected
+         attribute mismatch, same pattern as next-themes. */
+      suppressHydrationWarning
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />

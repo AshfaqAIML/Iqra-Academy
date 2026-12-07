@@ -56,6 +56,7 @@
       "subjectLabel": "علم",
       "licenseLabel": "لائسنس",
       "lessonTitleLabel": "عنوانِ سبق",
+      "edit": "ترمیم",
       "selectPrompt": "— منتخب کریں —",
       "noneOption": "— کوئی نہیں —",
       "savedMark": "✓ محفوظ",
@@ -238,6 +239,8 @@
       },
       "yearEditor": {
         "saveYear": "سال محفوظ کریں",
+        "saving": "…محفوظ ہو رہا ہے",
+        "saveMapping": "محفوظ کریں",
         "objectives": "سالانہ مقاصد",
         "revisionUnits": "مراجعہ یونٹ",
         "examinations": "داخلی و سالانہ امتحانات",
@@ -491,7 +494,9 @@
       "commentTypes": {
         "GENERAL": "عمومی",
         "QUOTATION_CHECK": "عربی اقتباس",
-        "TRANSLATION_CHECK": "اردو ترجمہ"
+        "TRANSLATION_CHECK": "اردو ترجمہ",
+        "CITATION_CHECK": "حوالہ",
+        "COPYRIGHT_CHECK": "کاپی رائٹ"
       },
       "form": {
         "blockCount": "{count} بلاکس",
@@ -538,6 +543,7 @@
       "row": "سطر",
       "rowError": "خرابی",
       "rowSkipped": "موجود — چھوڑ دیا",
+      "detail": "تفصیل",
       "note": "موجودہ ریکارڈ کبھی خاموشی سے تبدیل نہیں ہوتے — تصادم پر ریکارڈ «چھوڑ دیا» جاتا ہے۔"
     },
     "roles": {
@@ -552,32 +558,32 @@
       "STUDENT": "طالب علم"
     },
     "permissions": {
-      "users.view": "صارفین کا مشاہدہ",
-      "users.manage": "صارفین کا انتظام (کردار و حالت)",
-      "curriculum.create": "نصاب کی تشکیل",
-      "curriculum.update": "نصاب میں تبدیلی",
-      "curriculum.delete": "نصاب کا حذف",
-      "subject.create": "علم کا اضافہ",
-      "subject.update": "علم میں تبدیلی",
-      "book.create": "کتاب کا اضافہ",
-      "book.update": "کتاب میں تبدیلی",
-      "book.delete": "کتاب کا حذف",
-      "chapter.create": "باب کا اضافہ",
-      "chapter.update": "باب میں تبدیلی",
-      "lesson.create": "سبق کی تحریر",
-      "lesson.update": "سبق میں ترمیم",
-      "lesson.delete": "سبق کا حذف",
-      "lesson.publish": "سبق کی اشاعت",
-      "video.create": "ویڈیو وسائل کا اضافہ",
-      "video.delete": "ویڈیو وسائل کا حذف",
-      "enrollment.manage": "داخلگیوں کا انتظام",
-      "progress.view.others": "طلبہ کی پیش رفت کا مشاہدہ",
-      "exam.create": "امتحان کی تشکیل",
-      "exam.grade": "امتحان کی تصحیح",
-      "review.assign": "جائزے کی تقرری",
-      "review.academic": "علمی جائزہ",
-      "review.language": "لسانی جائزہ",
-      "audit.view": "آڈٹ لاگ کا مشاہدہ"
+      "users_view": "صارفین کا مشاہدہ",
+      "users_manage": "صارفین کا انتظام (کردار و حالت)",
+      "curriculum_create": "نصاب کی تشکیل",
+      "curriculum_update": "نصاب میں تبدیلی",
+      "curriculum_delete": "نصاب کا حذف",
+      "subject_create": "علم کا اضافہ",
+      "subject_update": "علم میں تبدیلی",
+      "book_create": "کتاب کا اضافہ",
+      "book_update": "کتاب میں تبدیلی",
+      "book_delete": "کتاب کا حذف",
+      "chapter_create": "باب کا اضافہ",
+      "chapter_update": "باب میں تبدیلی",
+      "lesson_create": "سبق کی تحریر",
+      "lesson_update": "سبق میں ترمیم",
+      "lesson_delete": "سبق کا حذف",
+      "lesson_publish": "سبق کی اشاعت",
+      "video_create": "ویڈیو وسائل کا اضافہ",
+      "video_delete": "ویڈیو وسائل کا حذف",
+      "enrollment_manage": "داخلگیوں کا انتظام",
+      "progress_view_others": "طلبہ کی پیش رفت کا مشاہدہ",
+      "exam_create": "امتحان کی تشکیل",
+      "exam_grade": "امتحان کی تصحیح",
+      "review_assign": "جائزے کی تقرری",
+      "review_academic": "علمی جائزہ",
+      "review_language": "لسانی جائزہ",
+      "audit_view": "آڈٹ لاگ کا مشاہدہ"
     }
   },
   "auth": {
@@ -1102,7 +1108,9 @@
     "lead": "آپ کی نجی تحریریں، سبق بہ سبق محفوظ — یہ نوٹس صرف آپ کے اکاؤنٹ میں نظر آتے ہیں۔",
     "emptyTitle": "ابھی کوئی نوٹ نہیں",
     "emptyBody": "سبق پڑھتے ہوئے «نوٹ» بٹن سے اپنی بات درج کیجیے — نوٹ سرور پر محفوظ ہوتے ہیں، صرف آپ دیکھ سکتے ہیں۔",
-    "total": "کل {total} نوٹس"
+    "total": "کل {total} نوٹس",
+    "crumb": "میرے نوٹس",
+    "libraryCrumb": "میری مطالعہ لائبریری"
   },
   "profile": {
     "title": "میرا پروفائل",
@@ -1269,7 +1277,15 @@
     "markComplete": "سبق مکمل کریں",
     "noteModalTitle": "ذاتی نوٹ — اس سبق میں",
     "notePrivacy": "آپ کے نوٹ صرف آپ کے لیے ہیں — اکاؤنٹ کے نظام کی تکمیل تک یہ اسی براؤزر میں محفوظ رہیں گے۔",
-    "noteEditorPlaceholder": "یہاں اپنا نوٹ لکھیے…"
+    "noteEditorPlaceholder": "یہاں اپنا نوٹ لکھیے…",
+    "blockTitles": {
+      "objectives": "مقاصدِ سبق",
+      "examples": "مثالیں",
+      "table": "جدول",
+      "vocabulary": "الفاظِ سبق",
+      "detailedExplanation": "تفصیلی تشریح",
+      "note": "نوٹ: "
+    }
   },
   "resources": {
     "description": "اختیاری تعلیمی وسائل — ویڈیو، مطالعہ کے اوزار اور امدادی مواد۔ تحریری اسباق بنیادی ذریعہ ہیں۔",
@@ -1525,7 +1541,8 @@
       "duration": "وقت: {minutes} منٹ",
       "subject": "علم:",
       "titleFallback": "امتحان"
-    }
+    },
+    "bookmarksEmptyTitle": "ابھی کوئی نشانی نہیں"
   },
   "subjects": {
     "title": "علومِ اسلامیہ",
@@ -1604,6 +1621,7 @@
     "saveEdit": "ترمیم محفوظ کیجیے",
     "rootLabel": "جذر:",
     "sourceLabel": "مآخذ:",
-    "empty": "ابھی کوئی لفظ محفوظ نہیں — مطالعے میں آنے والا مشکل لفظ اوپر سے محفوظ کیجیے۔"
+    "empty": "ابھی کوئی لفظ محفوظ نہیں — مطالعے میں آنے والا مشکل لفظ اوپر سے محفوظ کیجیے۔",
+    "invalid": "براہِ کرم درست کیجیے: {issue}"
   }
 }

@@ -3,13 +3,34 @@
   "metaDescription": "Bookmarks, notes, study history, revision list, completed lessons, saved vocabulary and goals.",
   "lead": "Your personal study — bookmarks, notes, history, revision, completed lessons, vocabulary and goals. All of it only for you.",
   "sections": {
-    "bookmarks": { "title": "My bookmarks", "desc": "Bookmarks and highlights" },
-    "notes": { "title": "My notes", "desc": "Personal notes, lesson by lesson" },
-    "history": { "title": "Study history", "desc": "What you read, when and how far" },
-    "revision": { "title": "My revision list", "desc": "Lessons selected for review" },
-    "completed": { "title": "My completed lessons", "desc": "The lessons you have completed" },
-    "vocabulary": { "title": "My saved vocabulary", "desc": "Difficult Arabic words with meanings and roots" },
-    "goals": { "title": "My study goals", "desc": "Daily and weekly goals and continuous study" }
+    "bookmarks": {
+      "title": "My bookmarks",
+      "desc": "Bookmarks and highlights"
+    },
+    "notes": {
+      "title": "My notes",
+      "desc": "Personal notes, lesson by lesson"
+    },
+    "history": {
+      "title": "Study history",
+      "desc": "What you read, when and how far"
+    },
+    "revision": {
+      "title": "My revision list",
+      "desc": "Lessons selected for review"
+    },
+    "completed": {
+      "title": "My completed lessons",
+      "desc": "The lessons you have completed"
+    },
+    "vocabulary": {
+      "title": "My saved vocabulary",
+      "desc": "Difficult Arabic words with meanings and roots"
+    },
+    "goals": {
+      "title": "My study goals",
+      "desc": "Daily and weekly goals and continuous study"
+    }
   },
   "kind": {
     "BOOKMARK": "Bookmark",
@@ -68,5 +89,6 @@
     "duration": "Duration: {minutes} min",
     "subject": "Subject:",
     "titleFallback": "Examination"
-  }
+  },
+  "bookmarksEmptyTitle": "No bookmarks yet"
 }

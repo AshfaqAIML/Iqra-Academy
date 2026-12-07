@@ -153,8 +153,8 @@ async function Dashboard({ locale }: { locale: AppLocale }) {
               >
                 <div className="min-w-0">
                   <p className="text-base font-bold text-primary font-urdu" dir="rtl" lang="ur">{continueRow.lesson.titleUr}</p>
-                  <p className="mt-1 text-sm text-ink-muted" dir="rtl" lang="ur" className-name="font-urdu">
-                    <span className="font-urdu">{continueRow.lesson.book?.titleUr ?? ""}</span>
+                  <p className="font-urdu mt-1 text-sm text-ink-muted">
+                    <span dir="rtl" lang="ur">{continueRow.lesson.book?.titleUr ?? ""}</span>
                     {" · "}
                     {t("lastStudied", { date: new Date(continueRow.openedAt).toLocaleDateString(dateLocale) })}
                   </p>
@@ -353,8 +353,8 @@ async function Dashboard({ locale }: { locale: AppLocale }) {
                     }`}
                   >
                     {e.lastAttempt.passed
-                      ? t("passed", { score: e.lastAttempt.score, total: e.totalMarks })
-                      : t("retake", { score: e.lastAttempt.score, total: e.totalMarks })}
+                      ? t("passed", { score: e.lastAttempt.score ?? 0, total: e.totalMarks })
+                      : t("retake", { score: e.lastAttempt.score ?? 0, total: e.totalMarks })}
                   </span>
                 ) : (
                   <Link

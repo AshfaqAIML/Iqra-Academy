@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+import { Link } from "@/i18n/navigation";
+import { pickTitle, type AppLocale } from "@/i18n/content";
 import { notFound } from "next/navigation";
 import {
   getProgramme,
@@ -13,7 +15,7 @@ import { CurriculumForms } from "@/components/admin/CurriculumForms";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 
 interface Props {
-  params: Promise<{ slug: string }>;
+  params: Promise<{ locale: string; slug: string }>;
 }
 
 export async function generateStaticParams() {
@@ -21,18 +23,43 @@ export async function generateStaticParams() {
   return programmeSlugs.map((slug) => ({ slug }));
 }
 
+/** Script-aware title span: Urdu titles keep their own direction and font. */
+function PickedTitle({ text, className = "" }: { text: string; className?: string }) {
+  const urdu = /[؀-ۿ]/.test(text);
+  return (
+    <span
+      dir={urdu ? "rtl" : undefined}
+      lang={urdu ? "ur" : undefined}
+      className={`${urdu ? "font-urdu " : ""}${className}`}
+    >
+      {text}
+    </span>
+  );
+}
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const { slug } = await params;
+  const { locale: rawLocale, slug } = await params;
+  const locale = rawLocale as AppLocale;
+  const t = await getTranslations({ locale, namespace: "admin.curriculum" });
   const programme = await getProgramme(slug);
   return {
-    title: programme ? `نصابی انتظام — ${programme.titleUr}` : "نصابی انتظام",
+    title: programme ? t("pageTitle", { title: pickTitle(locale, programme) }) : t("title"),
   };
 }
 
 export default async function AdminProgrammeCurriculumPage({ params }: Props) {
+  const locale = (await params).locale as AppLocale;
+  setRequestLocale(locale);
   const { slug } = await params;
+
   const programme = await getProgramme(slug);
   if (!programme) notFound();
+
+  const [t, tNav, tNavItems] = await Promise.all([
+    getTranslations({ locale, namespace: "admin.curriculum" }),
+    getTranslations({ locale, namespace: "admin.nav" }),
+    getTranslations({ locale, namespace: "navigation.items" }),
+  ]);
 
   const years = await Promise.all(
     programme.years.map(async (y) => {
@@ -43,6 +70,7 @@ export default async function AdminProgrammeCurriculumPage({ params }: Props) {
               id: detail.year.id,
               yearNumber: detail.year.yearNumber,
               titleUr: detail.year.titleUr,
+              titleEn: detail.year.titleEn,
               objectivesUr: detail.year.objectivesUr,
               revisionUnitsUr: detail.year.revisionUnitsUr,
               examinationsUr: detail.year.examinationsUr,
@@ -52,6 +80,7 @@ export default async function AdminProgrammeCurriculumPage({ params }: Props) {
             mappings: detail.mappings.map((m) => ({
               id: m.id,
               subjectNameUr: m.subject.nameUr,
+              subjectNameEn: m.subject.nameEn,
               objectivesUr: m.objectivesUr,
               learningHours: m.learningHours,
               assessmentRequirementsUr: m.assessmentRequirementsUr,
@@ -67,22 +96,23 @@ export default async function AdminProgrammeCurriculumPage({ params }: Props) {
   const [subjects, books] = await Promise.all([listSubjects(), listBooks()]);
 
   return (
-    <div dir="rtl" lang="ur" className="mx-auto max-w-5xl px-4 py-10">
+    <div className="mx-auto max-w-5xl px-4 py-10">
       <Breadcrumbs
         items={[
-          { label: "ہوم", href: "/" },
-          { label: "انتظامی سیکشن", href: "/admin" },
-          { label: "نصابی انتظام", href: "/admin/curriculum" },
-          { label: programme.titleUr },
+          { label: tNavItems("home"), href: "/" },
+          { label: tNav("root"), href: "/admin" },
+          { label: tNav("curriculum"), href: "/admin/curriculum" },
+          { label: pickTitle(locale, programme) },
         ]}
       />
 
       <header className="mb-8 flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h1 className="text-3xl font-bold text-primary">{programme.titleUr}</h1>
+          <h1 className="text-3xl font-bold text-primary">
+            <PickedTitle text={pickTitle(locale, programme)} />
+          </h1>
           <p className="mt-1 text-sm text-ink-muted">
-            {programme.years.length} تعلیمی سال · مقاصد، کتابیں، اوقات، امتحانات اور تکمیلی
-            معیار منتظم کیجیے۔
+            {t("detail.lead", { count: programme.years.length })}
           </p>
         </div>
         <div className="flex gap-2">
@@ -90,13 +120,13 @@ export default async function AdminProgrammeCurriculumPage({ params }: Props) {
             href={`/programmes/${slug}`}
             className="rounded-md border border-primary/40 px-4 py-2 text-sm font-bold text-primary hover:bg-primary/5"
           >
-            عوامی صفحہ دیکھیں
+            {t("detail.viewPublic")}
           </Link>
           <Link
             href={`/programmes/${slug}/curriculum`}
             className="rounded-md border border-line px-4 py-2 text-sm font-bold text-ink hover:bg-surface-alt"
           >
-            نصابی دستاویز
+            {t("detail.viewDocument")}
           </Link>
         </div>
       </header>
@@ -110,20 +140,23 @@ export default async function AdminProgrammeCurriculumPage({ params }: Props) {
             id: s.id,
             stageKey: s.stageKey,
             titleUr: s.titleUr,
+            titleEn: s.titleEn,
           }))}
           years={years.map((y) => ({
             id: y!.year.id,
             yearNumber: y!.year.yearNumber,
             titleUr: y!.year.titleUr,
+            titleEn: y!.year.titleEn,
             stageId: null,
             mappings: y!.mappings.map((m) => ({
               id: m.id,
               subjectId: "",
               subjectNameUr: m.subjectNameUr,
+              subjectNameEn: m.subjectNameEn,
             })),
           }))}
-          subjects={subjects.map((s) => ({ id: s.id, nameUr: s.nameUr }))}
-          books={books.map((b) => ({ id: b.id, titleUr: b.titleUr }))}
+          subjects={subjects.map((s) => ({ id: s.id, nameUr: s.nameUr, nameEn: s.nameEn }))}
+          books={books.map((b) => ({ id: b.id, titleUr: b.titleUr, titleEn: b.titleEn }))}
         />
       </div>
 

@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import Link from "next/link";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+import { Link } from "@/i18n/navigation";
+import { pickName, type AppLocale } from "@/i18n/content";
 import { prisma } from "@/server/db";
 import { StatCard } from "@/components/ui/StatCard";
 import { DataTable } from "@/components/ui/DataTable";
@@ -10,38 +12,45 @@ import { ProgressBar } from "@/components/ui/ProgressBar";
 import { currentUser } from "@/server/auth/session";
 import { hasPermission } from "@/server/auth/guards";
 
-export const metadata: Metadata = {
-  title: "انتظامی ڈیش بورڈ",
-  description: "درسگاہ کے حقیقی اعداد و شمار، مواد کی حالتیں، جائزے کی قطار اور فوری اقدامات۔",
-};
+interface PageProps {
+  params: Promise<{ locale: string }>;
+}
 
-const STATUS_LABELS: Record<string, string> = {
-  DRAFT: "مسودہ",
-  SUBMITTED_FOR_REVIEW: "جائزے کے لیے پیش",
-  ACADEMIC_REVIEW: "علمی جائزہ",
-  LANGUAGE_REVIEW: "لسانی جائزہ",
-  APPROVED: "منظور",
-  PUBLISHED: "شائع شدہ",
-  RETIRED: "ریٹائرڈ",
-};
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "admin.dashboard" });
+  return { title: t("title"), description: t("description") };
+}
 
-export default function AdminPage() {
+export default async function AdminPage({ params }: PageProps) {
+  const locale = (await params).locale as AppLocale;
+  setRequestLocale(locale);
+  const tDashboard = await getTranslations({ locale, namespace: "admin.dashboard" });
+
   // The session check reads cookies() — a request-time value — so it renders
   // inside a Suspense boundary (Cache Components).
   return (
     <Suspense
       fallback={
-        <div dir="rtl" lang="ur" className="mx-auto max-w-6xl px-4 py-24 text-center text-base text-ink-muted">
-          …ڈیش بورڈ لوڈ ہو رہا ہے
+        <div className="mx-auto max-w-6xl px-4 py-24 text-center text-base text-ink-muted">
+          {tDashboard("loading")}
         </div>
       }
     >
-      <AdminDashboard />
+      <AdminDashboard locale={locale} />
     </Suspense>
   );
 }
 
-async function AdminDashboard() {
+async function AdminDashboard({ locale }: { locale: AppLocale }) {
+  const [t, tCommon, tNav, tNavItems, tAcc] = await Promise.all([
+    getTranslations({ locale, namespace: "admin.dashboard" }),
+    getTranslations({ locale, namespace: "admin.common" }),
+    getTranslations({ locale, namespace: "admin.nav" }),
+    getTranslations({ locale, namespace: "navigation.items" }),
+    getTranslations({ locale, namespace: "navigation.account" }),
+  ]);
+
   // Server-side authorization (defense in depth — the proxy only checks the
   // cookie; the page itself verifies the session and a staff permission).
   const user = await currentUser();
@@ -50,19 +59,16 @@ async function AdminDashboard() {
 
   if (!authorized) {
     return (
-      <div dir="rtl" lang="ur" className="mx-auto grid max-w-2xl flex-1 place-items-center px-4 py-24 text-center">
+      <div className="mx-auto grid max-w-2xl flex-1 place-items-center px-4 py-24 text-center">
         <div className="rounded-lg border border-line bg-surface-raised px-8 py-10 shadow-card">
           <p className="text-5xl text-accent">🔐</p>
-          <h1 className="mt-4 text-2xl font-bold text-primary">رسائی محدود ہے</h1>
-          <p className="mt-2 text-base leading-8 text-ink-muted">
-            یہ حصہ صرف مجاز عملے کے لیے ہے۔ داخل ہو کر دوبارہ کوشش کیجیے — اجازت کی
-            تصدیق سرور پر ہی ہوتی ہے، صرف صفحے پر نہیں۔
-          </p>
+          <h1 className="mt-4 text-2xl font-bold text-primary">{t("deniedTitle")}</h1>
+          <p className="mt-2 text-base leading-8 text-ink-muted">{t("deniedBody")}</p>
           <Link
             href="/login?next=/admin"
             className="mt-6 inline-block rounded-md bg-primary px-6 py-2.5 text-base font-bold text-on-primary hover:bg-primary-soft"
           >
-            داخل ہوں
+            {tAcc("login")}
           </Link>
         </div>
       </div>
@@ -105,9 +111,9 @@ async function AdminDashboard() {
   ]);
   const subjectRows = await prisma.subject.findMany({
     where: notDeleted,
-    select: { id: true, nameUr: true },
+    select: { id: true, nameUr: true, nameEn: true },
   });
-  const nameById = new Map(subjectRows.map((s) => [s.id, s.nameUr]));
+  const nameById = new Map(subjectRows.map((s) => [s.id, pickName(locale, s)]));
   const lessonsBySubject = bySubjectGroup
     .map((g) => ({ name: nameById.get(g.subjectId) ?? "—", count: g._count._all }))
     .sort((a, b) => b.count - a.count)
@@ -116,95 +122,107 @@ async function AdminDashboard() {
   const awaitingReview = submitted + inReview;
   const totalLessons = lessons;
 
+  // Publication funnel rows: dictionary status labels + live counts.
+  const statusLabels: Record<string, string> = {
+    DRAFT: tCommon("status.DRAFT"),
+    SUBMITTED_FOR_REVIEW: tCommon("status.SUBMITTED_FOR_REVIEW"),
+    ACADEMIC_REVIEW: tCommon("status.ACADEMIC_REVIEW"),
+    LANGUAGE_REVIEW: tCommon("status.LANGUAGE_REVIEW"),
+    APPROVED: tCommon("status.APPROVED"),
+    PUBLISHED: tCommon("status.PUBLISHED"),
+    RETIRED: tCommon("status.RETIRED"),
+  };
+  const funnel: [string, string, number][] = [
+    ["PUBLISHED", statusLabels.PUBLISHED, published],
+    ["APPROVED", statusLabels.APPROVED, approved],
+    ["SUBMITTED_FOR_REVIEW", statusLabels.SUBMITTED_FOR_REVIEW, submitted],
+    ["IN_REVIEW", t("statuses.inReviewLabel"), inReview],
+    ["DRAFT", statusLabels.DRAFT, draft],
+  ];
+
   return (
-    <div dir="rtl" lang="ur" className="mx-auto max-w-6xl px-4 py-10">
-      <Breadcrumbs items={[{ label: "ہوم", href: "/" }, { label: "انتظامیہ" }]} />
+    <div className="mx-auto max-w-6xl px-4 py-10">
+      <Breadcrumbs items={[{ label: tNavItems("home"), href: "/" }, { label: tNav("root") }]} />
 
       <header className="mb-8">
-        <h1 className="text-3xl font-bold text-primary">انتظامی ڈیش بورڈ</h1>
+        <h1 className="text-3xl font-bold text-primary">{t("title")}</h1>
         <p className="mt-2 max-w-3xl text-base leading-8 text-ink-muted">
-          یہ اعداد و شمار براہِ راست درسگاہ کے ڈیٹا بیس سے ہیں۔ مواد کی «مکمل» حالت صرف
-          علمی و لسانی جائزے کے بعد ہی ممکن ہے۔
+          {t("lead")}
         </p>
       </header>
 
       {/* 12 prompt §1 statistics */}
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-6">
-        <StatCard label="نصابی پروگرام" value={programmes} hint="چار خاندان — پانچ مستقل" />
-        <StatCard label="تعلیمی سال" value={years} hint="سبھی پروگراموں میں" />
-        <StatCard label="علوم" value={subjects} hint="عالمی کیٹلاگ" />
-        <StatCard label="کتابیں" value={books} hint="تصدیق شدہ مصنفین" />
-        <StatCard label="ابیات" value={chapters} hint="نصابی کتابوں میں" />
-        <StatCard label="اسباق" value={totalLessons} hint="کل ریکارڈز" />
-        <StatCard label="شائع شدہ اسباق" value={published} hint="مکمل جائزے کے بعد" />
-        <StatCard label="مسودہ اسباق" value={draft} hint="تحریر کے تحت" />
-        <StatCard label="جائزے کے منتظر" value={awaitingReview} hint="علمی/لسانی جائزہ" />
-        <StatCard label="داخل شدہ طلبہ" value={enrolledStudents} hint="فعال داخلے" />
-        <StatCard label="فعال اساتذہ" value={activeTeachers} hint="کردارِ تدریس" />
+        <StatCard label={t("stats.programmes")} value={programmes} hint={t("stats.programmesHint")} />
+        <StatCard label={t("stats.years")} value={years} hint={t("stats.yearsHint")} />
+        <StatCard label={t("stats.subjects")} value={subjects} hint={t("stats.subjectsHint")} />
+        <StatCard label={t("stats.books")} value={books} hint={t("stats.booksHint")} />
+        <StatCard label={t("stats.chapters")} value={chapters} hint={t("stats.chaptersHint")} />
+        <StatCard label={t("stats.lessons")} value={totalLessons} hint={t("stats.lessonsHint")} />
+        <StatCard label={t("stats.published")} value={published} hint={t("stats.publishedHint")} />
+        <StatCard label={t("stats.draft")} value={draft} hint={t("stats.draftHint")} />
+        <StatCard label={t("stats.awaitingReview")} value={awaitingReview} hint={t("stats.awaitingReviewHint")} />
+        <StatCard label={t("stats.students")} value={enrolledStudents} hint={t("stats.studentsHint")} />
+        <StatCard label={t("stats.teachers")} value={activeTeachers} hint={t("stats.teachersHint")} />
         <StatCard
-          label="امتحانی شماریات"
-          value={attempts > 0 && avgScoreAgg._avg.score !== null ? `${Math.round(avgScoreAgg._avg.score ?? 0)}٪` : "—"}
-          hint={`${attempts} کوششیں (اوسط اسکور)`}
+          label={t("stats.exams")}
+          value={
+            attempts > 0 && avgScoreAgg._avg.score !== null
+              ? `${Math.round(avgScoreAgg._avg.score ?? 0)}${locale === "ur" ? "٪" : "%"}`
+              : "—"
+          }
+          hint={t("stats.examsHint", { count: attempts })}
         />
       </div>
 
       <div className="mt-8 grid gap-6 lg:grid-cols-2">
         {/* publication funnel */}
         <Card>
-          <CardHeader title="مواد کی حالتیں" description="تصدیق اور جائزے کے بغیر کچھ بھی «شائع شدہ» نہیں" />
+          <CardHeader title={t("statuses.title")} description={t("statuses.description")} />
           <CardBody className="space-y-4">
-            {(
-              [
-                ["PUBLISHED", published],
-                ["APPROVED", approved],
-                ["SUBMITTED_FOR_REVIEW", submitted],
-                ["ACADEMIC_REVIEW + LANGUAGE_REVIEW", inReview],
-                ["DRAFT", draft],
-              ] as const
-            ).map(([label, count]) => (
+            {funnel.map(([key, label, count]) => (
               <ProgressBar
-                key={label}
+                key={key}
                 value={totalLessons ? (count / totalLessons) * 100 : 0}
-                label={`${STATUS_LABELS[label.split(" ")[0]] ?? label} (${count})`}
+                label={`${label} (${count})`}
               />
             ))}
             <p className="text-xs leading-6 text-ink-muted">
-              مواد کا سلسلہ: مسودہ → جائزے کے لیے پیش → علمی جائزہ → لسانی جائزہ → منظور →
-              شائع۔ شائع شدہ سبق تبدیل نہیں ہو سکتا — تصحیح نیا ورژن بناتی ہے۔
+              {t("statuses.note")}
             </p>
           </CardBody>
         </Card>
 
         {/* lessons by subject — SVG bar chart */}
         <Card>
-          <CardHeader title="مضامین کے مطابق اسباق" description="سب سے زیادہ مواد والے علوم" />
+          <CardHeader title={t("bySubject.title")} description={t("bySubject.description")} />
           <CardBody>
-            <LessonsBarChart data={lessonsBySubject} />
+            <LessonsBarChart data={lessonsBySubject} empty={t("bySubject.empty")} note={t("bySubject.note")} />
           </CardBody>
         </Card>
       </div>
 
       {/* quick actions */}
       <Card className="mt-8">
-        <CardHeader title="فوری اقدامات" />
+        <CardHeader title={t("quickActions.title")} />
         <CardBody className="grid gap-3 sm:grid-cols-3">
           <Link href="/admin/lessons" className="rounded-lg border border-primary/40 bg-primary/5 px-4 py-3 text-center text-base font-bold text-primary hover:bg-primary/10">
-            اسباق کا انتظام
+            {tNav("lessons")}
           </Link>
           <Link href="/admin/editor" className="rounded-lg border border-primary/40 bg-primary/5 px-4 py-3 text-center text-base font-bold text-primary hover:bg-primary/10">
-            سبق ترتیب دیجیے
+            {t("quickActions.editor")}
           </Link>
           <Link href="/admin/curriculum" className="rounded-lg border border-primary/40 bg-primary/5 px-4 py-3 text-center text-base font-bold text-primary hover:bg-primary/10">
-            نصابی انتظام
+            {tNav("curriculum")}
           </Link>
           <Link href="/admin/library" className="rounded-lg border border-line bg-surface-raised px-4 py-3 text-center text-base hover:border-primary/40">
-            کتب کا انتظام
+            {tNav("library")}
           </Link>
           <Link href="/admin/reviews" className="rounded-lg border border-line bg-surface-raised px-4 py-3 text-center text-base hover:border-primary/40">
-            جائزہ ڈیسک
+            {tNav("reviews")}
           </Link>
           <Link href="/admin/import" className="rounded-lg border border-line bg-surface-raised px-4 py-3 text-center text-base hover:border-primary/40">
-            بلک درآمد
+            {tNav("import")}
           </Link>
         </CardBody>
       </Card>
@@ -213,19 +231,24 @@ async function AdminDashboard() {
       <section className="mt-8">
         <h2 className="mb-4 flex items-center gap-3 text-xl font-bold text-primary">
           <span aria-hidden className="gold-rule inline-block w-8" />
-          حالیہ اسباق
+          {t("recent.title")}
         </h2>
         <DataTable
-          caption="ڈیٹا بیس کی تازہ ترین تحریریں — ہر تبدیلی ورژن بنتا ہے۔"
+          caption={t("recent.caption")}
           columns={[
-            { key: "title", header: "سبق" },
-            { key: "book", header: "کتاب" },
-            { key: "status", header: "حالت" },
-            { key: "action", header: "اقدام" },
+            { key: "title", header: tCommon("lessonLabel") },
+            { key: "book", header: tCommon("bookLabel") },
+            { key: "status", header: tCommon("statusLabel") },
+            { key: "action", header: tCommon("actionsLabel") },
           ]}
           rows={recentLessons.map((l) => ({
-            title: `${l.titleUr} (${l.uniqueLessonCode})`,
-            book: l.book.titleUr,
+            title: (
+              <>
+                <span dir="rtl" lang="ur" className="font-urdu">{l.titleUr}</span>{" "}
+                <span className="font-latin text-xs text-ink-muted">({l.uniqueLessonCode})</span>
+              </>
+            ),
+            book: <span dir="rtl" lang="ur" className="font-urdu">{l.book.titleUr}</span>,
             status: (
               <span
                 className={`rounded-full px-2.5 py-1 text-xs font-bold ${
@@ -236,12 +259,12 @@ async function AdminDashboard() {
                       : "bg-warning/10 text-warning"
                 }`}
               >
-                {STATUS_LABELS[l.publicationStatus] ?? l.publicationStatus}
+                {statusLabels[l.publicationStatus] ?? l.publicationStatus}
               </span>
             ),
             action: (
               <Link href={`/admin/lessons/${l.id}`} className="text-primary hover:underline">
-                ترمیم
+                {tCommon("edit")}
               </Link>
             ),
           }))}
@@ -251,31 +274,31 @@ async function AdminDashboard() {
   );
 }
 
-/** RTL-friendly horizontal SVG bar chart (no external chart dependency). */
-function LessonsBarChart({ data }: { data: { name: string; count: number }[] }) {
+/** Direction-neutral horizontal bar chart (no external chart dependency). */
+function LessonsBarChart({ data, empty, note }: { data: { name: string; count: number }[]; empty: string; note: string }) {
   if (data.length === 0) {
-    return <p className="py-6 text-center text-sm text-ink-muted">ابھی کوئی سبق ریکارڈ نہیں ہے۔</p>;
+    return <p className="py-6 text-center text-sm text-ink-muted">{empty}</p>;
   }
   const max = Math.max(...data.map((d) => d.count));
   const width = 100;
   return (
-    <div className="space-y-2.5" dir="rtl">
+    <div className="space-y-2.5">
       {data.map((d) => (
         <div key={d.name} className="flex items-center gap-3">
           <span className="w-28 shrink-0 truncate text-sm text-ink-muted">{d.name}</span>
           <div className="relative h-6 flex-1 overflow-hidden rounded-md bg-surface-alt">
             <div
-              className="absolute inset-y-0 right-0 rounded-md bg-primary/80"
+              className="absolute inset-y-0 start-0 rounded-md bg-primary/80"
               style={{ width: `${max ? (d.count / max) * width : 0}%` }}
               aria-label={`${d.name}: ${d.count}`}
             />
-            <span className="absolute inset-y-0 right-2 flex items-center text-xs font-bold text-ink">
+            <span className="absolute inset-y-0 start-2 flex items-center text-xs font-bold text-ink">
               {d.count}
             </span>
           </div>
         </div>
       ))}
-      <p className="text-xs text-ink-muted">حسبِ مضمون اسباق کی تعداد (سب سے زیادہ ۸ علوم)۔</p>
+      <p className="text-xs text-ink-muted">{note}</p>
     </div>
   );
 }

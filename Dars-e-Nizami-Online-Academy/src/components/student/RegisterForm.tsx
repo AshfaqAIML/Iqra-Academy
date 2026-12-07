@@ -17,6 +17,7 @@ import type { EnrolProgrammeOption } from "@/components/student/EnrollmentWidget
 export function RegisterForm({ programmes }: { programmes: readonly EnrolProgrammeOption[] }) {
   const router = useRouter();
   const t = useTranslations("auth.register");
+  const tCommon = useTranslations("common");
   const tErrors = useTranslations("errors");
   const [step, setStep] = useState(1);
   const [form, setForm] = useState({
@@ -203,7 +204,7 @@ export function RegisterForm({ programmes }: { programmes: readonly EnrolProgram
               onClick={() => setStep(1)}
               className="rounded-md border border-line px-5 py-2.5 text-base hover:bg-surface-alt"
             >
-              {t("back")}
+              {tCommon("back")}
             </button>
             <button
               type="submit"

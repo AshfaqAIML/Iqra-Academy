@@ -1,41 +1,48 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { Suspense } from "react";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+import { Link } from "@/i18n/navigation";
+import type { AppLocale } from "@/i18n/content";
 import { prisma } from "@/server/db";
 import { DataTable } from "@/components/ui/DataTable";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { LessonCreateForm } from "@/components/admin/LessonCreateForm";
 
-export const metadata: Metadata = {
-  title: "اسباق کا انتظام",
-  description: "اسباق کی فہرست، اشاعتی حالتیں، ترتیب اور نئے سبق کی تشکیل۔",
-};
+interface PageProps {
+  params: Promise<{ locale: string }>;
+}
 
-const STATUS_LABELS: Record<string, string> = {
-  DRAFT: "مسودہ",
-  SUBMITTED_FOR_REVIEW: "جائزے کے لیے پیش",
-  ACADEMIC_REVIEW: "علمی جائزہ",
-  LANGUAGE_REVIEW: "لسانی جائزہ",
-  APPROVED: "منظور",
-  PUBLISHED: "شائع شدہ",
-  RETIRED: "ریٹائرڈ",
-};
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "admin.lessons" });
+  return { title: t("title"), description: t("description") };
+}
 
-export default function AdminLessonsPage() {
+export default async function AdminLessonsPage({ params }: PageProps) {
+  const locale = (await params).locale as AppLocale;
+  setRequestLocale(locale);
+  const tLessons = await getTranslations({ locale, namespace: "admin.lessons" });
+
   return (
     <Suspense
       fallback={
-        <div dir="rtl" lang="ur" className="mx-auto max-w-6xl px-4 py-24 text-center text-base text-ink-muted">
-          …اسباق لوڈ ہو رہے ہیں
+        <div className="mx-auto max-w-6xl px-4 py-24 text-center text-base text-ink-muted">
+          {tLessons("loading")}
         </div>
       }
     >
-      <AdminLessons />
+      <AdminLessons locale={locale} />
     </Suspense>
   );
 }
 
-async function AdminLessons() {
+async function AdminLessons({ locale }: { locale: AppLocale }) {
+  const [t, tCommon, tNav, tNavItems] = await Promise.all([
+    getTranslations({ locale, namespace: "admin.lessons" }),
+    getTranslations({ locale, namespace: "admin.common" }),
+    getTranslations({ locale, namespace: "admin.nav" }),
+    getTranslations({ locale, namespace: "navigation.items" }),
+  ]);
   const [lessons, books, subjects] = await Promise.all([
     prisma.lesson.findMany({
       where: { deletedAt: null },
@@ -51,29 +58,38 @@ async function AdminLessons() {
     prisma.book.findMany({
       where: { deletedAt: null },
       select: {
-        id: true, titleUr: true, slug: true,
+        id: true, titleUr: true, titleEn: true, slug: true,
         chapters: { where: { deletedAt: null }, select: { id: true, orderIndex: true, titleUr: true } },
       },
       orderBy: { titleUr: "asc" },
     }),
-    prisma.subject.findMany({ where: { deletedAt: null }, select: { id: true, nameUr: true } }),
+    prisma.subject.findMany({ where: { deletedAt: null }, select: { id: true, nameUr: true, nameEn: true } }),
   ]);
 
+  const statusLabels: Record<string, string> = {
+    DRAFT: tCommon("status.DRAFT"),
+    SUBMITTED_FOR_REVIEW: tCommon("status.SUBMITTED_FOR_REVIEW"),
+    ACADEMIC_REVIEW: tCommon("status.ACADEMIC_REVIEW"),
+    LANGUAGE_REVIEW: tCommon("status.LANGUAGE_REVIEW"),
+    APPROVED: tCommon("status.APPROVED"),
+    PUBLISHED: tCommon("status.PUBLISHED"),
+    RETIRED: tCommon("status.RETIRED"),
+  };
+
   return (
-    <div dir="rtl" lang="ur" className="mx-auto max-w-6xl px-4 py-10">
+    <div className="mx-auto max-w-6xl px-4 py-10">
       <Breadcrumbs
         items={[
-          { label: "ہوم", href: "/" },
-          { label: "انتظامی سیکشن", href: "/admin" },
-          { label: "اسباق کا انتظام" },
+          { label: tNavItems("home"), href: "/" },
+          { label: tNav("root"), href: "/admin" },
+          { label: tNav("lessons") },
         ]}
       />
 
       <header className="mb-8">
-        <h1 className="text-3xl font-bold text-primary">اسباق کا انتظام</h1>
+        <h1 className="text-3xl font-bold text-primary">{t("title")}</h1>
         <p className="mt-2 max-w-3xl text-base leading-8 text-ink-muted">
-          نئے سبق کی تشکیل، ترتیب نمبر اور اشاعتی سلسلہ: مسودہ → جائزے کے لیے پیش → علمی
-          جائزہ → لسانی جائزہ → منظور → شائع۔ ہر محفوظ کرنے پر نیا ورژن بنتا ہے۔
+          {t("lead")}
         </p>
       </header>
 
@@ -82,20 +98,29 @@ async function AdminLessons() {
       <section className="mt-10">
         <h2 className="mb-4 flex items-center gap-3 text-xl font-bold text-primary">
           <span aria-hidden className="gold-rule inline-block w-8" />
-          اسباق ({lessons.length})
+          {t("sectionHeading", { count: lessons.length })}
         </h2>
         <DataTable
-          caption="ڈیٹا بیس کے سبق ریکارڈز — ترمیم کے لیے کھولیے۔"
+          caption={t("caption")}
           columns={[
-            { key: "title", header: "سبق" },
-            { key: "book", header: "کتاب" },
-            { key: "order", header: "ترتیب" },
-            { key: "status", header: "حالت" },
-            { key: "action", header: "اقدام" },
+            { key: "title", header: tCommon("lessonLabel") },
+            { key: "book", header: tCommon("bookLabel") },
+            { key: "order", header: tCommon("orderLabel") },
+            { key: "status", header: tCommon("statusLabel") },
+            { key: "action", header: tCommon("actionsLabel") },
           ]}
           rows={lessons.map((l) => ({
-            title: `${l.titleUr} (${l.uniqueLessonCode})`,
-            book: `${l.book.titleUr} · ${l.subject.nameUr}`,
+            title: (
+              <>
+                <span dir="rtl" lang="ur" className="font-urdu">{l.titleUr}</span>{" "}
+                <span className="font-latin text-xs text-ink-muted">({l.uniqueLessonCode})</span>
+              </>
+            ),
+            book: (
+              <span dir="rtl" lang="ur" className="font-urdu">
+                {l.book.titleUr} · {l.subject.nameUr}
+              </span>
+            ),
             order: l.orderIndex,
             status: (
               <span
@@ -107,12 +132,12 @@ async function AdminLessons() {
                       : "bg-warning/10 text-warning"
                 }`}
               >
-                {STATUS_LABELS[l.publicationStatus] ?? l.publicationStatus}
+                {statusLabels[l.publicationStatus] ?? l.publicationStatus}
               </span>
             ),
             action: (
               <Link href={`/admin/lessons/${l.id}`} className="text-primary hover:underline">
-                ایڈیٹر کھولیں
+                {t("openEditor")}
               </Link>
             ),
           }))}

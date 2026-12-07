@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { pickName, pickTitle } from "@/i18n/content";
+import type { AppLocale } from "@/i18n/content";
 import { useRouter } from "@/i18n/navigation";
 import { apiErrorMessage } from "@/lib/api-error";
 
@@ -58,7 +59,7 @@ export function CurriculumForms({
   subjects: FormSubject[];
   books: FormBook[];
 }) {
-  const locale = useLocale();
+  const locale = useLocale() as AppLocale;
   const router = useRouter();
   const t = useTranslations("admin.curriculum.form");
   const tCommon = useTranslations("admin.common");

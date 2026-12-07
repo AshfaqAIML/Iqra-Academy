@@ -1,9 +1,13 @@
 "use client";
 
 import { useState } from "react";
-import { useRouter } from "next/navigation";
+import { useLocale, useTranslations } from "next-intl";
+import { pickName, pickTitle, type AppLocale } from "@/i18n/content";
+import { useRouter } from "@/i18n/navigation";
+import { apiErrorMessage } from "@/lib/api-error";
 
-/** Lesson creation form (Prompt 6 §4) — POST /api/admin/lessons. */
+/** Lesson creation form (Prompt 6 §4) — POST /api/admin/lessons.
+ *  Interface labels localised; the lesson title is Urdu content (RTL). */
 export function LessonCreateForm({
   books,
   subjects,
@@ -11,11 +15,16 @@ export function LessonCreateForm({
   books: {
     id: string;
     titleUr: string;
+    titleEn?: string | null;
     chapters: { id: string; orderIndex: number; titleUr: string }[];
   }[];
-  subjects: { id: string; nameUr: string }[];
+  subjects: { id: string; nameUr: string; nameEn?: string | null }[];
 }) {
+  const locale = useLocale() as AppLocale;
   const router = useRouter();
+  const t = useTranslations("admin.lessons.form");
+  const tCommon = useTranslations("admin.common");
+  const tErrors = useTranslations("errors");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [success, setSuccess] = useState<string | null>(null);
@@ -53,14 +62,14 @@ export function LessonCreateForm({
       });
       const data = await res.json();
       if (!res.ok || !data.ok) {
-        setError(data.errorUr ?? data.error ?? "محفوظ نہیں ہوا");
+        setError(apiErrorMessage(data) ?? tErrors("network"));
         return;
       }
-      setSuccess("نیا سبق بن گیا — ایڈیٹر میں کھول کر بلاکس لکھیں");
+      setSuccess(t("success"));
       setForm((f) => ({ ...f, uniqueLessonCode: "", titleUr: "" }));
       router.refresh();
     } catch {
-      setError("رابطہ ناکام رہا");
+      setError(tErrors("network"));
     } finally {
       setBusy(false);
     }
@@ -72,10 +81,10 @@ export function LessonCreateForm({
 
   return (
     <section className="rounded-lg border border-line bg-surface-raised p-5 shadow-card">
-      <h2 className="text-lg font-bold text-primary">نیا سبق</h2>
+      <h2 className="text-lg font-bold text-primary">{t("title")}</h2>
       <form className="mt-3 grid gap-3 md:grid-cols-3" onSubmit={submit}>
         <label className="space-y-1">
-          <span className={label}>سبق کوڈ (بڑے حروف و -)</span>
+          <span className={label}>{t("lessonCode")}</span>
           <input
             required
             dir="ltr"
@@ -87,30 +96,30 @@ export function LessonCreateForm({
           />
         </label>
         <label className="space-y-1">
-          <span className={label}>کتاب</span>
+          <span className={label}>{tCommon("bookLabel")}</span>
           <select
             required
             className={input}
             value={form.bookId}
             onChange={(e) => setForm((f) => ({ ...f, bookId: e.target.value, chapterId: "" }))}
           >
-            <option value="">— منتخب کریں —</option>
+            <option value="">{tCommon("selectPrompt")}</option>
             {books.map((b) => (
               <option key={b.id} value={b.id}>
-                {b.titleUr}
+                {pickTitle(locale, b)}
               </option>
             ))}
           </select>
         </label>
         <label className="space-y-1">
-          <span className={label}>باب (اختیاری)</span>
+          <span className={label}>{t("chapterOptional")}</span>
           <select
             className={input}
             value={form.chapterId}
             onChange={(e) => setForm((f) => ({ ...f, chapterId: e.target.value }))}
             disabled={!selectedBook}
           >
-            <option value="">— کوئی نہیں —</option>
+            <option value="">{tCommon("noneOption")}</option>
             {selectedBook?.chapters.map((c) => (
               <option key={c.id} value={c.id}>
                 {c.orderIndex}. {c.titleUr}
@@ -119,23 +128,23 @@ export function LessonCreateForm({
           </select>
         </label>
         <label className="space-y-1">
-          <span className={label}>علم</span>
+          <span className={label}>{tCommon("subjectLabel")}</span>
           <select
             required
             className={input}
             value={form.subjectId}
             onChange={(e) => setForm((f) => ({ ...f, subjectId: e.target.value }))}
           >
-            <option value="">— منتخب کریں —</option>
+            <option value="">{tCommon("selectPrompt")}</option>
             {subjects.map((s) => (
               <option key={s.id} value={s.id}>
-                {s.nameUr}
+                {pickName(locale, s)}
               </option>
             ))}
           </select>
         </label>
         <label className="space-y-1">
-          <span className={label}>ترتیب نمبر</span>
+          <span className={label}>{t("orderIndex")}</span>
           <input
             required
             type="number"
@@ -146,11 +155,13 @@ export function LessonCreateForm({
           />
         </label>
         <label className="space-y-1">
-          <span className={label}>عنوانِ سبق</span>
+          <span className={label}>{tCommon("lessonTitleLabel")}</span>
           <input
             required
             minLength={3}
-            className={input}
+            dir="rtl"
+            lang="ur"
+            className={`${input} font-urdu`}
             value={form.titleUr}
             onChange={(e) => setForm((f) => ({ ...f, titleUr: e.target.value }))}
           />
@@ -170,7 +181,7 @@ export function LessonCreateForm({
             disabled={busy}
             className="rounded-md bg-primary px-5 py-2 font-bold text-on-primary hover:bg-primary-soft disabled:opacity-50"
           >
-            سبق بنائیں
+            {t("submit")}
           </button>
         </div>
       </form>

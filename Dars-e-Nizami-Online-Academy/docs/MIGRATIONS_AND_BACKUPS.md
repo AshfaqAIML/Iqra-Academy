@@ -10,6 +10,7 @@
 | `prisma/migrations/20261206154139_add_curriculum_source_and_comparison_fields/` | curriculum source/validation + comparison fields |
 | `prisma/migrations/20261207093000_reader_sections_and_highlights/` | reader section structure + passage highlights |
 | `prisma/migrations/20261207021038_prompt8_student_learning/` | Prompt 8 — `SavedVocabulary.meaningEn` + `sourceLessonId` FK (SetNull) + index; reversible (drop FK, index, column) |
+| `prisma/migrations/20261207031733_bilingual_interface_fields/` | Bilingual platform — `CurriculumProgram` English admin fields, `AcademicStage.titleEn`, `AcademicYear.titleEn` (nullable; backfill: `npx tsx prisma/backfill-english.ts`) |
 
 - Managed by `prisma migrate` (`prisma.config` in `prisma7.config.ts`,
   `DATABASE_URL` from `.env`).
@@ -63,6 +64,22 @@ Seed scope (DATABASE_ARCHITECTURE §6.2, enforced): roles + permissions matrix,
 the 22-subject taxonomy, and one env-driven dev super-admin fixture
 (`DEV_SUPERADMIN_EMAIL` / `DEV_SUPERADMIN_PASSWORD`). Nothing else — real
 curriculum population arrives through the CMS (Prompt 6/11).
+
+### 20261207031733_bilingual_interface_fields
+
+Bilingual platform (Urdu + English interface):
+
+- New nullable English columns for STRUCTURAL/ADMINISTRATIVE catalogue
+  fields only (scholarly prose is intentionally NOT translated):
+  `CurriculumProgram.{descriptionEn, recognitionStatusEn, targetLearnerEn,
+  academicLevelEn}`, `AcademicStage.titleEn`, `AcademicYear.titleEn`
+  (`Book.titleEn`, `Author.nameEn` already existed).
+- Backfill: `npx tsx prisma/backfill-english.ts` — curated English values
+  (established transliterations; traditional attributions keep their
+  qualification). Idempotent; run after `populate-catalog` /
+  `populate-curriculum` on fresh environments.
+- Interface translations live in the dictionaries (`messages/src/{en,ur}`),
+  never in the database; see docs/I18N_ARCHITECTURE.md.
 
 ## Backups & restore
 
