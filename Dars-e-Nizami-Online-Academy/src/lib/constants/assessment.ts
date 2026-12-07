@@ -30,13 +30,20 @@ export const QUESTION_TYPES = [
   "ESSAY",
 ] as const;
 
-/** AUTO types are machine-gradable; RUBRIC types require teacher grading. */
+/**
+ * AUTO types are machine-gradable (gradeAuto has a branch for each); RUBRIC
+ * types require teacher grading. TRANSLATION_AR_UR / QURANIC_VOCABULARY are
+ * AUTO only when a single fixed text phrase is expected — passage-level work
+ * is seeded as RUBRIC and stays teacher-graded.
+ */
 export const AUTO_GRADED_QUESTION_TYPES = new Set<string>([
   "MCQ",
   "MULTI_SELECT",
   "TRUE_FALSE",
   "FILL_BLANK",
   "MATCHING",
+  "TRANSLATION_AR_UR",
+  "QURANIC_VOCABULARY",
 ]);
 
 export const GRADING_MODES = ["AUTO", "RUBRIC"] as const;

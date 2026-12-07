@@ -6,6 +6,10 @@ import { PrintButton } from "@/components/student/PrintButton";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import type { AppLocale } from "@/i18n/content";
 
+// Serial lookups are per-request (revocation changes validity) — a blocking
+// dynamic route, never prerendered.
+export const instant = false;
+
 interface Props {
   params: Promise<{ locale: string; serial: string }>;
 }
@@ -21,7 +25,6 @@ export default async function CertificateViewPage({ params }: Props) {
   const { locale: rawLocale, serial } = await params;
   const locale = rawLocale as AppLocale;
   setRequestLocale(locale);
-
   const certificate = await prisma.certificate.findFirst({
     where: { serial, revokedAt: null },
     include: { program: true, subject: true, book: true },

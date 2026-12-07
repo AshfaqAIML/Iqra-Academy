@@ -1,0 +1,191 @@
+{
+  "run": "2026-12-07T08:17:31.319Z",
+  "base": "http://127.0.0.1:3000",
+  "exam": "mizan-as-sarf-01",
+  "passed": 36,
+  "failed": 0,
+  "skipped": 0,
+  "checks": [
+    {
+      "name": "fixture: 16 seeded APPROVED questions loaded from the bank",
+      "status": "PASS",
+      "detail": "16 questions"
+    },
+    {
+      "name": "fixture: exam seeded as 11 AUTO + 5 RUBRIC (33 marks total)",
+      "status": "PASS",
+      "detail": "11 AUTO / 5 RUBRIC"
+    },
+    {
+      "name": "fixture: exam config 33 marks / pass 18 / 3 attempts / ACTIVE / CHAPTER",
+      "status": "PASS",
+      "detail": "{\"totalMarks\":33,\"passingScore\":18,\"maxAttempts\":3,\"status\":\"ACTIVE\",\"scope\":\"CHAPTER\",\"slug\":\"mizan-as-sarf-01\"}"
+    },
+    {
+      "name": "1. register: fresh student via API (preferredLanguage ur)",
+      "status": "PASS",
+      "detail": "status=201"
+    },
+    {
+      "name": "1. register: student has STUDENT role",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "2. UI: /en/exam/mizan-as-sarf-01 renders (200) for the student",
+      "status": "PASS",
+      "detail": "status=200"
+    },
+    {
+      "name": "3. attempt: POST start returns 201",
+      "status": "PASS",
+      "detail": "status=201 "
+    },
+    {
+      "name": "3. attempt: answers include ALL 16 seeded question ids",
+      "status": "PASS",
+      "detail": "16/16"
+    },
+    {
+      "name": "3. attempt: no answer-key leak (isCorrect/correctAnswer/explanationUr absent)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "3. attempt: expiresAt set (server-enforced timer)",
+      "status": "PASS",
+      "detail": "2026-12-07T08:38:46.636Z"
+    },
+    {
+      "name": "4. autosave: PATCH one answer → saved ≥ 1",
+      "status": "PASS",
+      "detail": "saved=1"
+    },
+    {
+      "name": "4. autosave: GET again → openAttempt still present with the saved answer",
+      "status": "PASS",
+      "detail": "openAttempt=yes answer={\"index\":0}"
+    },
+    {
+      "name": "4. autosave: pre-submission GET leaks no key",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "5. submit: status SUBMITTED (rubric pending)",
+      "status": "PASS",
+      "detail": "status=SUBMITTED score=null"
+    },
+    {
+      "name": "5. submit: auto-score reaches the full objective part (14/14)",
+      "status": "PASS",
+      "detail": "autoScore=14/14"
+    },
+    {
+      "name": "6. grading: dev-admin logs in",
+      "status": "PASS",
+      "detail": "status=200"
+    },
+    {
+      "name": "6. grading: 5 rubric answers await teacher",
+      "status": "PASS",
+      "detail": "5 pending"
+    },
+    {
+      "name": "6. grading: attempt finalises GRADED with score 33/33 and passed=true",
+      "status": "PASS",
+      "detail": "status=GRADED score=33 passed=true"
+    },
+    {
+      "name": "7. persistence: /api/exams shows attemptsUsed 1 + hasPassed true",
+      "status": "PASS",
+      "detail": "attemptsUsed=1 hasPassed=true best=33"
+    },
+    {
+      "name": "7. persistence: lastResult reveals autoScore/teacherScore/explanationUr post-submission",
+      "status": "PASS",
+      "detail": "perQuestion=16"
+    },
+    {
+      "name": "8. retake: attempt 2 allowed (maxAttempts=3)",
+      "status": "PASS",
+      "detail": "status=status() {\n        return this._initializer.status;\n      } attempt=2"
+    },
+    {
+      "name": "8. retake: weak submit persists (SUBMITTED, rubric pending again)",
+      "status": "PASS",
+      "detail": "status=SUBMITTED"
+    },
+    {
+      "name": "8. retake: attemptsUsed increments to 2, best score persists (33)",
+      "status": "PASS",
+      "detail": "attemptsUsed=2 best=33"
+    },
+    {
+      "name": "9. admin UI: /en/admin/questions renders the bank",
+      "status": "PASS",
+      "detail": "status=200 + seeded question body present"
+    },
+    {
+      "name": "9. admin UI: /en/admin/grading renders",
+      "status": "PASS",
+      "detail": "status=200"
+    },
+    {
+      "name": "9. admin UI: /en/admin/reports renders stats",
+      "status": "PASS",
+      "detail": "status=200"
+    },
+    {
+      "name": "9. admin UI: /en/admin/exams renders",
+      "status": "PASS",
+      "detail": "status=200"
+    },
+    {
+      "name": "10. student UI: /ur/exam/mizan-as-sarf-01 renders (200)",
+      "status": "PASS",
+      "detail": "status=200"
+    },
+    {
+      "name": "10. student UI: /en/study/exams renders (200)",
+      "status": "PASS",
+      "detail": "status=200"
+    },
+    {
+      "name": "12. timer: exam page shows a countdown while an attempt is open",
+      "status": "PASS",
+      "detail": "attempt=open mm:ss text found"
+    },
+    {
+      "name": "11. certificate: NO auto-certificate for the CHAPTER-scope exam",
+      "status": "PASS",
+      "detail": "certificates=0"
+    },
+    {
+      "name": "11. certificate: SUBJECT-scope exam created from 2 seeded questions",
+      "status": "PASS",
+      "detail": "status=201"
+    },
+    {
+      "name": "11. certificate: student aces the SUBJECT exam (GRADED, no rubric)",
+      "status": "PASS",
+      "detail": "status=GRADED score=3 passed=true"
+    },
+    {
+      "name": "11. certificate: auto-issued (SUBJECT scope) with a public serial",
+      "status": "PASS",
+      "detail": "DNA-2026-00001"
+    },
+    {
+      "name": "11. certificate: PUBLIC /en/verify/<serial> shows serial + disclaimer",
+      "status": "PASS",
+      "detail": "status=200 serial=visible disclaimer=present"
+    },
+    {
+      "name": "10/11. certificates page lists the issued certificate",
+      "status": "PASS",
+      "detail": "status=200"
+    }
+  ],
+  "notes": []
+}

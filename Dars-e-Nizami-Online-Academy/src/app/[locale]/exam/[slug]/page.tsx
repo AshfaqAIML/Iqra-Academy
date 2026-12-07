@@ -6,6 +6,10 @@ import { ExamPlayer } from "@/components/learn/ExamPlayer";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import type { AppLocale } from "@/i18n/content";
 
+// Exam lookup is per-request (ACTIVE status + slug resolution change at
+// runtime) — a blocking dynamic route, never prerendered.
+export const instant = false;
+
 interface Props {
   params: Promise<{ locale: string; slug: string }>;
 }

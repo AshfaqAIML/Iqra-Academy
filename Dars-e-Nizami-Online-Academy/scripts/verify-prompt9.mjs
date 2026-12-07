@@ -74,13 +74,13 @@ async function bodyIncludes(page, needle, timeout = 15000) {
 /** Load the seeded bank (ids + keys + options) straight from PostgreSQL. */
 async function loadSeed() {
   const rows = await one(`
-    SELECT q."id", q."type", q."gradingMode", k."correctAnswer", k."rubricUr", k."explanationUr",
+    SELECT q."id", q."type", q."gradingMode", q."subjectId", q."bookId", k."correctAnswer", k."rubricUr", k."explanationUr",
            json_agg(json_build_object('id', o."id", 'orderIndex', o."orderIndex", 'text', o."optionTextUr", 'key', o."matchingKey") ORDER BY o."orderIndex") AS options
     FROM "Question" q
     LEFT JOIN "AnswerKey" k ON k."questionId" = q."id"
     LEFT JOIN "QuestionOption" o ON o."questionId" = q."id"
     WHERE q."learningObjectiveUr" = 'ch1-sarf-exam-v1'
-    GROUP BY q."id", k."correctAnswer", k."rubricUr", k."explanationUr", q."type", q."gradingMode", q."updatedAt", q."id"`);
+    GROUP BY q."id", q."type", q."gradingMode", q."subjectId", q."bookId", k."correctAnswer", k."rubricUr", k."explanationUr", q."updatedAt"`);
   return rows;
 }
 
@@ -291,12 +291,21 @@ try {
   } else {
     skip("10. student UI: /en/study/exams", "page not on disk yet (student-UI agent) — verified /api/exams list instead");
   }
-  // 12. timer visual (only meaningful with the real player)
+  // 12. timer visual (only meaningful with the real player + an open attempt)
   if (realPlayer) {
+    const tStart = await ctxS.request.post(`${BASE}/api/exams/${EXAM_SLUG}`);
+    const tAttempt = (await tStart.json().catch(() => null))?.data?.attempt;
     await pageS.goto(`${BASE}/en/exam/${EXAM_SLUG}`, { waitUntil: "domcontentloaded" }).catch(() => {});
+    await pageS.waitForTimeout(1000);
+    // the player opens in idle state — click Start examination / Resume attempt
+    const startBtn = pageS.getByRole("button", { name: /start examination|resume attempt|امتحان شروع|جاری کوشش/i }).first();
+    try { await startBtn.click({ timeout: 15000 }); } catch { /* already active */ }
+    await pageS.waitForTimeout(2500);
     const timer = await pageS.locator('[data-testid*="timer"],[data-testid*="countdown"]').count();
     const timerText = timer > 0 ? true : await pageS.evaluate(() => /\b\d{1,2}:\d{2}\b/.test(document.body.innerText));
-    check("12. timer: exam page shows a countdown element", timerText, timer > 0 ? "data-testid found" : "mm:ss text found");
+    check("12. timer: exam page shows a countdown while an attempt is open",
+      Boolean(tAttempt) && timerText,
+      `attempt=${tAttempt ? "open" : "failed"} ${timer > 0 ? "data-testid found" : "mm:ss text found"}`);
   } else {
     skip("12. timer visual", "real exam player not landed yet (demo data player) — server-side expiresAt verified in step 3");
   }
@@ -310,8 +319,8 @@ try {
   const mkExam = await ctxA.request.put(`${BASE}/api/admin/exams`, {
     data: {
       scope: "SUBJECT",
-      subjectId: (await one(`SELECT "subjectId" FROM "Lesson" WHERE "id"=$1`, [bank[0].id]))[0].subjectId,
-      bookId: (await one(`SELECT "bookId" FROM "Lesson" WHERE "id"=$1`, [bank[0].id]))[0].bookId,
+      subjectId: bank[0].subjectId ?? undefined,
+      bookId: bank[0].bookId ?? undefined,
       titleUr: "مضمونی تصدیقی امتحان — علمِ صرف (پرومٹ ۹)",
       timeLimitMinutes: 5,
       totalMarks: 3,
@@ -342,16 +351,12 @@ try {
     try {
       const resp = await pagePub.goto(`${BASE}/en/verify/${created.serial}`, { waitUntil: "domcontentloaded", timeout: 60000 });
       const serialVisible = await bodyIncludes(pagePub, created.serial, 20000);
-      // disclaimer string from the certificates/verify message module, if landed
-      const msgDir = `${ROOT}/messages`;
+      // disclaimer body from the certificates module (what the page renders)
       let disclaimer = null;
-      for (const f of fs.readdirSync(msgDir)) {
-        const p = path.join(msgDir, f);
-        if (fs.statSync(p).isFile()) {
-          const m = fs.readFileSync(p, "utf8").match(/"disclaimer"\s*:\s*"([^"]{10,120})"/);
-          if (m) { disclaimer = m[1]; break; }
-        }
-      }
+      try {
+        const en = JSON.parse(fs.readFileSync(`${ROOT}/messages/en.json`, "utf8"));
+        disclaimer = en?.certificates?.disclaimer?.body ?? null;
+      } catch { /* built messages missing */ }
       const discVisible = disclaimer ? await bodyIncludes(pagePub, disclaimer.slice(0, 40), 10000) : null;
       check("11. certificate: PUBLIC /en/verify/<serial> shows serial + disclaimer", resp?.status() === 200 && serialVisible && discVisible !== false,
         `status=${resp?.status()} serial=${serialVisible ? "visible" : "missing"} disclaimer=${disclaimer ? (discVisible ? "present" : "missing") : "string not found in messages"}`);

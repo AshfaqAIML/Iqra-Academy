@@ -5,6 +5,10 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { Callout } from "@/components/ui/Callout";
 import type { AppLocale } from "@/i18n/content";
 
+// Serial lookups are per-request (revocation changes validity) — a blocking
+// dynamic route, never prerendered.
+export const instant = false;
+
 interface Props {
   params: Promise<{ locale: string; serial: string }>;
 }
@@ -25,7 +29,6 @@ export default async function VerifyCertificatePage({ params }: Props) {
   const { locale: rawLocale, serial } = await params;
   const locale = rawLocale as AppLocale;
   setRequestLocale(locale);
-
   const [t, tCommon] = await Promise.all([
     getTranslations({ locale, namespace: "certificates" }),
     getTranslations({ locale, namespace: "common" }),
