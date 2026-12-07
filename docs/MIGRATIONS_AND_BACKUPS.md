@@ -1,0 +1,82 @@
+# MIGRATIONS_AND_BACKUPS — Dars-e-Nizami Online Academy (M2)
+
+## Migration history
+
+| Migration | Contents |
+|---|---|
+| `prisma/migrations/20261205062650_init/` | Full initial schema — 61 tables, FK constraints, unique constraints, indexes |
+
+- Managed by `prisma migrate` (`prisma.config` in `prisma7.config.ts`,
+  `DATABASE_URL` from `.env`).
+- Applied and verified on **real PostgreSQL 19** (sandbox) — 62 tables including
+  `_prisma_migrations`.
+- Prisma shadow database is created automatically by the superuser of the
+  embedded instance during `migrate dev`.
+
+## Reversibility
+
+- The initial migration is fully reversible (`DROP TABLE` in dependency order —
+  reviewed in the generated SQL). Policy: every future migration is reviewed for
+  reversibility before merge; destructive changes require a documented
+  data-preservation plan (roadmap gate).
+- Student progress and content data are **never reset** in any migration; test
+  runs use disposable databases (below).
+
+## Sandbox PostgreSQL (real engine, not SQLite)
+
+ADR-2 amendment: the development sandbox now runs a REAL embedded PostgreSQL 19
+(better than the originally planned SQLite dev path — same engine as production).
+
+```bash
+/home/z/my-project/scripts/pg-ctl.sh init       # once — initdb the data dir
+/home/z/my-project/scripts/pg-ctl.sh start      # start on 127.0.0.1:5433
+/home/z/my-project/scripts/pg-ctl.sh stop
+/home/z/my-project/scripts/pg-ctl.sh createdb darsacademy
+/home/z/my-project/scripts/pg-ctl.sh sql darsacademy "SELECT 1"
+```
+
+- Data dir `pgenv/data` persists across sandbox sessions; the process must be
+  restarted with `start` in any session that needs the database.
+- Local trust auth (sandbox-only); production uses managed PostgreSQL with
+  proper credentials/TLS.
+
+## Routine workflow
+
+```bash
+# main database (already migrated + seeded)
+npm run build
+DATABASE_URL=postgresql://z@127.0.0.1:5433/darsacademy npx tsx prisma/seed.ts
+
+# schema change
+#   1. edit prisma/schema.prisma
+#   2. npx prisma migrate dev --name <descriptive_name>
+#   3. review generated SQL for reversibility
+#   4. npx prisma generate && npm run build
+```
+
+Seed scope (DATABASE_ARCHITECTURE §6.2, enforced): roles + permissions matrix,
+the 22-subject taxonomy, and one env-driven dev super-admin fixture
+(`DEV_SUPERADMIN_EMAIL` / `DEV_SUPERADMIN_PASSWORD`). Nothing else — real
+curriculum population arrives through the CMS (Prompt 6/11).
+
+## Backups & restore
+
+Production policy (documented, executed by ops on the managed instance):
+
+1. **Pre-migration snapshot** — take a database snapshot before every
+   `migrate deploy`.
+2. **Scheduled backups** — managed provider automated backups (daily) +
+   `pg_dump -Fc` weekly to object storage.
+3. **Restore rehearsal** — quarterly: restore the latest dump into a staging
+   database, run `node scripts/verify-api.mjs` (65 integration checks) against it.
+4. Sandbox equivalent (no `pg_dump` binary in the embedded distribution):
+   SQL-level export via the `pg` driver, e.g.
+   `scripts/pg-ctl.sh sql darsacademy "COPY ... TO STDOUT"` or a full
+   `SELECT pg_backup_start(...)`/filesystem copy of `pgenv/data` while stopped.
+
+## Test database (disposable — DB doc §6.4)
+
+`node scripts/verify-api.mjs`:
+drops & recreates `darsacademy_test`, runs `prisma migrate deploy` +
+seed, runs the 65-check integration suite against `next start`, then
+drops the test database. The main `darsacademy` database is never touched by tests.
