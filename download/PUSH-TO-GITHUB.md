@@ -1,20 +1,51 @@
 # Pushing Dars-e-Nizami-Online-Academy to GitHub
 
-> **STATUS: COMPLETED — 2026-12-07.**
-> The project was pushed successfully using the user-provided GitHub PAT:
-> https://github.com/AshfaqAIML/Dars-e-Nizami-Online-Academy now contains
-> commit `b4c3ba2` ("feat: Dars-e-Nizami Online Academy - full platform
-> snapshot (prompts 1-7)") with all 212 files on branch `main`.
-> Verified: full clone diff identical to the source, and all six binary
-> design-reference images match their MD5 checksums on the remote.
-> The files below are kept as reference/fallback copies.
+> **STATUS: Prompts 1–7 pushed — 2026-12-07 (commit `b4c3ba2`).**
+> **PROMPT 8 READY: incremental bundle `dars-e-nizami-academy-prompt8.git.bundle`
+> (commit `08fe422` on top of `b4c3ba2`, 230 files) — see "Prompt 8 update" below.**
 
 Target repository: https://github.com/AshfaqAIML/Dars-e-Nizami-Online-Academy
 
-The target repository was checked and was **empty** at push time (no branches,
-no commits), so the push was safe and overwrote nothing.
+## Prompt 8 update (incremental, fast-forward)
 
-## Why the assistant could not push directly
+The new bundle contains the full history:
+
+| Commit | Contents |
+|---|---|
+| `b4c3ba2` | prompts 1–7 snapshot (212 files) — **already on GitHub** |
+| `08fe422` | student dashboard + personal learning management (Prompt 8) — 230 files |
+
+### Option 1 — Push it yourself (about one minute)
+
+Download `dars-e-nizami-academy-prompt8.git.bundle`, then from a clone of your
+GitHub repository (or after cloning it fresh):
+
+```
+git clone https://github.com/AshfaqAIML/Dars-e-Nizami-Online-Academy.git
+cd Dars-e-Nizami-Online-Academy
+git fetch /path/to/dars-e-nizami-academy-prompt8.git.bundle main
+git merge --ff-only FETCH_HEAD
+git push origin main
+```
+
+`git bundle verify` passes and a test-clone of the bundle is byte-identical to
+the source tree (only untracked build artifacts — `node_modules`, `.next`,
+`src/generated` — are excluded, per the project's `.gitignore`).
+
+### Option 2 — Grant the chat access, then the assistant pushes for you
+
+- **If `AshfaqAIML` is your account:** reconnect the GitHub plugin in this chat
+  using the `AshfaqAIML` account (Plugins page → GitHub → switch/reconnect).
+- **If you keep the `Dar-Ishfaq-1` account connected:**
+  1. Add `Dar-Ishfaq-1` as a collaborator on the repository
+     (Settings → Collaborators → Add people).
+  2. GitHub → Settings → Applications → Installed GitHub Apps → open the App
+     used by this chat's GitHub plugin → make sure
+     `Dars-e-Nizami-Online-Academy` is in the App's repository access.
+
+Then send **"push now"** in the chat.
+
+## Why the assistant could not push prompts 1–7 directly
 
 - The chat's GitHub integration is connected to the GitHub account
   **Dar-Ishfaq-1**, which has **no write access** to the repository owned by
@@ -23,67 +54,35 @@ no commits), so the push was safe and overwrote nothing.
 - The sandbox holds no Git credentials for a direct `git push`
   (no SSH keys, no stored token, no `gh` login).
 
-## The two prepared files
+## Prepared files
 
 | File | Contents |
 | --- | --- |
-| `dars-e-nizami-academy.git.bundle` | A complete Git repository in one file: a single clean commit containing all 212 files. Verified by test-cloning — byte-identical, including the binary design-reference images. |
-| `dars-e-nizami-academy-snapshot-2026-12-07.tar.gz` | Plain source snapshot of the same 212 files (no `.git` directory), for reference or archiving. |
+| `dars-e-nizami-academy-prompt8.git.bundle` | Full history: `b4c3ba2` (prompts 1–7) + `08fe422` (Prompt 8), 230 files, test-clone verified byte-identical. |
+| `dars-e-nizami-academy-snapshot-prompt8.tar.gz` | Plain source snapshot of the Prompt 8 tree (no `.git`), 368 entries. |
+| `dars-e-nizami-academy.git.bundle` | Original prompts 1–7 bundle (single commit `b4c3ba2`) — reference/fallback. |
+| `dars-e-nizami-academy-snapshot-2026-12-07.tar.gz` | Original prompts 1–7 source snapshot — reference/fallback. |
 
-## Option 1 — Push it yourself (about one minute)
+## What the Prompt 8 commit adds (18 new files + updates)
 
-Download `dars-e-nizami-academy.git.bundle`, then run:
-
-```
-git clone dars-e-nizami-academy.git.bundle dars-e-nizami-online-academy
-cd dars-e-nizami-online-academy
-git remote add origin https://github.com/AshfaqAIML/Dars-e-Nizami-Online-Academy.git
-git push -u origin main
-```
-
-When Git asks you to authenticate, sign in with the **AshfaqAIML** account.
-
-## Option 2 — Grant the chat access, then the assistant pushes for you
-
-Pick whichever applies:
-
-- **If `AshfaqAIML` is your account:** reconnect the GitHub plugin in this chat
-  using the `AshfaqAIML` account (Plugins page → GitHub → switch/reconnect), so
-  the integration can write to its own repository.
-- **If you keep the `Dar-Ishfaq-1` account connected:**
-  1. On GitHub, add `Dar-Ishfaq-1` as a collaborator on the repository
-     (repository → Settings → Collaborators → Add people).
-  2. GitHub → Settings → Applications → Installed GitHub Apps → open the App
-     used by this chat's GitHub plugin → make sure the repository
-     `Dars-e-Nizami-Online-Academy` is inside the App's repository access
-     (or set it to "All repositories").
-
-Then just send a message such as **"push now"** in the chat, and the complete
-project (all 212 files, including the binary images) will be pushed
-automatically.
-
-## What the bundle contains (212 files, one commit)
-
-Commit message:
-
-```
-feat: Dars-e-Nizami Online Academy - full platform snapshot (prompts 1-7)
-```
-
-- `src/` — Next.js + React + TypeScript application: site pages, lesson
-  reader, exam player, admin CMS, student dashboard, three-theme system
-  (Navy & Cream, Parchment & Brown, Emerald & Gold), authentication,
-  server services and validation.
-- `prisma/` — Prisma schema, 5 migrations, and curriculum data for all four
-  programme families (3-year, 5-year, 7/8-year, 15-year Dars-e-Nizami).
-- `docs/` — architecture documentation (project overview, product
-  requirements, technical and database architecture, curriculum
-  architecture, UI/UX design system, development roadmap, academic
-  integrity) plus the three design-reference folders with images.
-- `AGENTS.md` — the 20 permanent project rules taken verbatim from the
-  final pages of `Hanafi Dars-e-Nizami Schools.pdf`.
-- Root configuration: `package.json`, `package-lock.json`, `tsconfig.json`,
-  `next.config.ts`, `eslint.config.mjs`, `README.md`, `.gitignore`.
+- `src/app/dashboard` — personalised academic dashboard (welcome, programme +
+  year, subjects, continue learning, recent lessons, overall + subject-wise
+  progress, completed chapters, pending lessons, upcoming exams, goals,
+  bookmarks, notes)
+- `src/app/study/**` — study library hub + bookmarks, revision, history,
+  completed, goals pages
+- `src/app/vocabulary`, `src/app/profile` — Arabic vocabulary notebook +
+  profile management
+- `src/components/student/*` — EnrollmentWidget, RegisterForm, GoalPlanner,
+  VocabularyNotebook, ProfileForm, StudyItemRemoval
+- `src/server/queries/student.ts` — ownership-scoped personalised queries
+  (never cached, privacy model)
+- `src/app/api/vocabulary|goals|progress/overview|progress/student` — new APIs;
+  `PATCH /api/auth/me`; extended register, enrolments, bookmarks, reader
+- `prisma/migrations/20261207021038_prompt8_student_learning/` —
+  `SavedVocabulary.meaningEn` + source-lesson FK
+- `next.config.ts` — `allowedDevOrigins` for sandbox preview HMR
+- Verification: `download/prompt-8-verification-report.md` (67/67 checks)
 
 After cloning, the app is installed with:
 
