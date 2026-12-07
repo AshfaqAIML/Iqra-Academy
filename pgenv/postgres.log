@@ -865,3 +865,56 @@
 2026-12-07 08:18:22.502 UTC [2597] LOG:  could not receive data from client: Connection reset by peer
 2026-12-07 08:22:56.227 UTC [1157] LOG:  checkpoint starting: time
 2026-12-07 08:22:58.233 UTC [1157] LOG:  checkpoint complete: time: wrote 20 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=2.005 s, sync=0.001 s, total=2.007 s; sync files=14, longest=0.001 s, average=0.001 s; distance=133 kB, estimate=349 kB; lsn=0/187CD548, redo lsn=0/187CD4F0
+2026-12-07 08:27:56.324 UTC [1157] LOG:  checkpoint starting: time
+2026-12-07 08:27:58.829 UTC [1157] LOG:  checkpoint complete: time: wrote 25 buffers (0.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=2.506 s, sync=0.001 s, total=2.506 s; sync files=24, longest=0.001 s, average=0.001 s; distance=98 kB, estimate=324 kB; lsn=0/187E6030, redo lsn=0/187E5FC0
+2026-12-07 08:29:28.684 UTC [3466] ERROR:  column "status" does not exist at character 232
+2026-12-07 08:29:28.684 UTC [3466] STATEMENT:  SELECT (SELECT count(*) FROM "Book") AS books, (SELECT count(*) FROM "Author") AS authors, (SELECT count(*) FROM "BookEdition") AS editions, (SELECT count(*) FROM "ScholarlyReference") AS refs, (SELECT count(*) FROM "Lesson" WHERE status=$$PUBLISHED$$) AS published_lessons;
+2026-12-07 08:29:36.390 UTC [3478] ERROR:  column "status" does not exist at character 232
+2026-12-07 08:29:36.390 UTC [3478] STATEMENT:  SELECT (SELECT count(*) FROM "Book") AS books, (SELECT count(*) FROM "Author") AS authors, (SELECT count(*) FROM "BookEdition") AS editions, (SELECT count(*) FROM "ScholarlyReference") AS refs, (SELECT count(*) FROM "Lesson" WHERE "status"=$$PUBLISHED$$) AS pub_lessons;
+2026-12-07 08:29:36.393 UTC [3478] LOG:  could not receive data from client: Connection reset by peer
+2026-12-07 08:29:47.006 UTC [3580] ERROR:  column "status" does not exist at character 232
+2026-12-07 08:29:47.006 UTC [3580] STATEMENT:  SELECT (SELECT count(*) FROM "Book") AS books, (SELECT count(*) FROM "Author") AS authors, (SELECT count(*) FROM "BookEdition") AS editions, (SELECT count(*) FROM "ScholarlyReference") AS refs, (SELECT count(*) FROM "Lesson" WHERE "status"=$$PUBLISHED$$) AS pub_lessons;
+2026-12-07 08:29:47.011 UTC [3580] LOG:  could not receive data from client: Connection reset by peer
+2026-12-07 08:33:33.306 UTC [3729] ERROR:  relation "VideoPlaylist" does not exist at character 132
+2026-12-07 08:33:33.306 UTC [3729] STATEMENT:  SELECT (SELECT count(*) FROM "VideoResource") AS videos, (SELECT count(*) FROM "GlossaryEntry") AS glossary, (SELECT count(*) FROM "VideoPlaylist") AS playlists;
+2026-12-07 08:33:33.310 UTC [3729] LOG:  could not receive data from client: Connection reset by peer
+2026-12-07 08:34:11.110 UTC [3873] ERROR:  table "_prisma_migrations" does not exist
+2026-12-07 08:34:11.110 UTC [3873] STATEMENT:  DROP TABLE _prisma_migrations
+2026-12-07 08:34:11.522 UTC [3874] ERROR:  table "_prisma_migrations" does not exist
+2026-12-07 08:34:11.522 UTC [3874] STATEMENT:  DROP TABLE _prisma_migrations
+2026-12-07 08:34:33.779 UTC [4007] ERROR:  table "_prisma_migrations" does not exist
+2026-12-07 08:34:33.779 UTC [4007] STATEMENT:  DROP TABLE _prisma_migrations
+2026-12-07 08:34:34.163 UTC [4008] ERROR:  table "_prisma_migrations" does not exist
+2026-12-07 08:34:34.163 UTC [4008] STATEMENT:  DROP TABLE _prisma_migrations
+2026-12-07 08:34:45.905 UTC [4059] ERROR:  table "_prisma_migrations" does not exist
+2026-12-07 08:34:45.905 UTC [4059] STATEMENT:  DROP TABLE _prisma_migrations
+2026-12-07 08:34:46.266 UTC [4060] ERROR:  table "_prisma_migrations" does not exist
+2026-12-07 08:34:46.266 UTC [4060] STATEMENT:  DROP TABLE _prisma_migrations
+2026-12-07 08:34:50.885 UTC [4111] ERROR:  table "_prisma_migrations" does not exist
+2026-12-07 08:34:50.885 UTC [4111] STATEMENT:  DROP TABLE _prisma_migrations
+2026-12-07 08:34:51.240 UTC [4112] ERROR:  table "_prisma_migrations" does not exist
+2026-12-07 08:34:51.240 UTC [4112] STATEMENT:  DROP TABLE _prisma_migrations
+2026-12-07 08:37:56.317 UTC [1157] LOG:  checkpoint starting: time
+2026-12-07 08:40:31.957 UTC [1157] LOG:  checkpoint complete: time: wrote 1554 buffers (9.5%), wrote 2 SLRU buffers; 0 WAL file(s) added, 0 removed, 2 recycled; write=155.609 s, sync=0.012 s, total=155.641 s; sync files=3173, longest=0.001 s, average=0.001 s; distance=24963 kB, estimate=24963 kB; lsn=0/1A046E08, redo lsn=0/1A046D78
+2026-12-07 08:47:57.140 UTC [1157] LOG:  checkpoint starting: time
+2026-12-07 08:47:57.842 UTC [1157] LOG:  checkpoint complete: time: wrote 7 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.702 s, sync=0.001 s, total=0.703 s; sync files=7, longest=0.001 s, average=0.000 s; distance=35 kB, estimate=22470 kB; lsn=0/1A04FA38, redo lsn=0/1A04F9E0
+2026-12-07 08:49:31.619 UTC [5024] LOG:  could not receive data from client: Connection reset by peer
+2026-12-07 08:52:57.941 UTC [1157] LOG:  checkpoint starting: time
+2026-12-07 08:52:58.043 UTC [1157] LOG:  checkpoint complete: time: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.101 s, sync=0.001 s, total=0.102 s; sync files=1, longest=0.001 s, average=0.001 s; distance=5 kB, estimate=20224 kB; lsn=0/1A051068, redo lsn=0/1A051010
+2026-12-07 09:01:05.392 UTC [5487] LOG:  could not receive data from client: Connection reset by peer
+2026-12-07 09:02:57.231 UTC [1157] LOG:  checkpoint starting: time
+2026-12-07 09:03:00.839 UTC [1157] LOG:  checkpoint complete: time: wrote 36 buffers (0.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=3.607 s, sync=0.001 s, total=3.609 s; sync files=15, longest=0.001 s, average=0.001 s; distance=278 kB, estimate=18229 kB; lsn=0/1A096B68, redo lsn=0/1A096AD8
+2026-12-07 09:03:49.795 UTC [5754] ERROR:  null value in column "updatedAt" of relation "GlossaryEntry" violates not-null constraint
+2026-12-07 09:03:49.795 UTC [5754] DETAIL:  Failing row contains (glosstest-1, null, عِلْم, علم، جاننا, کسی چیز کی حقیقت کو جیں جیسی ہے جانن..., knowledge, ع-ل-م, مصدر, العِلْمُ نُورٌ, SARF-MZ-CH01-L01 — پہلا سبق, null, 2026-12-07 09:03:49.796, null, علم نور ہے۔, SARF, {glosstest-2}).
+2026-12-07 09:03:49.795 UTC [5754] STATEMENT:  
+	    insert into "GlossaryEntry" (id, "termAr", "urduMeaning", "urduDefinition", "englishEquivalent", "rootLetters", "grammaticalCategory", "exampleAr", "exampleUr", "sourceUr", category, "relatedTermIds")
+	    values
+	    ('glosstest-1', 'عِلْم', 'علم، جاننا', 'کسی چیز کی حقیقت کو جیں جیسی ہے جاننا۔', 'knowledge', 'ع-ل-م', 'مصدر', 'العِلْمُ نُورٌ', 'علم نور ہے۔', 'SARF-MZ-CH01-L01 — پہلا سبق', 'SARF', '{glosstest-2}'),
+	    ('glosstest-2', 'مَعْرِفَة', 'پہچان، شناحت', 'کسی چیز کے ذریعے حاصل ہونے والی معرفت۔', 'cognition', 'ع-ر-ف', 'مصدر', null, null, 'SARF-MZ-CH01-L01 — پہلا سبق', 'SARF', '{glosstest-1}'),
+	    ('glosstest-3', 'قَلَب', 'دل', 'سینے کے بائیں جانب واقع عضو، طاقت کا مرکز۔', 'heart', 'ق-ل-ب', 'اسم', 'وَالْقَلْبُ يَخْدَعُ', 'اور دل دھوکہ دیتا ہے۔', 'SARF-MZ-CH01-L01 — پہلا سبق', 'FIQH', '{}')
+	  
+2026-12-07 09:03:49.799 UTC [5754] LOG:  could not receive data from client: Connection reset by peer
+2026-12-07 09:07:57.937 UTC [1157] LOG:  checkpoint starting: time
+2026-12-07 09:08:02.250 UTC [1157] LOG:  checkpoint complete: time: wrote 43 buffers (0.3%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=4.310 s, sync=0.001 s, total=4.314 s; sync files=31, longest=0.001 s, average=0.001 s; distance=128 kB, estimate=16419 kB; lsn=0/1A0B6CA0, redo lsn=0/1A0B6C48
+2026-12-07 09:12:57.345 UTC [1157] LOG:  checkpoint starting: time
+2026-12-07 09:13:00.353 UTC [1157] LOG:  checkpoint complete: time: wrote 30 buffers (0.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=3.007 s, sync=0.001 s, total=3.009 s; sync files=27, longest=0.001 s, average=0.001 s; distance=103 kB, estimate=14787 kB; lsn=0/1A0D0C00, redo lsn=0/1A0D0BA8
