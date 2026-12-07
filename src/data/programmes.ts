@@ -1,0 +1,255 @@
+import type { Programme } from "@/lib/types";
+
+const STRUCTURE_NOTE =
+  "یہ سالانہ ترتیب مجوزہ خاکہ ہے — حتمی تصدیق شدہ نصاب کی تفصیل نصابی مرحلے (مرحلۂ ۵) میں باقاعدہ جائزے کے بعد مکمل ہوگی۔";
+
+/**
+ * Four programme families, five selectable programmes. The seven-year and
+ * eight-year variants are INDEPENDENT — separate years, subjects and books
+ * (independence rule, CURRICULUM_ARCHITECTURE.md §2/Family C).
+ * Year→subject mappings below are clearly-labelled draft outlines for the
+ * design-system phase; verified mappings are populated in the curriculum phase.
+ */
+export const PROGRAMMES: readonly Programme[] = [
+  {
+    slug: "three-year",
+    family: "three-year",
+    nameUr: "تین سالہ درسِ نظامی",
+    nameEn: "Three-Year Dars-e-Nizami",
+    durationYears: 3,
+    classification: "academy-designed",
+    classificationLabelUr: "اکیڈمی کا مرتب کردہ مختصر نصاب",
+    descriptionUr:
+      "ایک مختصر لیکن منظم تعلیمی پروگرام جو بنیادی عربی علوم سے شروع ہو کر منتخب متوسط اور اعلیٰ تمہیدی مطالعے تک پہنچتا ہے۔ یہ نصاب روایتی عالمیت کے مساوی قرار نہیں دیا جاتا۔",
+    targetLearnerUr: "وہ طلبہ جو بنیادی دینی علوم کا منظم خاکہ چند سالوں میں حاصل کرنا چاہتے ہیں۔",
+    structureStatusUr: STRUCTURE_NOTE,
+    years: [
+      {
+        order: 1,
+        titleUr: "پہلا سال",
+        focusUr: "عربی زبان، صرف و نحو کی بنیاد اور قرآنی قرأت",
+        subjectSlugs: ["arabic-language", "ilm-us-sarf", "ilm-un-nahw", "quran-tajweed", "islamic-history"],
+      },
+      {
+        order: 2,
+        titleUr: "دوسرا سال",
+        focusUr: "متوسط صرف و نحو، فقہِ حنفی کا آغاز اور عقائد",
+        subjectSlugs: ["ilm-us-sarf", "ilm-un-nahw", "hanafi-fiqh", "aqeedah-kalam", "arabic-literature", "seerah"],
+      },
+      {
+        order: 3,
+        titleUr: "تیسرا سال",
+        focusUr: "اعلیٰ تمہیدی مطالعہ — اصولِ فقہ، تفسیر و حدیث کا تعارف",
+        subjectSlugs: ["hanafi-fiqh", "usul-ul-fiqh", "tafsir", "hadith", "ilm-ul-balagha", "tasawwuf-ethics"],
+      },
+    ],
+  },
+  {
+    slug: "five-year",
+    family: "five-year",
+    nameUr: "پانچ سالہ درسِ نظامی",
+    nameEn: "Five-Year Dars-e-Nizami",
+    durationYears: 5,
+    classification: "academy-designed",
+    classificationLabelUr: "اکیڈمی کا مرتب کردہ تفصیلی نصاب",
+    descriptionUr:
+      "تین سالہ پروگرام سے زیادہ گہرائی کے ساتھ منظم عربی علوم، فقہ، عقائد، تفسیر، حدیث، اصولِ فقہ اور منطق پر مشتمل پروگرام۔ نصاب میں واضح درج ہے کہ کون سے اعلیٰ مباحث شامل ہیں اور کون سے مزید تخصص طلب کرتے ہیں۔",
+    targetLearnerUr:
+      "وہ طلبہ جو نسبتاً طویل عرصے میں روایتی درسِ نظامی کے اہم علوم کی بنیاد مکمل کرنا چاہتے ہیں۔",
+    structureStatusUr: STRUCTURE_NOTE,
+    years: [
+      {
+        order: 1,
+        titleUr: "پہلا سال",
+        focusUr: "عربی و فارسی کی بنیاد، صرف و نحو کا آغاز اور تجوید",
+        subjectSlugs: ["arabic-language", "ilm-us-sarf", "ilm-un-nahw", "persian", "quran-tajweed"],
+      },
+      {
+        order: 2,
+        titleUr: "دوسرا سال",
+        focusUr: "صرف و نحو کی مضبوطی، فقہ کا آغاز اور عقائد",
+        subjectSlugs: ["ilm-us-sarf", "ilm-un-nahw", "arabic-literature", "hanafi-fiqh", "aqeedah-kalam"],
+      },
+      {
+        order: 3,
+        titleUr: "تیسرا سال",
+        focusUr: "فقہ، منطق اور سیرت و تاریخ کا تفصیلی مطالعہ",
+        subjectSlugs: ["hanafi-fiqh", "ilm-ul-mantiq", "ilm-un-nahw", "seerah", "islamic-history"],
+      },
+      {
+        order: 4,
+        titleUr: "چوتھا سال",
+        focusUr: "فقہ و اصولِ فقہ اور بلاغت کا اعلیٰ مرحلہ",
+        subjectSlugs: ["hanafi-fiqh", "usul-ul-fiqh", "ilm-ul-balagha", "tafsir", "tasawwuf-ethics"],
+      },
+      {
+        order: 5,
+        titleUr: "پانچواں سال",
+        focusUr: "حدیث، تفسیر، فرائض اور تحقیقی منہج",
+        subjectSlugs: ["hadith", "usul-ul-hadith", "tafsir", "usul-ul-tafsir", "faraid", "munazara"],
+      },
+    ],
+  },
+  {
+    slug: "seven-year",
+    family: "seven-eight-year",
+    nameUr: "سات سالہ درسِ نظامی",
+    nameEn: "Seven-Year Dars-e-Nizami",
+    durationYears: 7,
+    classification: "traditional-structure",
+    classificationLabelUr: "روایتی درسِ نظامی ڈھانچے پر مبنی (مستقل Variant 1)",
+    descriptionUr:
+      "روایتی درسِ نظامی کے ڈھانچے پر مبنی سات سالہ مستقل نصاب — سال بہ سال مقاصد، مقررہ کتابیں اور حدیث کا آخری مرحلہ شامل ہے۔ آٹھ سالہ نصاب سے مکمل طور پر الگ اور مستقل ہے۔",
+    targetLearnerUr:
+      "وہ طلبہ جو روایتی نصابی تسلسل میں، نسبتاً مختصر مدت میں عالمیت کے علوم کے خاکے پر کام کرنا چاہتے ہیں۔",
+    structureStatusUr: STRUCTURE_NOTE,
+    years: [
+      {
+        order: 1,
+        titleUr: "پہلا سال",
+        focusUr: "ابتدائی عربی و فارسی اور قرآنی بنیادیں",
+        subjectSlugs: ["arabic-language", "ilm-us-sarf", "ilm-un-nahw", "persian", "quran-tajweed"],
+      },
+      {
+        order: 2,
+        titleUr: "دوسرا سال",
+        focusUr: "صرف و نحو کا نصابی مرحلہ اور عربی ادب",
+        subjectSlugs: ["ilm-us-sarf", "ilm-un-nahw", "arabic-composition", "arabic-literature", "islamic-history"],
+      },
+      {
+        order: 3,
+        titleUr: "تیسرا سال",
+        focusUr: "نحو کی مضبوطی، فقہ کا آغاز اور عقائد",
+        subjectSlugs: ["ilm-un-nahw", "hanafi-fiqh", "aqeedah-kalam", "seerah", "tasawwuf-ethics"],
+      },
+      {
+        order: 4,
+        titleUr: "چوتھا سال",
+        focusUr: "فقہ، منطق اور اعلیٰ نحو",
+        subjectSlugs: ["hanafi-fiqh", "ilm-ul-mantiq", "ilm-un-nahw", "arabic-literature"],
+      },
+      {
+        order: 5,
+        titleUr: "پانچواں سال",
+        focusUr: "فقہ کا اعلیٰ مرحلہ، اصولِ فقہ اور بلاغت",
+        subjectSlugs: ["hanafi-fiqh", "usul-ul-fiqh", "ilm-ul-balagha", "tafsir"],
+      },
+      {
+        order: 6,
+        titleUr: "چھٹا سال",
+        focusUr: "حدیث، تفسیر اور فرائض کا مرحلہ",
+        subjectSlugs: ["hadith", "usul-ul-hadith", "tafsir", "usul-ul-tafsir", "faraid", "munazara"],
+      },
+      {
+        order: 7,
+        titleUr: "ساتواں سال (دورۂ حدیث)",
+        focusUr: "احادیثِ مبارکہ کا تفصیلی دورہ اور تحقیقی منہج",
+        subjectSlugs: ["hadith", "usul-ul-hadith", "research-methodology", "tasawwuf-ethics"],
+      },
+    ],
+  },
+  {
+    slug: "eight-year",
+    family: "seven-eight-year",
+    nameUr: "آٹھ سالہ درسِ نظامی",
+    nameEn: "Eight-Year Dars-e-Nizami",
+    durationYears: 8,
+    classification: "traditional-structure",
+    classificationLabelUr: "روایتی درسِ نظامی ڈھانچے پر مبنی (مستقل Variant 2)",
+    descriptionUr:
+      "روایتی درسِ نظامی کے ڈھانچے پر مبنی آٹھ سالہ مستقل نصاب — عربی علوم، فقہ اور کلاسیکی علوم کے لیے طویل وقت کے ساتھ اور دورۂ حدیث کا تفصیلی مرحلہ شامل ہے۔ سات سالہ نصاب سے مکمل طور پر الگ اور مستقل ہے۔",
+    targetLearnerUr:
+      "وہ طلبہ جو روایتی مکمل تسلسل میں، طویل مدت کے ساتھ کلاسیکی علوم کی گہرائی چاہتے ہیں۔",
+    structureStatusUr: STRUCTURE_NOTE,
+    years: [
+      {
+        order: 1,
+        titleUr: "پہلا سال",
+        focusUr: "عربی کی بنیاد، قرآنی علوم اور اخلاقی تربیت",
+        subjectSlugs: ["arabic-language", "quran-tajweed", "ilm-us-sarf", "islamic-history", "tasawwuf-ethics"],
+      },
+      {
+        order: 2,
+        titleUr: "دوسرا سال",
+        focusUr: "فارسی کا نصابی مرحلہ اور عربی صرف و نحو",
+        subjectSlugs: ["persian", "ilm-us-sarf", "ilm-un-nahw", "arabic-composition", "seerah"],
+      },
+      {
+        order: 3,
+        titleUr: "تیسرا سال",
+        focusUr: "صرف و نحو متوسط اور عقائدی بنیادیں",
+        subjectSlugs: ["ilm-us-sarf", "ilm-un-nahw", "arabic-literature", "aqeedah-kalam"],
+      },
+      {
+        order: 4,
+        titleUr: "چوتھا سال",
+        focusUr: "اعلیٰ نحو، فقہ کا آغاز اور منطق",
+        subjectSlugs: ["ilm-un-nahw", "hanafi-fiqh", "ilm-ul-mantiq", "arabic-literature"],
+      },
+      {
+        order: 5,
+        titleUr: "پانچواں سال",
+        focusUr: "فقہ و کلام کا تفصیلی مرحلہ",
+        subjectSlugs: ["hanafi-fiqh", "aqeedah-kalam", "ilm-ul-balagha", "usul-ul-fiqh", "islamic-history"],
+      },
+      {
+        order: 6,
+        titleUr: "چھٹا سال",
+        focusUr: "اعلیٰ فقہ، اصولِ فقہ اور فرائض",
+        subjectSlugs: ["hanafi-fiqh", "usul-ul-fiqh", "faraid", "tafsir", "munazara"],
+      },
+      {
+        order: 7,
+        titleUr: "ساتواں سال",
+        focusUr: "حدیث و اصولِ حدیث اور تفسیر کا مرحلہ",
+        subjectSlugs: ["hadith", "usul-ul-hadith", "tafsir", "usul-ul-tafsir", "research-methodology"],
+      },
+      {
+        order: 8,
+        titleUr: "آٹھواں سال (دورۂ حدیث)",
+        focusUr: "احادیثِ مبارکہ کا جامع تفصیلی دورہ اور فضیلت کے مباحث",
+        subjectSlugs: ["hadith", "usul-ul-hadith", "research-methodology", "tasawwuf-ethics"],
+      },
+    ],
+  },
+  {
+    slug: "fifteen-year",
+    family: "fifteen-year",
+    nameUr: "پندرہ سالہ درسِ نظامی",
+    nameEn: "Fifteen-Year Dars-e-Nizami",
+    durationYears: 15,
+    classification: "academy-designed",
+    classificationLabelUr: "اکیڈمی کا مرحلہ جات نصاب (تعدیب سے فضیلت تک)",
+    descriptionUr:
+      "پانچ تعلیمی مراحل (تعدیب، ابتدائی، ثانوی، عالمیت، فضیلت) پر مشتمل طویل پروگرام — ابتدائی تعلیم سے دورۂ حدیث اور تخصص تک مکمل سفر۔ حتمی سالانہ تفصیل کسی ادارے کے تصدیق شدہ نصاب سے ہی مرتب ہوگی۔",
+    targetLearnerUr:
+      "نئے طلبہ اور کم عمر طلبہ کے لیے — ابتدائی سے اعلیٰ تعلیم تک ایک ہی مسلسل نظام میں۔",
+    structureStatusUr: STRUCTURE_NOTE,
+    years: [
+      { order: 1, titleUr: "پہلا سال", stageUr: "مرحلۂ تعدیب", focusUr: "قرأت، اردو اور اسلامی تربیت کی بنیاد", subjectSlugs: ["quran-tajweed", "islamic-history", "seerah", "tasawwuf-ethics"] },
+      { order: 2, titleUr: "دوسرا سال", stageUr: "مرحلۂ تعدیب", focusUr: "قرأت و تجوید کی مضبوطی", subjectSlugs: ["quran-tajweed", "arabic-language", "islamic-history", "tasawwuf-ethics"] },
+      { order: 3, titleUr: "تیسرا سال", stageUr: "مرحلۂ تعدیب", focusUr: "عربی زبان کا آغاز اور بنیادی معلومات", subjectSlugs: ["arabic-language", "quran-tajweed", "seerah", "ilm-us-sarf"] },
+      { order: 4, titleUr: "چوتھا سال", stageUr: "مرحلۂ ابتدائی", focusUr: "عربی صرف و نحو کی بنیاد اور فارسی", subjectSlugs: ["ilm-us-sarf", "ilm-un-nahw", "persian", "arabic-literature"] },
+      { order: 5, titleUr: "پانچواں سال", stageUr: "مرحلۂ ابتدائی", focusUr: "صرف و نحو کی مضبوطی اور انشا", subjectSlugs: ["ilm-us-sarf", "ilm-un-nahw", "arabic-composition", "arabic-literature", "hanafi-fiqh"] },
+      { order: 6, titleUr: "چھٹا سال", stageUr: "مرحلۂ ابتدائی", focusUr: "فقہِ حنفی کا آغاز اور عربی ادب", subjectSlugs: ["hanafi-fiqh", "arabic-literature", "ilm-un-nahw", "persian"] },
+      { order: 7, titleUr: "ساتواں سال", stageUr: "مرحلۂ ثانوی", focusUr: "فقہ، منطق اور عقائد کا تفصیلی آغاز", subjectSlugs: ["hanafi-fiqh", "aqeedah-kalam", "ilm-ul-mantiq", "tafsir"] },
+      { order: 8, titleUr: "آٹھواں سال", stageUr: "مرحلۂ ثانوی", focusUr: "فقہ و اصولِ فقہ اور بلاغت", subjectSlugs: ["hanafi-fiqh", "usul-ul-fiqh", "ilm-ul-balagha", "seerah"] },
+      { order: 9, titleUr: "نواں سال", stageUr: "مرحلۂ ثانوی", focusUr: "اعلیٰ عربی علوم اور فرائض", subjectSlugs: ["hanafi-fiqh", "ilm-ul-balagha", "faraid", "arabic-literature", "munazara"] },
+      { order: 10, titleUr: "دسواں سال", stageUr: "مرحلۂ عالمیت", focusUr: "حدیث اور تفسیر کا نصابی مرحلہ", subjectSlugs: ["hadith", "usul-ul-hadith", "tafsir", "usul-ul-tafsir"] },
+      { order: 11, titleUr: "گیارھواں سال", stageUr: "مرحلۂ عالمیت", focusUr: "حدیث، اصولِ فقہ اور کلام کا اعلیٰ مطالعہ", subjectSlugs: ["hadith", "usul-ul-fiqh", "aqeedah-kalam", "tafsir"] },
+      { order: 12, titleUr: "بارھواں سال", stageUr: "مرحلۂ عالمیت", focusUr: "عالمیت کا تکمیلی سال اور تحقیقی منہج", subjectSlugs: ["hadith", "research-methodology", "usul-ul-hadith", "munazara"] },
+      { order: 13, titleUr: "تیرھواں سال", stageUr: "مرحلۂ فضیلت", focusUr: "دورۂ حدیث کا آغاز", subjectSlugs: ["hadith", "usul-ul-hadith", "tafsir"] },
+      { order: 14, titleUr: "چودھواں سال", stageUr: "مرحلۂ فضیلت", focusUr: "دورۂ حدیث کا تسلسل اور تخصص", subjectSlugs: ["hadith", "usul-ul-hadith", "research-methodology"] },
+      { order: 15, titleUr: "پندرھواں سال", stageUr: "مرحلۂ فضیلت", focusUr: "فضیلت کا تکمیلی سال — تحقیق و تخصص", subjectSlugs: ["hadith", "research-methodology", "tasawwuf-ethics"] },
+    ],
+  },
+];
+
+export function programmeBySlug(slug: string): Programme | undefined {
+  return PROGRAMMES.find((p) => p.slug === slug);
+}
+
+export function programmeYear(programmeSlug: string, order: number) {
+  const programme = programmeBySlug(programmeSlug);
+  return programme?.years.find((y) => y.order === order);
+}
