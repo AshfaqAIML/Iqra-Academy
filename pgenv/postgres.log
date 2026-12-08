@@ -920,37 +920,28 @@
 2026-12-07 09:13:00.353 UTC [1157] LOG:  checkpoint complete: time: wrote 30 buffers (0.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=3.007 s, sync=0.001 s, total=3.009 s; sync files=27, longest=0.001 s, average=0.001 s; distance=103 kB, estimate=14787 kB; lsn=0/1A0D0C00, redo lsn=0/1A0D0BA8
 2026-12-07 09:17:57.444 UTC [1157] LOG:  checkpoint starting: time
 2026-12-07 09:17:57.646 UTC [1157] LOG:  checkpoint complete: time: wrote 2 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.201 s, sync=0.001 s, total=0.202 s; sync files=2, longest=0.001 s, average=0.001 s; distance=8 kB, estimate=13309 kB; lsn=0/1A0D2EE0, redo lsn=0/1A0D2E88
-2026-12-08 04:03:16.098 UTC [1190] LOG:  starting PostgreSQL 19.0 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0, 64-bit
-2026-12-08 04:03:16.098 UTC [1190] LOG:  listening on IPv4 address "127.0.0.1", port 5433
-2026-12-08 04:03:16.098 UTC [1190] LOG:  listening on Unix socket "/home/z/my-project/pgenv/sock/.s.PGSQL.5433"
-2026-12-08 04:03:16.102 UTC [1195] LOG:  database system was interrupted; last known up at 2026-12-07 09:17:57 UTC
-2026-12-08 04:03:16.102 UTC [1195] LOG:  creating missing WAL directory "pg_wal/archive_status"
-2026-12-08 04:03:16.102 UTC [1195] LOG:  creating missing WAL directory "pg_wal/summaries"
-2026-12-08 04:03:16.124 UTC [1195] LOG:  database system was not properly shut down; automatic recovery in progress
-2026-12-08 04:03:16.125 UTC [1195] LOG:  redo starts at 0/1A0D2E88
-2026-12-08 04:03:16.125 UTC [1195] LOG:  invalid record length at 0/1A0D2F98: expected at least 24, got 0
-2026-12-08 04:03:16.125 UTC [1195] LOG:  redo done at 0/1A0D2F60 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
-2026-12-08 04:03:16.127 UTC [1193] LOG:  checkpoint starting: end-of-recovery fast wait
-2026-12-08 04:03:16.128 UTC [1193] LOG:  checkpoint complete: end-of-recovery fast wait: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.001 s; sync files=2, longest=0.001 s, average=0.001 s; distance=0 kB, estimate=0 kB; lsn=0/1A0D2F98, redo lsn=0/1A0D2F98
-2026-12-08 04:03:16.129 UTC [1190] LOG:  database system is ready to accept connections
-2026-12-08 04:19:45.667 UTC [1735] ERROR:  database "darsacademy_shadow" already exists
-2026-12-08 04:19:45.667 UTC [1735] STATEMENT:  CREATE DATABASE "darsacademy_shadow"
-2026-12-08 04:19:45.670 UTC [1735] LOG:  could not receive data from client: Connection reset by peer
-2026-12-08 04:20:52.701 UTC [1899] ERROR:  table "_prisma_migrations" does not exist
-2026-12-08 04:20:52.701 UTC [1899] STATEMENT:  DROP TABLE _prisma_migrations
-2026-12-08 04:20:53.205 UTC [1900] ERROR:  table "_prisma_migrations" does not exist
-2026-12-08 04:20:53.205 UTC [1900] STATEMENT:  DROP TABLE _prisma_migrations
-2026-12-08 04:23:16.465 UTC [1193] LOG:  checkpoint starting: time
-2026-12-08 04:24:17.274 UTC [1193] LOG:  checkpoint complete: time: wrote 608 buffers (3.7%), wrote 2 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=60.801 s, sync=0.003 s, total=60.810 s; sync files=868, longest=0.001 s, average=0.001 s; distance=8056 kB, estimate=8056 kB; lsn=0/1A8B1258, redo lsn=0/1A8B11C8
-2026-12-08 04:26:09.525 UTC [2114] ERROR:  column "nameen" does not exist at character 591
-2026-12-08 04:26:09.525 UTC [2114] HINT:  Perhaps you meant to reference the column "i.nameEn".
-2026-12-08 04:26:09.525 UTC [2114] STATEMENT:  SELECT p."titleUr", COUNT(mc.id) AS chapters, (SELECT COUNT(*) FROM "ProgramBookMapping" bm JOIN "ProgramSubjectMapping" m ON bm."subjectMappingId"=m.id JOIN "AcademicYear" y ON m."academicYearId"=y.id WHERE y."programId"=p.id) AS bookmaps FROM "CurriculumProgram" p LEFT JOIN "AcademicYear" y ON y."programId"=p.id LEFT JOIN "ProgramSubjectMapping" m ON m."academicYearId"=y.id LEFT JOIN "ProgramBookMapping" bm ON bm."subjectMappingId"=m.id LEFT JOIN "MappedChapter" mc ON mc."bookMappingId"=bm.id GROUP BY p.id, p."titleUr" ORDER BY p."familyKey"; SELECT "versionLabel", status, (SELECT nameEn FROM "Institution" i WHERE i.id=a."institutionId") AS inst, a."verificationStatus" FROM "CurriculumVersion" v JOIN "CurriculumAuthority" a ON a.id=v."authorityId" WHERE v."programId"=(SELECT id FROM "CurriculumProgram" WHERE "familyKey"='C' AND "variantKey"='EIGHT_YEAR');
-2026-12-08 04:26:09.528 UTC [2114] LOG:  could not receive data from client: Connection reset by peer
-2026-12-08 04:28:16.375 UTC [1193] LOG:  checkpoint starting: time
-2026-12-08 04:28:25.592 UTC [1193] LOG:  checkpoint complete: time: wrote 92 buffers (0.6%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=9.217 s, sync=0.001 s, total=9.218 s; sync files=54, longest=0.001 s, average=0.000 s; distance=619 kB, estimate=7312 kB; lsn=0/1A94BEE8, redo lsn=0/1A94BE58
-2026-12-08 04:33:16.681 UTC [1193] LOG:  checkpoint starting: time
-2026-12-08 04:33:17.283 UTC [1193] LOG:  checkpoint complete: time: wrote 6 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.602 s, sync=0.001 s, total=0.603 s; sync files=3, longest=0.001 s, average=0.001 s; distance=41 kB, estimate=6585 kB; lsn=0/1A956658, redo lsn=0/1A956600
-2026-12-08 04:43:16.476 UTC [1193] LOG:  checkpoint starting: time
-2026-12-08 04:43:17.886 UTC [1193] LOG:  checkpoint complete: time: wrote 14 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.407 s, sync=0.001 s, total=1.411 s; sync files=15, longest=0.001 s, average=0.001 s; distance=65 kB, estimate=5933 kB; lsn=0/1A966CE0, redo lsn=0/1A966C88
-2026-12-08 04:48:16.968 UTC [1193] LOG:  checkpoint starting: time
-2026-12-08 04:48:17.069 UTC [1193] LOG:  checkpoint complete: time: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.101 s, sync=0.001 s, total=0.102 s; sync files=1, longest=0.001 s, average=0.001 s; distance=1 kB, estimate=5340 kB; lsn=0/1A9670F0, redo lsn=0/1A967098
+2026-12-08 04:50:44.438 UTC [5588] LOG:  starting PostgreSQL 19.0 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0, 64-bit
+2026-12-08 04:50:44.438 UTC [5588] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-12-08 04:50:44.439 UTC [5588] LOG:  listening on Unix socket "/home/z/my-project/pgenv/sock/.s.PGSQL.5433"
+2026-12-08 04:50:44.441 UTC [5593] LOG:  database system was interrupted; last known up at 2026-12-07 09:17:57 UTC
+2026-12-08 04:50:44.464 UTC [5593] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-08 04:50:44.466 UTC [5593] LOG:  redo starts at 0/1A0D2E88
+2026-12-08 04:50:44.466 UTC [5593] LOG:  invalid record length at 0/1A0D2F98: expected at least 24, got 0
+2026-12-08 04:50:44.466 UTC [5593] LOG:  redo done at 0/1A0D2F60 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-08 04:50:44.467 UTC [5591] LOG:  checkpoint starting: end-of-recovery fast wait
+2026-12-08 04:50:44.468 UTC [5591] LOG:  checkpoint complete: end-of-recovery fast wait: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.001 s; sync files=2, longest=0.001 s, average=0.001 s; distance=0 kB, estimate=0 kB; lsn=0/1A0D2F98, redo lsn=0/1A0D2F98
+2026-12-08 04:50:44.469 UTC [5588] LOG:  database system is ready to accept connections
+2026-12-08 04:50:46.605 UTC [5607] ERROR:  column "coveredScopeUr" does not exist at character 157
+2026-12-08 04:50:46.605 UTC [5607] STATEMENT:  
+	  SELECT "familyKey", "variantKey", covered IS NOT NULL AS has_covered, notcovered IS NOT NULL AS has_notcovered
+	  FROM (SELECT "familyKey", "variantKey", "coveredScopeUr" AS covered, "notCoveredUr" AS notcovered FROM "CurriculumProgram") t
+	  ORDER BY "familyKey", "variantKey";
+2026-12-08 04:50:46.609 UTC [5607] LOG:  could not receive data from client: Connection reset by peer
+2026-12-08 04:51:20.403 UTC [5772] WARNING:  page is not marked all-visible but visibility map bit is set
+2026-12-08 04:51:20.403 UTC [5772] CONTEXT:  relation "BookChapter", page 0
+2026-12-08 04:51:20.403 UTC [5772] WARNING:  page is not marked all-visible but visibility map bit is set
+2026-12-08 04:51:20.403 UTC [5772] CONTEXT:  relation "BookChapter", page 1
+2026-12-08 04:51:20.405 UTC [5772] WARNING:  page is not marked all-visible but visibility map bit is set
+2026-12-08 04:51:20.405 UTC [5772] CONTEXT:  relation "BookChapter", page 2
+2026-12-08 04:51:20.406 UTC [5772] WARNING:  page is not marked all-visible but visibility map bit is set
+2026-12-08 04:51:20.406 UTC [5772] CONTEXT:  relation "BookChapter", page 3
