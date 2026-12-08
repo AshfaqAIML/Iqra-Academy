@@ -27,6 +27,11 @@
     "hoursCount": "{count} hours",
     "booksSuffix": "… ({count} books)",
     "fullDocument": "Full curriculum document for {title}",
-    "disclaimer": "All yearly outlines are currently proposed (Academy-designed) — the official classification verification of the fifteen-year curriculum published by Al-Jamiatul Ashrafiya is research in progress, and after verification the institutional version will be determined separately. No programme is called complete before a full curriculum review."
+    "disclaimer": "All yearly outlines are currently proposed (Academy-designed) — the official classification verification of the fifteen-year curriculum published by Al-Jamiatul Ashrafiya is research in progress, and after verification the institutional version will be determined separately. No programme is called complete before a full curriculum review.",
+    "rowCoveredScope": "Scope — covered",
+    "rowNotCovered": "Scope — not covered",
+    "rowChapterCoverage": "Chapter-level mapping",
+    "chaptersCount": "{mapped} mapped chapters (across {books} books)",
+    "rowInstitutionalReferences": "Institutional references"
   }
 }

@@ -42,6 +42,10 @@ export interface ProgrammeSpec {
   entryRequirementsUr: string;
   depthOfStudyUr: string;
   completionRequirementsUr: string;
+  /** Prompt 11 §6 — exactly what this pathway's syllabus covers. */
+  coveredScopeUr?: string;
+  /** Prompt 11 §6 — exactly what this pathway does NOT cover. */
+  notCoveredUr?: string;
   years: YearSpec[];
 }
 

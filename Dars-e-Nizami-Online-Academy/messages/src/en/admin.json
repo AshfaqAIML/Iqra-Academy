@@ -218,7 +218,9 @@
       "totalHours": "Total hours",
       "version": "Version",
       "authority": "Curriculum type",
-      "verification": "Verification status"
+      "verification": "Verification status",
+      "mappedChapters": "Chapter mapping",
+      "institutionalReferences": "Institutional references"
     },
     "manage": "Manage curriculum",
     "sources": {
@@ -269,7 +271,11 @@
         "scope": "Scope of study",
         "prereqSubject": "Subject (to which the prerequisite applies)",
         "prereqPrerequisite": "Prerequisite subject",
-        "note": "Note"
+        "note": "Note",
+        "chapters": "Book chapters — select coverage (optional):",
+        "chaptersSelected": "{count} selected",
+        "chaptersPolicy": "Lessons policy for the selected chapters (optional)",
+        "chaptersLoading": "Loading chapters…"
       },
       "buttons": {
         "createStage": "Create stage",
@@ -303,7 +309,8 @@
       "objectivesShort": "Objectives",
       "hours": "Hours",
       "assessment": "Assessment"
-    }
+    },
+    "mappedChaptersValue": "{mapped} chapters ({books} books)"
   },
   "lessons": {
     "title": "Lessons management",

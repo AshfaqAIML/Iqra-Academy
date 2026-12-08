@@ -254,7 +254,9 @@
         "totalHours": "مجموعی گھنٹے",
         "version": "ورژن",
         "authority": "نصابی نوعیت",
-        "verification": "تصدیقی حالت"
+        "verification": "تصدیقی حالت",
+        "mappedChapters": "باب وار نقشہ",
+        "institutionalReferences": "ادارہ جاتی حوالے"
       },
       "manage": "نصاب منتظم کریں",
       "sources": {
@@ -305,7 +307,11 @@
           "scope": "دائرہ مطالعہ",
           "prereqSubject": "علم (جس کی شرط لگانی ہے)",
           "prereqPrerequisite": "پیش نصابی علم",
-          "note": "نوٹ"
+          "note": "نوٹ",
+          "chapters": "کتاب کے ابواب — منتخب کریں (اختیاری):",
+          "chaptersSelected": "{count} منتخب",
+          "chaptersPolicy": "اسباب کی تدریسی پالیسی (اختیاری)",
+          "chaptersLoading": "ابواب لوڈ ہو رہے ہیں…"
         },
         "buttons": {
           "createStage": "مرحلہ بنائیے",
@@ -339,7 +345,8 @@
         "objectivesShort": "مقاصد",
         "hours": "گھنٹے",
         "assessment": "جانچ"
-      }
+      },
+      "mappedChaptersValue": "{mapped} ابواب ({books} کتب)"
     },
     "lessons": {
       "title": "اسباق کا انتظام",
@@ -1432,7 +1439,12 @@
       "hoursCount": "{count} گھنٹے",
       "booksSuffix": "… ({count} کتابیں)",
       "fullDocument": "{title} کی مکمل نصابی دستاویز",
-      "disclaimer": "تمام سالانہ نقشے فی الحال مجوزہ (Academy-designed) ہیں — الجامعۃ الاشرفیہ کے شائع کردہ پندرہ سالہ نصاب کی سرکاری تصدیقِ نوعیت «تحقیق جاری» پر ہے، اور تصدیق کے بعد ادارہ جاتی نسخہ الگ سے متعین ہوگا۔ کوئی بھی پروگرام مکملِ نصابِ جائزہ سے پہلے «مکمل» قرار نہیں دیا جاتا۔"
+      "disclaimer": "تمام سالانہ نقشے فی الحال مجوزہ (Academy-designed) ہیں — الجامعۃ الاشرفیہ کے شائع کردہ پندرہ سالہ نصاب کی سرکاری تصدیقِ نوعیت «تحقیق جاری» پر ہے، اور تصدیق کے بعد ادارہ جاتی نسخہ الگ سے متعین ہوگا۔ کوئی بھی پروگرام مکملِ نصابِ جائزہ سے پہلے «مکمل» قرار نہیں دیا جاتا۔",
+      "rowCoveredScope": "دائرۂ نصاب — شامل",
+      "rowNotCovered": "دائرۂ نصاب — شامل نہیں",
+      "rowChapterCoverage": "باب وار نقشہ",
+      "chaptersCount": "{mapped} منتخب ابواب ({books} کتب میں سے)",
+      "rowInstitutionalReferences": "ادارہ جاتی حوالے"
     }
   },
   "errors": {
@@ -2104,7 +2116,9 @@
       "yearNavLabel": "سال کی گردش",
       "previousYear": "پچھلا سال",
       "nextYear": "اگلا سال",
-      "lastYearNote": "یہ آخری سال ہے — تکمیل کے بعد نصابی سلسلہ مکمل ہوتا ہے"
+      "lastYearNote": "یہ آخری سال ہے — تکمیل کے بعد نصابی سلسلہ مکمل ہوتا ہے",
+      "chaptersCovered": "نصابی ابواب کی فہرست ({count})",
+      "editionLabel": "تصدیق شدہ ایڈیشن"
     },
     "curriculum": {
       "notFoundTitle": "نصابی دستاویز موجود نہیں",
@@ -2124,7 +2138,14 @@
       "tableObjectives": "مقاصد",
       "tableHours": "گھنٹے",
       "tableCaption": "{title} کے علوم، مقاصد، کتابیں اور اوقات",
-      "bottomNote": "یہ دستاویز اکیڈمی کے نظام سے متعین ہو کر بنائی جاتی ہے — حتمی جائزے کے بعد درجہ بدل سکتا ہے، مگر بغیر جائزہ کوئی سال «مکمل» نہیں کہلاتا۔"
+      "bottomNote": "یہ دستاویز اکیڈمی کے نظام سے متعین ہو کر بنائی جاتی ہے — حتمی جائزے کے بعد درجہ بدل سکتا ہے، مگر بغیر جائزہ کوئی سال «مکمل» نہیں کہلاتا۔",
+      "chaptersCovered": "نصابی ابواب کی فہرست ({count})",
+      "editionLabel": "تصدیق شدہ ایڈیشن",
+      "coveredScopeTitle": "اس نصاب میں شامل",
+      "notCoveredTitle": "اس نصاب میں شامل نہیں",
+      "institutionalReferencesTitle": "ادارہ جاتی حوالہ نصابی ریکارڈ",
+      "institutionalReferencesNote": "یہ ریکارڈ متعلقہ اداروں کے اپنے سرکاری نصاب کی دستاویزات ہیں — اکیڈمی کے مجوزہ خاکے سے الگ اور مستقل رکھے گئے ہیں۔",
+      "referenceStructureSummary": "سرکاری نصابی ڈھانچہ (تفصیل)"
     },
     "selector": {
       "programme": "نصابی پروگرام",

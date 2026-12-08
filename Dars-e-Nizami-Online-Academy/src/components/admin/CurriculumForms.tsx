@@ -88,6 +88,13 @@ export function CurriculumForms({
     assessmentRequirementsUr: "",
   });
   const [bookMap, setBookMap] = useState({ mappingId: "", bookId: "", scopeUr: "مکمل کتاب" });
+  // Prompt 11 — mapping-owned chapter coverage (loaded per selected book).
+  const [bookChapters, setBookChapters] = useState<
+    { id: string; orderIndex: number; titleAr?: string | null; titleUr: string }[]
+  >([]);
+  const [selectedChapters, setSelectedChapters] = useState<string[]>([]);
+  const [lessonsPolicy, setLessonsPolicy] = useState("");
+  const [chaptersBusy, setChaptersBusy] = useState(false);
   const [prereq, setPrereq] = useState({ mappingId: "", prerequisiteMappingId: "", noteUr: "" });
 
   const allMappings = years.flatMap((y) =>
@@ -452,7 +459,13 @@ export function CurriculumForms({
             call(
               "/api/admin/curriculum/mappings/book",
               "POST",
-              { subjectMappingId: bookMap.mappingId, bookId: bookMap.bookId, objectivesUr: bookMap.scopeUr },
+              {
+                subjectMappingId: bookMap.mappingId,
+                bookId: bookMap.bookId,
+                objectivesUr: bookMap.scopeUr,
+                chapterIds: selectedChapters,
+                ...(lessonsPolicy ? { lessonsPolicyUr: lessonsPolicy } : {}),
+              },
               t("success.book"),
             );
           }}
@@ -479,7 +492,21 @@ export function CurriculumForms({
               required
               className={input}
               value={bookMap.bookId}
-              onChange={(e) => setBookMap((b) => ({ ...b, bookId: e.target.value }))}
+              onChange={(e) => {
+                const bookId = e.target.value;
+                setBookMap((b) => ({ ...b, bookId }));
+                setSelectedChapters([]);
+                setBookChapters([]);
+                if (!bookId) return;
+                setChaptersBusy(true);
+                fetch(`/api/admin/books?bookId=${bookId}`)
+                  .then((r) => r.json())
+                  .then((data) => {
+                    if (data.ok && data.data?.chapters) setBookChapters(data.data.chapters);
+                  })
+                  .catch(() => undefined)
+                  .finally(() => setChaptersBusy(false));
+              }}
             >
               <option value="">{tCommon("selectPrompt")}</option>
               {books.map((b) => (
@@ -499,6 +526,51 @@ export function CurriculumForms({
               onChange={(e) => setBookMap((b) => ({ ...b, scopeUr: e.target.value }))}
             />
           </label>
+          {bookChapters.length > 0 && (
+            <div className="md:col-span-3">
+              <p className="text-sm font-bold text-ink">
+                {t("fields.chapters")}{" "}
+                <span className="font-normal text-ink-muted">
+                  ({t("fields.chaptersSelected", { count: selectedChapters.length })})
+                </span>
+              </p>
+              <ul className="mt-2 grid max-h-56 gap-1 overflow-y-auto rounded-md border border-line bg-surface-raised p-2 md:grid-cols-2">
+                {bookChapters.map((c) => (
+                  <li key={c.id}>
+                    <label className="flex items-start gap-2 text-sm leading-6">
+                      <input
+                        type="checkbox"
+                        className="mt-1.5"
+                        checked={selectedChapters.includes(c.id)}
+                        onChange={(e) =>
+                          setSelectedChapters((list) =>
+                            e.target.checked
+                              ? [...list, c.id]
+                              : list.filter((id) => id !== c.id),
+                          )
+                        }
+                      />
+                      <span className="font-urdu" dir="rtl" lang="ur">
+                        {c.titleAr ? `${c.orderIndex}. ${c.titleAr} — ${c.titleUr}` : `${c.orderIndex}. ${c.titleUr}`}
+                      </span>
+                    </label>
+                  </li>
+                ))}
+              </ul>
+              <label className="mt-2 block space-y-1 md:w-2/3">
+                <span className={label}>{t("fields.chaptersPolicy")}</span>
+                <input
+                  dir="rtl"
+                  lang="ur"
+                  className={urduInput}
+                  value={lessonsPolicy}
+                  placeholder="مثلاً: منتخب ابواب — عبادات کا پہلا سلسلہ"
+                  onChange={(e) => setLessonsPolicy(e.target.value)}
+                />
+              </label>
+            </div>
+          )}
+          {chaptersBusy && <p className="md:col-span-3 text-xs text-ink-muted">{t("fields.chaptersLoading")}</p>}
           <div className="md:col-span-3">
             <button disabled={busy} className="rounded-md bg-primary px-5 py-2 font-bold text-on-primary hover:bg-primary-soft disabled:opacity-50">
               {t("buttons.assignBook")}

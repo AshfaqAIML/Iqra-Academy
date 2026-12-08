@@ -218,7 +218,9 @@
       "totalHours": "مجموعی گھنٹے",
       "version": "ورژن",
       "authority": "نصابی نوعیت",
-      "verification": "تصدیقی حالت"
+      "verification": "تصدیقی حالت",
+      "mappedChapters": "باب وار نقشہ",
+      "institutionalReferences": "ادارہ جاتی حوالے"
     },
     "manage": "نصاب منتظم کریں",
     "sources": {
@@ -269,7 +271,11 @@
         "scope": "دائرہ مطالعہ",
         "prereqSubject": "علم (جس کی شرط لگانی ہے)",
         "prereqPrerequisite": "پیش نصابی علم",
-        "note": "نوٹ"
+        "note": "نوٹ",
+        "chapters": "کتاب کے ابواب — منتخب کریں (اختیاری):",
+        "chaptersSelected": "{count} منتخب",
+        "chaptersPolicy": "اسباب کی تدریسی پالیسی (اختیاری)",
+        "chaptersLoading": "ابواب لوڈ ہو رہے ہیں…"
       },
       "buttons": {
         "createStage": "مرحلہ بنائیے",
@@ -303,7 +309,8 @@
       "objectivesShort": "مقاصد",
       "hours": "گھنٹے",
       "assessment": "جانچ"
-    }
+    },
+    "mappedChaptersValue": "{mapped} ابواب ({books} کتب)"
   },
   "lessons": {
     "title": "اسباق کا انتظام",

@@ -79,6 +79,56 @@ export default async function ComparePage({ params }: PageProps) {
       render: (p: Row) => (p.depthOfStudyUr ? <Urdu text={p.depthOfStudyUr} /> : "—"),
     },
     {
+      // Prompt 11 §6 — exact coverage statement of each pathway.
+      key: "coveredScope",
+      label: t("compare.rowCoveredScope"),
+      render: (p: Row) => (p.coveredScopeUr ? <Urdu text={p.coveredScopeUr} /> : "—"),
+    },
+    {
+      key: "notCovered",
+      label: t("compare.rowNotCovered"),
+      render: (p: Row) => (p.notCoveredUr ? <Urdu text={p.notCoveredUr} /> : "—"),
+    },
+    {
+      // Prompt 11 §5 — chapter-level mapping depth.
+      key: "chapters",
+      label: t("compare.rowChapterCoverage"),
+      render: (p: Row) => (
+        <span className="tabular-nums">
+          {t("compare.chaptersCount", {
+            mapped: p.mappedChapterCount,
+            books: p.booksWithChapterCoverage,
+          })}
+        </span>
+      ),
+    },
+    {
+      // Prompt 11 §4 — institution-specific reference records.
+      key: "references",
+      label: t("compare.rowInstitutionalReferences"),
+      render: (p: Row) =>
+        p.institutionalReferences.length > 0 ? (
+          <ul className="space-y-1">
+            {p.institutionalReferences.map((r) => (
+              <li key={r.versionLabel}>
+                <Urdu text={r.institutionUr} />
+                {r.verificationStatus === "VERIFIED" ? (
+                  <span className="ms-1.5 rounded-full border border-accent/50 px-2 py-0.5 text-xs text-accent">
+                    {tP("verificationVerified")}
+                  </span>
+                ) : (
+                  <span className="ms-1.5 rounded-full border border-warning/50 px-2 py-0.5 text-xs text-warning">
+                    {tP("verificationResearching")}
+                  </span>
+                )}
+              </li>
+            ))}
+          </ul>
+        ) : (
+          "—"
+        ),
+    },
+    {
       // Exam-structure prose — scholarly content, kept in Urdu (guide §5).
       key: "exams",
       label: t("compare.rowExams"),

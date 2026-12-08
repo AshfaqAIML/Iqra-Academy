@@ -67,6 +67,11 @@ export default async function ProgrammeCurriculumPage({ params }: Props) {
   if (!programme) notFound();
   const validation = await getProgrammeValidation(slug);
   const authority = validation?.versions.find((v) => v.status === "ACTIVE")?.authority;
+  // Prompt 11 §4 — institution-specific reference versions (never mixed with
+  // the Academy teaching version; DRAFT records cite their own institution).
+  const institutionalVersions = (validation?.versions ?? []).filter(
+    (v) => v.status !== "ACTIVE" && v.authority?.institution,
+  );
   const title = pickTitle(locale, programme);
 
   // full detail for every year (objectives, mappings with books and prereqs)
@@ -129,6 +134,29 @@ export default async function ProgrammeCurriculumPage({ params }: Props) {
             <p className="font-urdu mt-1 text-base leading-8" dir="rtl" lang="ur">
               {programme.entryRequirementsUr}
             </p>
+          </section>
+        )}
+
+        {(programme.coveredScopeUr || programme.notCoveredUr) && (
+          <section className="mb-6 grid gap-4 md:grid-cols-2">
+            {programme.coveredScopeUr && (
+              <div className="rounded-lg border border-line bg-surface-raised px-5 py-4 shadow-card">
+                <h2 className="text-lg font-bold text-primary">{t("curriculum.coveredScopeTitle")}</h2>
+                <OriginalUrduNote show={locale === "en"} text={tCommon("originalUrduContent")} />
+                <p className="font-urdu mt-1 text-sm leading-7" dir="rtl" lang="ur">
+                  {programme.coveredScopeUr}
+                </p>
+              </div>
+            )}
+            {programme.notCoveredUr && (
+              <div className="rounded-lg border border-line bg-surface-raised px-5 py-4 shadow-card">
+                <h2 className="text-lg font-bold text-primary">{t("curriculum.notCoveredTitle")}</h2>
+                <OriginalUrduNote show={locale === "en"} text={tCommon("originalUrduContent")} />
+                <p className="font-urdu mt-1 text-sm leading-7" dir="rtl" lang="ur">
+                  {programme.notCoveredUr}
+                </p>
+              </div>
+            )}
           </section>
         )}
 
@@ -224,7 +252,7 @@ export default async function ProgrammeCurriculumPage({ params }: Props) {
                           </td>
                           <td className="px-3 py-2.5 leading-7">
                             {m.bookMappings.length > 0 ? (
-                              <ul className="space-y-1">
+                              <ul className="space-y-1.5">
                                 {m.bookMappings.map((b) => (
                                   <li key={b.id}>
                                     <span aria-hidden className="rtl:hidden">→ </span>
@@ -238,6 +266,40 @@ export default async function ProgrammeCurriculumPage({ params }: Props) {
                                     {b.objectivesUr ? (
                                       <span className="font-urdu" dir="rtl" lang="ur"> ({b.objectivesUr})</span>
                                     ) : ""}
+                                    {b.chapters.length > 0 && (
+                                      <details className="mt-1 rounded-md bg-surface-alt/60 px-2.5 py-1.5">
+                                        <summary className="cursor-pointer text-xs font-bold text-primary">
+                                          {t("curriculum.chaptersCovered", { count: b.chapters.length })}
+                                        </summary>
+                                        <ol className="mt-1 list-decimal space-y-0.5 ps-4 text-xs leading-6">
+                                          {b.chapters.map((c) => (
+                                            <li key={c.id}>
+                                              {c.bookChapter.titleAr && (
+                                                <span className="font-urdu" dir="rtl" lang="ar">
+                                                  {c.bookChapter.titleAr}
+                                                </span>
+                                              )}{" "}
+                                              <span className="font-urdu text-ink-muted" dir="rtl" lang="ur">
+                                                — {c.bookChapter.titleUr}
+                                              </span>
+                                            </li>
+                                          ))}
+                                        </ol>
+                                        {b.chapters[0]?.lessonsPolicyUr && (
+                                          <p className="font-urdu mt-1.5 text-xs leading-6 text-ink" dir="rtl" lang="ur">
+                                            {b.chapters[0].lessonsPolicyUr}
+                                          </p>
+                                        )}
+                                      </details>
+                                    )}
+                                    {b.book.editions.length > 0 && (
+                                      <p className="mt-0.5 text-xs text-ink-muted">
+                                        {t("curriculum.editionLabel")}:{" "}
+                                        <Urdu
+                                          text={`${b.book.editions[0].publisher?.nameUr ?? ""} — ${b.book.editions[0].editionLabel}`}
+                                        />
+                                      </p>
+                                    )}
                                   </li>
                                 ))}
                               </ul>
@@ -295,6 +357,59 @@ export default async function ProgrammeCurriculumPage({ params }: Props) {
             <p className="font-urdu mt-1 text-base leading-8" dir="rtl" lang="ur">
               {programme.completionRequirementsUr}
             </p>
+          </section>
+        )}
+
+        {/* Institution-specific reference versions (Prompt 11 §4) — kept
+            strictly separate from the Academy teaching version above. */}
+        {institutionalVersions.length > 0 && (
+          <section className="mt-6 rounded-lg border border-accent/40 bg-accent/5 px-5 py-4 text-sm leading-7">
+            <h2 className="text-base font-bold text-primary">{t("curriculum.institutionalReferencesTitle")}</h2>
+            <p className="mt-0.5 text-xs text-ink-muted">{t("curriculum.institutionalReferencesNote")}</p>
+            <ul className="mt-2 space-y-3">
+              {institutionalVersions.map((v) => (
+                <li key={v.id} className="rounded-md bg-surface-raised px-3 py-2.5">
+                  <p className="font-bold text-ink">
+                    <Urdu text={v.versionLabel} />
+                    {v.authority?.institution && (
+                      <span className="ms-2 rounded-full border border-accent/50 px-2 py-0.5 text-xs text-accent">
+                        {v.authority.verificationStatus === "VERIFIED"
+                          ? t("verificationVerified")
+                          : t("verificationResearching")}
+                      </span>
+                    )}
+                  </p>
+                  {v.authority?.institution && (
+                    <p className="mt-0.5 text-xs text-ink-muted">
+                      {pickName(locale, { nameUr: v.authority.institution.nameUr, nameEn: v.authority.institution.nameEn })}
+                      {v.authority.sourceUrl && (
+                        <>
+                          {" · "}
+                          <a
+                            href={v.authority.sourceUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="font-bold text-accent hover:underline"
+                          >
+                            {t("sourceLabel")}
+                          </a>
+                        </>
+                      )}
+                    </p>
+                  )}
+                  {v.notesUr && (
+                    <details className="mt-1">
+                      <summary className="cursor-pointer text-xs font-bold text-primary">
+                        {t("curriculum.referenceStructureSummary")}
+                      </summary>
+                      <p className="font-urdu mt-1 text-xs leading-7 text-ink" dir="rtl" lang="ur">
+                        {v.notesUr}
+                      </p>
+                    </details>
+                  )}
+                </li>
+              ))}
+            </ul>
           </section>
         )}
 

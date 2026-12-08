@@ -100,6 +100,28 @@ export default async function AdminCurriculumPage({ params }: PageProps) {
                     <dd className="tabular-nums">{p.subjectCount}</dd>
                     <dt className="text-ink-muted">{t("fields.prescribedBooks")}</dt>
                     <dd className="tabular-nums">{p.bookCount}</dd>
+                    <dt className="text-ink-muted">{t("fields.mappedChapters")}</dt>
+                    <dd className="tabular-nums">
+                      {t("mappedChaptersValue", {
+                        mapped: p.mappedChapterCount,
+                        books: p.booksWithChapterCoverage,
+                      })}
+                    </dd>
+                    {p.institutionalReferences.length > 0 && (
+                      <>
+                        <dt className="text-ink-muted">{t("fields.institutionalReferences")}</dt>
+                        <dd>
+                          {p.institutionalReferences.map((r) => (
+                            <span
+                              key={r.versionLabel}
+                              className="me-1 rounded-full bg-accent/10 px-2 py-0.5 text-xs text-accent"
+                            >
+                              {locale === "en" ? r.institutionEn : r.institutionUr}
+                            </span>
+                          ))}
+                        </dd>
+                      </>
+                    )}
                     <dt className="text-ink-muted">{t("fields.totalHours")}</dt>
                     <dd className="tabular-nums">{p.totalHours}</dd>
                     <dt className="text-ink-muted">{t("fields.version")}</dt>

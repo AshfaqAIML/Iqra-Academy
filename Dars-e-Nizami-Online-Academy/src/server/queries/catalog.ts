@@ -399,7 +399,26 @@ export async function getYearDetail(slug: string, yearNumber: number) {
         },
       },
       bookMappings: {
-        include: { book: { include: { author: { select: { nameUr: true } } } } },
+        // Prompt 11 — chapter coverage + verified edition provenance
+        include: {
+          book: {
+            include: {
+              author: { select: { nameUr: true } },
+              editions: {
+                include: { publisher: { select: { nameUr: true, nameEn: true } } },
+                orderBy: { createdAt: "asc" },
+              },
+            },
+          },
+          chapters: {
+            include: {
+              bookChapter: {
+                select: { orderIndex: true, titleAr: true, titleUr: true },
+              },
+            },
+            orderBy: { orderIndex: "asc" },
+          },
+        },
         orderBy: { orderIndex: "asc" },
       },
     },
@@ -429,7 +448,8 @@ export async function getProgrammeValidation(slug: string) {
   return programme ?? null;
 }
 
-/** Comparison rows for all programmes (Prompt 5 §Curriculum comparison). */
+/** Comparison rows for all programmes (Prompt 5 §Curriculum comparison,
+ *  extended in Prompt 11 with chapter coverage + edition + reference stats). */
 export async function listProgrammeComparison() {
   "use cache";
   cacheLife("hours");
@@ -442,11 +462,20 @@ export async function listProgrammeComparison() {
           mappings: {
             include: {
               subject: { select: { nameUr: true, nameEn: true, slug: true } },
-              bookMappings: { include: { book: { select: { slug: true, titleUr: true, titleEn: true } } } },
+              bookMappings: {
+                include: {
+                  book: { select: { slug: true, titleUr: true, titleEn: true } },
+                  _count: { select: { chapters: true } },
+                },
+              },
             },
           },
         },
         orderBy: { yearNumber: "asc" },
+      },
+      versions: {
+        include: { authority: { include: { institution: true } } },
+        orderBy: { createdAt: "asc" },
       },
     },
     orderBy: [{ familyKey: "asc" }, { variantKey: "asc" }],
@@ -457,6 +486,10 @@ export async function listProgrammeComparison() {
         p.years.flatMap((y) => y.mappings.flatMap((m) => m.bookMappings.map((b) => [b.book.slug, b.book.titleUr]))),
       ).entries(),
     ];
+    const bookMappings = p.years.flatMap((y) => y.mappings.flatMap((m) => m.bookMappings));
+    const referenceVersions = p.versions.filter(
+      (v) => v.status !== "ACTIVE" && v.authority?.institution,
+    );
     return {
       id: p.id,
       slug: programmeSlug(p.familyKey, p.variantKey),
@@ -467,6 +500,8 @@ export async function listProgrammeComparison() {
       recognitionStatusEn: p.recognitionStatusEn,
       entryRequirementsUr: p.entryRequirementsUr,
       depthOfStudyUr: p.depthOfStudyUr,
+      coveredScopeUr: p.coveredScopeUr,
+      notCoveredUr: p.notCoveredUr,
       completionRequirementsUr: p.completionRequirementsUr,
       yearsCount: p.years.length,
       subjectCount: new Set(p.years.flatMap((y) => y.mappings.map((m) => m.subject.slug))).size,
@@ -476,6 +511,15 @@ export async function listProgrammeComparison() {
       totalHours: p.years.reduce((n, y) => n + (y.totalLearningHours ?? 0), 0),
       dauraYears: p.years.filter((y) => (y.objectivesUr ?? "").includes("دورۂ حدیث")).map((y) => y.yearNumber),
       hasStages: p.years.some((y) => y.stageId) ? true : false,
+      // Prompt 11 — mapping depth stats
+      mappedChapterCount: bookMappings.reduce((n, b) => n + b._count.chapters, 0),
+      booksWithChapterCoverage: bookMappings.filter((b) => b._count.chapters > 0).length,
+      institutionalReferences: referenceVersions.map((v) => ({
+        versionLabel: v.versionLabel,
+        institutionUr: v.authority!.institution!.nameUr,
+        institutionEn: v.authority!.institution!.nameEn,
+        verificationStatus: v.authority!.verificationStatus,
+      })),
     };
   });
 }

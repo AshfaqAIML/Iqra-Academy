@@ -228,3 +228,22 @@ Three independent dimensions are tracked and reported per programme:
 
 Completion statistics use **actual database figures** and are never inflated; unreviewed or
 incomplete material is never marked complete (Prompt 13, Part 9).
+
+### Prompt 11 audit figures (2026-12-08, real DB counts)
+
+- Mappings: 173 subject mappings / 160 book mappings / 123 prerequisites (Prompt 5) —
+  unchanged and preserved.
+- **Chapter coverage: 174 BookChapter inventory rows** (Quduri 60, Hidayah 56,
+  Muwatta Malik 33, Mishkat 22, Mizan al-Sarf 3) and **225 MappedChapter rows**
+  (3Y=2, 5Y=28, 7Y=61, 8Y=86, 15Y=48) — only source-verified structures carry
+  inventories; ~45 other mapped books remain on honest prose scope (pending).
+- **Verified editions: 2** (Al-Hidayah — Maktabat al-Bushra 1432 AH/2011, 8 vols;
+  Muwatta Imam Malik — Bushra, 3 vols); all 89 of their chapter rows link
+  `verifiedSourceEditionId`. Remaining books record the transmitted text pending
+  edition verification.
+- Institutions: 2 (Tanzeem-ul-Madaris — VERIFIED board reference; Al-Jamiatul
+  Ashrafia — 15-year claim verified, full structure RESEARCHING) with separate
+  authority records; 6 authorities, 6 curriculum versions (incl. the Tanzeem
+  institution-specific DRAFT reference on the eight-year programme).
+- Academic review: **not yet performed** — no programme is marked complete
+  before it (§9).

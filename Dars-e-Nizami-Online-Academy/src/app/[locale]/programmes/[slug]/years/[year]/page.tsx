@@ -197,6 +197,40 @@ export default async function YearPage({ params }: Props) {
                         {b.objectivesUr ? (
                           <Urdu className="text-ink-muted" text={` · ${b.objectivesUr}`} />
                         ) : ""}
+                        {b.chapters.length > 0 && (
+                          <details className="mt-1 rounded-md bg-surface-alt/60 px-2.5 py-1.5">
+                            <summary className="cursor-pointer text-xs font-bold text-primary">
+                              {t("year.chaptersCovered", { count: b.chapters.length })}
+                            </summary>
+                            <ol className="mt-1 list-decimal space-y-0.5 ps-4 text-xs leading-6">
+                              {b.chapters.map((c) => (
+                                <li key={c.id}>
+                                  {c.bookChapter.titleAr && (
+                                    <span className="font-urdu" dir="rtl" lang="ar">
+                                      {c.bookChapter.titleAr}
+                                    </span>
+                                  )}{" "}
+                                  <span className="font-urdu text-ink-muted" dir="rtl" lang="ur">
+                                    — {c.bookChapter.titleUr}
+                                  </span>
+                                </li>
+                              ))}
+                            </ol>
+                            {b.chapters[0]?.lessonsPolicyUr && (
+                              <p className="font-urdu mt-1.5 text-xs leading-6 text-ink" dir="rtl" lang="ur">
+                                {b.chapters[0].lessonsPolicyUr}
+                              </p>
+                            )}
+                          </details>
+                        )}
+                        {b.book.editions.length > 0 && (
+                          <p className="mt-0.5 text-xs text-ink-muted">
+                            {t("year.editionLabel")}:{" "}
+                            <Urdu
+                              text={`${b.book.editions[0].publisher?.nameUr ?? ""} — ${b.book.editions[0].editionLabel}`}
+                            />
+                          </p>
+                        )}
                       </li>
                     ))}
                   </ul>

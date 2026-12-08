@@ -211,6 +211,12 @@ model CurriculumProgram {
   entryRequirementsUr    String?
   depthOfStudyUr         String?
   completionRequirementsUr String?
+  /// Prompt 11 §6 — exact coverage statement of a condensed pathway
+  /// (what this programme's syllabus DOES cover at its own depth)
+  coveredScopeUr         String?
+  /// Prompt 11 §6 — explicit exclusions (texts/levels NOT covered; never a
+  /// claim of Alimiyyah equivalence for condensed pathways)
+  notCoveredUr           String?
   descriptionUr       String
   descriptionEn       String? // bilingual platform: interface-level English summary
   structureStatusUr   String?

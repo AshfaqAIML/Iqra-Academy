@@ -36,7 +36,21 @@ async function main() {
                 },
               },
               bookMappings: {
-                include: { book: { include: { author: true, subject: true } } },
+                include: {
+                  book: {
+                    include: {
+                      author: true,
+                      subject: true,
+                      editions: { include: { publisher: true } },
+                    },
+                  },
+                  chapters: {
+                    include: {
+                      bookChapter: { select: { orderIndex: true, titleAr: true, titleUr: true } },
+                    },
+                    orderBy: { orderIndex: "asc" },
+                  },
+                },
                 orderBy: { orderIndex: "asc" },
               },
             },
@@ -60,6 +74,8 @@ async function main() {
       recognitionStatusUr: p.recognitionStatusUr,
       entryRequirementsUr: p.entryRequirementsUr,
       depthOfStudyUr: p.depthOfStudyUr,
+      coveredScopeUr: p.coveredScopeUr,
+      notCoveredUr: p.notCoveredUr,
       completionRequirementsUr: p.completionRequirementsUr,
       stages: p.stages.map((s) => ({ titleUr: s.titleUr, years: p.years.filter((y) => y.stageId === s.id).map((y) => y.yearNumber) })),
       years: p.years.map((y) => ({
@@ -83,9 +99,26 @@ async function main() {
           })),
           books: m.bookMappings.map((b) => ({
             titleUr: b.book.titleUr,
+            titleAr: b.book.titleAr,
+            bookSlug: b.book.slug,
             author: b.book.author.nameUr,
             scopeUr: b.objectivesUr,
             subject: b.book.subject.nameUr,
+            verificationStatus: b.book.verificationStatus,
+            edition: b.book.editions[0]
+              ? {
+                  editionLabel: b.book.editions[0].editionLabel,
+                  publisher: b.book.editions[0].publisher?.nameUr ?? null,
+                  volumes: b.book.editions[0].volumeCount,
+                  yearPublishedHijri: b.book.editions[0].yearPublishedHijri,
+                }
+              : null,
+            chapters: b.chapters.map((c) => ({
+              order: c.bookChapter.orderIndex,
+              titleAr: c.bookChapter.titleAr,
+              titleUr: c.bookChapter.titleUr,
+            })),
+            lessonsPolicyUr: b.chapters[0]?.lessonsPolicyUr ?? null,
           })),
         })),
       })),

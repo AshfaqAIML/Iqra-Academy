@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T16:06:14.501Z",
+  "generatedAt": "2026-12-08T04:31:00.959Z",
   "programmes": [
     {
       "titleUr": "تین سالہ درسِ نظامی",
@@ -8,6 +8,8 @@
       "recognitionStatusUr": "اکیڈمی کا مرتب کردہ مختصر نصاب",
       "entryRequirementsUr": "بنیادی اردو مطالعہ روانی، قرآنِ کریم کی ناظرہ قرأت کی ابتدائی مہارت اور روزانہ کم از کم تین گھنٹے مطالعے کی گنجائش۔",
       "depthOfStudyUr": "بنیادی عربی علوم (صرف و نحو) کی مکمل تمہید، فقہِ حنفی میں نور الایضاح اور مختصر القدوری کے منتخب ابواب، عقائد میں عقیدہ طحاویہ، اصول میں اصول الشاشی، تفسیر و حدیث کا تعارفی مطالعہ۔ اعلیٰ متون (الہدایہ، دورۂ حدیث، رد المحتار، مطول و تلویح) شامل نہیں — یہ نصاب روایتی عالمیت کا متبادل یا مساوی نہیں، بلکہ منظم بنیادی تیاری ہے۔",
+      "coveredScopeUr": "یہ راہِ تعلیم جو کچھ شامل کرتی ہے: میزان الصرف مکمل، نحوِ میر کے بنیادی منتخب ابواب، الکافیہ کے منتخب ابواب، فقہِ حنفی میں قانونِ شریعت (طہارت تا نماز) اور نور الایضاح کے منتخب ابواب، مختصر القدوری کے منتخب ابوابِ بیوع و نکاح، عقیدہ طحاویہ مکمل متن، اصول الشاشی مکمل، تفسیر جلالین کی منتخب سورتیں مع کنز الایمان کا ترجمہ، اربعین نوویہ مکمل متن، البلاغۃ الواضحہ کے منتخب مباحث، تجوید کی عملی تربیت اور سیرت و تاریخ کا تعارفی مطالعہ۔",
+      "notCoveredUr": "یہ راہِ تعلیم جو کچھ شامل نہیں کرتی (مقررہ بجا طور پر): الہدایہ، فتاویٰ عالمگیری، رد المحتار و فتاویٰ رضویہ جیسے تفصیلی فقہی متون؛ میراقی و شرح وقایہ کا مکمل سلسلہ؛ موطأین و مشکوٰۃ المصابیح جیسے تفصیلی حدیثی متون؛ صحاح و سنن کا دورۂ حدیث؛ شرح عقائد نسفیہ و مطول و تلویح و حسامی و سلم العلوم جیسے اعلیٰ متون؛ مقاماتِ حریری، فارسی اور تحقیقی منہج کی باقاعدہ تربیت۔ لہٰذا یہ نصاب روایتی عالمیت (درسِ نظامی مکمل) کا متبادل یا مساوی نہیں — اس کی حیثیت منظم بنیادی تیاری کی ہے اور سند بھی یہی کہاتی ہے۔",
       "completionRequirementsUr": "ہر سال کے تمام مضامین کا سالانہ امتحان کم از کم ۵۰٪ نمبروں سے پاس، ہر سبق کی مشقیں مکمل، اور تیسرے سال کے اختتام پر مجموعی جائزہ۔ کامیابی پر اکیڈمی کا تین سالہ تکمیلی سرٹیفکیٹ (عالمیت کا دعویٰ نہیں)۔",
       "stages": [],
       "years": [
@@ -40,9 +42,15 @@
               "books": [
                 {
                   "titleUr": "میزان الصرف",
+                  "titleAr": "مِیزَانُ الصَّرف",
+                  "bookSlug": "mizan-as-sarf",
                   "author": "ملّا نظام الدین سہالوی (روایتی نسبت)",
                   "scopeUr": "مکمل کتاب",
-                  "subject": "علمِ صرف"
+                  "subject": "علمِ صرف",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -56,9 +64,15 @@
               "books": [
                 {
                   "titleUr": "نحوِ میر",
+                  "titleAr": "مُختَصَرُ فِي النَّحو (نَحوُ مِير)",
+                  "bookSlug": "nahw-mir",
                   "author": "میر سید شریف جرجانی",
                   "scopeUr": "منتخب ابواب (بنیادی نحو)",
-                  "subject": "علمِ نحو"
+                  "subject": "علمِ نحو",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -107,9 +121,15 @@
               "books": [
                 {
                   "titleUr": "میزان الصرف",
+                  "titleAr": "مِیزَانُ الصَّرف",
+                  "bookSlug": "mizan-as-sarf",
                   "author": "ملّا نظام الدین سہالوی (روایتی نسبت)",
                   "scopeUr": "مراجعہ و تطبیقی مشقیں",
-                  "subject": "علمِ صرف"
+                  "subject": "علمِ صرف",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -128,9 +148,15 @@
               "books": [
                 {
                   "titleUr": "الكافیہ فی النحو",
+                  "titleAr": "الكافِيَةُ فِي النَّحو",
+                  "bookSlug": "al-kafiya",
                   "author": "ابن حاجب",
                   "scopeUr": "منتخب ابواب",
-                  "subject": "علمِ نحو"
+                  "subject": "علمِ نحو",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -144,15 +170,27 @@
               "books": [
                 {
                   "titleUr": "قانونِ شریعت",
+                  "titleAr": "قَانُونُ الشَّرِيعَة",
+                  "bookSlug": "qanoon-e-shariat",
                   "author": "اشرف علی تھانوی",
                   "scopeUr": "منتخب ابواب (طہارت تا نماز)",
-                  "subject": "فقہِ حنفی"
+                  "subject": "فقہِ حنفی",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "نور الایضاح",
+                  "titleAr": "نُورُ الإيضَاح",
+                  "bookSlug": "noor-ul-idah",
                   "author": "حسن بن عمّان شرونبلالی",
                   "scopeUr": "منتخب ابواب",
-                  "subject": "فقہِ حنفی"
+                  "subject": "فقہِ حنفی",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -166,9 +204,15 @@
               "books": [
                 {
                   "titleUr": "عقیدہ طحاویہ",
+                  "titleAr": "العَقِيدَةُ الطَّحَاوِيَّة",
+                  "bookSlug": "aqeedah-tahawiyyah",
                   "author": "امام طحاوی",
                   "scopeUr": "مکمل متن مع اردو وضاحت",
-                  "subject": "عقائد و علمِ کلام"
+                  "subject": "عقائد و علمِ کلام",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -196,9 +240,15 @@
               "books": [
                 {
                   "titleUr": "سیرتِ حلبی",
+                  "titleAr": "إنسَانُ العُيُون (السِّيرَةُ الحَلَبِيَّة)",
+                  "bookSlug": "sirat-e-halabiyya",
                   "author": "علی بن برہان الدین حلبی",
                   "scopeUr": "تعارفی منتخب مضامین",
-                  "subject": "سیرتِ طیبہ"
+                  "subject": "سیرتِ طیبہ",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             }
@@ -229,9 +279,26 @@
               "books": [
                 {
                   "titleUr": "مختصر القدوری",
+                  "titleAr": "مُختَصَرُ القُدُورِي",
+                  "bookSlug": "mukhtasar-al-quduri",
                   "author": "ابو الحسین قدوری",
                   "scopeUr": "منتخب ابواب",
-                  "subject": "فقہِ حنفی"
+                  "subject": "فقہِ حنفی",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [
+                    {
+                      "order": 6,
+                      "titleAr": "كتاب البيوع",
+                      "titleUr": "کتاب البیوع"
+                    },
+                    {
+                      "order": 32,
+                      "titleAr": "كتاب النكاح",
+                      "titleUr": "کتاب النکاح"
+                    }
+                  ],
+                  "lessonsPolicyUr": "منتخب ابواب: کتاب البیوع اور کتاب النکاح — تمہیدی فہم۔"
                 }
               ]
             },
@@ -250,9 +317,15 @@
               "books": [
                 {
                   "titleUr": "اصول الشاشی",
+                  "titleAr": "أُصُولُ الشَّاشِي",
+                  "bookSlug": "usul-al-shashi",
                   "author": "قاضی احمد بن محمد شاشی (روایتی نسبت)",
                   "scopeUr": "مکمل کتاب",
-                  "subject": "اصولِ فقہ"
+                  "subject": "اصولِ فقہ",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -271,15 +344,27 @@
               "books": [
                 {
                   "titleUr": "تفسیر جلالین",
+                  "titleAr": "تَفسِيرُ الجَلَالَين",
+                  "bookSlug": "tafsir-al-jalalayn",
                   "author": "جلال الدین محلّی و جلال الدین سیوطی",
                   "scopeUr": "منتخب سورتیں",
-                  "subject": "تفسیرِ قرآن"
+                  "subject": "تفسیرِ قرآن",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "کنز الایمان",
+                  "titleAr": "كَنْزُ الإِيمَان",
+                  "bookSlug": "kanz-ul-iman",
                   "author": "احمد رضا خان بریلوی",
                   "scopeUr": "ترجمے کے ساتھ مطالعہ",
-                  "subject": "تفسیرِ قرآن"
+                  "subject": "تفسیرِ قرآن",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -298,9 +383,15 @@
               "books": [
                 {
                   "titleUr": "اربعین نوویہ",
+                  "titleAr": "الأَرْبَعِينُ النَّوَوِيَّة",
+                  "bookSlug": "arbaeen-nawawiyyah",
                   "author": "امام نووی",
                   "scopeUr": "مکمل متن مع تشریح",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -319,9 +410,15 @@
               "books": [
                 {
                   "titleUr": "البلاغۃ الواضحہ",
+                  "titleAr": "البَلَاغَةُ الوَاضِحَة",
+                  "bookSlug": "balagha-wadihah",
                   "author": "علی جریم و مصطفیٰ امین",
                   "scopeUr": "منتخب مباحث",
-                  "subject": "علمِ بلاغت"
+                  "subject": "علمِ بلاغت",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -360,6 +457,8 @@
       "recognitionStatusUr": "اکیڈمی کا مرتب کردہ تفصیلی نصاب",
       "entryRequirementsUr": "تین سالہ نصاب کی طرح بنیادی تعلیم، مگر تربیتِ شدہ عزم کے ساتھ: روزانہ کم از کم چار سے پانچ گھنٹے مطالعے کی گنجائش اور عربی کی طویل تربیت کا ارادہ۔",
       "depthOfStudyUr": "تین سالہ نصاب سے نمایاں زیادہ گہرائی: عربی علوم کی مکمل ترتیب (میزان، نحو میر، کافیہ، مقامات)، فقہ میں قانونِ شریعت سے شرح وقایہ اور قدوری تک، اصول میں اصول الشاشی و المنار، منطق میں اساغوجی و شرح تہذیب، بلاغت میں واضحہ و مختصر المعانی، تفسیر میں جلالین مع خزائن العرفان، حدیث میں مشکوٰۃ تک، اصولِ تفسیر میں الفوز الکبیر اور فرائض میں السراجیہ۔ اعلیٰ تحقیقی متون — الہدایہ کی مکمل تفصیل، دورۂ حدیث کی صحاح، رد المحتار، مطول اور تلویح — اس نصاب میں شامل نہیں؛ یہ بعد کے تخصص کی سطح ہے جو نصاب میں واضح درج ہے۔",
+      "coveredScopeUr": "یہ راہِ تعلیم جو کچھ شامل کرتی ہے: میزان الصرف مکمل، نحوِ میر مکمل، الکافیہ منتخب ابواب، مقاماتِ حریری تعارفی مطالعہ نہیں بلکہ منتخب مقامات، قانونِ شریعت (عبادات) + نور الایضاح مکمل + مراقی الفلاح مکمل + مختصر القدوری کے منتخب معاملاتی ابواب + شرح وقایہ منتخب ابواب، عقیدہ طحاویہ مکمل مع عقائد نسفیہ کا تعارف، اصول الشاشی مکمل + المنار منتخب مباحث، اساغوجی مکمل، بلاغت واضحہ مکمل + مختصر المعانی منتخب مباحث، تفسیر جلالین مکمل مع خزائن العرفان و نور العرفان منتخب، الفوز الکبیر مکمل، السراجیہ بنیادی ابواب، اربعین نوویہ نہیں بلکہ مشکوٰۃ المصابیح کے منتخب نصابی ابواب مع مرقاۃ کے منتخب مباحث اور تجوید کی مکمل عملی تربیت۔",
+      "notCoveredUr": "یہ راہِ تعلیم جو کچھ شامل نہیں کرتی: الہدایہ اور رد المحتار جیسے تفصیلی فقہی متون؛ فتاویٰ رضویہ و بہار شریعت کا جامع مطالعہ؛ موطأ امام مالک و امام محمد؛ صحیح بخاری، صحیح مسلم اور سننِ اربعہ کا مکمل دورۂ حدیث؛ شرح معانی الآثار اور شرح نخبۃ الفکر جیسے اصولی تفصیلی متون؛ مطول، تلخیص المفتاح کا مکمل سلسلہ، تلویح، حسامی و سلم العلوم؛ مناظرہ فن جدیدہ اور تحقیقی مقالہ نویسی کی باقاعدہ تربیت۔ یہ اعلیٰ تحقیقی متون بعد کے تخصص کی سطح ہیں جو اس نصاب میں واضح طور پر شامل نہیں۔",
       "completionRequirementsUr": "ہر سال کے تمام سالانہ کاغذات کم از کم ۵۰٪ سے پاس، پانچویں سال میں حدیث و اصولِ تفسیر کے مضمونوں میں کم از کم ۵۵٪، تمام مشقیں اور مراجعہ یونٹ مکمل۔ کامیابی پر اکیڈمی کا پانچ سالہ تکمیلی سرٹیفکیٹ (عالمیت کے مساوی کا دعویٰ نہیں)۔",
       "stages": [],
       "years": [
@@ -392,9 +491,15 @@
               "books": [
                 {
                   "titleUr": "میزان الصرف",
+                  "titleAr": "مِیزَانُ الصَّرف",
+                  "bookSlug": "mizan-as-sarf",
                   "author": "ملّا نظام الدین سہالوی (روایتی نسبت)",
                   "scopeUr": "مکمل کتاب",
-                  "subject": "علمِ صرف"
+                  "subject": "علمِ صرف",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -408,9 +513,15 @@
               "books": [
                 {
                   "titleUr": "نحوِ میر",
+                  "titleAr": "مُختَصَرُ فِي النَّحو (نَحوُ مِير)",
+                  "bookSlug": "nahw-mir",
                   "author": "میر سید شریف جرجانی",
                   "scopeUr": "پہلا نصف",
-                  "subject": "علمِ نحو"
+                  "subject": "علمِ نحو",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -459,9 +570,15 @@
               "books": [
                 {
                   "titleUr": "میزان الصرف",
+                  "titleAr": "مِیزَانُ الصَّرف",
+                  "bookSlug": "mizan-as-sarf",
                   "author": "ملّا نظام الدین سہالوی (روایتی نسبت)",
                   "scopeUr": "مراجعہ و اضافی جداول",
-                  "subject": "علمِ صرف"
+                  "subject": "علمِ صرف",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -480,9 +597,15 @@
               "books": [
                 {
                   "titleUr": "نحوِ میر",
+                  "titleAr": "مُختَصَرُ فِي النَّحو (نَحوُ مِير)",
+                  "bookSlug": "nahw-mir",
                   "author": "میر سید شریف جرجانی",
                   "scopeUr": "دوسرا نصف (مکمل کتاب کی تکمیل)",
-                  "subject": "علمِ نحو"
+                  "subject": "علمِ نحو",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -510,15 +633,27 @@
               "books": [
                 {
                   "titleUr": "قانونِ شریعت",
+                  "titleAr": "قَانُونُ الشَّرِيعَة",
+                  "bookSlug": "qanoon-e-shariat",
                   "author": "اشرف علی تھانوی",
                   "scopeUr": "عبادات کا حصہ",
-                  "subject": "فقہِ حنفی"
+                  "subject": "فقہِ حنفی",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "نور الایضاح",
+                  "titleAr": "نُورُ الإيضَاح",
+                  "bookSlug": "noor-ul-idah",
                   "author": "حسن بن عمّان شرونبلالی",
                   "scopeUr": "مکمل کتاب",
-                  "subject": "فقہِ حنفی"
+                  "subject": "فقہِ حنفی",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -532,15 +667,27 @@
               "books": [
                 {
                   "titleUr": "عقیدہ طحاویہ",
+                  "titleAr": "العَقِيدَةُ الطَّحَاوِيَّة",
+                  "bookSlug": "aqeedah-tahawiyyah",
                   "author": "امام طحاوی",
                   "scopeUr": "مکمل متن",
-                  "subject": "عقائد و علمِ کلام"
+                  "subject": "عقائد و علمِ کلام",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "عقائد نسفیہ",
+                  "titleAr": "العَقَائِدُ النَّسَفِيَّة",
+                  "bookSlug": "aqaid-nasafiyyah",
                   "author": "عمر نسفی",
                   "scopeUr": "تعارفی مطالعہ",
-                  "subject": "عقائد و علمِ کلام"
+                  "subject": "عقائد و علمِ کلام",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             }
@@ -571,15 +718,58 @@
               "books": [
                 {
                   "titleUr": "مراقی الفلاح",
+                  "titleAr": "مَرَاقِي الفَلَاح",
+                  "bookSlug": "maraqi-al-falah",
                   "author": "حسن بن عمّان شرونبلالی",
                   "scopeUr": "مکمل کتاب",
-                  "subject": "فقہِ حنفی"
+                  "subject": "فقہِ حنفی",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "مختصر القدوری",
+                  "titleAr": "مُختَصَرُ القُدُورِي",
+                  "bookSlug": "mukhtasar-al-quduri",
                   "author": "ابو الحسین قدوری",
                   "scopeUr": "ابتدائی ابواب",
-                  "subject": "فقہِ حنفی"
+                  "subject": "فقہِ حنفی",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [
+                    {
+                      "order": 6,
+                      "titleAr": "كتاب البيوع",
+                      "titleUr": "کتاب البیوع"
+                    },
+                    {
+                      "order": 8,
+                      "titleAr": "كتاب الحجر",
+                      "titleUr": "کتاب الحجر"
+                    },
+                    {
+                      "order": 10,
+                      "titleAr": "كتاب الإجارة",
+                      "titleUr": "کتاب الاجارۃ"
+                    },
+                    {
+                      "order": 15,
+                      "titleAr": "كتاب الكفالة",
+                      "titleUr": "کتاب الکفالت"
+                    },
+                    {
+                      "order": 16,
+                      "titleAr": "كتاب الحوالة",
+                      "titleUr": "کتاب الحوالت"
+                    },
+                    {
+                      "order": 17,
+                      "titleAr": "كتاب الصلح",
+                      "titleUr": "کتاب الصلح"
+                    }
+                  ],
+                  "lessonsPolicyUr": "ابتدائی ابواب: معاملات کا پہلا سلسلہ (بیوع تا صلح)۔"
                 }
               ]
             },
@@ -598,9 +788,15 @@
               "books": [
                 {
                   "titleUr": "اساغوجی",
+                  "titleAr": "الإِيسَاغُوجِي",
+                  "bookSlug": "isaghuji",
                   "author": "اثیر الدین ابری",
                   "scopeUr": "مکمل کتاب مع وضاحت",
-                  "subject": "علمِ منطق"
+                  "subject": "علمِ منطق",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -619,9 +815,15 @@
               "books": [
                 {
                   "titleUr": "الكافیہ فی النحو",
+                  "titleAr": "الكافِيَةُ فِي النَّحو",
+                  "bookSlug": "al-kafiya",
                   "author": "ابن حاجب",
                   "scopeUr": "بقیہ منتخب ابواب",
-                  "subject": "علمِ نحو"
+                  "subject": "علمِ نحو",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -635,9 +837,15 @@
               "books": [
                 {
                   "titleUr": "سیرتِ حلبی",
+                  "titleAr": "إنسَانُ العُيُون (السِّيرَةُ الحَلَبِيَّة)",
+                  "bookSlug": "sirat-e-halabiyya",
                   "author": "علی بن برہان الدین حلبی",
                   "scopeUr": "منتخب ابواب",
-                  "subject": "سیرتِ طیبہ"
+                  "subject": "سیرتِ طیبہ",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -691,15 +899,78 @@
               "books": [
                 {
                   "titleUr": "مختصر القدوری",
+                  "titleAr": "مُختَصَرُ القُدُورِي",
+                  "bookSlug": "mukhtasar-al-quduri",
                   "author": "ابو الحسین قدوری",
                   "scopeUr": "بقیہ منتخب ابواب",
-                  "subject": "فقہِ حنفی"
+                  "subject": "فقہِ حنفی",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [
+                    {
+                      "order": 18,
+                      "titleAr": "كتاب الهبة",
+                      "titleUr": "کتاب الہبت"
+                    },
+                    {
+                      "order": 19,
+                      "titleAr": "كتاب الوقف",
+                      "titleUr": "کتاب الوقف"
+                    },
+                    {
+                      "order": 21,
+                      "titleAr": "كتاب الوديعة",
+                      "titleUr": "کتاب الودیعت"
+                    },
+                    {
+                      "order": 32,
+                      "titleAr": "كتاب النكاح",
+                      "titleUr": "کتاب النکاح"
+                    },
+                    {
+                      "order": 34,
+                      "titleAr": "كتاب الطلاق",
+                      "titleUr": "کتاب الطلاق"
+                    },
+                    {
+                      "order": 39,
+                      "titleAr": "كتاب العدة",
+                      "titleUr": "کتاب العدت"
+                    },
+                    {
+                      "order": 40,
+                      "titleAr": "كتاب النفقات",
+                      "titleUr": "کتاب النفقات"
+                    },
+                    {
+                      "order": 52,
+                      "titleAr": "كتاب الدعوى",
+                      "titleUr": "کتاب الدعویٰ"
+                    },
+                    {
+                      "order": 53,
+                      "titleAr": "كتاب الشهادات",
+                      "titleUr": "کتاب الشہادات"
+                    },
+                    {
+                      "order": 60,
+                      "titleAr": "كتاب الفرائض",
+                      "titleUr": "کتاب الفرائض"
+                    }
+                  ],
+                  "lessonsPolicyUr": "بقیہ منتخب ابواب: وقف، ودیعہ، نکاح، طلاق، عدت، نفقات، دعویٰ، شہادات اور فرائض۔"
                 },
                 {
                   "titleUr": "شرح الوقایہ",
+                  "titleAr": "شَرحُ الوَقَايَة",
+                  "bookSlug": "sharh-al-waqaya",
                   "author": "صدر الشریعہ ثانی",
                   "scopeUr": "منتخب ابواب",
-                  "subject": "فقہِ حنفی"
+                  "subject": "فقہِ حنفی",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -718,15 +989,27 @@
               "books": [
                 {
                   "titleUr": "اصول الشاشی",
+                  "titleAr": "أُصُولُ الشَّاشِي",
+                  "bookSlug": "usul-al-shashi",
                   "author": "قاضی احمد بن محمد شاشی (روایتی نسبت)",
                   "scopeUr": "مکمل کتاب",
-                  "subject": "اصولِ فقہ"
+                  "subject": "اصولِ فقہ",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "المنار",
+                  "titleAr": "المَنَار",
+                  "bookSlug": "al-manar",
                   "author": "حافظ الدین نسفی",
                   "scopeUr": "منتخب مباحث",
-                  "subject": "اصولِ فقہ"
+                  "subject": "اصولِ فقہ",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -745,15 +1028,27 @@
               "books": [
                 {
                   "titleUr": "البلاغۃ الواضحہ",
+                  "titleAr": "البَلَاغَةُ الوَاضِحَة",
+                  "bookSlug": "balagha-wadihah",
                   "author": "علی جریم و مصطفیٰ امین",
                   "scopeUr": "مکمل کتاب",
-                  "subject": "علمِ بلاغت"
+                  "subject": "علمِ بلاغت",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "مختصر المعانی",
+                  "titleAr": "مُختَصَرُ المَعَانِي",
+                  "bookSlug": "mukhtasar-al-maani",
                   "author": "سعد الدین تفتازانی",
                   "scopeUr": "منتخب مباحث",
-                  "subject": "علمِ بلاغت"
+                  "subject": "علمِ بلاغت",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -772,15 +1067,27 @@
               "books": [
                 {
                   "titleUr": "تفسیر جلالین",
+                  "titleAr": "تَفسِيرُ الجَلَالَين",
+                  "bookSlug": "tafsir-al-jalalayn",
                   "author": "جلال الدین محلّی و جلال الدین سیوطی",
                   "scopeUr": "مکمل کتاب",
-                  "subject": "تفسیرِ قرآن"
+                  "subject": "تفسیرِ قرآن",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "خزائن العرفان",
+                  "titleAr": "خَزَائِنُ العِرْفَان",
+                  "bookSlug": "khazain-ul-irfan",
                   "author": "مفتی احمد یار خان نعیمی",
                   "scopeUr": "منتخب ابواب",
-                  "subject": "تفسیرِ قرآن"
+                  "subject": "تفسیرِ قرآن",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -820,15 +1127,88 @@
               "books": [
                 {
                   "titleUr": "مشکوۃ المصابیح",
+                  "titleAr": "مِشكَاةُ المَصَابِيح",
+                  "bookSlug": "mishkat-al-masabih",
                   "author": "خطیب تبریزی",
                   "scopeUr": "نصابی ابواب",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [
+                    {
+                      "order": 2,
+                      "titleAr": "كتاب الإيمان",
+                      "titleUr": "کتاب الایمان"
+                    },
+                    {
+                      "order": 3,
+                      "titleAr": "كتاب العلم",
+                      "titleUr": "کتاب العلم"
+                    },
+                    {
+                      "order": 4,
+                      "titleAr": "كتاب الطهارة",
+                      "titleUr": "کتاب الطہارت"
+                    },
+                    {
+                      "order": 5,
+                      "titleAr": "كتاب الصلاة",
+                      "titleUr": "کتاب الصلاۃ"
+                    },
+                    {
+                      "order": 6,
+                      "titleAr": "كتاب الجنائز",
+                      "titleUr": "کتاب الجنائز"
+                    },
+                    {
+                      "order": 7,
+                      "titleAr": "كتاب الزكاة",
+                      "titleUr": "کتاب الزکوٰۃ"
+                    },
+                    {
+                      "order": 8,
+                      "titleAr": "كتاب الصوم",
+                      "titleUr": "کتاب الصوم"
+                    },
+                    {
+                      "order": 9,
+                      "titleAr": "كتاب فضائل القرآن",
+                      "titleUr": "کتاب فضائل القرآن"
+                    },
+                    {
+                      "order": 10,
+                      "titleAr": "كتاب الدعوات",
+                      "titleUr": "کتاب الدعوات"
+                    },
+                    {
+                      "order": 12,
+                      "titleAr": "كتاب المناسك",
+                      "titleUr": "کتاب المناسک (حج)"
+                    },
+                    {
+                      "order": 14,
+                      "titleAr": "كتاب النكاح",
+                      "titleUr": "کتاب النکاح"
+                    },
+                    {
+                      "order": 19,
+                      "titleAr": "كتاب الجهاد",
+                      "titleUr": "کتاب الجہاد"
+                    }
+                  ],
+                  "lessonsPolicyUr": "نصابی کتب: ایمان، علم، طہارت، صلاۃ، جنائز، زکوٰۃ، صوم، فضائل القرآن، دعوات، مناسک، نکاح و جہاد۔"
                 },
                 {
                   "titleUr": "مرقاۃ المفاتیح",
+                  "titleAr": "مِرْقَاةُ المَفَاتِيح",
+                  "bookSlug": "al-mirqat",
                   "author": "ملا علی قاری",
                   "scopeUr": "منتخب مباحث",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -861,9 +1241,15 @@
               "books": [
                 {
                   "titleUr": "نور العرفان",
+                  "titleAr": "نُورُ العِرْفَان",
+                  "bookSlug": "noor-ul-irfan",
                   "author": "مفتی احمد یار خان نعیمی",
                   "scopeUr": "منتخب سورتیں",
-                  "subject": "تفسیرِ قرآن"
+                  "subject": "تفسیرِ قرآن",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -882,9 +1268,15 @@
               "books": [
                 {
                   "titleUr": "الفوز الکبیر",
+                  "titleAr": "الفَوْزُ الكَبِير",
+                  "bookSlug": "al-fawz-al-kabir",
                   "author": "شاہ ولی اللہ دہلوی",
                   "scopeUr": "مکمل کتاب",
-                  "subject": "اصولِ تفسیر"
+                  "subject": "اصولِ تفسیر",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -903,9 +1295,15 @@
               "books": [
                 {
                   "titleUr": "السراجیہ (فرائض)",
+                  "titleAr": "السِّرَاجِيَّة فِي الفَرَائِض",
+                  "bookSlug": "al-sirajiyya",
                   "author": "سراج الدین سجاوندی",
                   "scopeUr": "بنیادی ابواب",
-                  "subject": "علمِ فرائض"
+                  "subject": "علمِ فرائض",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -949,6 +1347,8 @@
       "recognitionStatusUr": "روایتی درسِ نظامی ڈھانچے پر مبنی (مستقل Variant 2)",
       "entryRequirementsUr": "بنیادی تعلیم، اردو روانی اور طویل سلسلۂ تعلیم کا عزم — روایتی مکمل تسلسل میں عربی، فقہ اور کلاسیکی علوم کے لیے مزید وقت کے ساتھ۔",
       "depthOfStudyUr": "روایتی درسِ نظامی کا مکمل و طویل سلسلہ: عربی علوم آہستہ و مستحکم ترتیب سے (میزان سے کافیہ و ملا جامی تک جاری)، فقہ قانونِ شریعت سے قدوری و ہدایہ کے منتخب ابواب تک، منطق اساغوجی تا شرح تہذیب مکمل، بلاغت واضحہ + تلخیص المفتاح منتخب، اصول شاشی + المنار و نور الانوار منتخب، تفسیر جلالین مع خزائن و نور العرفان، اصولِ تفسیر الفوز الکبیر، حدیث مشکوٰۃ و موطأین سے ہمکنار نہیں، اور آٹھویں سال مکمل دورۂ حدیث (صحاح و سنن)۔ سات سالہ نسخ سے سال بہ سال ترتیب اور کتابوں کی رفتار دونوں مختلف ہیں۔",
+      "coveredScopeUr": "آٹھ سالہ نسخ میں شامل: میزان الصرف مکمل (دو مراحل)، نحوِ میر مکمل، الکافیہ منتخب ابواب، مقاماتِ حریری منتخب مقامات، قانونِ شریعت + نور الایضاح مکمل، مراقی الفلاح مکمل، مختصر القدوری مکمل کتاب (دو مراحل)، شرح وقایہ منتخب ابواب، الہدایہ کے منتخب ابواب، عقیدہ طحاویہ مکمل + عقائد نسفیہ تعارف + شرح عقائد منتخب مباحث، اساغوجی مکمل، شرح تہذیب ابتدائی مباحث، اصول الشاشی مکمل + المنار و نور الانوار منتخب مباحث، واضحہ مکمل + تلخیص المفتاح منتخب مباحث، السراجیہ مکمل، تفسیر جلالین مکمل مع خزائن العرفان و نور العرفان منتخب، الفوز الکبیر مکمل، مشکوٰۃ المصابیح مکمل نصابی کتب مع مرقاۃ منتخب مباحث، موطأ امام مالک و امام محمد منتخب ابواب، شرح معانی الآثار منتخب مباحث اور صحیح بخاری و صحیح مسلم و سننِ اربعہ کے نصابی ابواب کا مکمل سماعتی دورۂ حدیث۔",
+      "notCoveredUr": "آٹھ سالہ نسخ میں بھی مکمل روایتی وسعت سے کم: الہدایہ مکمل نہیں — صرف منتخب ابواب؛ رد المحتار، فتاویٰ عالمگیری، فتاویٰ رضویہ اور بہار شریعت جیسے جامع متون شامل نہیں؛ مطول کا مکمل سلسلہ نہیں (تلخیص منتخب مباحث تک)؛ تلویح کا پورا متن شامل نہیں؛ حسامی، سلم العلوم اور میدنی جیسے اعلیٰ اصولی و منطقی متون شامل نہیں؛ شرح نخبۃ الفکر نہیں اور فارسی صرف تمہیدی سال تک۔ تنظیم المدارس کے سرکاری نصاب کے علاوہ یہ نقشہ اکیڈمی کا اپنی ترتیب کا مجوزہ خاکہ ہے — کسی ادارے سے اس کی نقل کا دعویٰ نہیں۔",
       "completionRequirementsUr": "ہر سال تمام سالانہ کاغذات کم از کم ۵۰٪ سے پاس، آٹھویں سال (دورۂ حدیث) میں کم از کم ۵۵٪، تمام مشقیں اور مراجعہ یونٹ مکمل اور تحقیقی مقالہ۔ کامیابی پر اکیڈمی کا آٹھ سالہ تکمیلی سرٹیفکیٹ۔",
       "stages": [],
       "years": [
@@ -990,9 +1390,15 @@
               "books": [
                 {
                   "titleUr": "میزان الصرف",
+                  "titleAr": "مِیزَانُ الصَّرف",
+                  "bookSlug": "mizan-as-sarf",
                   "author": "ملّا نظام الدین سہالوی (روایتی نسبت)",
                   "scopeUr": "ابتدائی ابواب",
-                  "subject": "علمِ صرف"
+                  "subject": "علمِ صرف",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -1050,9 +1456,15 @@
               "books": [
                 {
                   "titleUr": "میزان الصرف",
+                  "titleAr": "مِیزَانُ الصَّرف",
+                  "bookSlug": "mizan-as-sarf",
                   "author": "ملّا نظام الدین سہالوی (روایتی نسبت)",
                   "scopeUr": "مکمل کتاب کی تکمیل",
-                  "subject": "علمِ صرف"
+                  "subject": "علمِ صرف",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -1066,9 +1478,15 @@
               "books": [
                 {
                   "titleUr": "نحوِ میر",
+                  "titleAr": "مُختَصَرُ فِي النَّحو (نَحوُ مِير)",
+                  "bookSlug": "nahw-mir",
                   "author": "میر سید شریف جرجانی",
                   "scopeUr": "ابتدائی ابواب",
-                  "subject": "علمِ نحو"
+                  "subject": "علمِ نحو",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -1096,9 +1514,15 @@
               "books": [
                 {
                   "titleUr": "سیرتِ حلبی",
+                  "titleAr": "إنسَانُ العُيُون (السِّيرَةُ الحَلَبِيَّة)",
+                  "bookSlug": "sirat-e-halabiyya",
                   "author": "علی بن برہان الدین حلبی",
                   "scopeUr": "مکی دور کے ابواب",
-                  "subject": "سیرتِ طیبہ"
+                  "subject": "سیرتِ طیبہ",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             }
@@ -1129,9 +1553,15 @@
               "books": [
                 {
                   "titleUr": "میزان الصرف",
+                  "titleAr": "مِیزَانُ الصَّرف",
+                  "bookSlug": "mizan-as-sarf",
                   "author": "ملّا نظام الدین سہالوی (روایتی نسبت)",
                   "scopeUr": "مراجعہ و تطبیق",
-                  "subject": "علمِ صرف"
+                  "subject": "علمِ صرف",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -1150,9 +1580,15 @@
               "books": [
                 {
                   "titleUr": "نحوِ میر",
+                  "titleAr": "مُختَصَرُ فِي النَّحو (نَحوُ مِير)",
+                  "bookSlug": "nahw-mir",
                   "author": "میر سید شریف جرجانی",
                   "scopeUr": "مکمل کتاب کی تکمیل",
-                  "subject": "علمِ نحو"
+                  "subject": "علمِ نحو",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -1171,9 +1607,15 @@
               "books": [
                 {
                   "titleUr": "مقامات حریری",
+                  "titleAr": "مَقَامَاتُ الحَرِيرِي",
+                  "bookSlug": "maqamat-al-hariri",
                   "author": "حریری بصری",
                   "scopeUr": "ابتدائی منتخب مقامات",
-                  "subject": "ادبِ عربی"
+                  "subject": "ادبِ عربی",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -1187,15 +1629,27 @@
               "books": [
                 {
                   "titleUr": "عقیدہ طحاویہ",
+                  "titleAr": "العَقِيدَةُ الطَّحَاوِيَّة",
+                  "bookSlug": "aqeedah-tahawiyyah",
                   "author": "امام طحاوی",
                   "scopeUr": "مکمل متن",
-                  "subject": "عقائد و علمِ کلام"
+                  "subject": "عقائد و علمِ کلام",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "عقائد نسفیہ",
+                  "titleAr": "العَقَائِدُ النَّسَفِيَّة",
+                  "bookSlug": "aqaid-nasafiyyah",
                   "author": "عمر نسفی",
                   "scopeUr": "ابتدائی مطالعہ",
-                  "subject": "عقائد و علمِ کلام"
+                  "subject": "عقائد و علمِ کلام",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             }
@@ -1226,9 +1680,15 @@
               "books": [
                 {
                   "titleUr": "الكافیہ فی النحو",
+                  "titleAr": "الكافِيَةُ فِي النَّحو",
+                  "bookSlug": "al-kafiya",
                   "author": "ابن حاجب",
                   "scopeUr": "ابتدائی منتخب ابواب",
-                  "subject": "علمِ نحو"
+                  "subject": "علمِ نحو",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -1242,15 +1702,27 @@
               "books": [
                 {
                   "titleUr": "قانونِ شریعت",
+                  "titleAr": "قَانُونُ الشَّرِيعَة",
+                  "bookSlug": "qanoon-e-shariat",
                   "author": "اشرف علی تھانوی",
                   "scopeUr": "عبادات",
-                  "subject": "فقہِ حنفی"
+                  "subject": "فقہِ حنفی",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "نور الایضاح",
+                  "titleAr": "نُورُ الإيضَاح",
+                  "bookSlug": "noor-ul-idah",
                   "author": "حسن بن عمّان شرونبلالی",
                   "scopeUr": "مکمل کتاب",
-                  "subject": "فقہِ حنفی"
+                  "subject": "فقہِ حنفی",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -1269,9 +1741,15 @@
               "books": [
                 {
                   "titleUr": "اساغوجی",
+                  "titleAr": "الإِيسَاغُوجِي",
+                  "bookSlug": "isaghuji",
                   "author": "اثیر الدین ابری",
                   "scopeUr": "مکمل کتاب",
-                  "subject": "علمِ منطق"
+                  "subject": "علمِ منطق",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -1290,9 +1768,15 @@
               "books": [
                 {
                   "titleUr": "مقامات حریری",
+                  "titleAr": "مَقَامَاتُ الحَرِيرِي",
+                  "bookSlug": "maqamat-al-hariri",
                   "author": "حریری بصری",
                   "scopeUr": "بقیہ منتخب مقامات",
-                  "subject": "ادبِ عربی"
+                  "subject": "ادبِ عربی",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             }
@@ -1323,15 +1807,58 @@
               "books": [
                 {
                   "titleUr": "مراقی الفلاح",
+                  "titleAr": "مَرَاقِي الفَلَاح",
+                  "bookSlug": "maraqi-al-falah",
                   "author": "حسن بن عمّان شرونبلالی",
                   "scopeUr": "مکمل کتاب",
-                  "subject": "فقہِ حنفی"
+                  "subject": "فقہِ حنفی",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "مختصر القدوری",
+                  "titleAr": "مُختَصَرُ القُدُورِي",
+                  "bookSlug": "mukhtasar-al-quduri",
                   "author": "ابو الحسین قدوری",
                   "scopeUr": "ابتدائی ابواب",
-                  "subject": "فقہِ حنفی"
+                  "subject": "فقہِ حنفی",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [
+                    {
+                      "order": 6,
+                      "titleAr": "كتاب البيوع",
+                      "titleUr": "کتاب البیوع"
+                    },
+                    {
+                      "order": 8,
+                      "titleAr": "كتاب الحجر",
+                      "titleUr": "کتاب الحجر"
+                    },
+                    {
+                      "order": 10,
+                      "titleAr": "كتاب الإجارة",
+                      "titleUr": "کتاب الاجارۃ"
+                    },
+                    {
+                      "order": 15,
+                      "titleAr": "كتاب الكفالة",
+                      "titleUr": "کتاب الکفالت"
+                    },
+                    {
+                      "order": 16,
+                      "titleAr": "كتاب الحوالة",
+                      "titleUr": "کتاب الحوالت"
+                    },
+                    {
+                      "order": 17,
+                      "titleAr": "كتاب الصلح",
+                      "titleUr": "کتاب الصلح"
+                    }
+                  ],
+                  "lessonsPolicyUr": "ابتدائی ابواب: معاملات کا پہلا سلسلہ (بیوع، حجر، اجارۃ، کفالت، حوالۃ، صلح)۔"
                 }
               ]
             },
@@ -1350,9 +1877,15 @@
               "books": [
                 {
                   "titleUr": "شرح العقائد",
+                  "titleAr": "شَرحُ العَقَائِد",
+                  "bookSlug": "sharh-al-aqaid",
                   "author": "سعد الدین تفتازانی",
                   "scopeUr": "منتخب مباحث",
-                  "subject": "عقائد و علمِ کلام"
+                  "subject": "عقائد و علمِ کلام",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -1371,15 +1904,27 @@
               "books": [
                 {
                   "titleUr": "البلاغۃ الواضحہ",
+                  "titleAr": "البَلَاغَةُ الوَاضِحَة",
+                  "bookSlug": "balagha-wadihah",
                   "author": "علی جریم و مصطفیٰ امین",
                   "scopeUr": "مکمل کتاب",
-                  "subject": "علمِ بلاغت"
+                  "subject": "علمِ بلاغت",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "تلخیص المفتاح",
+                  "titleAr": "تَلْخِيصُ المِفْتَاح",
+                  "bookSlug": "talkhis-al-miftah",
                   "author": "قزوینی",
                   "scopeUr": "منتخب مباحث",
-                  "subject": "علمِ بلاغت"
+                  "subject": "علمِ بلاغت",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -1398,9 +1943,15 @@
               "books": [
                 {
                   "titleUr": "اصول الشاشی",
+                  "titleAr": "أُصُولُ الشَّاشِي",
+                  "bookSlug": "usul-al-shashi",
                   "author": "قاضی احمد بن محمد شاشی (روایتی نسبت)",
                   "scopeUr": "مکمل کتاب",
-                  "subject": "اصولِ فقہ"
+                  "subject": "اصولِ فقہ",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -1445,15 +1996,289 @@
               "books": [
                 {
                   "titleUr": "مختصر القدوری",
+                  "titleAr": "مُختَصَرُ القُدُورِي",
+                  "bookSlug": "mukhtasar-al-quduri",
                   "author": "ابو الحسین قدوری",
                   "scopeUr": "بقیہ ابواب",
-                  "subject": "فقہِ حنفی"
+                  "subject": "فقہِ حنفی",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [
+                    {
+                      "order": 18,
+                      "titleAr": "كتاب الهبة",
+                      "titleUr": "کتاب الہبت"
+                    },
+                    {
+                      "order": 19,
+                      "titleAr": "كتاب الوقف",
+                      "titleUr": "کتاب الوقف"
+                    },
+                    {
+                      "order": 20,
+                      "titleAr": "كتاب الغصب",
+                      "titleUr": "کتاب الغصب"
+                    },
+                    {
+                      "order": 21,
+                      "titleAr": "كتاب الوديعة",
+                      "titleUr": "کتاب الودیعت"
+                    },
+                    {
+                      "order": 22,
+                      "titleAr": "كتاب العارية",
+                      "titleUr": "کتاب العاریت"
+                    },
+                    {
+                      "order": 23,
+                      "titleAr": "كتاب اللقيط",
+                      "titleUr": "کتاب اللقیط"
+                    },
+                    {
+                      "order": 24,
+                      "titleAr": "كتاب اللقطة",
+                      "titleUr": "کتاب اللقطت"
+                    },
+                    {
+                      "order": 25,
+                      "titleAr": "كتاب الخنثى",
+                      "titleUr": "کتاب الخنثی"
+                    },
+                    {
+                      "order": 26,
+                      "titleAr": "كتاب المفقود",
+                      "titleUr": "کتاب المفقود"
+                    },
+                    {
+                      "order": 27,
+                      "titleAr": "كتاب الإباق",
+                      "titleUr": "کتاب الاباق"
+                    },
+                    {
+                      "order": 28,
+                      "titleAr": "كتاب إحياء الموات",
+                      "titleUr": "کتاب احیاء الموات"
+                    },
+                    {
+                      "order": 29,
+                      "titleAr": "كتاب المأذون",
+                      "titleUr": "کتاب المأذون"
+                    },
+                    {
+                      "order": 30,
+                      "titleAr": "كتاب المزارعة",
+                      "titleUr": "کتاب المزارعت"
+                    },
+                    {
+                      "order": 31,
+                      "titleAr": "كتاب المساقاة",
+                      "titleUr": "کتاب المساقات"
+                    },
+                    {
+                      "order": 32,
+                      "titleAr": "كتاب النكاح",
+                      "titleUr": "کتاب النکاح"
+                    },
+                    {
+                      "order": 33,
+                      "titleAr": "كتاب الرضاع",
+                      "titleUr": "کتاب الرضاعت"
+                    },
+                    {
+                      "order": 34,
+                      "titleAr": "كتاب الطلاق",
+                      "titleUr": "کتاب الطلاق"
+                    },
+                    {
+                      "order": 35,
+                      "titleAr": "كتاب الإيلاء",
+                      "titleUr": "کتاب الایلا"
+                    },
+                    {
+                      "order": 36,
+                      "titleAr": "كتاب الخلع",
+                      "titleUr": "کتاب الخلع"
+                    },
+                    {
+                      "order": 37,
+                      "titleAr": "كتاب الظهار",
+                      "titleUr": "کتاب الظہار"
+                    },
+                    {
+                      "order": 38,
+                      "titleAr": "كتاب اللعان",
+                      "titleUr": "کتاب اللعان"
+                    },
+                    {
+                      "order": 39,
+                      "titleAr": "كتاب العدة",
+                      "titleUr": "کتاب العدت"
+                    },
+                    {
+                      "order": 40,
+                      "titleAr": "كتاب النفقات",
+                      "titleUr": "کتاب النفقات"
+                    },
+                    {
+                      "order": 41,
+                      "titleAr": "كتاب العتاق",
+                      "titleUr": "کتاب العتاق"
+                    },
+                    {
+                      "order": 42,
+                      "titleAr": "كتاب الولاء",
+                      "titleUr": "کتاب الولاء"
+                    },
+                    {
+                      "order": 43,
+                      "titleAr": "كتاب الجنايات",
+                      "titleUr": "کتاب الجنایات"
+                    },
+                    {
+                      "order": 44,
+                      "titleAr": "كتاب الديات",
+                      "titleUr": "کتاب الدیات"
+                    },
+                    {
+                      "order": 45,
+                      "titleAr": "كتاب المعاقل",
+                      "titleUr": "کتاب المعاقل"
+                    },
+                    {
+                      "order": 46,
+                      "titleAr": "كتاب الحدود",
+                      "titleUr": "کتاب الحدود"
+                    },
+                    {
+                      "order": 47,
+                      "titleAr": "كتاب السرقة وقطاع الطريق",
+                      "titleUr": "کتاب السرقۃ و قطاع الطریق"
+                    },
+                    {
+                      "order": 48,
+                      "titleAr": "كتاب الأشربة",
+                      "titleUr": "کتاب الاشربۃ"
+                    },
+                    {
+                      "order": 49,
+                      "titleAr": "كتاب الصيد والذبائح",
+                      "titleUr": "کتاب الصید و الذبائح"
+                    },
+                    {
+                      "order": 50,
+                      "titleAr": "كتاب الأضحية",
+                      "titleUr": "کتاب الاضحیتہ"
+                    },
+                    {
+                      "order": 51,
+                      "titleAr": "كتاب الأيمان",
+                      "titleUr": "کتاب الایمان (قسمیں)"
+                    },
+                    {
+                      "order": 52,
+                      "titleAr": "كتاب الدعوى",
+                      "titleUr": "کتاب الدعویٰ"
+                    },
+                    {
+                      "order": 53,
+                      "titleAr": "كتاب الشهادات",
+                      "titleUr": "کتاب الشہادات"
+                    },
+                    {
+                      "order": 54,
+                      "titleAr": "كتاب آداب القاضي",
+                      "titleUr": "کتاب آداب القاضی"
+                    },
+                    {
+                      "order": 55,
+                      "titleAr": "كتاب القسمة",
+                      "titleUr": "کتاب القسمت"
+                    },
+                    {
+                      "order": 56,
+                      "titleAr": "كتاب الإكراه",
+                      "titleUr": "کتاب الاکراہ"
+                    },
+                    {
+                      "order": 57,
+                      "titleAr": "كتاب السير",
+                      "titleUr": "کتاب السیر"
+                    },
+                    {
+                      "order": 58,
+                      "titleAr": "كتاب الحظر والإباحة",
+                      "titleUr": "کتاب الحظر و الاباحت"
+                    },
+                    {
+                      "order": 59,
+                      "titleAr": "كتاب الوصايا",
+                      "titleUr": "کتاب الوصایا"
+                    },
+                    {
+                      "order": 60,
+                      "titleAr": "كتاب الفرائض",
+                      "titleUr": "کتاب الفرائض"
+                    }
+                  ],
+                  "lessonsPolicyUr": "بقیہ تمام کتب (کتاب الہبت سے کتاب الفرائض تک) — مکمل تکمیل۔"
                 },
                 {
                   "titleUr": "الہدایہ",
+                  "titleAr": "الهِدَايَة",
+                  "bookSlug": "al-hidayah",
                   "author": "برہان الدین مرغینانی",
                   "scopeUr": "منتخب ابواب",
-                  "subject": "فقہِ حنفی"
+                  "subject": "فقہِ حنفی",
+                  "verificationStatus": "VERIFIED",
+                  "edition": {
+                    "editionLabel": "نیا رنگین ایڈیشن 1432ھ / 2011ء",
+                    "publisher": "مکتبۃ البشرٰی کراچی",
+                    "volumes": 8,
+                    "yearPublishedHijri": "1432ھ"
+                  },
+                  "chapters": [
+                    {
+                      "order": 1,
+                      "titleAr": "كتاب الطهارة",
+                      "titleUr": "جلد ۱ — کتاب الطہارت"
+                    },
+                    {
+                      "order": 2,
+                      "titleAr": "كتاب الصلاة",
+                      "titleUr": "جلد ۱ — کتاب الصلاۃ"
+                    },
+                    {
+                      "order": 3,
+                      "titleAr": "كتاب الزكاة",
+                      "titleUr": "جلد ۲ — کتاب الزکوٰۃ"
+                    },
+                    {
+                      "order": 4,
+                      "titleAr": "كتاب الصوم",
+                      "titleUr": "جلد ۲ — کتاب الصوم"
+                    },
+                    {
+                      "order": 5,
+                      "titleAr": "كتاب الحج",
+                      "titleUr": "جلد ۲ — کتاب الحج"
+                    },
+                    {
+                      "order": 6,
+                      "titleAr": "كتاب النكاح",
+                      "titleUr": "جلد ۳ — کتاب النکاح"
+                    },
+                    {
+                      "order": 8,
+                      "titleAr": "كتاب الطلاق",
+                      "titleUr": "جلد ۳ — کتاب الطلاق"
+                    },
+                    {
+                      "order": 19,
+                      "titleAr": "كتاب البيوع",
+                      "titleUr": "جلد ۵ — کتاب البیوع"
+                    }
+                  ],
+                  "lessonsPolicyUr": "منتخب ابواب: عبادات کے پنج کتب (طہارت، صلاۃ، زکوٰۃ، صوم، حج) مع کتاب النکاح، الطلاق و البیوع۔"
                 }
               ]
             },
@@ -1472,15 +2297,27 @@
               "books": [
                 {
                   "titleUr": "المنار",
+                  "titleAr": "المَنَار",
+                  "bookSlug": "al-manar",
                   "author": "حافظ الدین نسفی",
                   "scopeUr": "منتخب مباحث",
-                  "subject": "اصولِ فقہ"
+                  "subject": "اصولِ فقہ",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "نور الانوار",
+                  "titleAr": "نُورُ الأَنوَار",
+                  "bookSlug": "noor-ul-anwar",
                   "author": "ملا جیون سندھی",
                   "scopeUr": "منتخب مباحث",
-                  "subject": "اصولِ فقہ"
+                  "subject": "اصولِ فقہ",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -1499,9 +2336,15 @@
               "books": [
                 {
                   "titleUr": "السراجیہ (فرائض)",
+                  "titleAr": "السِّرَاجِيَّة فِي الفَرَائِض",
+                  "bookSlug": "al-sirajiyya",
                   "author": "سراج الدین سجاوندی",
                   "scopeUr": "مکمل کتاب",
-                  "subject": "علمِ فرائض"
+                  "subject": "علمِ فرائض",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -1520,15 +2363,27 @@
               "books": [
                 {
                   "titleUr": "تفسیر جلالین",
+                  "titleAr": "تَفسِيرُ الجَلَالَين",
+                  "bookSlug": "tafsir-al-jalalayn",
                   "author": "جلال الدین محلّی و جلال الدین سیوطی",
                   "scopeUr": "مکمل کتاب",
-                  "subject": "تفسیرِ قرآن"
+                  "subject": "تفسیرِ قرآن",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "خزائن العرفان",
+                  "titleAr": "خَزَائِنُ العِرْفَان",
+                  "bookSlug": "khazain-ul-irfan",
                   "author": "مفتی احمد یار خان نعیمی",
                   "scopeUr": "منتخب ابواب",
-                  "subject": "تفسیرِ قرآن"
+                  "subject": "تفسیرِ قرآن",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -1573,27 +2428,203 @@
               "books": [
                 {
                   "titleUr": "مشکوۃ المصابیح",
+                  "titleAr": "مِشكَاةُ المَصَابِيح",
+                  "bookSlug": "mishkat-al-masabih",
                   "author": "خطیب تبریزی",
                   "scopeUr": "مکمل نصابی ابواب",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [
+                    {
+                      "order": 1,
+                      "titleAr": "الخطبة",
+                      "titleUr": "خطبہ (افتتاحیہ)"
+                    },
+                    {
+                      "order": 2,
+                      "titleAr": "كتاب الإيمان",
+                      "titleUr": "کتاب الایمان"
+                    },
+                    {
+                      "order": 3,
+                      "titleAr": "كتاب العلم",
+                      "titleUr": "کتاب العلم"
+                    },
+                    {
+                      "order": 4,
+                      "titleAr": "كتاب الطهارة",
+                      "titleUr": "کتاب الطہارت"
+                    },
+                    {
+                      "order": 5,
+                      "titleAr": "كتاب الصلاة",
+                      "titleUr": "کتاب الصلاۃ"
+                    },
+                    {
+                      "order": 6,
+                      "titleAr": "كتاب الجنائز",
+                      "titleUr": "کتاب الجنائز"
+                    },
+                    {
+                      "order": 7,
+                      "titleAr": "كتاب الزكاة",
+                      "titleUr": "کتاب الزکوٰۃ"
+                    },
+                    {
+                      "order": 8,
+                      "titleAr": "كتاب الصوم",
+                      "titleUr": "کتاب الصوم"
+                    },
+                    {
+                      "order": 9,
+                      "titleAr": "كتاب فضائل القرآن",
+                      "titleUr": "کتاب فضائل القرآن"
+                    },
+                    {
+                      "order": 10,
+                      "titleAr": "كتاب الدعوات",
+                      "titleUr": "کتاب الدعوات"
+                    },
+                    {
+                      "order": 11,
+                      "titleAr": "كتاب أسماء الله تعالى",
+                      "titleUr": "کتاب اسماء اللہ تعالیٰ"
+                    },
+                    {
+                      "order": 12,
+                      "titleAr": "كتاب المناسك",
+                      "titleUr": "کتاب المناسک (حج)"
+                    },
+                    {
+                      "order": 13,
+                      "titleAr": "كتاب البيوع",
+                      "titleUr": "کتاب البیوع (معاملات)"
+                    },
+                    {
+                      "order": 14,
+                      "titleAr": "كتاب النكاح",
+                      "titleUr": "کتاب النکاح"
+                    },
+                    {
+                      "order": 15,
+                      "titleAr": "كتاب العتق",
+                      "titleUr": "کتاب العتق"
+                    },
+                    {
+                      "order": 16,
+                      "titleAr": "كتاب القصاص",
+                      "titleUr": "کتاب القصاص"
+                    },
+                    {
+                      "order": 17,
+                      "titleAr": "كتاب الحدود",
+                      "titleUr": "کتاب الحدود"
+                    },
+                    {
+                      "order": 18,
+                      "titleAr": "كتاب الإمارة والقضاء",
+                      "titleUr": "کتاب الامارتہ و القضا"
+                    },
+                    {
+                      "order": 19,
+                      "titleAr": "كتاب الجهاد",
+                      "titleUr": "کتاب الجہاد"
+                    },
+                    {
+                      "order": 20,
+                      "titleAr": "كتاب الصيد والذبائح",
+                      "titleUr": "کتاب الصید و الذبائح"
+                    },
+                    {
+                      "order": 21,
+                      "titleAr": "كتاب الأطعمة",
+                      "titleUr": "کتاب الاطعمۃ"
+                    },
+                    {
+                      "order": 22,
+                      "titleAr": "كتاب اللباس",
+                      "titleUr": "کتاب اللباس"
+                    }
+                  ],
+                  "lessonsPolicyUr": "تمام نصابی کتب — مکمل کتاب کی نصابی ترتیب۔"
                 },
                 {
                   "titleUr": "موطأ امام مالک",
+                  "titleAr": "المُوَطَّأ (إمام مالك)",
+                  "bookSlug": "muwatta-malik",
                   "author": "امام مالک",
                   "scopeUr": "منتخب ابواب",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": {
+                    "editionLabel": "نئی نظرثانی شدہ رنگین ایڈیشن",
+                    "publisher": "مکتبۃ البشرٰی کراچی",
+                    "volumes": 3,
+                    "yearPublishedHijri": null
+                  },
+                  "chapters": [
+                    {
+                      "order": 1,
+                      "titleAr": "كتاب وقوت الصلاة",
+                      "titleUr": "جلد ۱ — کتاب اوقات الصلاۃ"
+                    },
+                    {
+                      "order": 2,
+                      "titleAr": "كتاب الطهارة",
+                      "titleUr": "جلد ۱ — کتاب الطہارت"
+                    },
+                    {
+                      "order": 3,
+                      "titleAr": "كتاب الصلاة",
+                      "titleUr": "جلد ۱ — کتاب الصلاۃ"
+                    },
+                    {
+                      "order": 4,
+                      "titleAr": "كتاب الجنائز",
+                      "titleUr": "جلد ۱ — کتاب الجنائز"
+                    },
+                    {
+                      "order": 15,
+                      "titleAr": "كتاب النكاح",
+                      "titleUr": "جلد ۳ — کتاب النکاح"
+                    },
+                    {
+                      "order": 21,
+                      "titleAr": "كتاب البيوع",
+                      "titleUr": "جلد ۳ — کتاب البیوع"
+                    },
+                    {
+                      "order": 27,
+                      "titleAr": "كتاب الفرائض",
+                      "titleUr": "جلد ۳ — کتاب الفرائض"
+                    }
+                  ],
+                  "lessonsPolicyUr": "منتخب کتب: اوقاتِ صلاۃ، طہارت، صلاۃ، جنائز، نکاح، بیوع اور فرائض۔"
                 },
                 {
                   "titleUr": "موطأ امام محمد",
+                  "titleAr": "المُوَطَّأ (إمام محمد)",
+                  "bookSlug": "muwatta-muhammad",
                   "author": "امام محمد شیبانی",
                   "scopeUr": "منتخب ابواب",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "مرقاۃ المفاتیح",
+                  "titleAr": "مِرْقَاةُ المَفَاتِيح",
+                  "bookSlug": "al-mirqat",
                   "author": "ملا علی قاری",
                   "scopeUr": "منتخب مباحث",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -1626,9 +2657,15 @@
               "books": [
                 {
                   "titleUr": "نور العرفان",
+                  "titleAr": "نُورُ العِرْفَان",
+                  "bookSlug": "noor-ul-irfan",
                   "author": "مفتی احمد یار خان نعیمی",
                   "scopeUr": "منتخب سورتیں",
-                  "subject": "تفسیرِ قرآن"
+                  "subject": "تفسیرِ قرآن",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -1647,9 +2684,15 @@
               "books": [
                 {
                   "titleUr": "الفوز الکبیر",
+                  "titleAr": "الفَوْزُ الكَبِير",
+                  "bookSlug": "al-fawz-al-kabir",
                   "author": "شاہ ولی اللہ دہلوی",
                   "scopeUr": "مکمل کتاب",
-                  "subject": "اصولِ تفسیر"
+                  "subject": "اصولِ تفسیر",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -1694,39 +2737,75 @@
               "books": [
                 {
                   "titleUr": "صحیح بخاری",
+                  "titleAr": "صَحِيحُ البُخَارِي",
+                  "bookSlug": "sahih-bukhari",
                   "author": "امام بخاری",
                   "scopeUr": "نصابی ابواب (مکمل دورہ)",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "صحیح مسلم",
+                  "titleAr": "صَحِيحُ مُسْلِم",
+                  "bookSlug": "sahih-muslim",
                   "author": "امام مسلم",
                   "scopeUr": "نصابی ابواب (مکمل دورہ)",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "سنن ابو داؤد",
+                  "titleAr": "سُنَنُ أَبِي دَاوُد",
+                  "bookSlug": "sunan-abu-dawud",
                   "author": "امام ابو داؤد",
                   "scopeUr": "نصابی ابواب (دورہ)",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "جامع ترمذی",
+                  "titleAr": "جَامِعُ التِّرْمِذِي",
+                  "bookSlug": "jami-tirmidhi",
                   "author": "امام ترمذی",
                   "scopeUr": "نصابی ابواب (دورہ)",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "سنن نسائی",
+                  "titleAr": "سُنَنُ النَّسَائِي",
+                  "bookSlug": "sunan-nasai",
                   "author": "امام نسائی",
                   "scopeUr": "نصابی ابواب (دورہ)",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "سنن ابن ماجہ",
+                  "titleAr": "سُنَنُ ابنِ مَاجَه",
+                  "bookSlug": "sunan-ibn-majah",
                   "author": "امام ابن ماجہ",
                   "scopeUr": "نصابی ابواب (دورہ)",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -1745,9 +2824,15 @@
               "books": [
                 {
                   "titleUr": "شرح معانی الآثار",
+                  "titleAr": "شَرْحُ مَعَانِي الآثَار",
+                  "bookSlug": "sharh-maani-al-athar",
                   "author": "امام طحاوی",
                   "scopeUr": "منتخب مباحث",
-                  "subject": "اصولِ حدیث"
+                  "subject": "اصولِ حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -1795,6 +2880,24 @@
             "evidenceUr": "روایتی درسِ نظامی کے عمومی ڈھانچے اور تصدیق شدہ کلاسیکی کتابوں کی فہرست پر مبنی اکیڈمی کا مجوزہ نقشہ — کسی ادارے کے باقاعدہ نصاب کا دعویٰ نہیں۔",
             "institution": null
           }
+        },
+        {
+          "versionLabel": "ادارہ جاتی حوالہ: تنظیم المدارس نصابِ درسِ نظامی 1434ھ",
+          "status": "DRAFT",
+          "authority": {
+            "authorityType": "INSTITUTIONAL",
+            "sourcePublicationUr": "تنظیم المدارس اہل سنت پاکستان — نصاب تعلیم درجہ عامہ تا عالمیہ (سرکاری PDF، تنزیل: Syllabus-Boys-DarseNazami.pdf)",
+            "sourceUrl": "https://tanzeemulmadaris.com/Syllabus.aspx?Path_Id=5",
+            "sourceAcademicYear": "1434ھ / 2013ء سے نافذ",
+            "verificationStatus": "VERIFIED",
+            "evidenceUr": "تنظیم المدارس اہل سنت پاکستان کے سرکاری ویب صفحے سے نصابِ درسِ نظامی (درجہ عامہ تا عالمیہ) کی سرکاری دستاویز براہِ راست حاصل و تصدیق (شوال المکرم 1434ھ / اکتوبر 2013ء سے نافذ العمل)۔ دستاویز کے مطابق آٹھ سالہ ڈھانچہ، مضامین، کتب اور ہر درجہ کے چھ پرچے (ہر پرچہ 100 نمبر) درج ہیں۔ یہ ریکارڈ الجامعۃ الاشرفیہ کی تحقیق سے الگ اور مستقل ہے۔",
+            "institution": {
+              "nameUr": "تنظیم المدارس اہل سنت پاکستان",
+              "nameEn": "Tanzeem-ul-Madaris Ahl-e-Sunnat Pakistan",
+              "sourceUrl": "https://tanzeemulmadaris.com/Syllabus.aspx?Path_Id=5",
+              "notesUr": "سرکاری نصابی دستاویزات براہِ راست ادارے کے ویب صفحے سے حاصل و تصدیق: درجہ اعدادیہ، متوسطہ، عامہ تا عالمیہ (درسِ نظامی) اور تخصص کے الگ نصاب دستاویزات۔ درسِ نظامی (عامہ تا عالمیہ) کی سرکاری دستاویز شوال المکرم 1434ھ / اکتوبر 2013ء سے نافذ العمل ہے — آٹھ سالہ ترتیب: ثانویہ عامہ اول و دوم (میٹرک)، ثانویہ خاصہ اول و دوم (ایف اے)، عالیہ اول و دوم (بی اے)، عالمیہ اول و دوم (ایم اے)، ہر درجہ کے 6 پرچے ہر پرچہ 100 نمبر۔ تنظیم المدارس کے نصاب کو الجامعۃ الاشرفیہ کے ریکارڈ سے الگ رکھا گیا ہے۔"
+            }
+          }
         }
       ]
     },
@@ -1805,6 +2908,8 @@
       "recognitionStatusUr": "روایتی درسِ نظامی ڈھانچے پر مبنی (مستقل Variant 1)",
       "entryRequirementsUr": "بنیادی تعلیم، اردو روانی، قرآنی ناظرہ کی ابتدائی مہارت اور طویل عربی تربیت کا عزم — روایتی درسِ نظامی کے مکمل تسلسل میں نسبتاً مختصر مدت۔",
       "depthOfStudyUr": "روایتی درسِ نظامی کے اہم علوم کا تقریباً مکمل سلسلہ سات سال میں: عربی علوم (میزان تا کافیہ و شرح وقایہ منتخب)، فقہ (قانون تا قدوری و شرح وقایہ)، منطق (اساغوجی و شرح تہذیب)، بلاغت (واضحہ و مختصر المعانی منتخب)، اصول (شاشی و نور الانوار منتخب)، تفسیر (جلالین مکمل) اور چھٹے سال موطأ امام محمد — ساتویں سال دورۂ حدیث (صحاح و سنن کے منتخب ابواب)۔ آٹھ سالہ نصاب کی مکمل تفصیلی وسعت (ہدایہ کے تمام ابواب، تلویح، رد المحتار) اس نسخ میں شامل نہیں۔",
+      "coveredScopeUr": "سات سالہ نسخ میں شامل: میزان الصرف مکمل، نحوِ میر مکمل، الکافیہ منتخب ابواب، مقاماتِ حریری منتخب مقامات، قانونِ شریعت + نور الایضاح مکمل، مراقی الفلاح مکمل، مختصر القدوری کے تمام ابواب دو مراحل میں، شرح وقایہ منتخب ابواب، عقیدہ طحاویہ مکمل متن، اساغوجی مکمل + شرح تہذیب ابتدائی مباحث، اصول الشاشی مکمل + نور الانوار ابتدائی مباحث، بلاغت واضحہ مکمل + مختصر المعانی منتخب مباحث، تفسیر جلالین مکمل، خزائن العرفان منتخب ابواب، الفوز الکبیر مکمل، السراجیہ مکمل، مشکوٰۃ المصابیح نصابی ابواب مع مرقاۃ منتخب مباحث، موطأ امام محمد منتخب ابواب، شرح معانی الآثار منتخب مباحث اور صحاح و سنن کے منتخب ابواب کا سماعتی دورۂ حدیث۔",
+      "notCoveredUr": "سات سالہ نسخ میں شامل نہیں (آٹھ سالہ نسخ سے فرق): الہدایہ کے تمام ابواب — الہدایہ اس نسخ میں شامل ہی نہیں؛ موطأ امام مالک؛ مشکوٰۃ کی مکمل کتاب؛ صحاح و سنن کا مکمل دورہ (صرف منتخب ابواب)؛ نور العرفان؛ رد المحتار، فتاویٰ رضویہ و بہار شریعت جیسے تفصیلی متون؛ مطول و تلویح و حسامی و سلم العلوم؛ مناظرہ فن جدیدہ کا مکمل سلسلہ اور فارسی کی مسلسل تربیت صرف تمہیدی سال تک محدود ہے۔",
       "completionRequirementsUr": "ہر سال تمام سالانہ کاغذات کم از کم ۵۰٪ سے پاس، دورۂ حدیث (ساتویں سال) میں کم از کم ۵۵٪، تمام مشقیں اور مراجعہ یونٹ مکمل اور تحقیقی مقالہ۔ کامیابی پر اکیڈمی کا سات سالہ تکمیلی سرٹیفکیٹ۔",
       "stages": [],
       "years": [
@@ -1837,9 +2942,15 @@
               "books": [
                 {
                   "titleUr": "میزان الصرف",
+                  "titleAr": "مِیزَانُ الصَّرف",
+                  "bookSlug": "mizan-as-sarf",
                   "author": "ملّا نظام الدین سہالوی (روایتی نسبت)",
                   "scopeUr": "مکمل کتاب",
-                  "subject": "علمِ صرف"
+                  "subject": "علمِ صرف",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -1853,9 +2964,15 @@
               "books": [
                 {
                   "titleUr": "نحوِ میر",
+                  "titleAr": "مُختَصَرُ فِي النَّحو (نَحوُ مِير)",
+                  "bookSlug": "nahw-mir",
                   "author": "میر سید شریف جرجانی",
                   "scopeUr": "پہلا نصف",
-                  "subject": "علمِ نحو"
+                  "subject": "علمِ نحو",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -1904,9 +3021,15 @@
               "books": [
                 {
                   "titleUr": "میزان الصرف",
+                  "titleAr": "مِیزَانُ الصَّرف",
+                  "bookSlug": "mizan-as-sarf",
                   "author": "ملّا نظام الدین سہالوی (روایتی نسبت)",
                   "scopeUr": "مراجعہ و اضافی مشقیں",
-                  "subject": "علمِ صرف"
+                  "subject": "علمِ صرف",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -1925,9 +3048,15 @@
               "books": [
                 {
                   "titleUr": "نحوِ میر",
+                  "titleAr": "مُختَصَرُ فِي النَّحو (نَحوُ مِير)",
+                  "bookSlug": "nahw-mir",
                   "author": "میر سید شریف جرجانی",
                   "scopeUr": "مکمل کتاب کی تکمیل",
-                  "subject": "علمِ نحو"
+                  "subject": "علمِ نحو",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -1995,9 +3124,15 @@
               "books": [
                 {
                   "titleUr": "الكافیہ فی النحو",
+                  "titleAr": "الكافِيَةُ فِي النَّحو",
+                  "bookSlug": "al-kafiya",
                   "author": "ابن حاجب",
                   "scopeUr": "ابتدائی منتخب ابواب",
-                  "subject": "علمِ نحو"
+                  "subject": "علمِ نحو",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -2011,15 +3146,27 @@
               "books": [
                 {
                   "titleUr": "قانونِ شریعت",
+                  "titleAr": "قَانُونُ الشَّرِيعَة",
+                  "bookSlug": "qanoon-e-shariat",
                   "author": "اشرف علی تھانوی",
                   "scopeUr": "عبادات کا حصہ",
-                  "subject": "فقہِ حنفی"
+                  "subject": "فقہِ حنفی",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "نور الایضاح",
+                  "titleAr": "نُورُ الإيضَاح",
+                  "bookSlug": "noor-ul-idah",
                   "author": "حسن بن عمّان شرونبلالی",
                   "scopeUr": "مکمل کتاب",
-                  "subject": "فقہِ حنفی"
+                  "subject": "فقہِ حنفی",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -2033,9 +3180,15 @@
               "books": [
                 {
                   "titleUr": "عقیدہ طحاویہ",
+                  "titleAr": "العَقِيدَةُ الطَّحَاوِيَّة",
+                  "bookSlug": "aqeedah-tahawiyyah",
                   "author": "امام طحاوی",
                   "scopeUr": "مکمل متن",
-                  "subject": "عقائد و علمِ کلام"
+                  "subject": "عقائد و علمِ کلام",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -2049,9 +3202,15 @@
               "books": [
                 {
                   "titleUr": "سیرتِ حلبی",
+                  "titleAr": "إنسَانُ العُيُون (السِّيرَةُ الحَلَبِيَّة)",
+                  "bookSlug": "sirat-e-halabiyya",
                   "author": "علی بن برہان الدین حلبی",
                   "scopeUr": "منتخب ابواب",
-                  "subject": "سیرتِ طیبہ"
+                  "subject": "سیرتِ طیبہ",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -2091,15 +3250,58 @@
               "books": [
                 {
                   "titleUr": "مراقی الفلاح",
+                  "titleAr": "مَرَاقِي الفَلَاح",
+                  "bookSlug": "maraqi-al-falah",
                   "author": "حسن بن عمّان شرونبلالی",
                   "scopeUr": "مکمل کتاب",
-                  "subject": "فقہِ حنفی"
+                  "subject": "فقہِ حنفی",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "مختصر القدوری",
+                  "titleAr": "مُختَصَرُ القُدُورِي",
+                  "bookSlug": "mukhtasar-al-quduri",
                   "author": "ابو الحسین قدوری",
                   "scopeUr": "ابتدائی ابواب",
-                  "subject": "فقہِ حنفی"
+                  "subject": "فقہِ حنفی",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [
+                    {
+                      "order": 6,
+                      "titleAr": "كتاب البيوع",
+                      "titleUr": "کتاب البیوع"
+                    },
+                    {
+                      "order": 8,
+                      "titleAr": "كتاب الحجر",
+                      "titleUr": "کتاب الحجر"
+                    },
+                    {
+                      "order": 10,
+                      "titleAr": "كتاب الإجارة",
+                      "titleUr": "کتاب الاجارۃ"
+                    },
+                    {
+                      "order": 15,
+                      "titleAr": "كتاب الكفالة",
+                      "titleUr": "کتاب الکفالت"
+                    },
+                    {
+                      "order": 16,
+                      "titleAr": "كتاب الحوالة",
+                      "titleUr": "کتاب الحوالت"
+                    },
+                    {
+                      "order": 17,
+                      "titleAr": "كتاب الصلح",
+                      "titleUr": "کتاب الصلح"
+                    }
+                  ],
+                  "lessonsPolicyUr": "ابتدائی ابواب: معاملات کا پہلا سلسلہ (بیوع، حجر، اجارۃ، کفالت، حوالۃ، صلح)۔"
                 }
               ]
             },
@@ -2118,15 +3320,27 @@
               "books": [
                 {
                   "titleUr": "اساغوجی",
+                  "titleAr": "الإِيسَاغُوجِي",
+                  "bookSlug": "isaghuji",
                   "author": "اثیر الدین ابری",
                   "scopeUr": "مکمل کتاب",
-                  "subject": "علمِ منطق"
+                  "subject": "علمِ منطق",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "شرح تہذیب",
+                  "titleAr": "شَرْحُ التَّهْذِيب",
+                  "bookSlug": "sharh-tahdhib",
                   "author": "سعد الدین تفتازانی",
                   "scopeUr": "ابتدائی مباحث",
-                  "subject": "علمِ منطق"
+                  "subject": "علمِ منطق",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -2145,9 +3359,15 @@
               "books": [
                 {
                   "titleUr": "الكافیہ فی النحو",
+                  "titleAr": "الكافِيَةُ فِي النَّحو",
+                  "bookSlug": "al-kafiya",
                   "author": "ابن حاجب",
                   "scopeUr": "بقیہ منتخب ابواب",
-                  "subject": "علمِ نحو"
+                  "subject": "علمِ نحو",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -2166,9 +3386,15 @@
               "books": [
                 {
                   "titleUr": "مقامات حریری",
+                  "titleAr": "مَقَامَاتُ الحَرِيرِي",
+                  "bookSlug": "maqamat-al-hariri",
                   "author": "حریری بصری",
                   "scopeUr": "منتخب مقامات",
-                  "subject": "ادبِ عربی"
+                  "subject": "ادبِ عربی",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             }
@@ -2199,15 +3425,243 @@
               "books": [
                 {
                   "titleUr": "مختصر القدوری",
+                  "titleAr": "مُختَصَرُ القُدُورِي",
+                  "bookSlug": "mukhtasar-al-quduri",
                   "author": "ابو الحسین قدوری",
                   "scopeUr": "بقیہ ابواب",
-                  "subject": "فقہِ حنفی"
+                  "subject": "فقہِ حنفی",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [
+                    {
+                      "order": 18,
+                      "titleAr": "كتاب الهبة",
+                      "titleUr": "کتاب الہبت"
+                    },
+                    {
+                      "order": 19,
+                      "titleAr": "كتاب الوقف",
+                      "titleUr": "کتاب الوقف"
+                    },
+                    {
+                      "order": 20,
+                      "titleAr": "كتاب الغصب",
+                      "titleUr": "کتاب الغصب"
+                    },
+                    {
+                      "order": 21,
+                      "titleAr": "كتاب الوديعة",
+                      "titleUr": "کتاب الودیعت"
+                    },
+                    {
+                      "order": 22,
+                      "titleAr": "كتاب العارية",
+                      "titleUr": "کتاب العاریت"
+                    },
+                    {
+                      "order": 23,
+                      "titleAr": "كتاب اللقيط",
+                      "titleUr": "کتاب اللقیط"
+                    },
+                    {
+                      "order": 24,
+                      "titleAr": "كتاب اللقطة",
+                      "titleUr": "کتاب اللقطت"
+                    },
+                    {
+                      "order": 25,
+                      "titleAr": "كتاب الخنثى",
+                      "titleUr": "کتاب الخنثی"
+                    },
+                    {
+                      "order": 26,
+                      "titleAr": "كتاب المفقود",
+                      "titleUr": "کتاب المفقود"
+                    },
+                    {
+                      "order": 27,
+                      "titleAr": "كتاب الإباق",
+                      "titleUr": "کتاب الاباق"
+                    },
+                    {
+                      "order": 28,
+                      "titleAr": "كتاب إحياء الموات",
+                      "titleUr": "کتاب احیاء الموات"
+                    },
+                    {
+                      "order": 29,
+                      "titleAr": "كتاب المأذون",
+                      "titleUr": "کتاب المأذون"
+                    },
+                    {
+                      "order": 30,
+                      "titleAr": "كتاب المزارعة",
+                      "titleUr": "کتاب المزارعت"
+                    },
+                    {
+                      "order": 31,
+                      "titleAr": "كتاب المساقاة",
+                      "titleUr": "کتاب المساقات"
+                    },
+                    {
+                      "order": 32,
+                      "titleAr": "كتاب النكاح",
+                      "titleUr": "کتاب النکاح"
+                    },
+                    {
+                      "order": 33,
+                      "titleAr": "كتاب الرضاع",
+                      "titleUr": "کتاب الرضاعت"
+                    },
+                    {
+                      "order": 34,
+                      "titleAr": "كتاب الطلاق",
+                      "titleUr": "کتاب الطلاق"
+                    },
+                    {
+                      "order": 35,
+                      "titleAr": "كتاب الإيلاء",
+                      "titleUr": "کتاب الایلا"
+                    },
+                    {
+                      "order": 36,
+                      "titleAr": "كتاب الخلع",
+                      "titleUr": "کتاب الخلع"
+                    },
+                    {
+                      "order": 37,
+                      "titleAr": "كتاب الظهار",
+                      "titleUr": "کتاب الظہار"
+                    },
+                    {
+                      "order": 38,
+                      "titleAr": "كتاب اللعان",
+                      "titleUr": "کتاب اللعان"
+                    },
+                    {
+                      "order": 39,
+                      "titleAr": "كتاب العدة",
+                      "titleUr": "کتاب العدت"
+                    },
+                    {
+                      "order": 40,
+                      "titleAr": "كتاب النفقات",
+                      "titleUr": "کتاب النفقات"
+                    },
+                    {
+                      "order": 41,
+                      "titleAr": "كتاب العتاق",
+                      "titleUr": "کتاب العتاق"
+                    },
+                    {
+                      "order": 42,
+                      "titleAr": "كتاب الولاء",
+                      "titleUr": "کتاب الولاء"
+                    },
+                    {
+                      "order": 43,
+                      "titleAr": "كتاب الجنايات",
+                      "titleUr": "کتاب الجنایات"
+                    },
+                    {
+                      "order": 44,
+                      "titleAr": "كتاب الديات",
+                      "titleUr": "کتاب الدیات"
+                    },
+                    {
+                      "order": 45,
+                      "titleAr": "كتاب المعاقل",
+                      "titleUr": "کتاب المعاقل"
+                    },
+                    {
+                      "order": 46,
+                      "titleAr": "كتاب الحدود",
+                      "titleUr": "کتاب الحدود"
+                    },
+                    {
+                      "order": 47,
+                      "titleAr": "كتاب السرقة وقطاع الطريق",
+                      "titleUr": "کتاب السرقۃ و قطاع الطریق"
+                    },
+                    {
+                      "order": 48,
+                      "titleAr": "كتاب الأشربة",
+                      "titleUr": "کتاب الاشربۃ"
+                    },
+                    {
+                      "order": 49,
+                      "titleAr": "كتاب الصيد والذبائح",
+                      "titleUr": "کتاب الصید و الذبائح"
+                    },
+                    {
+                      "order": 50,
+                      "titleAr": "كتاب الأضحية",
+                      "titleUr": "کتاب الاضحیتہ"
+                    },
+                    {
+                      "order": 51,
+                      "titleAr": "كتاب الأيمان",
+                      "titleUr": "کتاب الایمان (قسمیں)"
+                    },
+                    {
+                      "order": 52,
+                      "titleAr": "كتاب الدعوى",
+                      "titleUr": "کتاب الدعویٰ"
+                    },
+                    {
+                      "order": 53,
+                      "titleAr": "كتاب الشهادات",
+                      "titleUr": "کتاب الشہادات"
+                    },
+                    {
+                      "order": 54,
+                      "titleAr": "كتاب آداب القاضي",
+                      "titleUr": "کتاب آداب القاضی"
+                    },
+                    {
+                      "order": 55,
+                      "titleAr": "كتاب القسمة",
+                      "titleUr": "کتاب القسمت"
+                    },
+                    {
+                      "order": 56,
+                      "titleAr": "كتاب الإكراه",
+                      "titleUr": "کتاب الاکراہ"
+                    },
+                    {
+                      "order": 57,
+                      "titleAr": "كتاب السير",
+                      "titleUr": "کتاب السیر"
+                    },
+                    {
+                      "order": 58,
+                      "titleAr": "كتاب الحظر والإباحة",
+                      "titleUr": "کتاب الحظر و الاباحت"
+                    },
+                    {
+                      "order": 59,
+                      "titleAr": "كتاب الوصايا",
+                      "titleUr": "کتاب الوصایا"
+                    },
+                    {
+                      "order": 60,
+                      "titleAr": "كتاب الفرائض",
+                      "titleUr": "کتاب الفرائض"
+                    }
+                  ],
+                  "lessonsPolicyUr": "بقیہ تمام کتب (کتاب الہبت سے کتاب الفرائض تک) — مکمل تکمیل۔"
                 },
                 {
                   "titleUr": "شرح الوقایہ",
+                  "titleAr": "شَرحُ الوَقَايَة",
+                  "bookSlug": "sharh-al-waqaya",
                   "author": "صدر الشریعہ ثانی",
                   "scopeUr": "منتخب ابواب",
-                  "subject": "فقہِ حنفی"
+                  "subject": "فقہِ حنفی",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -2226,15 +3680,27 @@
               "books": [
                 {
                   "titleUr": "اصول الشاشی",
+                  "titleAr": "أُصُولُ الشَّاشِي",
+                  "bookSlug": "usul-al-shashi",
                   "author": "قاضی احمد بن محمد شاشی (روایتی نسبت)",
                   "scopeUr": "مکمل کتاب",
-                  "subject": "اصولِ فقہ"
+                  "subject": "اصولِ فقہ",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "نور الانوار",
+                  "titleAr": "نُورُ الأَنوَار",
+                  "bookSlug": "noor-ul-anwar",
                   "author": "ملا جیون سندھی",
                   "scopeUr": "ابتدائی مباحث",
-                  "subject": "اصولِ فقہ"
+                  "subject": "اصولِ فقہ",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -2253,15 +3719,27 @@
               "books": [
                 {
                   "titleUr": "البلاغۃ الواضحہ",
+                  "titleAr": "البَلَاغَةُ الوَاضِحَة",
+                  "bookSlug": "balagha-wadihah",
                   "author": "علی جریم و مصطفیٰ امین",
                   "scopeUr": "مکمل کتاب",
-                  "subject": "علمِ بلاغت"
+                  "subject": "علمِ بلاغت",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "مختصر المعانی",
+                  "titleAr": "مُختَصَرُ المَعَانِي",
+                  "bookSlug": "mukhtasar-al-maani",
                   "author": "سعد الدین تفتازانی",
                   "scopeUr": "منتخب مباحث",
-                  "subject": "علمِ بلاغت"
+                  "subject": "علمِ بلاغت",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -2280,9 +3758,15 @@
               "books": [
                 {
                   "titleUr": "تفسیر جلالین",
+                  "titleAr": "تَفسِيرُ الجَلَالَين",
+                  "bookSlug": "tafsir-al-jalalayn",
                   "author": "جلال الدین محلّی و جلال الدین سیوطی",
                   "scopeUr": "مکمل کتاب",
-                  "subject": "تفسیرِ قرآن"
+                  "subject": "تفسیرِ قرآن",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             }
@@ -2313,21 +3797,100 @@
               "books": [
                 {
                   "titleUr": "مشکوۃ المصابیح",
+                  "titleAr": "مِشكَاةُ المَصَابِيح",
+                  "bookSlug": "mishkat-al-masabih",
                   "author": "خطیب تبریزی",
                   "scopeUr": "نصابی ابواب",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [
+                    {
+                      "order": 2,
+                      "titleAr": "كتاب الإيمان",
+                      "titleUr": "کتاب الایمان"
+                    },
+                    {
+                      "order": 3,
+                      "titleAr": "كتاب العلم",
+                      "titleUr": "کتاب العلم"
+                    },
+                    {
+                      "order": 4,
+                      "titleAr": "كتاب الطهارة",
+                      "titleUr": "کتاب الطہارت"
+                    },
+                    {
+                      "order": 5,
+                      "titleAr": "كتاب الصلاة",
+                      "titleUr": "کتاب الصلاۃ"
+                    },
+                    {
+                      "order": 6,
+                      "titleAr": "كتاب الجنائز",
+                      "titleUr": "کتاب الجنائز"
+                    },
+                    {
+                      "order": 7,
+                      "titleAr": "كتاب الزكاة",
+                      "titleUr": "کتاب الزکوٰۃ"
+                    },
+                    {
+                      "order": 8,
+                      "titleAr": "كتاب الصوم",
+                      "titleUr": "کتاب الصوم"
+                    },
+                    {
+                      "order": 9,
+                      "titleAr": "كتاب فضائل القرآن",
+                      "titleUr": "کتاب فضائل القرآن"
+                    },
+                    {
+                      "order": 10,
+                      "titleAr": "كتاب الدعوات",
+                      "titleUr": "کتاب الدعوات"
+                    },
+                    {
+                      "order": 12,
+                      "titleAr": "كتاب المناسك",
+                      "titleUr": "کتاب المناسک (حج)"
+                    },
+                    {
+                      "order": 14,
+                      "titleAr": "كتاب النكاح",
+                      "titleUr": "کتاب النکاح"
+                    },
+                    {
+                      "order": 19,
+                      "titleAr": "كتاب الجهاد",
+                      "titleUr": "کتاب الجہاد"
+                    }
+                  ],
+                  "lessonsPolicyUr": "نصابی کتب: ایمان، علم، طہارت، صلاۃ، جنائز، زکوٰۃ، صوم، فضائل القرآن، دعوات، مناسک، نکاح و جہاد۔"
                 },
                 {
                   "titleUr": "موطأ امام محمد",
+                  "titleAr": "المُوَطَّأ (إمام محمد)",
+                  "bookSlug": "muwatta-muhammad",
                   "author": "امام محمد شیبانی",
                   "scopeUr": "منتخب ابواب",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "مرقاۃ المفاتیح",
+                  "titleAr": "مِرْقَاةُ المَفَاتِيح",
+                  "bookSlug": "al-mirqat",
                   "author": "ملا علی قاری",
                   "scopeUr": "منتخب مباحث",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -2360,9 +3923,15 @@
               "books": [
                 {
                   "titleUr": "خزائن العرفان",
+                  "titleAr": "خَزَائِنُ العِرْفَان",
+                  "bookSlug": "khazain-ul-irfan",
                   "author": "مفتی احمد یار خان نعیمی",
                   "scopeUr": "منتخب ابواب",
-                  "subject": "تفسیرِ قرآن"
+                  "subject": "تفسیرِ قرآن",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -2381,9 +3950,15 @@
               "books": [
                 {
                   "titleUr": "الفوز الکبیر",
+                  "titleAr": "الفَوْزُ الكَبِير",
+                  "bookSlug": "al-fawz-al-kabir",
                   "author": "شاہ ولی اللہ دہلوی",
                   "scopeUr": "مکمل کتاب",
-                  "subject": "اصولِ تفسیر"
+                  "subject": "اصولِ تفسیر",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -2402,9 +3977,15 @@
               "books": [
                 {
                   "titleUr": "السراجیہ (فرائض)",
+                  "titleAr": "السِّرَاجِيَّة فِي الفَرَائِض",
+                  "bookSlug": "al-sirajiyya",
                   "author": "سراج الدین سجاوندی",
                   "scopeUr": "مکمل کتاب",
-                  "subject": "علمِ فرائض"
+                  "subject": "علمِ فرائض",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -2449,27 +4030,51 @@
               "books": [
                 {
                   "titleUr": "صحیح بخاری",
+                  "titleAr": "صَحِيحُ البُخَارِي",
+                  "bookSlug": "sahih-bukhari",
                   "author": "امام بخاری",
                   "scopeUr": "منتخب ابواب (دورہ)",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "صحیح مسلم",
+                  "titleAr": "صَحِيحُ مُسْلِم",
+                  "bookSlug": "sahih-muslim",
                   "author": "امام مسلم",
                   "scopeUr": "منتخب ابواب (دورہ)",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "سنن ابو داؤد",
+                  "titleAr": "سُنَنُ أَبِي دَاوُد",
+                  "bookSlug": "sunan-abu-dawud",
                   "author": "امام ابو داؤد",
                   "scopeUr": "منتخب ابواب (دورہ)",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "جامع ترمذی",
+                  "titleAr": "جَامِعُ التِّرْمِذِي",
+                  "bookSlug": "jami-tirmidhi",
                   "author": "امام ترمذی",
                   "scopeUr": "منتخب ابواب (دورہ)",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -2488,9 +4093,15 @@
               "books": [
                 {
                   "titleUr": "شرح معانی الآثار",
+                  "titleAr": "شَرْحُ مَعَانِي الآثَار",
+                  "bookSlug": "sharh-maani-al-athar",
                   "author": "امام طحاوی",
                   "scopeUr": "منتخب مباحث",
-                  "subject": "اصولِ حدیث"
+                  "subject": "اصولِ حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -2548,6 +4159,8 @@
       "recognitionStatusUr": "اکیڈمی کا مرحلہ جات نصاب (تعدیب سے فضیلت تک)",
       "entryRequirementsUr": "ابتدائی داخلہ: مبلغِ عمر تقریباً پانچ-چھ سال (مرحلۂ تعدیب سے آغاز) یا بعد کے مراحل میں داخلے کے لیے متعلقہ مرحلے کی سطح کے مطابق سابقہ تعلیم۔ پندرہ سالہ مکمل سلسلے میں ناظرہ/حفظ سمیت مدرسہ کی مکمل تعلیمی ترتیب شامل ہے۔",
       "depthOfStudyUr": "مدرسہ کا مکمل تعلیمی سلسلہ: مرحلۂ تعدیب میں قرأت و ناظرہ و حفظ کی بنیاد، ابتدائی مرحلے میں عربی و فارسی اور فقہ کا آغاز، ثانوی مرحلے میں تمام اہم علوم (منطق، بلاغت، اصول، فرائض)، عالمیت میں حدیث و تفسیر کا مکمل نصاب اور فضیلت میں دورۂ حدیث کے ساتھ تحقیقی تخصص۔ یہ سب سے طویل اور سب سے تفصیلی نصاب ہے۔",
+      "coveredScopeUr": "پندرہ سالہ نسخ میں شامل: مرحلۂ تعدیب (سال ۱–۳) میں ناظرہ، تجوید اور حفظ کی بنیاد مع اخلاقی تربیت؛ ابتدائی مرحلہ (سال ۴–۶) میں میزان الصرف مکمل، نحوِ میر مکمل، قانونِ شریعت عبادات و نور الایضاح مکمل و مراقی الفلاح کا آغاز؛ ثانوی مرحلہ (سال ۷–۹) میں کافیہ، عقیدہ طحاویہ، اساغوجی، مختصر القدوری منتخب ابواب، اصول الشاشی، واضحہ، کنز الایمان کا ترجمہ؛ عالمیت (سال ۱۰–۱۲) میں مختصر المعانی، السراجیہ، اربعین نوویہ مکمل، ریاض الصالحین منتخب، تفسیر جلالین، خزائن العرفان، الفوز الکبیر، نور العرفان، مشکوٰۃ المصابیح اور موطأ امام محمد منتخب ابواب؛ فضیلت (سال ۱۳–۱۵) میں موطأ امام مالک، سننِ اربعہ منتخب ابواب اور صحیح بخاری و صحیح مسلم سمیت مکمل دورۂ حدیث۔",
+      "notCoveredUr": "اہم وضاحت (مصدریت): الجامعۃ الاشرفیہ کے سرکاری صفحے سے صرف اتنا تصدیق شدہ ہے کہ ادارہ پندرہ سالہ نصاب شائع کرتا ہے؛ مکمل سرکاری سالانہ/کتابی ڈھانچہ دستاویزی طور پر حاصل و تصدیق نہیں ہو سکا۔ لہٰذا یہ مرحلہ جاتی ترتیب (تعدیب، ابتدائی، ثانوی، عالمیت، فضیلت) اکیڈمی کا مجوزہ نقشہ ہے اور کسی ادارے سے منسوب نہیں۔ اس نسخ میں رد المحتار، فتاویٰ رضویہ، بہار شریعت، مطول کا مکمل متن اور تلویح و حسامی جیسے اعلیٰ تخصصی متون بھی شامل نہیں — یہ فضیلت کے بعد کے تخصص (تخصص فی الفقہ و الافتاء) کا دائرہ ہے۔",
       "completionRequirementsUr": "ہر مراحل کا اپنا داخلی و سالانہ نظام: ہر سال تمام کاغذات کم از کم ۵۰٪، عالمیت کے سالوں میں کم از کم ۵۵٪، دورۂ حدیث (فضیلت) میں کم از کم ۵۵٪ + تحقیقی مقالہ، حفظ کے سالوں میں زبانی تلوین کی مکمل جانچ۔ کامیابی پر مرحلہ وار سرٹیفکیٹ اور اختتام پر اکیڈمی کا پندرہ سالہ فضیلت سرٹیفکیٹ۔",
       "stages": [
         {
@@ -2765,9 +4378,15 @@
               "books": [
                 {
                   "titleUr": "میزان الصرف",
+                  "titleAr": "مِیزَانُ الصَّرف",
+                  "bookSlug": "mizan-as-sarf",
                   "author": "ملّا نظام الدین سہالوی (روایتی نسبت)",
                   "scopeUr": "ابتدائی ابواب",
-                  "subject": "علمِ صرف"
+                  "subject": "علمِ صرف",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             }
@@ -2798,9 +4417,15 @@
               "books": [
                 {
                   "titleUr": "میزان الصرف",
+                  "titleAr": "مِیزَانُ الصَّرف",
+                  "bookSlug": "mizan-as-sarf",
                   "author": "ملّا نظام الدین سہالوی (روایتی نسبت)",
                   "scopeUr": "مکمل کتاب کی تکمیل",
-                  "subject": "علمِ صرف"
+                  "subject": "علمِ صرف",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -2814,9 +4439,15 @@
               "books": [
                 {
                   "titleUr": "نحوِ میر",
+                  "titleAr": "مُختَصَرُ فِي النَّحو (نَحوُ مِير)",
+                  "bookSlug": "nahw-mir",
                   "author": "میر سید شریف جرجانی",
                   "scopeUr": "ابتدائی ابواب",
-                  "subject": "علمِ نحو"
+                  "subject": "علمِ نحو",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -2865,9 +4496,15 @@
               "books": [
                 {
                   "titleUr": "میزان الصرف",
+                  "titleAr": "مِیزَانُ الصَّرف",
+                  "bookSlug": "mizan-as-sarf",
                   "author": "ملّا نظام الدین سہالوی (روایتی نسبت)",
                   "scopeUr": "مراجعہ",
-                  "subject": "علمِ صرف"
+                  "subject": "علمِ صرف",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -2886,9 +4523,15 @@
               "books": [
                 {
                   "titleUr": "نحوِ میر",
+                  "titleAr": "مُختَصَرُ فِي النَّحو (نَحوُ مِير)",
+                  "bookSlug": "nahw-mir",
                   "author": "میر سید شریف جرجانی",
                   "scopeUr": "مکمل کتاب کی تکمیل",
-                  "subject": "علمِ نحو"
+                  "subject": "علمِ نحو",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -2930,9 +4573,15 @@
               "books": [
                 {
                   "titleUr": "قانونِ شریعت",
+                  "titleAr": "قَانُونُ الشَّرِيعَة",
+                  "bookSlug": "qanoon-e-shariat",
                   "author": "اشرف علی تھانوی",
                   "scopeUr": "ابتدائی ابواب",
-                  "subject": "فقہِ حنفی"
+                  "subject": "فقہِ حنفی",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             }
@@ -2963,9 +4612,15 @@
               "books": [
                 {
                   "titleUr": "نور الایضاح",
+                  "titleAr": "نُورُ الإيضَاح",
+                  "bookSlug": "noor-ul-idah",
                   "author": "حسن بن عمّان شرونبلالی",
                   "scopeUr": "ابتدائی ابواب",
-                  "subject": "فقہِ حنفی"
+                  "subject": "فقہِ حنفی",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -2984,9 +4639,15 @@
               "books": [
                 {
                   "titleUr": "مقامات حریری",
+                  "titleAr": "مَقَامَاتُ الحَرِيرِي",
+                  "bookSlug": "maqamat-al-hariri",
                   "author": "حریری بصری",
                   "scopeUr": "تعارفی مقامات",
-                  "subject": "ادبِ عربی"
+                  "subject": "ادبِ عربی",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -3005,9 +4666,15 @@
               "books": [
                 {
                   "titleUr": "الكافیہ فی النحو",
+                  "titleAr": "الكافِيَةُ فِي النَّحو",
+                  "bookSlug": "al-kafiya",
                   "author": "ابن حاجب",
                   "scopeUr": "ابتدائی ابواب",
-                  "subject": "علمِ نحو"
+                  "subject": "علمِ نحو",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -3052,15 +4719,27 @@
               "books": [
                 {
                   "titleUr": "نور الایضاح",
+                  "titleAr": "نُورُ الإيضَاح",
+                  "bookSlug": "noor-ul-idah",
                   "author": "حسن بن عمّان شرونبلالی",
                   "scopeUr": "مکمل کتاب کی تکمیل",
-                  "subject": "فقہِ حنفی"
+                  "subject": "فقہِ حنفی",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "مراقی الفلاح",
+                  "titleAr": "مَرَاقِي الفَلَاح",
+                  "bookSlug": "maraqi-al-falah",
                   "author": "حسن بن عمّان شرونبلالی",
                   "scopeUr": "ابتدائی ابواب",
-                  "subject": "فقہِ حنفی"
+                  "subject": "فقہِ حنفی",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -3074,9 +4753,15 @@
               "books": [
                 {
                   "titleUr": "عقیدہ طحاویہ",
+                  "titleAr": "العَقِيدَةُ الطَّحَاوِيَّة",
+                  "bookSlug": "aqeedah-tahawiyyah",
                   "author": "امام طحاوی",
                   "scopeUr": "مکمل متن",
-                  "subject": "عقائد و علمِ کلام"
+                  "subject": "عقائد و علمِ کلام",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -3095,9 +4780,15 @@
               "books": [
                 {
                   "titleUr": "اساغوجی",
+                  "titleAr": "الإِيسَاغُوجِي",
+                  "bookSlug": "isaghuji",
                   "author": "اثیر الدین ابری",
                   "scopeUr": "مکمل کتاب",
-                  "subject": "علمِ منطق"
+                  "subject": "علمِ منطق",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -3116,9 +4807,15 @@
               "books": [
                 {
                   "titleUr": "کنز الایمان",
+                  "titleAr": "كَنْزُ الإِيمَان",
+                  "bookSlug": "kanz-ul-iman",
                   "author": "احمد رضا خان بریلوی",
                   "scopeUr": "منتخب سورتوں کا ترجمہ",
-                  "subject": "تفسیرِ قرآن"
+                  "subject": "تفسیرِ قرآن",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             }
@@ -3149,9 +4846,46 @@
               "books": [
                 {
                   "titleUr": "مختصر القدوری",
+                  "titleAr": "مُختَصَرُ القُدُورِي",
+                  "bookSlug": "mukhtasar-al-quduri",
                   "author": "ابو الحسین قدوری",
                   "scopeUr": "ابتدائی ابواب",
-                  "subject": "فقہِ حنفی"
+                  "subject": "فقہِ حنفی",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [
+                    {
+                      "order": 6,
+                      "titleAr": "كتاب البيوع",
+                      "titleUr": "کتاب البیوع"
+                    },
+                    {
+                      "order": 8,
+                      "titleAr": "كتاب الحجر",
+                      "titleUr": "کتاب الحجر"
+                    },
+                    {
+                      "order": 10,
+                      "titleAr": "كتاب الإجارة",
+                      "titleUr": "کتاب الاجارۃ"
+                    },
+                    {
+                      "order": 15,
+                      "titleAr": "كتاب الكفالة",
+                      "titleUr": "کتاب الکفالت"
+                    },
+                    {
+                      "order": 16,
+                      "titleAr": "كتاب الحوالة",
+                      "titleUr": "کتاب الحوالت"
+                    },
+                    {
+                      "order": 17,
+                      "titleAr": "كتاب الصلح",
+                      "titleUr": "کتاب الصلح"
+                    }
+                  ],
+                  "lessonsPolicyUr": "ابتدائی ابواب: معاملات کا پہلا تفصیلی سلسلہ۔"
                 }
               ]
             },
@@ -3170,9 +4904,15 @@
               "books": [
                 {
                   "titleUr": "اصول الشاشی",
+                  "titleAr": "أُصُولُ الشَّاشِي",
+                  "bookSlug": "usul-al-shashi",
                   "author": "قاضی احمد بن محمد شاشی (روایتی نسبت)",
                   "scopeUr": "مکمل کتاب",
-                  "subject": "اصولِ فقہ"
+                  "subject": "اصولِ فقہ",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -3191,9 +4931,15 @@
               "books": [
                 {
                   "titleUr": "البلاغۃ الواضحہ",
+                  "titleAr": "البَلَاغَةُ الوَاضِحَة",
+                  "bookSlug": "balagha-wadihah",
                   "author": "علی جریم و مصطفیٰ امین",
                   "scopeUr": "مکمل کتاب",
-                  "subject": "علمِ بلاغت"
+                  "subject": "علمِ بلاغت",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -3212,9 +4958,15 @@
               "books": [
                 {
                   "titleUr": "سیرتِ حلبی",
+                  "titleAr": "إنسَانُ العُيُون (السِّيرَةُ الحَلَبِيَّة)",
+                  "bookSlug": "sirat-e-halabiyya",
                   "author": "علی بن برہان الدین حلبی",
                   "scopeUr": "منتخب ابواب",
-                  "subject": "سیرتِ طیبہ"
+                  "subject": "سیرتِ طیبہ",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             }
@@ -3245,9 +4997,76 @@
               "books": [
                 {
                   "titleUr": "مختصر القدوری",
+                  "titleAr": "مُختَصَرُ القُدُورِي",
+                  "bookSlug": "mukhtasar-al-quduri",
                   "author": "ابو الحسین قدوری",
                   "scopeUr": "بقیہ منتخب ابواب",
-                  "subject": "فقہِ حنفی"
+                  "subject": "فقہِ حنفی",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [
+                    {
+                      "order": 18,
+                      "titleAr": "كتاب الهبة",
+                      "titleUr": "کتاب الہبت"
+                    },
+                    {
+                      "order": 19,
+                      "titleAr": "كتاب الوقف",
+                      "titleUr": "کتاب الوقف"
+                    },
+                    {
+                      "order": 21,
+                      "titleAr": "كتاب الوديعة",
+                      "titleUr": "کتاب الودیعت"
+                    },
+                    {
+                      "order": 22,
+                      "titleAr": "كتاب العارية",
+                      "titleUr": "کتاب العاریت"
+                    },
+                    {
+                      "order": 32,
+                      "titleAr": "كتاب النكاح",
+                      "titleUr": "کتاب النکاح"
+                    },
+                    {
+                      "order": 34,
+                      "titleAr": "كتاب الطلاق",
+                      "titleUr": "کتاب الطلاق"
+                    },
+                    {
+                      "order": 39,
+                      "titleAr": "كتاب العدة",
+                      "titleUr": "کتاب العدت"
+                    },
+                    {
+                      "order": 40,
+                      "titleAr": "كتاب النفقات",
+                      "titleUr": "کتاب النفقات"
+                    },
+                    {
+                      "order": 52,
+                      "titleAr": "كتاب الدعوى",
+                      "titleUr": "کتاب الدعویٰ"
+                    },
+                    {
+                      "order": 53,
+                      "titleAr": "كتاب الشهادات",
+                      "titleUr": "کتاب الشہادات"
+                    },
+                    {
+                      "order": 59,
+                      "titleAr": "كتاب الوصايا",
+                      "titleUr": "کتاب الوصایا"
+                    },
+                    {
+                      "order": 60,
+                      "titleAr": "كتاب الفرائض",
+                      "titleUr": "کتاب الفرائض"
+                    }
+                  ],
+                  "lessonsPolicyUr": "بقیہ منتخب ابواب: وقف، غصب، ودیعہ، عاریت، نکاح، طلاق، عدت، نفقات، دعویٰ، شہادات، وصایا و فرائض۔"
                 }
               ]
             },
@@ -3266,9 +5085,15 @@
               "books": [
                 {
                   "titleUr": "مختصر المعانی",
+                  "titleAr": "مُختَصَرُ المَعَانِي",
+                  "bookSlug": "mukhtasar-al-maani",
                   "author": "سعد الدین تفتازانی",
                   "scopeUr": "ابتدائی مباحث",
-                  "subject": "علمِ بلاغت"
+                  "subject": "علمِ بلاغت",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -3287,9 +5112,15 @@
               "books": [
                 {
                   "titleUr": "السراجیہ (فرائض)",
+                  "titleAr": "السِّرَاجِيَّة فِي الفَرَائِض",
+                  "bookSlug": "al-sirajiyya",
                   "author": "سراج الدین سجاوندی",
                   "scopeUr": "بنیادی ابواب",
-                  "subject": "علمِ فرائض"
+                  "subject": "علمِ فرائض",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -3308,9 +5139,15 @@
               "books": [
                 {
                   "titleUr": "مقامات حریری",
+                  "titleAr": "مَقَامَاتُ الحَرِيرِي",
+                  "bookSlug": "maqamat-al-hariri",
                   "author": "حریری بصری",
                   "scopeUr": "منتخب مقامات",
-                  "subject": "ادبِ عربی"
+                  "subject": "ادبِ عربی",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -3355,15 +5192,27 @@
               "books": [
                 {
                   "titleUr": "اربعین نوویہ",
+                  "titleAr": "الأَرْبَعِينُ النَّوَوِيَّة",
+                  "bookSlug": "arbaeen-nawawiyyah",
                   "author": "امام نووی",
                   "scopeUr": "مکمل متن",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "ریاض الصالحین",
+                  "titleAr": "رِيَاضُ الصَّالِحِين",
+                  "bookSlug": "riyad-us-saliheen",
                   "author": "امام نووی",
                   "scopeUr": "منتخب ابواب",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -3396,15 +5245,27 @@
               "books": [
                 {
                   "titleUr": "تفسیر جلالین",
+                  "titleAr": "تَفسِيرُ الجَلَالَين",
+                  "bookSlug": "tafsir-al-jalalayn",
                   "author": "جلال الدین محلّی و جلال الدین سیوطی",
                   "scopeUr": "ابتدائی منتخب سورتیں",
-                  "subject": "تفسیرِ قرآن"
+                  "subject": "تفسیرِ قرآن",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "خزائن العرفان",
+                  "titleAr": "خَزَائِنُ العِرْفَان",
+                  "bookSlug": "khazain-ul-irfan",
                   "author": "مفتی احمد یار خان نعیمی",
                   "scopeUr": "منتخب ابواب",
-                  "subject": "تفسیرِ قرآن"
+                  "subject": "تفسیرِ قرآن",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -3423,9 +5284,15 @@
               "books": [
                 {
                   "titleUr": "الفوز الکبیر",
+                  "titleAr": "الفَوْزُ الكَبِير",
+                  "bookSlug": "al-fawz-al-kabir",
                   "author": "شاہ ولی اللہ دہلوی",
                   "scopeUr": "ابتدائی مباحث",
-                  "subject": "اصولِ تفسیر"
+                  "subject": "اصولِ تفسیر",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             }
@@ -3456,15 +5323,73 @@
               "books": [
                 {
                   "titleUr": "مشکوۃ المصابیح",
+                  "titleAr": "مِشكَاةُ المَصَابِيح",
+                  "bookSlug": "mishkat-al-masabih",
                   "author": "خطیب تبریزی",
                   "scopeUr": "ابتدائی ابواب",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [
+                    {
+                      "order": 2,
+                      "titleAr": "كتاب الإيمان",
+                      "titleUr": "کتاب الایمان"
+                    },
+                    {
+                      "order": 3,
+                      "titleAr": "كتاب العلم",
+                      "titleUr": "کتاب العلم"
+                    },
+                    {
+                      "order": 4,
+                      "titleAr": "كتاب الطهارة",
+                      "titleUr": "کتاب الطہارت"
+                    },
+                    {
+                      "order": 5,
+                      "titleAr": "كتاب الصلاة",
+                      "titleUr": "کتاب الصلاۃ"
+                    },
+                    {
+                      "order": 6,
+                      "titleAr": "كتاب الجنائز",
+                      "titleUr": "کتاب الجنائز"
+                    },
+                    {
+                      "order": 7,
+                      "titleAr": "كتاب الزكاة",
+                      "titleUr": "کتاب الزکوٰۃ"
+                    },
+                    {
+                      "order": 8,
+                      "titleAr": "كتاب الصوم",
+                      "titleUr": "کتاب الصوم"
+                    },
+                    {
+                      "order": 9,
+                      "titleAr": "كتاب فضائل القرآن",
+                      "titleUr": "کتاب فضائل القرآن"
+                    },
+                    {
+                      "order": 10,
+                      "titleAr": "كتاب الدعوات",
+                      "titleUr": "کتاب الدعوات"
+                    }
+                  ],
+                  "lessonsPolicyUr": "ابتدائی نصابی کتب: ایمان تا دعوات۔"
                 },
                 {
                   "titleUr": "مرقاۃ المفاتیح",
+                  "titleAr": "مِرْقَاةُ المَفَاتِيح",
+                  "bookSlug": "al-mirqat",
                   "author": "ملا علی قاری",
                   "scopeUr": "منتخب مباحث",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -3483,15 +5408,27 @@
               "books": [
                 {
                   "titleUr": "المنار",
+                  "titleAr": "المَنَار",
+                  "bookSlug": "al-manar",
                   "author": "حافظ الدین نسفی",
                   "scopeUr": "منتخب مباحث",
-                  "subject": "اصولِ فقہ"
+                  "subject": "اصولِ فقہ",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "نور الانوار",
+                  "titleAr": "نُورُ الأَنوَار",
+                  "bookSlug": "noor-ul-anwar",
                   "author": "ملا جیون سندھی",
                   "scopeUr": "منتخب مباحث",
-                  "subject": "اصولِ فقہ"
+                  "subject": "اصولِ فقہ",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -3510,9 +5447,15 @@
               "books": [
                 {
                   "titleUr": "شرح العقائد",
+                  "titleAr": "شَرحُ العَقَائِد",
+                  "bookSlug": "sharh-al-aqaid",
                   "author": "سعد الدین تفتازانی",
                   "scopeUr": "منتخب مباحث",
-                  "subject": "عقائد و علمِ کلام"
+                  "subject": "عقائد و علمِ کلام",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -3531,9 +5474,15 @@
               "books": [
                 {
                   "titleUr": "نور العرفان",
+                  "titleAr": "نُورُ العِرْفَان",
+                  "bookSlug": "noor-ul-irfan",
                   "author": "مفتی احمد یار خان نعیمی",
                   "scopeUr": "منتخب سورتیں",
-                  "subject": "تفسیرِ قرآن"
+                  "subject": "تفسیرِ قرآن",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             }
@@ -3564,15 +5513,88 @@
               "books": [
                 {
                   "titleUr": "مشکوۃ المصابیح",
+                  "titleAr": "مِشكَاةُ المَصَابِيح",
+                  "bookSlug": "mishkat-al-masabih",
                   "author": "خطیب تبریزی",
                   "scopeUr": "بقیہ ابواب",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [
+                    {
+                      "order": 11,
+                      "titleAr": "كتاب أسماء الله تعالى",
+                      "titleUr": "کتاب اسماء اللہ تعالیٰ"
+                    },
+                    {
+                      "order": 12,
+                      "titleAr": "كتاب المناسك",
+                      "titleUr": "کتاب المناسک (حج)"
+                    },
+                    {
+                      "order": 13,
+                      "titleAr": "كتاب البيوع",
+                      "titleUr": "کتاب البیوع (معاملات)"
+                    },
+                    {
+                      "order": 14,
+                      "titleAr": "كتاب النكاح",
+                      "titleUr": "کتاب النکاح"
+                    },
+                    {
+                      "order": 15,
+                      "titleAr": "كتاب العتق",
+                      "titleUr": "کتاب العتق"
+                    },
+                    {
+                      "order": 16,
+                      "titleAr": "كتاب القصاص",
+                      "titleUr": "کتاب القصاص"
+                    },
+                    {
+                      "order": 17,
+                      "titleAr": "كتاب الحدود",
+                      "titleUr": "کتاب الحدود"
+                    },
+                    {
+                      "order": 18,
+                      "titleAr": "كتاب الإمارة والقضاء",
+                      "titleUr": "کتاب الامارتہ و القضا"
+                    },
+                    {
+                      "order": 19,
+                      "titleAr": "كتاب الجهاد",
+                      "titleUr": "کتاب الجہاد"
+                    },
+                    {
+                      "order": 20,
+                      "titleAr": "كتاب الصيد والذبائح",
+                      "titleUr": "کتاب الصید و الذبائح"
+                    },
+                    {
+                      "order": 21,
+                      "titleAr": "كتاب الأطعمة",
+                      "titleUr": "کتاب الاطعمۃ"
+                    },
+                    {
+                      "order": 22,
+                      "titleAr": "كتاب اللباس",
+                      "titleUr": "کتاب اللباس"
+                    }
+                  ],
+                  "lessonsPolicyUr": "بقیہ کتب: اسماء اللہ تعالیٰ تا کتاب اللباس۔"
                 },
                 {
                   "titleUr": "موطأ امام محمد",
+                  "titleAr": "المُوَطَّأ (إمام محمد)",
+                  "bookSlug": "muwatta-muhammad",
                   "author": "امام محمد شیبانی",
                   "scopeUr": "منتخب ابواب",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -3645,21 +5667,90 @@
               "books": [
                 {
                   "titleUr": "موطأ امام مالک",
+                  "titleAr": "المُوَطَّأ (إمام مالك)",
+                  "bookSlug": "muwatta-malik",
                   "author": "امام مالک",
                   "scopeUr": "منتخب ابواب",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": {
+                    "editionLabel": "نئی نظرثانی شدہ رنگین ایڈیشن",
+                    "publisher": "مکتبۃ البشرٰی کراچی",
+                    "volumes": 3,
+                    "yearPublishedHijri": null
+                  },
+                  "chapters": [
+                    {
+                      "order": 1,
+                      "titleAr": "كتاب وقوت الصلاة",
+                      "titleUr": "جلد ۱ — کتاب اوقات الصلاۃ"
+                    },
+                    {
+                      "order": 2,
+                      "titleAr": "كتاب الطهارة",
+                      "titleUr": "جلد ۱ — کتاب الطہارت"
+                    },
+                    {
+                      "order": 3,
+                      "titleAr": "كتاب الصلاة",
+                      "titleUr": "جلد ۱ — کتاب الصلاۃ"
+                    },
+                    {
+                      "order": 4,
+                      "titleAr": "كتاب الجنائز",
+                      "titleUr": "جلد ۱ — کتاب الجنائز"
+                    },
+                    {
+                      "order": 8,
+                      "titleAr": "كتاب الحج",
+                      "titleUr": "جلد ۲ — کتاب الحج"
+                    },
+                    {
+                      "order": 15,
+                      "titleAr": "كتاب النكاح",
+                      "titleUr": "جلد ۳ — کتاب النکاح"
+                    },
+                    {
+                      "order": 21,
+                      "titleAr": "كتاب البيوع",
+                      "titleUr": "جلد ۳ — کتاب البیوع"
+                    },
+                    {
+                      "order": 26,
+                      "titleAr": "كتاب الأقضية",
+                      "titleUr": "جلد ۳ — کتاب الاقضیۃ"
+                    },
+                    {
+                      "order": 27,
+                      "titleAr": "كتاب الفرائض",
+                      "titleUr": "جلد ۳ — کتاب الفرائض"
+                    }
+                  ],
+                  "lessonsPolicyUr": "منتخب کتب: اوقاتِ صلاۃ، طہارت، صلاۃ، جنائز، حج، نکاح، بیوع، اقضیۃ اور فرائض۔"
                 },
                 {
                   "titleUr": "سنن ابو داؤد",
+                  "titleAr": "سُنَنُ أَبِي دَاوُد",
+                  "bookSlug": "sunan-abu-dawud",
                   "author": "امام ابو داؤد",
                   "scopeUr": "منتخب ابواب",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "جامع ترمذی",
+                  "titleAr": "جَامِعُ التِّرْمِذِي",
+                  "bookSlug": "jami-tirmidhi",
                   "author": "امام ترمذی",
                   "scopeUr": "منتخب ابواب",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -3678,9 +5769,15 @@
               "books": [
                 {
                   "titleUr": "شرح معانی الآثار",
+                  "titleAr": "شَرْحُ مَعَانِي الآثَار",
+                  "bookSlug": "sharh-maani-al-athar",
                   "author": "امام طحاوی",
                   "scopeUr": "منتخب مباحث",
-                  "subject": "اصولِ حدیث"
+                  "subject": "اصولِ حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -3699,9 +5796,15 @@
               "books": [
                 {
                   "titleUr": "تفسیر نعیمی",
+                  "titleAr": "تَفْسِيرُ نُعَيْمِي",
+                  "bookSlug": "tafsir-naeemi",
                   "author": "مفتی احمد یار خان نعیمی",
                   "scopeUr": "منتخب ابواب",
-                  "subject": "تفسیرِ قرآن"
+                  "subject": "تفسیرِ قرآن",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             }
@@ -3732,21 +5835,39 @@
               "books": [
                 {
                   "titleUr": "صحیح بخاری",
+                  "titleAr": "صَحِيحُ البُخَارِي",
+                  "bookSlug": "sahih-bukhari",
                   "author": "امام بخاری",
                   "scopeUr": "نصابی ابواب (دورہ)",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "سنن نسائی",
+                  "titleAr": "سُنَنُ النَّسَائِي",
+                  "bookSlug": "sunan-nasai",
                   "author": "امام نسائی",
                   "scopeUr": "منتخب ابواب (دورہ)",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "سنن ابن ماجہ",
+                  "titleAr": "سُنَنُ ابنِ مَاجَه",
+                  "bookSlug": "sunan-ibn-majah",
                   "author": "امام ابن ماجہ",
                   "scopeUr": "منتخب ابواب (دورہ)",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },
@@ -3805,27 +5926,51 @@
               "books": [
                 {
                   "titleUr": "صحیح بخاری",
+                  "titleAr": "صَحِيحُ البُخَارِي",
+                  "bookSlug": "sahih-bukhari",
                   "author": "امام بخاری",
                   "scopeUr": "بقیہ نصابی ابواب (مکمل دورہ)",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "صحیح مسلم",
+                  "titleAr": "صَحِيحُ مُسْلِم",
+                  "bookSlug": "sahih-muslim",
                   "author": "امام مسلم",
                   "scopeUr": "نصابی ابواب (مکمل دورہ)",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "سنن ابو داؤد",
+                  "titleAr": "سُنَنُ أَبِي دَاوُد",
+                  "bookSlug": "sunan-abu-dawud",
                   "author": "امام ابو داؤد",
                   "scopeUr": "بقیہ ابواب",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 },
                 {
                   "titleUr": "جامع ترمذی",
+                  "titleAr": "جَامِعُ التِّرْمِذِي",
+                  "bookSlug": "jami-tirmidhi",
                   "author": "امام ترمذی",
                   "scopeUr": "بقیہ ابواب",
-                  "subject": "حدیث"
+                  "subject": "حدیث",
+                  "verificationStatus": "VERIFIED",
+                  "edition": null,
+                  "chapters": [],
+                  "lessonsPolicyUr": null
                 }
               ]
             },

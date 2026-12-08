@@ -7,11 +7,23 @@ import { audit } from "@/server/audit";
 import { clientIp } from "@/server/rate-limit";
 import { buildSearchText } from "@/lib/arabic";
 
-/** GET /api/admin/books — paginated global book catalogue. */
+/** GET /api/admin/books — paginated global book catalogue.
+ *  `?bookId=<id>` returns that single book's chapter inventory (Prompt 11 —
+ *  chapter-coverage editor in the curriculum CMS). */
 export async function GET(request: Request) {
   return handle(async () => {
     await requirePermission(await currentUser(), "book.update");
-    const { skip, take, page } = pagination(new URL(request.url));
+    const url = new URL(request.url);
+    const bookId = url.searchParams.get("bookId");
+    if (bookId) {
+      const chapters = await prisma.bookChapter.findMany({
+        where: { bookId, deletedAt: null },
+        orderBy: { orderIndex: "asc" },
+        select: { id: true, orderIndex: true, titleAr: true, titleUr: true },
+      });
+      return ok({ bookId, chapters });
+    }
+    const { skip, take, page } = pagination(url);
     const [total, books] = await Promise.all([
       prisma.book.count({ where: { deletedAt: null } }),
       prisma.book.findMany({

@@ -51,7 +51,9 @@
     "yearNavLabel": "Year navigation",
     "previousYear": "Previous year",
     "nextYear": "Next year",
-    "lastYearNote": "This is the final year — the curriculum sequence completes after it"
+    "lastYearNote": "This is the final year — the curriculum sequence completes after it",
+    "chaptersCovered": "Prescribed chapters ({count})",
+    "editionLabel": "Verified edition"
   },
   "curriculum": {
     "notFoundTitle": "Curriculum document not found",
@@ -71,7 +73,14 @@
     "tableObjectives": "Objectives",
     "tableHours": "Hours",
     "tableCaption": "Subjects, objectives, books and hours of {title}",
-    "bottomNote": "This document is generated from the academy's system — its classification may change after the final review, but no year is called complete without review."
+    "bottomNote": "This document is generated from the academy's system — its classification may change after the final review, but no year is called complete without review.",
+    "chaptersCovered": "Prescribed chapters ({count})",
+    "editionLabel": "Verified edition",
+    "coveredScopeTitle": "Covered in this pathway",
+    "notCoveredTitle": "Not covered in this pathway",
+    "institutionalReferencesTitle": "Institutional reference syllabus records",
+    "institutionalReferencesNote": "These records document the official syllabuses of the named institutions — kept separate from, and never mixed with, the academy's own proposed outline.",
+    "referenceStructureSummary": "Official structure (details)"
   },
   "selector": {
     "programme": "Curriculum programme",

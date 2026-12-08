@@ -254,7 +254,9 @@
         "totalHours": "Total hours",
         "version": "Version",
         "authority": "Curriculum type",
-        "verification": "Verification status"
+        "verification": "Verification status",
+        "mappedChapters": "Chapter mapping",
+        "institutionalReferences": "Institutional references"
       },
       "manage": "Manage curriculum",
       "sources": {
@@ -305,7 +307,11 @@
           "scope": "Scope of study",
           "prereqSubject": "Subject (to which the prerequisite applies)",
           "prereqPrerequisite": "Prerequisite subject",
-          "note": "Note"
+          "note": "Note",
+          "chapters": "Book chapters — select coverage (optional):",
+          "chaptersSelected": "{count} selected",
+          "chaptersPolicy": "Lessons policy for the selected chapters (optional)",
+          "chaptersLoading": "Loading chapters…"
         },
         "buttons": {
           "createStage": "Create stage",
@@ -339,7 +345,8 @@
         "objectivesShort": "Objectives",
         "hours": "Hours",
         "assessment": "Assessment"
-      }
+      },
+      "mappedChaptersValue": "{mapped} chapters ({books} books)"
     },
     "lessons": {
       "title": "Lessons management",
@@ -1432,7 +1439,12 @@
       "hoursCount": "{count} hours",
       "booksSuffix": "… ({count} books)",
       "fullDocument": "Full curriculum document for {title}",
-      "disclaimer": "All yearly outlines are currently proposed (Academy-designed) — the official classification verification of the fifteen-year curriculum published by Al-Jamiatul Ashrafiya is research in progress, and after verification the institutional version will be determined separately. No programme is called complete before a full curriculum review."
+      "disclaimer": "All yearly outlines are currently proposed (Academy-designed) — the official classification verification of the fifteen-year curriculum published by Al-Jamiatul Ashrafiya is research in progress, and after verification the institutional version will be determined separately. No programme is called complete before a full curriculum review.",
+      "rowCoveredScope": "Scope — covered",
+      "rowNotCovered": "Scope — not covered",
+      "rowChapterCoverage": "Chapter-level mapping",
+      "chaptersCount": "{mapped} mapped chapters (across {books} books)",
+      "rowInstitutionalReferences": "Institutional references"
     }
   },
   "errors": {
@@ -2104,7 +2116,9 @@
       "yearNavLabel": "Year navigation",
       "previousYear": "Previous year",
       "nextYear": "Next year",
-      "lastYearNote": "This is the final year — the curriculum sequence completes after it"
+      "lastYearNote": "This is the final year — the curriculum sequence completes after it",
+      "chaptersCovered": "Prescribed chapters ({count})",
+      "editionLabel": "Verified edition"
     },
     "curriculum": {
       "notFoundTitle": "Curriculum document not found",
@@ -2124,7 +2138,14 @@
       "tableObjectives": "Objectives",
       "tableHours": "Hours",
       "tableCaption": "Subjects, objectives, books and hours of {title}",
-      "bottomNote": "This document is generated from the academy's system — its classification may change after the final review, but no year is called complete without review."
+      "bottomNote": "This document is generated from the academy's system — its classification may change after the final review, but no year is called complete without review.",
+      "chaptersCovered": "Prescribed chapters ({count})",
+      "editionLabel": "Verified edition",
+      "coveredScopeTitle": "Covered in this pathway",
+      "notCoveredTitle": "Not covered in this pathway",
+      "institutionalReferencesTitle": "Institutional reference syllabus records",
+      "institutionalReferencesNote": "These records document the official syllabuses of the named institutions — kept separate from, and never mixed with, the academy's own proposed outline.",
+      "referenceStructureSummary": "Official structure (details)"
     },
     "selector": {
       "programme": "Curriculum programme",
