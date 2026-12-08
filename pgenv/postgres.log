@@ -945,3 +945,68 @@
 2026-12-08 04:51:20.405 UTC [5772] CONTEXT:  relation "BookChapter", page 2
 2026-12-08 04:51:20.406 UTC [5772] WARNING:  page is not marked all-visible but visibility map bit is set
 2026-12-08 04:51:20.406 UTC [5772] CONTEXT:  relation "BookChapter", page 3
+2026-12-08 05:19:26.903 UTC [2190] FATAL:  could not open directory "pg_notify": No such file or directory
+2026-12-08 05:19:26.905 UTC [2190] LOG:  database system is shut down
+2026-12-08 05:19:34.153 UTC [2220] FATAL:  could not open directory "pg_notify": No such file or directory
+2026-12-08 05:19:34.155 UTC [2220] LOG:  database system is shut down
+2026-12-08 05:19:41.897 UTC [2257] LOG:  starting PostgreSQL 19.0 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0, 64-bit
+2026-12-08 05:19:41.897 UTC [2257] LOG:  listening on IPv6 address "::1", port 5433
+2026-12-08 05:19:41.897 UTC [2257] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-12-08 05:19:41.898 UTC [2257] LOG:  listening on Unix socket "/home/z/my-project/pgenv/sock/.s.PGSQL.5433"
+2026-12-08 05:19:41.899 UTC [2257] LOG:  could not open directory "pg_tblspc": No such file or directory
+2026-12-08 05:19:41.900 UTC [2262] LOG:  database system was interrupted; last known up at 2026-12-08 04:50:44 UTC
+2026-12-08 05:19:41.900 UTC [2262] LOG:  creating missing WAL directory "pg_wal/archive_status"
+2026-12-08 05:19:41.900 UTC [2262] LOG:  creating missing WAL directory "pg_wal/summaries"
+2026-12-08 05:19:41.923 UTC [2262] LOG:  could not open directory "pg_tblspc": No such file or directory
+2026-12-08 05:19:41.923 UTC [2262] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-08 05:19:41.923 UTC [2262] LOG:  could not open directory "pg_tblspc": No such file or directory
+2026-12-08 05:19:41.924 UTC [2262] FATAL:  could not open directory "pg_tblspc": No such file or directory
+2026-12-08 05:19:41.924 UTC [2257] LOG:  startup process (PID 2262) exited with exit code 1
+2026-12-08 05:19:41.924 UTC [2257] LOG:  terminating any other active server processes
+2026-12-08 05:19:41.925 UTC [2257] LOG:  shutting down due to startup process failure
+2026-12-08 05:19:41.927 UTC [2257] LOG:  database system is shut down
+2026-12-08 05:19:49.001 UTC [2289] LOG:  starting PostgreSQL 19.0 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0, 64-bit
+2026-12-08 05:19:49.001 UTC [2289] LOG:  listening on IPv6 address "::1", port 5433
+2026-12-08 05:19:49.001 UTC [2289] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-12-08 05:19:49.001 UTC [2289] LOG:  listening on Unix socket "/home/z/my-project/pgenv/sock/.s.PGSQL.5433"
+2026-12-08 05:19:49.002 UTC [2289] LOG:  could not open directory "pg_tblspc": No such file or directory
+2026-12-08 05:19:49.003 UTC [2294] LOG:  database system was interrupted while in recovery at 2026-12-08 05:19:41 UTC
+2026-12-08 05:19:49.003 UTC [2294] HINT:  This probably means that some data is corrupted and you will have to use the last backup for recovery.
+2026-12-08 05:19:49.026 UTC [2294] LOG:  could not open directory "pg_tblspc": No such file or directory
+2026-12-08 05:19:49.026 UTC [2294] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-08 05:19:49.026 UTC [2294] LOG:  could not open directory "pg_tblspc": No such file or directory
+2026-12-08 05:19:49.027 UTC [2294] FATAL:  could not open directory "pg_tblspc": No such file or directory
+2026-12-08 05:19:49.028 UTC [2289] LOG:  startup process (PID 2294) exited with exit code 1
+2026-12-08 05:19:49.028 UTC [2289] LOG:  terminating any other active server processes
+2026-12-08 05:19:49.029 UTC [2289] LOG:  shutting down due to startup process failure
+2026-12-08 05:19:49.031 UTC [2289] LOG:  database system is shut down
+2026-12-08 05:19:56.163 UTC [2324] LOG:  starting PostgreSQL 19.0 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0, 64-bit
+2026-12-08 05:19:56.163 UTC [2324] LOG:  listening on IPv6 address "::1", port 5433
+2026-12-08 05:19:56.163 UTC [2324] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-12-08 05:19:56.163 UTC [2324] LOG:  listening on Unix socket "/home/z/my-project/pgenv/sock/.s.PGSQL.5433"
+2026-12-08 05:19:56.165 UTC [2329] LOG:  database system was interrupted while in recovery at 2026-12-08 05:19:49 UTC
+2026-12-08 05:19:56.165 UTC [2329] HINT:  This probably means that some data is corrupted and you will have to use the last backup for recovery.
+2026-12-08 05:19:56.189 UTC [2329] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-08 05:19:56.190 UTC [2329] LOG:  redo starts at 0/1A0D3018
+2026-12-08 05:19:56.193 UTC [2329] LOG:  invalid record length at 0/1A167FE0: expected at least 24, got 0
+2026-12-08 05:19:56.193 UTC [2329] LOG:  redo done at 0/1A167FA8 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-08 05:19:56.195 UTC [2327] LOG:  checkpoint starting: end-of-recovery fast wait
+2026-12-08 05:19:56.195 UTC [2327] ERROR:  could not open directory "pg_logical/snapshots": No such file or directory
+2026-12-08 05:19:56.195 UTC [2329] FATAL:  checkpoint request failed
+2026-12-08 05:19:56.195 UTC [2329] HINT:  Consult recent messages in the server log for details.
+2026-12-08 05:19:56.196 UTC [2324] LOG:  startup process (PID 2329) exited with exit code 1
+2026-12-08 05:19:56.196 UTC [2324] LOG:  terminating any other active server processes
+2026-12-08 05:19:56.197 UTC [2324] LOG:  shutting down due to startup process failure
+2026-12-08 05:19:56.199 UTC [2324] LOG:  database system is shut down
+2026-12-08 05:20:09.838 UTC [2384] LOG:  starting PostgreSQL 19.0 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0, 64-bit
+2026-12-08 05:20:09.838 UTC [2384] LOG:  listening on IPv6 address "::1", port 5433
+2026-12-08 05:20:09.838 UTC [2384] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-12-08 05:20:09.838 UTC [2384] LOG:  listening on Unix socket "/home/z/my-project/pgenv/sock/.s.PGSQL.5433"
+2026-12-08 05:20:09.840 UTC [2389] LOG:  database system shutdown was interrupted; last known up at 2026-12-08 05:19:56 UTC
+2026-12-08 05:20:09.864 UTC [2389] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-08 05:20:09.865 UTC [2389] LOG:  redo starts at 0/1A0D3018
+2026-12-08 05:20:09.867 UTC [2389] LOG:  invalid record length at 0/1A167FE0: expected at least 24, got 0
+2026-12-08 05:20:09.867 UTC [2389] LOG:  redo done at 0/1A167FA8 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-08 05:20:09.869 UTC [2387] LOG:  checkpoint starting: end-of-recovery fast wait
+2026-12-08 05:20:09.871 UTC [2387] LOG:  checkpoint complete: end-of-recovery fast wait: wrote 106 buffers (0.6%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.001 s, total=0.002 s; sync files=76, longest=0.001 s, average=0.000 s; distance=596 kB, estimate=596 kB; lsn=0/1A167FE0, redo lsn=0/1A167FE0
+2026-12-08 05:20:09.872 UTC [2384] LOG:  database system is ready to accept connections
