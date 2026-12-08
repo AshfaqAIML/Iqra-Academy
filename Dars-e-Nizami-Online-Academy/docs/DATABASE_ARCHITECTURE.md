@@ -1,4 +1,4 @@
-# DATABASE_ARCHITECTURE — Dars-e-Nizami Online Academy
+# DATABASE_ARCHITECTURE — IQRA Academy
 
 > Database engine, entity catalogue, integrity rules and migration policy.
 > Provider rule: **PostgreSQL in production, SQLite in the development sandbox**, portable Prisma

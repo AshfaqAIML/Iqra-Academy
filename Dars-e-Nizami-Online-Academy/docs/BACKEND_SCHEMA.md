@@ -1,4 +1,4 @@
-# BACKEND_SCHEMA — Dars-e-Nizami Online Academy (M2)
+# BACKEND_SCHEMA — IQRA Academy (M2)
 
 > Source of truth: [`prisma/schema.prisma`](../prisma/schema.prisma) (61 models).
 > Engine: **PostgreSQL** (real PostgreSQL 19 embedded in the sandbox via

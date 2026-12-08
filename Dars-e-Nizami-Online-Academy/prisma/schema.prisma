@@ -1,5 +1,5 @@
 // ============================================================================
-// Dars-e-Nizami Online Academy — database schema (Prisma 7)
+// IQRA Academy — database schema (Prisma 7)
 // Blueprint: docs/DATABASE_ARCHITECTURE.md · Entity catalogue: Prompt 3 §1
 //
 // Portability rule (TECHNICAL_ARCHITECTURE §3): PostgreSQL in production.

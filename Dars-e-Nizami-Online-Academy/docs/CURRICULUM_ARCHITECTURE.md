@@ -1,4 +1,4 @@
-# CURRICULUM_ARCHITECTURE — Dars-e-Nizami Online Academy
+# CURRICULUM_ARCHITECTURE — IQRA Academy
 
 > How the five Dars-e-Nizami programmes, their academic structures, subjects, books, lessons and
 > reviews are organised, mapped and honestly labelled. Academic-integrity obligations that govern

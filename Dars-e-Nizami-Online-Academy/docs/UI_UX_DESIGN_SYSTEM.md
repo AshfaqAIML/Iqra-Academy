@@ -1,4 +1,4 @@
-# UI_UX_DESIGN_SYSTEM — Dars-e-Nizami Online Academy
+# UI_UX_DESIGN_SYSTEM — IQRA Academy
 
 > One shared design system, **THREE selectable visual themes**. The platform must look like a
 > professional online Islamic university, digital library and traditional madrasa combined —

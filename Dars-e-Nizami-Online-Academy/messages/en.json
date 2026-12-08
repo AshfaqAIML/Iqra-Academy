@@ -7,8 +7,8 @@
       "The core teaching method is detailed written lessons: the Arabic text is preserved exactly as it stands, with its Urdu translation recorded immediately underneath. Video resources are an optional aid — never the foundation.",
       "The institution strictly refuses to present a fabricated syllabus, invented references or brief summaries as complete textbook lessons — only a complete, verified curriculum is published."
     ],
-    "description": "An introduction to Dars-e-Nizami Online Academy — its purpose, teaching method, scholarly principles and curricular structure.",
-    "heroLead": "Dars-e-Nizami Online Academy is a complete online religious educational institution — not a generic learning management system (LMS). The traditional Dars-e-Nizami curriculum is presented here in complete written form: original Arabic texts, immediate Urdu translations, detailed explanations, exercises and examinations.",
+    "description": "An introduction to IQRA Academy — its purpose, teaching method, scholarly principles and curricular structure.",
+    "heroLead": "IQRA Academy is a complete online religious educational institution — not a generic learning management system (LMS). The traditional Dars-e-Nizami curriculum is presented here in complete written form: original Arabic texts, immediate Urdu translations, detailed explanations, exercises and examinations.",
     "missionTitle": "Our mission",
     "missionP1": "To make the scholarly heritage of the traditional madrasas of the Indian subcontinent — taught for centuries in the Dars-e-Nizami of the Ahl-e-Sunnat wal-Jama'at — available online in a complete, authentic and comprehensible form, so that every student who cannot enrol in a madrasa can still attain the same scholarly standard and arrangement.",
     "missionP2": "Urdu is the primary instructional language. The original Arabic texts are preserved exactly as they stand, with their Urdu translation recorded immediately underneath. English is only a supplementary language.",
@@ -975,7 +975,7 @@
       "description": "Issue and revoke platform learning-completion certificates.",
       "loading": "Loading certificates…",
       "lead": "Certificates are issued for passed qualifying examinations or manually by authorised staff. Every serial is publicly verifiable.",
-      "disclaimer": "These certificates record learning completed on this platform and are issued by the Dars-e-Nizami Online Academy. They are NOT recognised institutional sanads, degrees or Ijazah, and the Academy claims no accreditation it does not possess — this disclaimer appears on every certificate and on the public verification page.",
+      "disclaimer": "These certificates record learning completed on this platform and are issued by the IQRA Academy. They are NOT recognised institutional sanads, degrees or Ijazah, and the Academy claims no accreditation it does not possess — this disclaimer appears on every certificate and on the public verification page.",
       "verifyNote": "Public verification: /verify/{serial}",
       "listHeading": "Issued certificates ({count})",
       "listCaption": "Issued certificates with serial, student, scope and status.",
@@ -1267,7 +1267,7 @@
     },
     "register": {
       "title": "Register",
-      "metaDescription": "Create a new student account at Dars-e-Nizami Online Academy.",
+      "metaDescription": "Create a new student account at IQRA Academy.",
       "lead": "Create a new account — students are assigned the student role automatically.",
       "stepsAria": "Registration steps",
       "stepAccount": "1. Account",
@@ -1358,8 +1358,8 @@
       "printNote": "Use the print button to keep a physical copy."
     },
     "cert": {
-      "academyUr": "درسِ نظامی آن لائن اکیڈمی",
-      "academyEn": "Dars-e-Nizami Online Academy",
+      "academyUr": "اقرا اکیڈمی",
+      "academyEn": "IQRA Academy",
       "ofCompletionUr": "تعلیمی تکمیل کا سرٹیفکیٹ",
       "ofCompletionEn": "Certificate of Completion",
       "awardedToUr": "یہ سرٹیفکیٹ عطا کیا جاتا ہے",
@@ -1387,7 +1387,7 @@
     }
   },
   "common": {
-    "siteName": "Dars-e-Nizami Online Academy",
+    "siteName": "IQRA Academy",
     "home": "Home",
     "viewAll": "View all",
     "back": "Back",
@@ -1438,7 +1438,7 @@
     "verifiedBadge": "Verified information"
   },
   "contact": {
-    "description": "Contact Dars-e-Nizami Online Academy — send a message about admissions, the curriculum, teaching or technical matters.",
+    "description": "Contact IQRA Academy — send a message about admissions, the curriculum, teaching or technical matters.",
     "lead": "Send a message about admissions, the curriculum, joining the teaching team or technical help. Your message will be answered at the email address you provide — the academy currently has no separate phone number.",
     "form": {
       "name": "Name",
@@ -1717,7 +1717,7 @@
     }
   },
   "faq": {
-    "description": "Frequently asked questions about Dars-e-Nizami Online Academy, with their answers.",
+    "description": "Frequently asked questions about IQRA Academy, with their answers.",
     "leadIntro": "General questions about the academy, the curriculum and the teaching method. For anything further,",
     "leadLink": "the contact page",
     "leadTail": "is available.",
@@ -1836,7 +1836,7 @@
   },
   "legal": {
     "privacy": {
-      "description": "The privacy policy of Dars-e-Nizami Online Academy — how your data is kept safe.",
+      "description": "The privacy policy of IQRA Academy — how your data is kept safe.",
       "lastUpdated": "Last updated: in force since the academy's founding — any major change will be recorded here.",
       "sections": {
         "dataStored": {
@@ -1866,7 +1866,7 @@
       }
     },
     "terms": {
-      "description": "The terms of use of Dars-e-Nizami Online Academy — accounts, content and academic conduct rules.",
+      "description": "The terms of use of IQRA Academy — accounts, content and academic conduct rules.",
       "intro": "Please read these terms before creating an account — registration signifies your agreement with them.",
       "sections": {
         "account": {
@@ -2027,11 +2027,11 @@
     "chapterLessonsPending": "This chapter's lessons are in preparation — they will be published after review."
   },
   "meta": {
-    "title": "Dars-e-Nizami Online Academy",
-    "template": "%s | Dars-e-Nizami Online Academy",
+    "title": "IQRA Academy",
+    "template": "%s | IQRA Academy",
     "description": "A complete online Dars-e-Nizami educational institution grounded in the Ahl-e-Sunnat wal-Jama'at (Barelvi) tradition — four curriculum programme families, classical Arabic texts with Urdu translations, comprehensive written lessons, examinations and a digital library.",
     "ogLocale": "en_US",
-    "titleAlt": "درسِ نظامی آن لائن اکیڈمی"
+    "titleAlt": "اقرا اکیڈمی"
   },
   "navigation": {
     "skipToContent": "Skip to main content",
@@ -2089,7 +2089,7 @@
         "terms": "Terms of use",
         "academicDisclaimer": "Academic disclaimer"
       },
-      "copyright": "© <year>2026</year> Dars-e-Nizami Online Academy — all rights reserved.",
+      "copyright": "© <year>2026</year> IQRA Academy — all rights reserved.",
       "intro": "A complete online religious educational institution — following the Ahl-e-Sunnat wal-Jama'at (Barelvi) tradition, with Arabic classical texts and their Urdu translations."
     },
     "breadcrumbs": "Breadcrumb trail"
@@ -2603,7 +2603,7 @@
     "lessonsEmptyAction": "Read the first published lesson — Ilm-us-Sarf"
   },
   "teachers": {
-    "description": "The teachers of Dars-e-Nizami Online Academy — with verified scholarly credentials and their specialist sciences.",
+    "description": "The teachers of IQRA Academy — with verified scholarly credentials and their specialist sciences.",
     "listTitle": "Teaching faculty",
     "lead": "Before a lesson is published at the academy it goes through formal academic and linguistic review. The detailed faculty list will be published together with the verification and appointment process — no name is published without verification.",
     "fallbackName": "Teacher",

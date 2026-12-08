@@ -1,7 +1,7 @@
 # Bilingual Platform Architecture (Urdu + English)
 
 This document describes the complete bilingual (i18n) system implemented for
-the Dars-e-Nizami Online Academy. One application, one database, one shared
+the IQRA Academy. One application, one database, one shared
 component architecture — no separate English website.
 
 ## 1. Locale model

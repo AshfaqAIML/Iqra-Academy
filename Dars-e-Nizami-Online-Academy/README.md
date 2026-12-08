@@ -1,4 +1,4 @@
-# Dars-e-Nizami Online Academy — درسِ نظامی آن لائن اکیڈمی
+# IQRA Academy — اقرا اکیڈمی
 
 A complete online Islamic educational institution for the Sunni Hanafi Ahl-e-Sunnat
 (Barelvi) tradition: a digital madrasa, Islamic library, online classroom,
