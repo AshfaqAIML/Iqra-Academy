@@ -93,7 +93,25 @@ export function dbBlocksToLessonBlocks(
         });
         break;
       case "EXERCISE":
-        out.push({ kind: "exercise", question: d.question as unknown as string, answer: d.answer as unknown as string });
+        out.push({
+          kind: "exercise",
+          question: d.question as unknown as string,
+          answer: d.answer as unknown as string,
+          // Prompt 12 — exercise taxonomy passthrough (badge, MCQ, answer key)
+          exerciseType: d.exerciseType as unknown as
+            | "BASIC_UNDERSTANDING"
+            | "SHORT_ANSWER"
+            | "DETAILED_QUESTION"
+            | "ARABIC_TRANSLATION"
+            | "TERMINOLOGY"
+            | "APPLICATION"
+            | "MULTIPLE_CHOICE"
+            | "ANSWER_KEY"
+            | undefined,
+          options: (d.options as unknown as string[] | undefined) ?? undefined,
+          answerIndex: d.answerIndex as unknown as number | undefined,
+          explanationUr: d.explanationUr as unknown as string | undefined,
+        });
         break;
       case "GLOSSARY":
         out.push({

@@ -2,30 +2,68 @@
 
 import { useState } from "react";
 import { useTranslations } from "next-intl";
+import { EXERCISE_TYPE_LABELS_UR, type ExerciseType } from "@/lib/constants/production";
 
 /**
  * Exercise with answer-key reveal. The question and answer are CONTENT
  * (recorded Urdu); the reveal buttons are interface (translated).
+ * Prompt 12: exercises carry a category badge, MULTIPLE_CHOICE options
+ * and an ANSWER_KEY explanation under the revealed answer.
  */
 export function ExerciseBlock({
   question,
   answer,
   number,
+  exerciseType,
+  options,
+  answerIndex,
+  explanationUr,
 }: {
   question: string;
   answer: string;
   number: number;
+  exerciseType?: ExerciseType;
+  options?: string[];
+  answerIndex?: number;
+  explanationUr?: string;
 }) {
   const t = useTranslations("reader");
   const [open, setOpen] = useState(false);
   return (
     <div dir="rtl" lang="ur" className="rounded-lg border border-line bg-surface-raised px-5 py-4">
-      <p className="font-urdu text-base leading-8">
-        <span className="me-2 inline-grid size-7 place-items-center rounded-full bg-primary/10 text-sm font-bold text-primary">
-          {number}
-        </span>
-        {question}
-      </p>
+      <div className="flex flex-wrap items-start justify-between gap-2">
+        <p className="font-urdu flex-1 text-base leading-8">
+          <span className="me-2 inline-grid size-7 place-items-center rounded-full bg-primary/10 text-sm font-bold text-primary">
+            {number}
+          </span>
+          {question}
+        </p>
+        {exerciseType && (
+          <span className="font-urdu shrink-0 rounded-full border border-accent/40 bg-accent/10 px-3 py-0.5 text-xs font-bold text-accent">
+            {EXERCISE_TYPE_LABELS_UR[exerciseType]}
+          </span>
+        )}
+      </div>
+      {options && options.length > 0 && (
+        <ol className="font-urdu mt-3 grid gap-1.5 sm:grid-cols-2" dir="rtl" lang="ur">
+          {options.map((opt, i) => (
+            <li
+              key={opt}
+              className={`rounded-md border px-3 py-1.5 text-base leading-7 ${
+                open && answerIndex === i + 1
+                  ? "border-success/60 bg-success/10 font-bold"
+                  : "border-line bg-surface-alt/50"
+              }`}
+            >
+              <span className="me-1.5 font-bold text-primary">{["۱", "۲", "۳", "۴", "۵", "۶"][i] ?? i + 1}.</span>
+              {opt}
+              {open && answerIndex === i + 1 && (
+                <span className="ms-2 text-sm font-bold text-success">✓</span>
+              )}
+            </li>
+          ))}
+        </ol>
+      )}
       <button
         type="button"
         onClick={() => setOpen((v) => !v)}
@@ -35,10 +73,18 @@ export function ExerciseBlock({
         {open ? t("hideAnswer") : t("showAnswer")}
       </button>
       {open && (
-        <p className="font-urdu mt-3 rounded-md border-s-4 border-success/60 bg-success/5 px-4 py-3 text-base leading-8">
-          <span className="font-bold text-success">{t("answerLabel")}</span>
-          {answer}
-        </p>
+        <div className="mt-3 rounded-md border-s-4 border-success/60 bg-success/5 px-4 py-3">
+          <p className="font-urdu text-base leading-8">
+            <span className="font-bold text-success">{t("answerLabel")}</span>
+            {answer}
+          </p>
+          {explanationUr && (
+            <p className="font-urdu mt-2 border-t border-line/60 pt-2 text-sm leading-7 text-ink-muted">
+              <span className="font-bold text-ink-muted">{t("explanationLabel")}</span>
+              {explanationUr}
+            </p>
+          )}
+        </div>
       )}
     </div>
   );

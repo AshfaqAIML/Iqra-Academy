@@ -130,7 +130,28 @@ export const lessonBlockSchema = z.discriminatedUnion("type", [
   }),
   z.object({
     type: z.literal("EXERCISE"),
-    data: z.object({ question: z.string().trim().min(1), answer: z.string().trim().min(1) }),
+    data: z.object({
+      question: z.string().trim().min(1),
+      answer: z.string().trim().min(1),
+      /** Prompt 12 Part 4 — exercise category label (production engine). */
+      exerciseType: z
+        .enum([
+          "BASIC_UNDERSTANDING",
+          "SHORT_ANSWER",
+          "DETAILED_QUESTION",
+          "ARABIC_TRANSLATION",
+          "TERMINOLOGY",
+          "APPLICATION",
+          "MULTIPLE_CHOICE",
+          "ANSWER_KEY",
+        ])
+        .optional(),
+      /** MULTIPLE_CHOICE options (1-based correct index in answerIndex). */
+      options: z.array(z.string().trim().min(1)).max(6).optional(),
+      answerIndex: z.number().int().min(1).max(6).optional(),
+      /** ANSWER_KEY — explanatory note under the revealed answer. */
+      explanationUr: z.string().trim().min(1).optional(),
+    }),
   }),
   z.object({
     type: z.literal("SUMMARY"),
