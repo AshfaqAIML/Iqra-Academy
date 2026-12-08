@@ -1,6 +1,12 @@
 import type { LessonBlock } from "@/lib/types";
 import { LessonBlockRenderer } from "./LessonBlockRenderer";
 
+/** Prompt 12 exercise-block extras passed through from the DB row. */
+type ExerciseExtras = Pick<
+  Extract<LessonBlock, { kind: "exercise" }>,
+  "exerciseType" | "options" | "answerIndex" | "explanationUr"
+>;
+
 /** DB block row as stored (type/data per constants/content). */
 interface DbBlockRow {
   orderIndex: number;
@@ -57,7 +63,15 @@ export function dbBlocksToRenderBlocks(
         out.push({ kind: "vocabulary", items: d.items as unknown as { ar: string; ur: string; note?: string }[] });
         break;
       case "EXERCISE":
-        out.push({ kind: "exercise", question: d.question as unknown as string, answer: d.answer as unknown as string });
+        out.push({
+          kind: "exercise",
+          question: d.question as unknown as string,
+          answer: d.answer as unknown as string,
+          exerciseType: d.exerciseType as unknown as ExerciseExtras["exerciseType"],
+          options: (d.options as unknown as string[] | undefined) ?? undefined,
+          answerIndex: d.answerIndex as unknown as number | undefined,
+          explanationUr: d.explanationUr as unknown as string | undefined,
+        });
         break;
       case "DEFINITION":
         out.push({

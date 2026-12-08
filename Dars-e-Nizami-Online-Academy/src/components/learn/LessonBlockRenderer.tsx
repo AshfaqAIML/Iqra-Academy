@@ -145,6 +145,10 @@ export function LessonBlockRenderer({ blocks }: { blocks: readonly LessonBlock[]
                   question={block.question}
                   answer={block.answer}
                   number={exerciseNumbers.get(i) ?? 1}
+                  exerciseType={block.exerciseType}
+                  options={block.options}
+                  answerIndex={block.answerIndex}
+                  explanationUr={block.explanationUr}
                 />
               </div>
             );

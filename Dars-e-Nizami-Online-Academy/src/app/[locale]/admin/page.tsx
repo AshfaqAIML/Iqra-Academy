@@ -245,6 +245,9 @@ async function AdminDashboard({ locale }: { locale: AppLocale }) {
           <Link href="/admin/glossary" className="rounded-lg border border-line bg-surface-raised px-4 py-3 text-center text-base hover:border-primary/40">
             {tNav("glossary")}
           </Link>
+          <Link href="/admin/production" className="rounded-lg border border-line bg-surface-raised px-4 py-3 text-center text-base hover:border-primary/40">
+            {tNav("production")}
+          </Link>
         </CardBody>
       </Card>
 

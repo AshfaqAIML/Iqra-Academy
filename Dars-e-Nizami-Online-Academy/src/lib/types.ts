@@ -81,7 +81,24 @@ export type LessonBlock =
   | { kind: "examples"; items: { ar: string; ur: string }[] }
   | { kind: "table"; caption?: string; headers: string[]; rows: string[][]; arabicColumn?: number }
   | { kind: "vocabulary"; items: { ar: string; root?: string; ur: string; note?: string }[] }
-  | { kind: "exercise"; question: string; answer: string }
+  | {
+      kind: "exercise";
+      question: string;
+      answer: string;
+      /** Prompt 12 Part 4 — exercise category (production engine). */
+      exerciseType?:
+        | "BASIC_UNDERSTANDING"
+        | "SHORT_ANSWER"
+        | "DETAILED_QUESTION"
+        | "ARABIC_TRANSLATION"
+        | "TERMINOLOGY"
+        | "APPLICATION"
+        | "MULTIPLE_CHOICE"
+        | "ANSWER_KEY";
+      options?: string[];
+      answerIndex?: number;
+      explanationUr?: string;
+    }
   | { kind: "callout"; variant: "definition" | "important" | "revision"; title?: string; text: string }
   | { kind: "summary"; points: string[] }
   | { kind: "references"; items: string[] }

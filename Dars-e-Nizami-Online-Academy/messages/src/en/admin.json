@@ -14,7 +14,8 @@
     "reports": "Examination reports",
     "certificates": "Certificates",
     "videos": "Video resources",
-    "glossary": "Glossary"
+    "glossary": "Glossary",
+    "production": "Lesson production"
   },
   "common": {
     "statusLabel": "Status",
@@ -1163,6 +1164,57 @@
       "prev": "Previous",
       "next": "Next",
       "info": "Page {page} of {pages} — {total} total"
+    }
+  },
+  "production": {
+    "title": "Lesson Production Engine",
+    "description": "Prompt 12 production report: required topics, coverage and lesson quality for every book — computed from the data, never claimed.",
+    "loading": "Loading production report…",
+    "denied": "You do not have permission to view the production report.",
+    "stats": {
+      "chapters": "Chapters",
+      "requiredTopics": "Required topics",
+      "coveredTopics": "Topics covered",
+      "lessonsProduced": "Lessons produced",
+      "lessonsPublished": "Lessons published"
+    },
+    "coverage": {
+      "title": "Topic coverage",
+      "description": "{pct}% of all mapped required topics are covered by published lessons.",
+      "topicCoverage": "Required-topic coverage"
+    },
+    "books": {
+      "title": "Books",
+      "book": "Book",
+      "chapters": "Chapters",
+      "topics": "Topics covered",
+      "lessons": "Lessons",
+      "published": "published",
+      "draft": "in production",
+      "complete": "Chapters complete",
+      "empty": "No books yet."
+    },
+    "report": {
+      "title": "Chapter report — {book}",
+      "description": "The Part 7 completeness rule: a chapter is complete only when every required topic is covered by reviewed, published lessons.",
+      "topics": "{covered} of {total} required topics covered",
+      "lessons": "{published} of {total} lessons published",
+      "missing": "Missing topics:",
+      "noLessons": "No lessons produced for this chapter yet.",
+      "academic": "Academic review: {s}",
+      "language": "Language review: {s}",
+      "source": "Source verification: {s}"
+    },
+    "quality": {
+      "title": "Lesson quality gate",
+      "description": "Each lesson must fill every required section and mix at least 4 exercise categories with 8+ exercises.",
+      "lesson": "Lesson",
+      "sections": "Required sections",
+      "exercises": "Exercises (count · categories)",
+      "gate": "Gate",
+      "sectionsOk": "All present",
+      "pass": "PASS",
+      "fail": "NEEDS WORK"
     }
   }
 }
