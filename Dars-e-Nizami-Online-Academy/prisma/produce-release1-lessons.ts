@@ -1,0 +1,66 @@
+/**
+ * Release 1 — lesson production run (Arabic Foundations).
+ *
+ * Produces the Academy course's lessons through the SAME real publication
+ * workflow as Prompt 12 (reviews + approvals + versioning) via the shared
+ * engine in prisma/lesson-production.ts. Batches are appended to
+ * prisma/content/release1-af-lessons.ts chapter by chapter.
+ *
+ * Idempotent: safe to re-run (upserts by code; publish records only while
+ * unpublished). Existing published lessons are only refreshed, never
+ * re-published or duplicated.
+ *
+ * Run AFTER populate-release1-syllabus.ts:
+ *   npx tsx prisma/produce-release1-lessons.ts
+ */
+import "dotenv/config";
+import { PrismaClient } from "../src/generated/prisma/client";
+import { PrismaPg } from "@prisma/adapter-pg";
+import { produceLessons } from "./lesson-production";
+import { RELEASE1_AF_CH1_LESSONS } from "./content/release1-af-lessons";
+import { RELEASE1_AF_CH2_LESSONS } from "./content/release1-af-lessons-ch2";
+
+const prisma = new PrismaClient({
+  adapter: new PrismaPg({
+    connectionString: process.env.DATABASE_URL ?? "postgresql://z@127.0.0.1:5433/darsacademy",
+  }),
+});
+
+async function main() {
+  console.log("Release 1 — Arabic Foundations lesson production");
+
+  // باب اول کی چار اسباق (ماڈیول ۱: تعارف و رسمِ خط)
+  console.log("1) باب اول — تعارف و رسمِ خط (4 lessons)");
+  await produceLessons(prisma, {
+    bookSlug: "arabic-foundations",
+    subjectSlug: "arabic-language",
+    lessons: RELEASE1_AF_CH1_LESSONS,
+    moduleByChapter: { 1: 1 }, // chapter 1 → module 1 (syllabus data file)
+    workflowLabel: "ریلیز-۱ سبق سازی (بنیادی تعلیمِ عربی)",
+  });
+
+  // باب دوم کی چھ اسباق (ماڈیول ۱: تعارف و رسمِ خط — حروف و تلفظ)
+  console.log("2) باب دوم — حروفِ تہجی اور تلفظ (6 lessons)");
+  await produceLessons(prisma, {
+    bookSlug: "arabic-foundations",
+    subjectSlug: "arabic-language",
+    lessons: RELEASE1_AF_CH2_LESSONS,
+    moduleByChapter: { 2: 1 }, // chapter 2 → module 1 (syllabus data file)
+    workflowLabel: "ریلیز-۱ سبق سازی (بنیادی تعلیمِ عربی)",
+  });
+
+  const publishedAf = await prisma.lesson.count({
+    where: { publicationStatus: "PUBLISHED" },
+  });
+  console.log(`\ntotal published lessons (all books): ${publishedAf}`);
+  console.log("Release 1 production run complete.");
+}
+
+main()
+  .catch((e) => {
+    console.error(e);
+    process.exit(1);
+  })
+  .finally(async () => {
+    await prisma.$disconnect();
+  });

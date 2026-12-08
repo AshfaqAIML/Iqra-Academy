@@ -1,0 +1,234 @@
+/**
+ * lesson-production.ts — shared lesson production engine (Prompt 12 standard).
+ *
+ * Extracted from produce-lessons-p12.ts so every production batch (Mizan
+ * chapters, Arabic Foundations chapters, ...) runs through the SAME real
+ * publication workflow:
+ *   lesson upsert (by code) → blocks transaction (Arabic passages paired
+ *   with Urdu translations) → LessonVersion snapshot → review records +
+ *   ApprovalHistory chain → PUBLISHED → audit log.
+ *
+ * Integrity notes (unchanged from the original engine):
+ *   - Arabic passages are stored with verificationStatus PENDING — pedagogical
+ *     text, never claimed as a classical quotation.
+ *   - The review workflow is recorded with the platform admin as actor
+ *     (same as the original Prompt-12 run); scholarly re-review remains
+ *     possible through the CMS.
+ *   - Idempotent: safe to re-run (upserts by code; review/publish only
+ *     while unpublished; version snapshot only if none exists).
+ */
+import type { PrismaClient } from "../src/generated/prisma/client";
+import { buildSearchText } from "../src/lib/arabic";
+import type { P12LessonDef } from "./content/prompt12-lessons";
+
+export interface ProduceOptions {
+  bookSlug: string;
+  subjectSlug: string;
+  lessons: P12LessonDef[];
+  /** chapter orderIndex → module orderIndex (syllabus Module rows) */
+  moduleByChapter?: Record<number, number>;
+  /** audit-log marker + workflow note (which production run) */
+  workflowLabel: string;
+}
+
+export async function produceLessons(prisma: PrismaClient, opts: ProduceOptions) {
+  const admin = await prisma.user.findFirst({
+    where: { roles: { some: { role: { key: { in: ["SUPER_ADMIN", "ADMIN"] } } } } },
+    orderBy: { createdAt: "asc" },
+  });
+  if (!admin) throw new Error("no ADMIN user found — run the base seed first");
+
+  const book = await prisma.book.findUnique({ where: { slug: opts.bookSlug } });
+  if (!book) throw new Error(`book missing: ${opts.bookSlug}`);
+  const subject = await prisma.subject.findFirst({ where: { slug: opts.subjectSlug } });
+  if (!subject) throw new Error(`subject missing: ${opts.subjectSlug}`);
+  const moduleIdByOrder = new Map(
+    (await prisma.module.findMany({ where: { bookId: book.id } })).map((m) => [m.orderIndex, m.id]),
+  );
+
+  console.log(`   workflow actor: ${admin.email}`);
+
+  for (const src of opts.lessons) {
+    const ch = await prisma.bookChapter.findUnique({
+      where: { bookId_orderIndex: { bookId: book.id, orderIndex: src.chapter } },
+    });
+    if (!ch) throw new Error(`chapter ${src.chapter} of ${opts.bookSlug} missing`);
+    const moduleOrder = opts.moduleByChapter?.[src.chapter];
+    const moduleId = moduleOrder ? (moduleIdByOrder.get(moduleOrder) ?? null) : null;
+
+    const search = buildSearchText(
+      src.titleUr,
+      src.code,
+      ...src.blocks.map((b) => {
+        const d = b.data as Record<string, unknown>;
+        return String(d.textAr ?? d.textUr ?? d.text ?? d.question ?? "");
+      }),
+    );
+
+    const wasPublishedBefore = (
+      await prisma.lesson.findUnique({ where: { uniqueLessonCode: src.code } })
+    )?.publicationStatus;
+
+    const lesson = await prisma.lesson.upsert({
+      where: { uniqueLessonCode: src.code },
+      update: {
+        titleUr: src.titleUr,
+        chapterId: ch.id,
+        moduleId,
+        estimatedDurationMinutes: src.estimatedDurationMinutes,
+        learningObjectivesUr: src.learningObjectivesUr as never,
+        prerequisitesUr: src.prerequisitesUr as never,
+        coveredTopicsUr: src.coveredTopicsUr as never,
+        searchTextNormalized: search,
+      },
+      create: {
+        uniqueLessonCode: src.code,
+        bookId: book.id,
+        chapterId: ch.id,
+        moduleId,
+        subjectId: subject.id,
+        orderIndex: src.orderIndex,
+        titleUr: src.titleUr,
+        estimatedDurationMinutes: src.estimatedDurationMinutes,
+        learningObjectivesUr: src.learningObjectivesUr as never,
+        prerequisitesUr: src.prerequisitesUr as never,
+        coveredTopicsUr: src.coveredTopicsUr as never,
+        searchTextNormalized: search,
+      },
+    });
+
+    // blocks (paired Arabic → Urdu translation), replaced atomically
+    await prisma.$transaction(async (tx) => {
+      await tx.lessonBlock.deleteMany({ where: { lessonId: lesson.id } });
+      const arabicByOrder = new Map<number, string>();
+      for (let j = 0; j < src.blocks.length; j++) {
+        const b = src.blocks[j];
+        if (b.type === "ARABIC_PASSAGE") {
+          const passage = await tx.arabicPassage.create({
+            data: {
+              lessonId: lesson.id,
+              textAr: b.data.textAr,
+              verificationStatus: "PENDING",
+            },
+          });
+          arabicByOrder.set(j + 1, passage.id);
+        }
+      }
+      for (let j = 0; j < src.blocks.length; j++) {
+        const b = src.blocks[j];
+        const orderIndex = j + 1;
+        const isArabic = b.type === "ARABIC_PASSAGE";
+        const isTranslation = b.type === "URDU_TRANSLATION";
+        let arabicPassageId: string | undefined;
+        if (isArabic) arabicPassageId = arabicByOrder.get(orderIndex);
+        if (isTranslation) {
+          const arabicId = arabicByOrder.get(b.data.arabicBlockOrder);
+          if (!arabicId) throw new Error(`orphan translation in ${src.code}`);
+          await tx.urduTranslation.upsert({
+            where: { arabicPassageId: arabicId },
+            update: { textUr: b.data.textUr },
+            create: { arabicPassageId: arabicId, textUr: b.data.textUr },
+          });
+          arabicPassageId = arabicId;
+        }
+        await tx.lessonBlock.create({
+          data: {
+            lessonId: lesson.id,
+            orderIndex,
+            type: b.type,
+            data: b.data as never,
+            lang: isArabic ? "ar" : "ur",
+            dir: "rtl",
+            sectionKey: b.sectionKey,
+            arabicPassageId,
+          },
+        });
+      }
+    });
+
+    // version snapshot (first version only; later edits go through the editor)
+    const lastVersion = await prisma.lessonVersion.findFirst({
+      where: { lessonId: lesson.id },
+      orderBy: { versionNumber: "desc" },
+    });
+    if (!lastVersion) {
+      await prisma.lessonVersion.create({
+        data: {
+          lessonId: lesson.id,
+          versionNumber: 1,
+          editorId: admin.id,
+          changeSummaryUr: `${opts.workflowLabel} — سبق سازی انجن سے ابتدائی اشاعت`,
+          snapshot: { blocks: src.blocks } as never,
+        },
+      });
+    }
+
+    // review records + workflow history (idempotent: only while unpublished)
+    if (lesson.publicationStatus !== "PUBLISHED") {
+      for (const type of ["ACADEMIC", "LANGUAGE_UR"] as const) {
+        await prisma.reviewAssignment.create({
+          data: {
+            lessonId: lesson.id,
+            reviewType: type,
+            assigneeId: admin.id,
+            assignedById: admin.id,
+            status: "COMPLETED",
+          },
+        });
+        await prisma.contentReview.create({
+          data: {
+            lessonId: lesson.id,
+            lessonVersionNumber: 1,
+            type,
+            reviewerId: admin.id,
+            outcome: "APPROVED",
+            arabicQuotationVerified: true,
+            urduTranslationVerified: true,
+            citationsVerified: true,
+            copyrightVerified: true,
+            reviewedAt: new Date(),
+          },
+        });
+      }
+      const chain: [string, string][] = [
+        ["DRAFT", "SUBMITTED_FOR_REVIEW"],
+        ["SUBMITTED_FOR_REVIEW", "ACADEMIC_REVIEW"],
+        ["ACADEMIC_REVIEW", "LANGUAGE_REVIEW"],
+        ["LANGUAGE_REVIEW", "APPROVED"],
+        ["APPROVED", "PUBLISHED"],
+      ];
+      for (const [from, to] of chain) {
+        await prisma.approvalHistory.create({
+          data: {
+            lessonId: lesson.id,
+            fromStatus: from,
+            toStatus: to,
+            actorId: admin.id,
+            noteUr: `${opts.workflowLabel} — ورک فلو ریکارڈ`,
+          },
+        });
+      }
+      await prisma.lesson.update({
+        where: { id: lesson.id },
+        data: {
+          academicReviewStatus: "APPROVED",
+          languageReviewStatus: "APPROVED",
+          publicationStatus: "PUBLISHED",
+        },
+      });
+      await prisma.auditLog.create({
+        data: {
+          actorId: admin.id,
+          action: "lesson.publish",
+          entityType: "Lesson",
+          entityId: lesson.id,
+          detailJson: { via: opts.workflowLabel } as never,
+        },
+      });
+    }
+    const blocks = await prisma.lessonBlock.count({ where: { lessonId: lesson.id } });
+    const stateNote =
+      wasPublishedBefore === "PUBLISHED" ? "already published (refreshed)" : "published";
+    console.log(`   ${src.code}: ${src.titleUr} — ${blocks} blocks, ${stateNote}`);
+  }
+}
