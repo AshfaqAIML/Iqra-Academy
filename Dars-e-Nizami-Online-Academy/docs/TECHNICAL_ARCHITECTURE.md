@@ -1,4 +1,4 @@
-# TECHNICAL_ARCHITECTURE — Dars-e-Nizami Online Academy
+# TECHNICAL_ARCHITECTURE — IQRA Academy
 
 > Technology, application, security and deployment architecture.
 > Companion documents: `PROJECT_OVERVIEW.md` · `PRODUCT_REQUIREMENTS.md` ·

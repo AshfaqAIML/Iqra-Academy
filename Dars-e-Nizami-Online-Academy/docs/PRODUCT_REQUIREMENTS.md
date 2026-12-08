@@ -1,4 +1,4 @@
-# PRODUCT_REQUIREMENTS — Dars-e-Nizami Online Academy
+# PRODUCT_REQUIREMENTS — IQRA Academy
 
 > Product requirements document (PRD). Companion to `PROJECT_OVERVIEW.md` (vision) and
 > `TECHNICAL_ARCHITECTURE.md` (how we build it). Requirements are numbered for traceability

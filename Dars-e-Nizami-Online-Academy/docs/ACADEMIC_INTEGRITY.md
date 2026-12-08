@@ -1,4 +1,4 @@
-# ACADEMIC_INTEGRITY — Dars-e-Nizami Online Academy
+# ACADEMIC_INTEGRITY — IQRA Academy
 
 > The academic-integrity policy that governs every curriculum decision, every lesson and every
 > publication on this platform. It operationalises the 20 permanent project rules in `AGENTS.md`.

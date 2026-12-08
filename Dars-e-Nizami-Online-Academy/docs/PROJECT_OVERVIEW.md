@@ -1,6 +1,6 @@
-# PROJECT_OVERVIEW — Dars-e-Nizami Online Academy
+# PROJECT_OVERVIEW — IQRA Academy
 
-> **درسِ نظامی آن لائن اکیڈمی** · Dars-e-Nizami Online Academy
+> **اقرا اکیڈمی** · IQRA Academy
 > Master project overview. Source of requirements: `upload/Hanafi Dars-e-Nizami Schools.pdf` (Prompts 1–13).
 > Status: Approved architecture baseline · Governing rules: `AGENTS.md` (20 permanent project rules).
 
@@ -8,7 +8,7 @@
 
 ## 1. Executive summary
 
-Dars-e-Nizami Online Academy is a complete digital madrasa: an online Islamic educational
+IQRA Academy is a complete digital madrasa: an online Islamic educational
 institution — not a generic LMS — in which students study the classical Islamic sciences of the
 traditional Dars-e-Nizami curriculum through **comprehensive written lessons**, structured around
 prescribed classical books, with exercises, examinations and optional video lectures.

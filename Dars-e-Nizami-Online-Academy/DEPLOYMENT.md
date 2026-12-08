@@ -2,19 +2,57 @@
 
 This guide documents the verified Vercel deployment for the app in this
 directory (`Dars-e-Nizami-Online-Academy/`). The repo root contains additional
-sandbox artifacts — only this directory is the deployable application.
+sandbox artifacts — only this directory is the deployable application, and it
+deploys as the `academy` service declared in the **repo-root `vercel.json`**
+(Vercel services mode: one project, one public service, routing defined by
+top-level rewrites).
 
 ## TL;DR
 
 | Setting | Value |
 |---|---|
-| Root Directory (Vercel) | `Dars-e-Nizami-Online-Academy` |
-| Framework preset | Next.js (auto-detected) |
-| Install Command | `npm install` (default) |
-| Build Command | `npm run build` (default — now runs `prisma generate && next build`) |
+| Root Directory (Vercel) | Repository root (`.`) — the root `vercel.json` declares this directory as the `academy` service |
+| Framework preset | Next.js (per-service, in `vercel.json`) |
+| Install Command | `npm install` (default — `postinstall` runs `prisma generate`) |
+| Build Command | `npm run build` (set per-service in `vercel.json` — runs `prisma generate && next build`) |
 | Output | default (no `output: "standalone"` needed on Vercel) |
 
 Required environment variable: **`DATABASE_URL`** (hosted PostgreSQL).
+
+## Repo-root `vercel.json` (services mode)
+
+```json
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "academy": {
+      "root": "Dars-e-Nizami-Online-Academy",
+      "framework": "nextjs",
+      "buildCommand": "npm run build"
+    }
+  },
+  "rewrites": [
+    { "source": "/(.*)", "destination": { "service": "academy" } }
+  ]
+}
+```
+
+- **`academy` is the single, public service.** Services are internal by
+  default; the catch-all rewrite `/(.*) → academy` is what makes it reachable
+  from the internet, mounted at `/` (no path prefix — every route in this app
+  already expects root paths, and all client `fetch()` calls are relative).
+- **No service bindings are declared — on purpose.** Bindings exist for
+  service-to-service calls; this app has none (server routes talk to
+  PostgreSQL directly via `DATABASE_URL`). Verified by inspection: no
+  hardcoded hosts, no docker-compose service names, no absolute API URLs.
+- **The stale prompts 1-7 snapshot at the repo root (`src/`, root
+  `package.json`) is deliberately NOT a service.** It is superseded by this
+  app and would fail to build as-is (its `build` script lacks
+  `prisma generate`).
+- **If your Vercel project was previously configured with Root Directory =
+  `Dars-e-Nizami-Online-Academy`**, change it to the repository root
+  (Settings → General → Root Directory → `.`) so the root `vercel.json` is
+  picked up.
 
 ## Why the first build failed (fixed)
 
