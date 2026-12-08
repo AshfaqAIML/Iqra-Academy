@@ -17,12 +17,10 @@ import { PrismaPg } from "@prisma/adapter-pg";
 import { buildSearchText } from "../src/lib/arabic";
 import {
   PROMPT12_LESSONS,
-  CH1_REQUIRED_TOPICS,
-  CH2_REQUIRED_TOPICS,
-  CH3_REQUIRED_TOPICS,
   CH1_LESSON_TOPICS,
   type P12Block,
 } from "./content/prompt12-lessons";
+import { MIZAN_CHAPTERS } from "./content/release1-mizan-syllabus";
 
 const prisma = new PrismaClient({
   adapter: new PrismaPg({
@@ -46,13 +44,15 @@ async function main() {
   const sarf = await prisma.subject.findFirst({ where: { slug: "ilm-us-sarf" } });
   if (!sarf) throw new Error("subject ilm-us-sarf missing");
 
-  /* ---------- 1. chapter topic inventories (Part 7 map) ---------- */
+  /* ---------- 1. chapter topic inventories (Part 7 map) ----------
+   * Release-1 syllabus note: the Mizan inventory now lives in
+   * prisma/content/release1-mizan-syllabus.ts (verified TOC, 5 chapters).
+   * This step re-applies that authoritative inventory — re-running never
+   * regresses to the older 3-chapter lists. */
   console.log("1) Chapter required-topic inventories");
-  const topicMap: Record<number, string[]> = {
-    1: CH1_REQUIRED_TOPICS,
-    2: CH2_REQUIRED_TOPICS,
-    3: CH3_REQUIRED_TOPICS,
-  };
+  const topicMap: Record<number, string[]> = Object.fromEntries(
+    MIZAN_CHAPTERS.map((c) => [c.order, c.requiredTopicsUr]),
+  );
   for (const [order, topics] of Object.entries(topicMap)) {
     const ch = await prisma.bookChapter.findUnique({
       where: { bookId_orderIndex: { bookId: mizan.id, orderIndex: Number(order) } },
@@ -63,7 +63,7 @@ async function main() {
       data: { requiredTopicsUr: topics as never },
     });
   }
-  console.log("   CH1/CH2/CH3 topic maps written");
+  console.log("   verified mizan topic inventories written (5 chapters, Release-1 syllabus)");
 
   /* ---------- 2. backfill covered topics for existing CH1 lessons ---------- */
   console.log("2) CH1 lesson topic coverage (existing demonstrations)");
