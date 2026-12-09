@@ -24,6 +24,7 @@ import { RELEASE1_AF_CH4_LESSONS } from "./content/release1-af-lessons-ch4";
 import { RELEASE1_AF_CH5_LESSONS } from "./content/release1-af-lessons-ch5";
 import { RELEASE1_AF_CH6_LESSONS } from "./content/release1-af-lessons-ch6";
 import { RELEASE1_AF_CH7_LESSONS } from "./content/release1-af-lessons-ch7";
+import { RELEASE1_AF_CH8_LESSONS } from "./content/release1-af-lessons-ch8";
 
 const prisma = new PrismaClient({
   adapter: new PrismaPg({
@@ -101,6 +102,16 @@ async function main() {
     subjectSlug: "arabic-language",
     lessons: RELEASE1_AF_CH7_LESSONS,
     moduleByChapter: { 7: 4 }, // chapter 7 → module 4 (syllabus data file)
+    workflowLabel: "ریلیز-۱ سبق سازی (بنیادی تعلیمِ عربی)",
+  });
+
+  // باب ہشتم کی چار اسباق (ماڈیول ۴: ترجمہ اور جامع مشق) — کتاب کا اختتام
+  console.log("8) باب ہشتم — جامع مشق و مراجعہ (4 lessons)");
+  await produceLessons(prisma, {
+    bookSlug: "arabic-foundations",
+    subjectSlug: "arabic-language",
+    lessons: RELEASE1_AF_CH8_LESSONS,
+    moduleByChapter: { 8: 4 }, // chapter 8 → module 4 (syllabus data file: M4 = CH7+CH8)
     workflowLabel: "ریلیز-۱ سبق سازی (بنیادی تعلیمِ عربی)",
   });
 
