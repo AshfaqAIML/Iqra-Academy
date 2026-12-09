@@ -23,6 +23,7 @@ import { RELEASE1_AF_CH3_LESSONS } from "./content/release1-af-lessons-ch3";
 import { RELEASE1_AF_CH4_LESSONS } from "./content/release1-af-lessons-ch4";
 import { RELEASE1_AF_CH5_LESSONS } from "./content/release1-af-lessons-ch5";
 import { RELEASE1_AF_CH6_LESSONS } from "./content/release1-af-lessons-ch6";
+import { RELEASE1_AF_CH7_LESSONS } from "./content/release1-af-lessons-ch7";
 
 const prisma = new PrismaClient({
   adapter: new PrismaPg({
@@ -90,6 +91,16 @@ async function main() {
     subjectSlug: "arabic-language",
     lessons: RELEASE1_AF_CH6_LESSONS,
     moduleByChapter: { 6: 3 }, // chapter 6 → module 3 (syllabus data file)
+    workflowLabel: "ریلیز-۱ سبق سازی (بنیادی تعلیمِ عربی)",
+  });
+
+  // باب ہفتم کی پانچ اسباق (ماڈیول ۴: ابتدائی ترجمہ)
+  console.log("7) باب ہفتم — ابتدائی ترجمہ: عربی سے اردو (5 lessons)");
+  await produceLessons(prisma, {
+    bookSlug: "arabic-foundations",
+    subjectSlug: "arabic-language",
+    lessons: RELEASE1_AF_CH7_LESSONS,
+    moduleByChapter: { 7: 4 }, // chapter 7 → module 4 (syllabus data file)
     workflowLabel: "ریلیز-۱ سبق سازی (بنیادی تعلیمِ عربی)",
   });
 

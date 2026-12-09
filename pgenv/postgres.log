@@ -88929,3 +88929,4 @@
 2026-12-09 04:46:36.609 UTC [1345] LOG:  checkpoint starting: time
 2026-12-09 04:47:03.355 UTC [1345] LOG:  checkpoint complete: time: wrote 267 buffers (1.6%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=26.745 s, sync=0.001 s, total=26.746 s; sync files=67, longest=0.001 s, average=0.000 s; distance=1943 kB, estimate=3803 kB; lsn=0/1AC638B0, redo lsn=0/1AC5FFB8
 2026-12-09 04:56:36.521 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:57:03.666 UTC [1345] LOG:  checkpoint complete: time: wrote 271 buffers (1.7%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=27.145 s, sync=0.001 s, total=27.146 s; sync files=64, longest=0.001 s, average=0.000 s; distance=2000 kB, estimate=3623 kB; lsn=0/1AE54218, redo lsn=0/1AE54188
