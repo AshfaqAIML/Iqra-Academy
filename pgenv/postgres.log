@@ -88921,3 +88921,8 @@
 2026-12-09 04:26:35.916 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
 2026-12-09 04:26:36.916 UTC [1345] LOG:  checkpoint starting: time
 2026-12-09 04:26:53.851 UTC [1345] LOG:  checkpoint complete: time: wrote 169 buffers (1.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=16.934 s, sync=0.001 s, total=16.935 s; sync files=76, longest=0.001 s, average=0.001 s; distance=2245 kB, estimate=4322 kB; lsn=0/1AA77FB0, redo lsn=0/1A94D628
+2026-12-09 04:31:36.918 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:31:44.332 UTC [1345] LOG:  checkpoint complete: time: wrote 74 buffers (0.5%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=7.414 s, sync=0.001 s, total=7.414 s; sync files=26, longest=0.001 s, average=0.001 s; distance=1202 kB, estimate=4010 kB; lsn=0/1AA7A1C0, redo lsn=0/1AA7A130
+2026-12-09 04:43:35.890 UTC [3514] ERROR:  relation "BookModule" does not exist at character 41
+2026-12-09 04:43:35.890 UTC [3514] STATEMENT:  SELECT m."orderIndex", m."titleUr" FROM "BookModule" m WHERE m."bookId" = (SELECT id FROM "Book" WHERE slug='arabic-foundations') ORDER BY m."orderIndex";
+2026-12-09 04:43:35.893 UTC [3514] LOG:  could not receive data from client: Connection reset by peer

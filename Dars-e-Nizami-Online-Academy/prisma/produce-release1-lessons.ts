@@ -21,6 +21,7 @@ import { RELEASE1_AF_CH1_LESSONS } from "./content/release1-af-lessons";
 import { RELEASE1_AF_CH2_LESSONS } from "./content/release1-af-lessons-ch2";
 import { RELEASE1_AF_CH3_LESSONS } from "./content/release1-af-lessons-ch3";
 import { RELEASE1_AF_CH4_LESSONS } from "./content/release1-af-lessons-ch4";
+import { RELEASE1_AF_CH5_LESSONS } from "./content/release1-af-lessons-ch5";
 
 const prisma = new PrismaClient({
   adapter: new PrismaPg({
@@ -68,6 +69,16 @@ async function main() {
     subjectSlug: "arabic-language",
     lessons: RELEASE1_AF_CH4_LESSONS,
     moduleByChapter: { 4: 2 }, // chapter 4 → module 2 (syllabus data file)
+    workflowLabel: "ریلیز-۱ سبق سازی (بنیادی تعلیمِ عربی)",
+  });
+
+  // باب پنجم کی چھ اسباق (ماڈیول ۳: جملہ سازی اور بنیادی ساخت)
+  console.log("5) باب پنجم — جملہ سازی: اسمیہ، فعلیہ اور بنیادی ساخت (6 lessons)");
+  await produceLessons(prisma, {
+    bookSlug: "arabic-foundations",
+    subjectSlug: "arabic-language",
+    lessons: RELEASE1_AF_CH5_LESSONS,
+    moduleByChapter: { 5: 3 }, // chapter 5 → module 3 (syllabus data file)
     workflowLabel: "ریلیز-۱ سبق سازی (بنیادی تعلیمِ عربی)",
   });
 
