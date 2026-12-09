@@ -52,8 +52,12 @@ for i, (p, t) in enumerate(zip(published, [p + q for p, q in zip(published, plan
 ax.set_yticks(list(y), books, fontsize=10.5, color=TEXT)
 ax.invert_yaxis()
 ax.set_xlim(0, max(p + q for p, q in zip(published, planned)) * 1.06)
-ax.set_title("Release 1 lesson production — 15 of 63 lessons published (24%)",
-             fontsize=13, fontweight="bold", color=TEXT, loc="left", pad=12)
+total_pub = sum(published)
+total_all = sum(p + q for p, q in zip(published, planned))
+ax.set_title(
+    f"Release 1 lesson production — {total_pub} of {total_all} lessons published "
+    f"({round(100 * total_pub / total_all)}%)",
+    fontsize=13, fontweight="bold", color=TEXT, loc="left", pad=12)
 ax.set_xlabel("Lessons", fontsize=10, color=TEXT)
 ax.tick_params(colors=TEXT, labelsize=10)
 for s in ("top", "right", "left"):

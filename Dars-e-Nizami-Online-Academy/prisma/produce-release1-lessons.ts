@@ -19,6 +19,7 @@ import { PrismaPg } from "@prisma/adapter-pg";
 import { produceLessons } from "./lesson-production";
 import { RELEASE1_AF_CH1_LESSONS } from "./content/release1-af-lessons";
 import { RELEASE1_AF_CH2_LESSONS } from "./content/release1-af-lessons-ch2";
+import { RELEASE1_AF_CH3_LESSONS } from "./content/release1-af-lessons-ch3";
 
 const prisma = new PrismaClient({
   adapter: new PrismaPg({
@@ -46,6 +47,16 @@ async function main() {
     subjectSlug: "arabic-language",
     lessons: RELEASE1_AF_CH2_LESSONS,
     moduleByChapter: { 2: 1 }, // chapter 2 → module 1 (syllabus data file)
+    workflowLabel: "ریلیز-۱ سبق سازی (بنیادی تعلیمِ عربی)",
+  });
+
+  // باب سوم کی پانچ اسباق (ماڈیول ۲: قرات اور ذخیرۂ الفاظ)
+  console.log("3) باب سوم — مہارتِ قرات (5 lessons)");
+  await produceLessons(prisma, {
+    bookSlug: "arabic-foundations",
+    subjectSlug: "arabic-language",
+    lessons: RELEASE1_AF_CH3_LESSONS,
+    moduleByChapter: { 3: 2 }, // chapter 3 → module 2 (syllabus data file)
     workflowLabel: "ریلیز-۱ سبق سازی (بنیادی تعلیمِ عربی)",
   });
 

@@ -71,7 +71,7 @@ DEV_SUPERADMIN_EMAIL=… DEV_SUPERADMIN_PASSWORD=… npx tsx prisma/seed.ts
 node scripts/verify-i18n.mjs            # locale completeness
 node scripts/verify-release1-syllabus.mjs
 node scripts/verify-release1-lessons.mjs # topic coverage + workflow integrity
-npm run build                           # 519 static pages currently
+npm run build                           # 529 static pages currently
 ```
 
 Historical per-milestone verification reports (UI and backend suites) are
