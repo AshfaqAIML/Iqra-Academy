@@ -27,6 +27,7 @@ import { RELEASE1_AF_CH7_LESSONS } from "./content/release1-af-lessons-ch7";
 import { RELEASE1_AF_CH8_LESSONS } from "./content/release1-af-lessons-ch8";
 import { RELEASE1_MIZAN_CH1_LESSONS } from "./content/release1-mizan-lessons-ch1";
 import { RELEASE1_MIZAN_CH3_LESSONS } from "./content/release1-mizan-lessons-ch3";
+import { RELEASE1_MIZAN_CH4_LESSONS } from "./content/release1-mizan-lessons-ch4";
 
 const prisma = new PrismaClient({
   adapter: new PrismaPg({
@@ -134,6 +135,16 @@ async function main() {
     subjectSlug: "ilm-us-sarf",
     lessons: RELEASE1_MIZAN_CH3_LESSONS,
     moduleByChapter: { 3: 2 }, // MIZAN_MODULES: M2 = [CH2, CH3]
+    workflowLabel: "ریلیز-۱ سبق سازی (میزان الصرف)",
+  });
+
+  // میزان الصرف باب رابع — مشتقات (ماڈیول ۳: مشتقات — اسمِ فاعل تا اسمِ تفضیل)
+  console.log("11) میزان الصرف — باب رابع: مشتقات (5 lessons)");
+  await produceLessons(prisma, {
+    bookSlug: "mizan-as-sarf",
+    subjectSlug: "ilm-us-sarf",
+    lessons: RELEASE1_MIZAN_CH4_LESSONS,
+    moduleByChapter: { 4: 3 }, // MIZAN_MODULES: M3 = [CH4]
     workflowLabel: "ریلیز-۱ سبق سازی (میزان الصرف)",
   });
 

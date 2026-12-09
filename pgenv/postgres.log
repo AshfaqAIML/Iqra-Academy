@@ -88960,3 +88960,38 @@
 2026-12-09 06:18:34.422 UTC [8107] LOG:  checkpoint complete: time: wrote 326 buffers (2.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=32.564 s, sync=0.001 s, total=32.565 s; sync files=65, longest=0.001 s, average=0.001 s; distance=2676 kB, estimate=2676 kB; lsn=0/1B625B70, redo lsn=0/1B5CE128
 2026-12-09 06:23:01.520 UTC [8107] LOG:  checkpoint starting: time
 2026-12-09 06:23:59.819 UTC [8107] LOG:  checkpoint complete: time: wrote 583 buffers (3.6%), wrote 2 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=58.299 s, sync=0.001 s, total=58.299 s; sync files=49, longest=0.001 s, average=0.001 s; distance=5033 kB, estimate=5033 kB; lsn=0/1BAB87D0, redo lsn=0/1BAB8740
+2026-12-09 06:40:10.257 UTC [1200] FATAL:  data directory "/home/z/my-project/pgenv/data" has invalid permissions
+2026-12-09 06:40:10.257 UTC [1200] DETAIL:  Permissions should be u=rwx (0700) or u=rwx,g=rx (0750).
+2026-12-09 06:40:31.311 UTC [1230] FATAL:  could not open directory "pg_notify": No such file or directory
+2026-12-09 06:40:31.313 UTC [1230] LOG:  database system is shut down
+2026-12-09 06:41:01.680 UTC [1257] LOG:  starting PostgreSQL 19.0 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0, 64-bit
+2026-12-09 06:41:01.680 UTC [1257] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-12-09 06:41:01.680 UTC [1257] LOG:  listening on Unix socket "/home/z/my-project/pgenv/sock/.s.PGSQL.5433"
+2026-12-09 06:41:01.683 UTC [1262] LOG:  database system was interrupted; last known up at 2026-12-09 06:23:59 UTC
+2026-12-09 06:41:01.683 UTC [1262] LOG:  creating missing WAL directory "pg_wal/archive_status"
+2026-12-09 06:41:01.683 UTC [1262] LOG:  creating missing WAL directory "pg_wal/summaries"
+2026-12-09 06:41:01.711 UTC [1262] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-09 06:41:01.713 UTC [1262] LOG:  redo starts at 0/1BAB8740
+2026-12-09 06:41:01.713 UTC [1262] LOG:  invalid record length at 0/1BAB8888: expected at least 24, got 0
+2026-12-09 06:41:01.713 UTC [1262] LOG:  redo done at 0/1BAB8850 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-09 06:41:01.714 UTC [1260] LOG:  checkpoint starting: end-of-recovery fast wait
+2026-12-09 06:41:01.714 UTC [1260] ERROR:  could not open directory "pg_logical/snapshots": No such file or directory
+2026-12-09 06:41:01.715 UTC [1262] FATAL:  checkpoint request failed
+2026-12-09 06:41:01.715 UTC [1262] HINT:  Consult recent messages in the server log for details.
+2026-12-09 06:41:01.715 UTC [1257] LOG:  startup process (PID 1262) exited with exit code 1
+2026-12-09 06:41:01.715 UTC [1257] LOG:  terminating any other active server processes
+2026-12-09 06:41:01.715 UTC [1257] LOG:  shutting down due to startup process failure
+2026-12-09 06:41:01.717 UTC [1257] LOG:  database system is shut down
+2026-12-09 06:41:20.386 UTC [1287] LOG:  starting PostgreSQL 19.0 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0, 64-bit
+2026-12-09 06:41:20.386 UTC [1287] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-12-09 06:41:20.386 UTC [1287] LOG:  listening on Unix socket "/home/z/my-project/pgenv/sock/.s.PGSQL.5433"
+2026-12-09 06:41:20.388 UTC [1292] LOG:  database system shutdown was interrupted; last known up at 2026-12-09 06:41:01 UTC
+2026-12-09 06:41:20.415 UTC [1292] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-09 06:41:20.416 UTC [1292] LOG:  redo starts at 0/1BAB8740
+2026-12-09 06:41:20.416 UTC [1292] LOG:  invalid record length at 0/1BAB8888: expected at least 24, got 0
+2026-12-09 06:41:20.416 UTC [1292] LOG:  redo done at 0/1BAB8850 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-09 06:41:20.419 UTC [1290] LOG:  checkpoint starting: end-of-recovery fast wait
+2026-12-09 06:41:20.420 UTC [1290] LOG:  checkpoint complete: end-of-recovery fast wait: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.001 s; sync files=2, longest=0.001 s, average=0.001 s; distance=0 kB, estimate=0 kB; lsn=0/1BAB8888, redo lsn=0/1BAB8888
+2026-12-09 06:41:20.421 UTC [1287] LOG:  database system is ready to accept connections
+2026-12-09 06:56:20.692 UTC [1290] LOG:  checkpoint starting: time
+2026-12-09 06:56:53.952 UTC [1290] LOG:  checkpoint complete: time: wrote 332 buffers (2.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=33.261 s, sync=0.001 s, total=33.261 s; sync files=66, longest=0.001 s, average=0.000 s; distance=3168 kB, estimate=3168 kB; lsn=0/1BDD0B40, redo lsn=0/1BDD0AB0
