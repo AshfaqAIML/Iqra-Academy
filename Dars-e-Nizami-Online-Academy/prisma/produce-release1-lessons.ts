@@ -20,6 +20,7 @@ import { produceLessons } from "./lesson-production";
 import { RELEASE1_AF_CH1_LESSONS } from "./content/release1-af-lessons";
 import { RELEASE1_AF_CH2_LESSONS } from "./content/release1-af-lessons-ch2";
 import { RELEASE1_AF_CH3_LESSONS } from "./content/release1-af-lessons-ch3";
+import { RELEASE1_AF_CH4_LESSONS } from "./content/release1-af-lessons-ch4";
 
 const prisma = new PrismaClient({
   adapter: new PrismaPg({
@@ -57,6 +58,16 @@ async function main() {
     subjectSlug: "arabic-language",
     lessons: RELEASE1_AF_CH3_LESSONS,
     moduleByChapter: { 3: 2 }, // chapter 3 → module 2 (syllabus data file)
+    workflowLabel: "ریلیز-۱ سبق سازی (بنیادی تعلیمِ عربی)",
+  });
+
+  // باب چہارم کی چھ اسباق (ماڈیول ۲: قرات اور ذخیرۂ الفاظ)
+  console.log("4) باب چہارم — بنیادی ذخیرۂ الفاظ (6 lessons)");
+  await produceLessons(prisma, {
+    bookSlug: "arabic-foundations",
+    subjectSlug: "arabic-language",
+    lessons: RELEASE1_AF_CH4_LESSONS,
+    moduleByChapter: { 4: 2 }, // chapter 4 → module 2 (syllabus data file)
     workflowLabel: "ریلیز-۱ سبق سازی (بنیادی تعلیمِ عربی)",
   });
 

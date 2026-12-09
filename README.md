@@ -43,7 +43,7 @@ platform, not a generic LMS.
 ## Product metrics
 
 All figures below are read live from the database (not marketing numbers), last
-verified with the current release build: **529 static pages, exit 0**.
+verified with the current release build: **541 static pages, exit 0**.
 
 | Area | Count | Notes |
 |---|---:|---|
@@ -53,9 +53,9 @@ verified with the current release build: **529 static pages, exit 0**.
 | Book chapters | **184** | with required-topic inventories (`requiredTopicsUr`) |
 | Curriculum versions | **11** | versioned curricula per programme (`CurriculumVersion`) |
 | Programme-specific coverage rows | **315** | `MappedChapter` — a chapter's role differs per programme variant |
-| Lessons | **63** | 20 **PUBLISHED** · 43 planned (DRAFT) |
-| Lesson content blocks | **368** | 17 typed block types, 19-section lesson structure |
-| Arabic passages → Urdu translations | **57** | every passage paired, provenance-tracked |
+| Lessons | **63** | 26 **PUBLISHED** · 37 planned (DRAFT) |
+| Lesson content blocks | **478** | 17 typed block types, 19-section lesson structure |
+| Arabic passages → Urdu translations | **81** | every passage paired, provenance-tracked |
 
 ![Release-1 lesson production status](docs/diagrams/release1-production-status.png)
 
@@ -302,7 +302,7 @@ refreshed, never duplicated or re-published.
 | `npx tsx prisma/produce-release1-lessons.ts` | Produce the Arabic Foundations lesson batches through the publication workflow |
 | `node scripts/verify-release1-syllabus.mjs` | Audit the syllabus — structure, coverage, integrity |
 | `node scripts/verify-release1-lessons.mjs` | Audit lessons — per-topic coverage, review records, passage/translation pairing |
-| `npm run build` | Full production build (529 static pages currently) |
+| `npm run build` | Full production build (541 static pages currently) |
 
 ## Verification & testing
 
@@ -341,11 +341,11 @@ that governs every development round. The load-bearing rules:
 | M5 | Academic administration & content CMS — 12 admin screens | ✅ Implemented |
 | M6 | Reading experience — 19-section reader, provenance, study state | ✅ Implemented |
 | M7–M12 | Examinations, i18n (ur/en), lesson production engine, Release-1 syllabus & lessons | ✅ Implemented |
-| **Release 1** | Arabic Foundations (8 chapters, 42 lessons) + Mizan al-Sarf (5 verified chapters, 21 lessons) | 🔄 **In progress — 20/63 lessons published** |
+| **Release 1** | Arabic Foundations (8 chapters, 42 lessons) + Mizan al-Sarf (5 verified chapters, 21 lessons) | 🔄 **In progress — 26/63 lessons published** |
 
 Current focus: producing the remaining Arabic Foundations lesson batches
-(بنیادی تعلیمِ عربی chapters 4–8 — مہارتِ قرات is complete and published) and
-the Mizan al-Sarf rules chapters, through the same verified pipeline. See
+(بنیادی تعلیمِ عربی chapters 5–8 — modules 1–2 are complete and published)
+and the Mizan al-Sarf rules chapters, through the same verified pipeline. See
 [docs/DEVELOPMENT_ROADMAP.md](./docs/DEVELOPMENT_ROADMAP.md).
 
 ---
