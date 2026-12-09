@@ -24,6 +24,7 @@ platform, not a generic LMS.
 
 ## Contents
 
+- [Key features](#key-features)
 - [Product metrics](#product-metrics)
 - [System architecture](#system-architecture)
 - [Content production pipeline](#content-production-pipeline)
@@ -37,8 +38,41 @@ platform, not a generic LMS.
 - [Verification & testing](#verification--testing)
 - [Academic integrity framework](#academic-integrity-framework)
 - [Release status](#release-status)
+- [License](#license)
 
 ---
+
+## Key features
+
+- **Complete Dars-e-Nizami curriculum platform** — five programme families
+  (3-year, 5-year, 7-year, 8-year, 15-year), each with its own year-by-year
+  structure, assessment and completion criteria. The 7-year and 8-year variants
+  are *genuinely independent* (different sequencing and دورۂ حدیث placement,
+  verified by test), not cosmetic copies.
+- **A reading engine, not a page dump** — every lesson renders as a 19-section
+  textbook page: fully vocalised Naskh Arabic with فقرہ numbering and
+  provenance cards, Urdu translation visually distinct immediately beneath each
+  passage, glossary, tables, examples, exercises with answer keys, plus
+  server-persisted bookmarks, highlights, notes and continue-reading.
+- **Academic publishing with teeth** — a four-way review gate (academic,
+  language, citations, copyright) runs before anything can be published; version
+  snapshots on every save; corrections always create a new version, never
+  in-place edits; every transition is audit-logged.
+- **Code-first content pipeline** — curriculum and lessons are typed TypeScript
+  data files applied by idempotent production scripts through the *same*
+  publication workflow the CMS uses. Every batch is reviewable, reproducible
+  and separately measurable against the syllabus.
+- **The whole institution is managed without code** — 12 admin CMS screens
+  cover curriculum, library, lesson block editing, the review desk and bulk
+  JSON import with dry-run reports.
+- **RTL-first i18n** — Urdu primary / English supplementary via locale-prefixed
+  routing; self-hosted Nastaliq (Urdu) and Naskh (Arabic) fonts; three
+  selectable themes (Emerald, Navy, Parchment) and a night reading mode.
+- **Examinations and student lifecycle** — enrollment, lesson/chapter progress,
+  examinations, attempts and certificates are first-class domain models.
+- **Integrity as schema, not policy** — verification statuses, provenance and
+  recognition fields are first-class database citizens; a 20-rule academic
+  charter is enforced across every development round.
 
 ## Product metrics
 
@@ -364,3 +398,12 @@ and the Mizan al-Sarf rules chapters, through the same verified pipeline. See
 | [UI_UX_DESIGN_SYSTEM](./docs/UI_UX_DESIGN_SYSTEM.md) | Design system, three themes, RTL rules |
 | [ACADEMIC_INTEGRITY](./docs/ACADEMIC_INTEGRITY.md) | The 20-rule academic charter |
 | [DEVELOPMENT_ROADMAP](./docs/DEVELOPMENT_ROADMAP.md) | Milestones M1–M12 and release plan |
+
+## License
+
+No open-source licence has been declared for this repository yet. Until one is
+chosen, all rights are reserved over the code and the Academy-authored
+curriculum content. Classical and third-party texts referenced in lessons and
+catalogued in the library retain their original rights; the platform records
+the copyright/licensing status of every library resource as a matter of policy
+([docs/ACADEMIC_INTEGRITY.md](./docs/ACADEMIC_INTEGRITY.md), rule 14).
