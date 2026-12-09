@@ -1,4 +1,4 @@
-# MIGRATIONS_AND_BACKUPS — Dars-e-Nizami Online Academy (M2)
+# MIGRATIONS_AND_BACKUPS — IQRA Academy (M2)
 
 ## Migration history
 

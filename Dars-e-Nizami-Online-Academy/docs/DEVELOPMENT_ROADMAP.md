@@ -1,4 +1,4 @@
-# DEVELOPMENT_ROADMAP — Dars-e-Nizami Online Academy
+# DEVELOPMENT_ROADMAP — IQRA Academy
 
 > Implementation sequence, checkpoints, risks and acceptance criteria, mapped to the 13 prompts
 > and 6 phases of `upload/Hanafi Dars-e-Nizami Schools.pdf`. Phase discipline: **do not move to

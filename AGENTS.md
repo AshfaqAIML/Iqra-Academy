@@ -1,4 +1,4 @@
-# AGENTS.md — Dars-e-Nizami Online Academy
+# AGENTS.md — IQRA Academy
 
 These permanent project rules are taken verbatim from the final pages of
 `upload/Hanafi Dars-e-Nizami Schools.pdf` ("One final instruction to your coding

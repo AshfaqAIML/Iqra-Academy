@@ -939,7 +939,7 @@
     "description": "Issue and revoke platform learning-completion certificates.",
     "loading": "Loading certificates…",
     "lead": "Certificates are issued for passed qualifying examinations or manually by authorised staff. Every serial is publicly verifiable.",
-    "disclaimer": "These certificates record learning completed on this platform and are issued by the Dars-e-Nizami Online Academy. They are NOT recognised institutional sanads, degrees or Ijazah, and the Academy claims no accreditation it does not possess — this disclaimer appears on every certificate and on the public verification page.",
+    "disclaimer": "These certificates record learning completed on this platform and are issued by the IQRA Academy. They are NOT recognised institutional sanads, degrees or Ijazah, and the Academy claims no accreditation it does not possess — this disclaimer appears on every certificate and on the public verification page.",
     "verifyNote": "Public verification: /verify/{serial}",
     "listHeading": "Issued certificates ({count})",
     "listCaption": "Issued certificates with serial, student, scope and status.",

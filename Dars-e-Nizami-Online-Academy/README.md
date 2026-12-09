@@ -1,7 +1,7 @@
-# Dars-e-Nizami Online Academy — Application
+# IQRA Academy — Application
 
 The deployable Next.js application of the
-[Dars-e-Nizami Online Academy](../README.md) monorepo: a complete online Islamic
+[IQRA Academy](../README.md) monorepo: a complete online Islamic
 educational institution — digital madrasa, Islamic library, reading engine,
 examination system and educational publishing platform. **Urdu is the primary
 instructional language** (`ur` locale); every Arabic source text is rendered

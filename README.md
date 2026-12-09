@@ -1,4 +1,4 @@
-# Dars-e-Nizami Online Academy — درسِ نظامی آن لائن اکیڈمی
+# IQRA Academy — اقرا اکیڈمی
 
 [![Next.js 16](https://img.shields.io/badge/Next.js%2016-App%20Router-000000?logo=nextdotjs&logoColor=white)](https://nextjs.org)
 [![TypeScript 5](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)

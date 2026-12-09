@@ -1,4 +1,4 @@
-# API — Dars-e-Nizami Online Academy (M2)
+# API — IQRA Academy (M2)
 
 All endpoints are Next.js Route Handlers under `/api`. Responses are uniform:
 `{ ok: true, data }` or `{ ok: false, code, errorUr, ... }` (Urdu error
