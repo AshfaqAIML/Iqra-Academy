@@ -88949,3 +88949,14 @@
 2026-12-09 05:49:23.963 UTC [8288] STATEMENT:  SELECT status, count(*)::int AS n FROM "Lesson" GROUP BY status
 2026-12-09 05:53:01.237 UTC [8107] LOG:  checkpoint starting: time
 2026-12-09 05:53:01.439 UTC [8107] LOG:  checkpoint complete: time: wrote 2 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.201 s, sync=0.001 s, total=0.202 s; sync files=2, longest=0.001 s, average=0.001 s; distance=11 kB, estimate=11 kB; lsn=0/1B330FD0, redo lsn=0/1B330F78
+2026-12-09 05:58:48.170 UTC [8962] ERROR:  column b.titleur does not exist at character 16
+2026-12-09 05:58:48.170 UTC [8962] HINT:  Perhaps you meant to reference the column "b.titleAr" or the column "b.titleUr".
+2026-12-09 05:58:48.170 UTC [8962] STATEMENT:  SELECT b.slug, b.titleUr FROM "Book" b WHERE b.slug ILIKE '%mizan%';
+2026-12-09 05:58:48.173 UTC [8962] LOG:  could not receive data from client: Connection reset by peer
+2026-12-09 06:00:13.922 UTC [9065] ERROR:  column s.titleUr does not exist at character 16
+2026-12-09 06:00:13.922 UTC [9065] STATEMENT:  SELECT s.slug, s."titleUr" FROM "Subject" s WHERE s.id = (SELECT "subjectId" FROM "Book" WHERE slug='mizan-as-sarf');
+2026-12-09 06:00:13.925 UTC [9065] LOG:  could not receive data from client: Connection reset by peer
+2026-12-09 06:18:01.857 UTC [8107] LOG:  checkpoint starting: time
+2026-12-09 06:18:34.422 UTC [8107] LOG:  checkpoint complete: time: wrote 326 buffers (2.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=32.564 s, sync=0.001 s, total=32.565 s; sync files=65, longest=0.001 s, average=0.001 s; distance=2676 kB, estimate=2676 kB; lsn=0/1B625B70, redo lsn=0/1B5CE128
+2026-12-09 06:23:01.520 UTC [8107] LOG:  checkpoint starting: time
+2026-12-09 06:23:59.819 UTC [8107] LOG:  checkpoint complete: time: wrote 583 buffers (3.6%), wrote 2 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=58.299 s, sync=0.001 s, total=58.299 s; sync files=49, longest=0.001 s, average=0.001 s; distance=5033 kB, estimate=5033 kB; lsn=0/1BAB87D0, redo lsn=0/1BAB8740

@@ -100,6 +100,10 @@ export async function produceLessons(prisma: PrismaClient, opts: ProduceOptions)
     // blocks (paired Arabic → Urdu translation), replaced atomically
     await prisma.$transaction(async (tx) => {
       await tx.lessonBlock.deleteMany({ where: { lessonId: lesson.id } });
+      // refresh-safety: without this, every re-production run leaks a fresh
+      // set of ArabicPassage rows for the lesson (UrduTranslation cascades
+      // with them; LessonBlock FK is SetNull, so old blocks are gone anyway).
+      await tx.arabicPassage.deleteMany({ where: { lessonId: lesson.id } });
       const arabicByOrder = new Map<number, string>();
       for (let j = 0; j < src.blocks.length; j++) {
         const b = src.blocks[j];
