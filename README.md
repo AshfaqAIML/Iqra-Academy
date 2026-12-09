@@ -1,167 +1,366 @@
 # Dars-e-Nizami Online Academy — درسِ نظامی آن لائن اکیڈمی
 
+[![Next.js 16](https://img.shields.io/badge/Next.js%2016-App%20Router-000000?logo=nextdotjs&logoColor=white)](https://nextjs.org)
+[![TypeScript 5](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![PostgreSQL 19](https://img.shields.io/badge/PostgreSQL-19-4169E1?logo=postgresql&logoColor=white)](https://www.postgresql.org)
+[![Prisma 7](https://img.shields.io/badge/Prisma-7-2D3748?logo=prisma&logoColor=white)](https://www.prisma.io)
+[![next-intl](https://img.shields.io/badge/i18n-next--intl%20ur%20%C2%B7%20en-2D3748)](https://next-intl.dev)
+[![Playwright](https://img.shields.io/badge/Playwright-UI%20%2B%20integration-2EAD33?logo=playwright&logoColor=white)](https://playwright.dev)
+
 A complete online Islamic educational institution for the Sunni Hanafi Ahl-e-Sunnat
-(Barelvi) tradition: a digital madrasa, Islamic library, online classroom,
-examination system and educational publishing platform. Urdu is the primary
-instructional language; Arabic source texts are always paired with their Urdu
-translation immediately underneath.
+(Barelvi) tradition — digital madrasa, Islamic library, reading engine, examination
+system and educational publishing platform in one codebase. **Urdu is the primary
+instructional language**; every Arabic source text is rendered with its Urdu
+translation immediately beneath it. This is a purpose-built Islamic academy
+platform, not a generic LMS.
 
-- Architecture documents: [`docs/`](./docs) (8 initiation documents)
-- Design references: [`docs/design-references/theme-01…03`](./docs/design-references)
-- Verification report: `download/prompt-2-verification-report.md` (with the session that produced it)
+> **Repository layout** — the deployable application lives in
+> [`Dars-e-Nizami-Online-Academy/`](./Dars-e-Nizami-Online-Academy) (see its
+> [DEPLOYMENT.md](./Dars-e-Nizami-Online-Academy/DEPLOYMENT.md)). The repo root
+> additionally holds the embedded database runtime, document pipeline and
+> delivery artifacts. [Architecture documents](./docs) · [Academic integrity charter](./docs/ACADEMIC_INTEGRITY.md)
 
-## Stack
+---
+
+## Contents
+
+- [Product metrics](#product-metrics)
+- [System architecture](#system-architecture)
+- [Content production pipeline](#content-production-pipeline)
+- [Editorial workflow & quality gates](#editorial-workflow--quality-gates)
+- [Data model](#data-model)
+- [Academic programmes](#academic-programmes)
+- [Tech stack](#tech-stack)
+- [Repository layout](#repository-layout)
+- [Getting started](#getting-started)
+- [Pipeline operations](#pipeline-operations)
+- [Verification & testing](#verification--testing)
+- [Academic integrity framework](#academic-integrity-framework)
+- [Release status](#release-status)
+
+---
+
+## Product metrics
+
+All figures below are read live from the database (not marketing numbers), last
+verified with the current release build: **519 static pages, exit 0**.
+
+| Area | Count | Notes |
+|---|---:|---|
+| Programmes | **5** | 3y, 5y, 7y, 8y, 15y — the 7y and 8y variants are genuinely independent |
+| Subjects | **22** | across all programme families |
+| Books (catalogue) | **50** | only works with certain/verifiable authorship — no edition claims |
+| Book chapters | **184** | with required-topic inventories (`requiredTopicsUr`) |
+| Curriculum versions | **11** | versioned curricula per programme (`CurriculumVersion`) |
+| Programme-specific coverage rows | **315** | `MappedChapter` — a chapter's role differs per programme variant |
+| Lessons | **63** | 15 **PUBLISHED** · 48 planned (DRAFT) |
+| Lesson content blocks | **279** | 17 typed block types, 19-section lesson structure |
+| Arabic passages → Urdu translations | **40** | every passage paired, provenance-tracked |
+
+![Release-1 lesson production status](docs/diagrams/release1-production-status.png)
+
+## System architecture
+
+RTL-first Next.js application with server-side rendering, incremental static
+regeneration for published lessons, and a fully database-driven catalogue — no
+hard-coded curriculum data in components.
+
+```mermaid
+flowchart TB
+  U["Students · Teachers · Admins"] --> W["Next.js 16 · App Router<br/>SSR + ISR · next-intl (ur / en)"]
+
+  subgraph APP["Application — src/app"]
+    direction TB
+    PUB["Public site & catalogue<br/>+ Student area & Reader"]
+    CMS["Admin CMS — 12 screens<br/>curriculum · lessons · reviews · import"]
+    API["API — 55 route files<br/>Zod-validated · RBAC · rate-limited · audited"]
+  end
+
+  subgraph CORE["Domain core — src/server · src/lib"]
+    direction TB
+    QRY["Cached catalogue queries"]
+    AUTH["Session auth<br/>Argon2id + hashed tokens"]
+    WFLOW["Publication state machine"]
+  end
+
+  W --> PUB & CMS --> API
+  API --> QRY
+  API --> AUTH
+  QRY --> WFLOW
+  QRY & AUTH --> ORM["Prisma 7 · adapter-pg<br/>64 models · 11 migrations"]
+  ORM --> DB[("PostgreSQL 19<br/>darsacademy")]
+```
+
+| Layer | Responsibility |
+|---|---|
+| **Presentation** | 3 selectable themes (Emerald default, Navy, Parchment) as CSS-variable token sets over one component library; night reading mode; Nastaliq (Urdu) and Naskh (Arabic) self-hosted fonts |
+| **Reader** | 19-section textbook page per lesson; Arabic passages in fully vocalised Naskh with فقرہ numbering and provenance cards; translations visually distinct beneath their Arabic; 40-block lazy rendering; server-persisted bookmarks, highlights, notes and continue-reading |
+| **Admin CMS** | The whole institution is managed without code: curriculum, library, lesson block editor, review desk with four-way verification, bulk JSON import with dry-run reports |
+| **API** | 55 route files across 11 domains; every mutation Zod-validated, RBAC-guarded (9 roles), rate-limited and audit-logged |
+| **Data** | PostgreSQL 19 + Prisma 7 (adapter-pg) with versioned migrations; academic-integrity fields (verification statuses, provenance, recognition) are first-class schema citizens |
+
+## Content production pipeline
+
+Curriculum and lessons are **produced through code, not hand-edited through the
+CMS**. Content lives in typed TypeScript data files, is applied by idempotent
+population scripts, and flows through the same publication workflow the CMS
+uses. This keeps every batch reviewable, reproducible and separately
+measurable.
+
+```mermaid
+flowchart LR
+  SRC["① Source research<br/>verified TOCs · page-anchored<br/>prisma/content/*.ts"] --> POP["② Structural population<br/>populate-release1-syllabus.ts<br/>idempotent upserts"]
+  POP --> DB[("PostgreSQL<br/>curriculum · chapters ·<br/>planned DRAFT lessons")]
+  LC["③ Lesson authoring<br/>content files — 17 block types,<br/>Arabic + Urdu pairs, exercises + keys"] --> ENG["④ Production engine<br/>lesson-production.ts<br/>shared, idempotent"]
+  ENG --> DB
+  DB --> VER["⑤ Verification audits<br/>verify-release1-*.mjs<br/>topic coverage · workflow integrity"]
+  VER -.->|reports| DOCS["download/ · docs/<br/>Urdu syllabus docs · audit reports"]
+```
+
+Production order per batch:
+
+1. **Source research** — a book's chapter inventory is verified against opened
+   sources before anything is written; authorship claims are only recorded when
+   certain. Academy-designed courses are labelled `ACADEMY_DESIGNED` and are
+   never attributed to an institution or classical text.
+2. **Structural population** — modules, chapters, required-topic inventories,
+   planned DRAFT lessons and programme-specific `MappedChapter` coverage rows
+   are upserted. Re-runs never regress published state.
+3. **Lesson authoring** — each lesson is a complete textbook unit (Arabic
+   passages labelled تعلیمی متن, immediate Urdu translations, definitions,
+   tables, examples, exercises with answer keys, honest references).
+4. **Production engine** — `prisma/lesson-production.ts` applies each batch
+   through the real editorial workflow (below): blocks transaction, version
+   snapshot, review records, approval chain, publish, audit log.
+5. **Verification** — audits compute topic coverage (`requiredTopicsUr` vs
+   `coveredTopicsUr`), workflow-record integrity and pairing of every Arabic
+   passage with its Urdu translation, then emit Urdu syllabus documents and
+   audit reports.
+
+## Editorial workflow & quality gates
+
+Every lesson — CMS-authored or pipeline-produced — passes the same state
+machine. Versions are snapshotted on every save; PUBLISHED lessons go through
+a corrections cycle that writes a **new** version, never in-place edits.
+
+```mermaid
+stateDiagram-v2
+  direction LR
+  [*] --> DRAFT: created in CMS or production engine
+  DRAFT --> SUBMITTED_FOR_REVIEW: editor submits
+  SUBMITTED_FOR_REVIEW --> ACADEMIC_REVIEW
+  ACADEMIC_REVIEW --> LANGUAGE_REVIEW: academic approval
+  LANGUAGE_REVIEW --> APPROVED: language approval
+  APPROVED --> PUBLISHED: publish
+  PUBLISHED --> DRAFT: correction cycle (new version)
+```
+
+The review desk enforces a **four-way verification checklist** before approval:
+
+| Gate | Checks |
+|---|---|
+| Academic review | Arabic quotations verified against real sources; content completeness vs the chapter's required-topic inventory |
+| Language review (Urdu) | Translation accuracy beneath every Arabic passage; register and terminology |
+| Citations | Author, edition, page references — no fabricated attributions |
+| Copyright | Source licensing and permissions |
+
+Every state transition is recorded in `ApprovalHistory` with its actor; every
+publish is written to `AuditLog`. Nothing unreviewed can be presented as
+complete — the reader renders only `PUBLISHED` lessons.
+
+## Data model
+
+64 Prisma models organised in six groups (see
+[docs/BACKEND_SCHEMA.md](./docs/BACKEND_SCHEMA.md)). Core relationships:
+
+```mermaid
+erDiagram
+  CurriculumProgram ||--|{ AcademicYear : has
+  CurriculumProgram ||--|{ ProgramSubjectMapping : requires
+  CurriculumProgram ||--o{ CurriculumVersion : versions
+  Subject ||--o{ ProgramSubjectMapping : "mapped by"
+  Book ||--|{ BookChapter : contains
+  Book ||--o{ ProgramBookMapping : "prescribed in"
+  BookChapter ||--o{ Lesson : contains
+  Module ||--o{ Lesson : groups
+  Lesson ||--|{ LessonBlock : renders
+  Lesson ||--o{ ArabicPassage : quotes
+  ArabicPassage ||--|| UrduTranslation : "paired with"
+  Lesson ||--o{ LessonVersion : snapshots
+  Lesson ||--o{ ContentReview : "reviewed by"
+  Lesson ||--o{ ApprovalHistory : logs
+  User ||--o{ Enrollment : enrolls
+  Enrollment ||--o{ LessonProgress : tracks
+```
+
+| Model group | Contents |
+|---|---|
+| Identity & access | `User`, `Role`, `Permission`, sessions, reset tokens — 9 roles × 26 permissions, server-side enforced |
+| Curriculum | `CurriculumProgram`, `ProgramVariant`, `AcademicStage/Year`, `Class`, `Subject`, `ProgramSubjectMapping`, `Prerequisite`, `CurriculumVersion` |
+| Library | `Book`, `Author`, `Publisher`, `BookEdition`, `BookChapter`, `Module`, programme mappings and `MappedChapter` coverage |
+| Lessons & content | `Lesson`, `LessonBlock` (17 types), `ArabicPassage`, `UrduTranslation`, `GlossaryEntry`, `ScholarlyReference`, `LessonVersion`, media blocks |
+| Editorial | `ContentReview`, `ReviewAssignment`, `ReviewComment`, `ApprovalHistory` |
+| Learning & exams | `Enrollment`, `LessonProgress`, `ChapterProgress`, bookmarks, notes, vocabulary, `Examination`, `Question`, attempts, certificates, `AuditLog` |
+
+## Academic programmes
+
+Five programme families, each with its own year-by-year structure, objectives,
+assessment and completion criteria — the **7-year and 8-year Dars-e-Nizami
+variants remain genuinely independent** (different sequencing and دورۂ حدیث
+placement, verified by test).
+
+| Family | Programme | Duration | Status |
+|---|---|---|---|
+| A | تین سالہ درسِ نظامی (3-year) | 3 years | Academy-designed condensed pathway with explicit not-covered list |
+| B | پانچ سالہ درسِ نظامی (5-year) | 5 years | Academy-designed condensed pathway |
+| C | سات سالہ درسِ نظامی (7-year) | 7 years | Independent variant |
+| C | آٹھ سالہ درسِ نظامی (8-year) | 8 years | Independent variant |
+| D | پندرہ سالہ درسِ نظامی (15-year) | 15 years | Proposed Academy structure — institutional announcements recorded as sources, never copied as curriculum |
+
+## Tech stack
 
 | Layer | Choice |
 |---|---|
-| Framework | Next.js 16 (App Router) + React 19 + TypeScript |
-| Styling | Tailwind CSS 4 (CSS-first tokens) |
+| Framework | Next.js 16 (App Router) · React 19 · TypeScript 5 |
+| Internationalisation | next-intl — `ur` (primary) / `en` (supplementary), locale-prefixed routing |
+| Styling | Tailwind CSS 4 (CSS-first tokens), 3 theme token sets over one component library |
 | Fonts | Noto Nastaliq Urdu · Noto Naskh Arabic · Inter — self-hosted via `next/font` |
-| Database | **PostgreSQL** (real embedded PostgreSQL 19 in the sandbox — `scripts/pg-ctl.sh`) |
-| ORM | Prisma 7.10.1 (`@prisma/adapter-pg`), 61-model schema, versioned migrations |
-| Auth | Session-based (Argon2id, SHA-256-hashed DB session tokens, single-use reset tokens) |
+| Database | PostgreSQL 19 (embedded sandbox instance, `scripts/pg-ctl.sh`) |
+| ORM | Prisma 7.10.1 (`@prisma/adapter-pg`), 64-model schema, 11 versioned migrations |
+| Auth | Session-based — Argon2id, SHA-256-hashed DB session tokens, single-use reset tokens |
 | RBAC | 9 roles × 26 permissions, server-side enforced |
 | Validation | Zod at every boundary (shared schemas) |
-| Testing | Playwright (UI, 110 checks) + integration suite (65 checks, disposable test DB) |
+| Testing | Playwright UI suites + integration suite on a disposable test database |
+| Document pipeline | Node `docx`/ReportLab-based generators for Urdu syllabus documents and audit reports (`scripts/docxgen/`) |
 
-(Dependency discipline: `TECHNICAL_ARCHITECTURE.md` §2 — nothing beyond the stack table without a recorded reason.)
+Dependency discipline: nothing beyond this table without a recorded reason
+([TECHNICAL_ARCHITECTURE.md](./docs/TECHNICAL_ARCHITECTURE.md) §2).
 
-## Backend (M2)
+## Repository layout
 
-- Schema: `prisma/schema.prisma` — docs: `docs/BACKEND_SCHEMA.md`
-- Migrations & backups: `docs/MIGRATIONS_AND_BACKUPS.md`
-- API (30 route files, 11 domains): `docs/API.md`
-- Sandbox database: `/home/z/my-project/scripts/pg-ctl.sh start` → postgres on 127.0.0.1:5433
-- Admin APIs need a seeded admin: `DEV_SUPERADMIN_EMAIL=… DEV_SUPERADMIN_PASSWORD=… npx tsx prisma/seed.ts`
+```text
+├── Dars-e-Nizami-Online-Academy/   # the deployable application
+│   ├── src/app/                    # [locale] routes: public site, student area,
+│   │                               #   reader, admin CMS, api/ (55 route files)
+│   ├── src/server/                 # cached queries, domain services
+│   ├── prisma/                     # schema.prisma, 11 migrations
+│   │   ├── content/                # typed curriculum + lesson content files
+│   │   ├── lesson-production.ts    # shared publication-workflow engine
+│   │   └── *.ts                    # populate / produce / seed scripts
+│   ├── scripts/                    # verify-*.mjs audit suites (P9–P12, Release 1)
+│   ├── messages/                   # ur.json, en.json (next-intl)
+│   └── DEPLOYMENT.md               # verified Vercel deployment guide
+├── docs/                           # 11 architecture documents + design references
+├── scripts/                        # pg-ctl.sh (embedded PostgreSQL), docxgen/
+├── pgenv/                          # embedded PostgreSQL runtime + data
+├── download/                       # delivery artifacts: syllabi, audit reports
+└── upload/                         # source materials (read-only inputs)
+```
 
-## One design system, three selectable themes
+## Getting started
 
-Theme 1 **Navy & Cream** (Modern Scholarly) · Theme 2 **Parchment & Brown**
-(Heritage Library) · Theme 3 **Emerald Green & Gold** (Traditional Islamic,
-**default**) — token sets over a single component library
-(`<html data-theme="navy" | "parchment" | "emerald">`). Switching a theme swaps
-CSS custom properties only: content, navigation, functionality, RTL behaviour and
-responsive layout are identical by construction. Night reading mode is a
-theme-tinted overlay available in all three themes.
-
-## Run
+Prerequisites: Node.js 20+, npm 11+.
 
 ```bash
-npm install
-npm run dev     # development
-npm run build   # production build (124 routes)
-npm start       # production server
-node ../scripts/verify-ui.mjs   # full verification suite (build first)
+# 1. install the application
+cd Dars-e-Nizami-Online-Academy
+npm install                       # also runs `prisma generate`
+
+# 2. start the embedded PostgreSQL (from the repo root)
+cd ..
+bash scripts/pg-ctl.sh start      # postgres on 127.0.0.1:5433
+
+# 3. apply migrations and seed (inside Dars-e-Nizami-Online-Academy/)
+npx prisma migrate deploy
+DATABASE_URL=postgresql://z@127.0.0.1:5433/darsacademy npx tsx prisma/seed.ts
+
+# 4. populate the catalogue, curriculum and Release-1 syllabus (idempotent)
+npx tsx prisma/populate-catalog.ts
+npx tsx prisma/populate-curriculum.ts
+npx tsx prisma/populate-curriculum-mapping.ts
+npx tsx prisma/populate-release1-syllabus.ts
+
+# 5. run
+npm run dev                       # development
+npm run build                     # production build (prisma generate + next build)
+npm start                         # production server
 ```
 
-## Structure
+`DATABASE_URL` is the only required environment variable; the sandbox fallback
+(`postgresql://z@127.0.0.1:5433/darsacademy`) is built in. For hosted
+deployments see [DEPLOYMENT.md](./Dars-e-Nizami-Online-Academy/DEPLOYMENT.md).
 
-```
-src/app/          routes — public pages, student area, admin, reader, exam, search, notes
-src/components/   ui/ (primitives) · theme/ · layout/ · learn/ · reader/ · student/ · admin/
-src/data/         curriculum catalogue: programmes, subjects, books, chapters, lessons, exam
-src/lib/          types, theme metadata, progress (client study state)
-docs/             architecture documents + design references
-```
+## Pipeline operations
 
-### Data honesty (academic integrity)
+All pipeline scripts are **idempotent** — safe to re-run; published lessons are
+refreshed, never duplicated or re-published.
 
-All curriculum data is clearly labelled: draft year structures carry a visible
-"مجوزہ خاکہ" (proposed outline) notice, books list only universally established
-authorships, and the two demonstration lessons are marked
-**ڈیمانسٹریشن** — nothing unreviewed is ever presented as complete or published.
-Verified curriculum records arrive in the curriculum phase (Prompt 5) through
-the CMS; backend, database and authentication arrive in Prompt 3.
+| Command (in `Dars-e-Nizami-Online-Academy/`) | Purpose |
+|---|---|
+| `npx tsx prisma/populate-release1-syllabus.ts` | Apply the verified Release-1 syllabus — chapters, topic inventories, planned DRAFT lessons, coverage rows, curriculum versions |
+| `npx tsx prisma/produce-lessons-p12.ts` | Produce the Mizan al-Sarf lessons through the publication workflow (uses the shared engine) |
+| `npx tsx prisma/produce-release1-lessons.ts` | Produce the Arabic Foundations lesson batches through the publication workflow |
+| `node scripts/verify-release1-syllabus.mjs` | Audit the syllabus — structure, coverage, integrity |
+| `node scripts/verify-release1-lessons.mjs` | Audit lessons — per-topic coverage, review records, passage/translation pairing |
+| `npm run build` | Full production build (519 static pages currently) |
 
-## Milestone status
+## Verification & testing
 
-- **M1 — Architecture & design system: implemented.** All 16 screens live in all
-  three themes; 110/110 verification checks pass (RTL, responsive 360–1280px,
-  theme switching/persistence, fonts, reader controls, exam flow). See the
-  verification report and `docs/DEVELOPMENT_ROADMAP.md`.
-- **M2 — Database, backend, auth: implemented.** Real PostgreSQL 19 (embedded)
-  + Prisma 7.10.1 with a 61-model schema and versioned migrations; session
-  auth (Argon2id); 9-role RBAC enforced server-side; 30 API route files with
-  Zod validation, rate limiting, audit logs; shared-book mapping rule and the
-  publication state machine implemented and tested — 65/65 integration checks
-  on a disposable test database. See `download/prompt-3-verification-report.md`
-  and `docs/DEVELOPMENT_ROADMAP.md` §2a.
-- **M3 — Complete public website: implemented.** Every programme, subject,
-  book and lesson page is served from PostgreSQL through the cached query
-  layer (`src/server/queries/catalog.ts`) — no hard-coded curriculum data in
-  components. 8-item Urdu RTL navigation, premium homepage, 22 public pages
-  (about, teachers, resources, contact with a working form, FAQ, privacy,
-  terms, academic disclaimer), sitemap.xml + robots.txt, per-page metadata,
-  legacy URL redirects. 212/212 UI checks (30 screens × 5 widths, 3 themes,
-  link crawl, SEO assertions, DB-content assertions) + 65/65 backend
-  regression. See `download/prompt-4-verification-report.md`.
-- **M4 — Curricula structures: implemented.** All five programmes carry
-  complete year-by-year structures in the database: 173 subject mappings
-  (objectives, learning hours, assessment), 160 prescribed-book mappings with
-  study scope (49-book catalogue — only works with certain authorship, no
-  edition claims), 41 prerequisite mappings, and per-year objectives,
-  revision units, exam structure, completion criteria and hours. The 7-year
-  and 8-year variants are genuinely independent (different sequencing and
-  دورۂ حدیث placement — verified by test); 3y/5y are coherent condensed
-  pathways with explicit not-covered lists. Ashrafia's published 15-year
-  syllabus announcement is recorded (institution + source URL + RESEARCHING
-  authority); the stage structure remains a clearly-labelled proposed Academy
-  curriculum until the official document is verified — nothing is attributed
-  or fabricated. Dynamic comparison (`/curricula/compare`), per-programme
-  curriculum documents (`/programmes/[slug]/curriculum`), source-validation
-  cards, and an admin curriculum management interface. Deliverables:
-  `download/prompt-5-curriculum-workbook.xlsx` (6 sheets) and
-  `download/prompt-5-verification-report.md` — 252/252 UI checks, 77/77
-  backend checks.
-- **M5 — Academic administration & content CMS: implemented.** The whole
-  institution is managed without touching source code. Admin dashboard
-  (`/admin`) with the 12 real statistics from PostgreSQL (programmes, years,
-  subjects, books, chapters, lessons by state, enrolled students, active
-  teachers, exam statistics), the publication funnel and a lessons-by-subject
-  chart. Curriculum administration (`/admin/curriculum/[slug]`): create
-  programmes with duration, stages, years and classes; assign subjects to
-  years and books to subject mappings; add prerequisites — plus per-year
-  editors for objectives, revision units, exam structure and completion
-  criteria. Book management (`/admin/library`): full records (Arabic/Urdu/
-  English titles, author, subject, period, language, copyright, review
-  status), chapters and editions (publisher, volumes, license, source
-  reference). Lesson manager (`/admin/lessons`) and a professional block
-  editor (`/admin/lessons/[id]`) with all 17 typed blocks (Arabic passages,
-  Urdu translations, explanations, tables, definitions, examples, exercises,
-  glossaries, summaries, callouts, footnotes, references, videos, images,
-  attachments, math notation), add/remove/reorder, version-every-save and
-  submit-for-review. Review desk (`/admin/reviews`): approve/reject/request
-  corrections with the four-way verification checklist (Arabic quotations,
-  Urdu translations, citations, copyright) and block-anchored comments;
-  version history with restore (restore writes a NEW version; PUBLISHED
-  lessons go through the correction cycle). Bulk import (`/admin/import`):
-  JSON imports for subjects/authors/books/chapters with a mandatory-style
-  dry-run report — row-level errors before anything is written, existing
-  records skipped, never silently overwritten. Every endpoint is RBAC-guarded
-  (per-kind permissions for imports) and audit-logged. New APIs: `/api/admin/
-  stats`, curriculum `stages`/`classes`, `books/editions`,
-  `lessons/[id]/restore`, `lessons/[id]` block types IMAGE/ATTACHMENT/MATH,
-  `import` (dry-run/commit). 97/97 backend checks (+20 CMS) and the UI suite
-  with five new admin screens.
-- **M6 — Reading experience: implemented.** The main educational reading
-  engine: every lesson is a 19-section structured digital-textbook page
-  (تمہید → مقاصد → سابقہ معلومات → اصل عربی عبارت → اردو ترجمہ → تشریح →
-  اصطلاحات → لغوی وضاحت → قواعد و تحلیل → مثالیں → تطبیقات → مباحث → خلاصہ →
-  سوالات → مشقیں → حوالہ جات → مزید مطالعہ → اختیاری ویڈیو), configurable per
-  subject (Sarf conjugation tables, Hadith narrator chains via the new
-  NARRATORS block). Arabic passages render in Naskh with full diacritics,
-  فقرہ paragraph numbering, and a provenance card (source, جزء/صفحہ, edition,
-  publisher, copyright notice, verification badge); copying appends
-  attribution per permissions. Translations stay visually distinct
-  immediately beneath their Arabic. Signed-in students get server-persisted
-  study state: passage bookmarks, highlights (new Bookmark.kind), private
-  block-anchored notes, explicit completion, and a continue-where-you-stopped
-  banner. Reader controls: text size, line spacing, night mode,
-  distraction-free mode, print. Long lessons render in order-preserving
-  40-block lazy chunks (a 220-block lesson publishes and renders — tested).
-  Book pages gain public in-book search, continue-reading and
-  completed/total progress; lessons show their programme→year→subject
-  placement. Also fixed a caching bug found by a dedicated repro: a lesson
-  page requested before publication stayed 404 for hours (ISR profile);
-  the reader route now uses a minutes profile. 113/113 backend checks
-  (+13 reading) and the UI suite with reader assertions.
+| Suite | Scope |
+|---|---|
+| Playwright UI suites | RTL, responsive 360–1280 px, three themes, link crawl, SEO assertions, DB-content assertions — documented per milestone in `download/prompt-*-verification-report.md` |
+| Integration suite | 65+ checks on a disposable test database (`darsacademy_test`): migrations, auth, RBAC, rate limiting, publication state machine |
+| Release audits | `scripts/verify-prompt9..12.mjs`, `verify-i18n.mjs`, `verify-release1-*.mjs` — i18n completeness, lesson production integrity, topic coverage |
+| Document pipeline checks | `scripts/check-final-docs.py`, `check-syllabus-pages.py` — generated Urdu documents match database state |
+
+## Academic integrity framework
+
+The platform enforces a 20-rule charter
+([AGENTS.md](./AGENTS.md) · [docs/ACADEMIC_INTEGRITY.md](./docs/ACADEMIC_INTEGRITY.md))
+that governs every development round. The load-bearing rules:
+
+- Written lessons are the primary resource; YouTube videos are optional.
+- Every subject is developed against its **complete verified syllabus** — brief
+  summaries are never published as complete textbook lessons.
+- Classical quotations, Hadith, Quranic references, authors, editions and page
+  numbers are **never invented**; Arabic passages carry provenance and
+  verification status.
+- An independent curriculum is **never falsely attributed** to a recognised
+  institution — Academy-designed courses are labelled as such.
+- Implementation, curriculum and content completeness are measured separately;
+  unreviewed or incomplete material is never marked complete.
+
+## Release status
+
+| Milestone | Scope | State |
+|---|---|---|
+| M1 | Architecture & design system — 16 screens, 3 themes, RTL | ✅ Implemented |
+| M2 | Database, backend, auth — 64-model schema, RBAC, 30+ APIs | ✅ Implemented |
+| M3 | Complete public website — DB-driven catalogue, 22 public pages | ✅ Implemented |
+| M4 | Curriculum structures — 5 programmes, 173 subject mappings, 7y/8y independence | ✅ Implemented |
+| M5 | Academic administration & content CMS — 12 admin screens | ✅ Implemented |
+| M6 | Reading experience — 19-section reader, provenance, study state | ✅ Implemented |
+| M7–M12 | Examinations, i18n (ur/en), lesson production engine, Release-1 syllabus & lessons | ✅ Implemented |
+| **Release 1** | Arabic Foundations (8 chapters, 42 lessons) + Mizan al-Sarf (5 verified chapters, 21 lessons) | 🔄 **In progress — 15/63 lessons published** |
+
+Current focus: producing the remaining Arabic Foundations lesson batches
+(بنیادی تعلیمِ عربی chapters 3–8) and the Mizan al-Sarf rules chapters,
+through the same verified pipeline. See
+[docs/DEVELOPMENT_ROADMAP.md](./docs/DEVELOPMENT_ROADMAP.md).
+
+---
+
+### Documentation index
+
+| Document | Contents |
+|---|---|
+| [PROJECT_OVERVIEW](./docs/PROJECT_OVERVIEW.md) | Product vision and scope |
+| [TECHNICAL_ARCHITECTURE](./docs/TECHNICAL_ARCHITECTURE.md) | Stack decisions and dependency discipline |
+| [DATABASE_ARCHITECTURE](./docs/DATABASE_ARCHITECTURE.md) | Data layer design |
+| [BACKEND_SCHEMA](./docs/BACKEND_SCHEMA.md) | 64-model schema documentation |
+| [API](./docs/API.md) | API domains and route reference |
+| [CURRICULUM_ARCHITECTURE](./docs/CURRICULUM_ARCHITECTURE.md) | Programme families and curriculum model |
+| [MIGRATIONS_AND_BACKUPS](./docs/MIGRATIONS_AND_BACKUPS.md) | Migration policy and backup strategy |
+| [UI_UX_DESIGN_SYSTEM](./docs/UI_UX_DESIGN_SYSTEM.md) | Design system, three themes, RTL rules |
+| [ACADEMIC_INTEGRITY](./docs/ACADEMIC_INTEGRITY.md) | The 20-rule academic charter |
+| [DEVELOPMENT_ROADMAP](./docs/DEVELOPMENT_ROADMAP.md) | Milestones M1–M12 and release plan |
