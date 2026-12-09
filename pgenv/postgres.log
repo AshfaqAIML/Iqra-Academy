@@ -84789,3 +84789,318 @@
 2026-12-09 04:16:45.397 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
 2026-12-09 04:16:45.397 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
 2026-12-09 04:16:45.397 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:16:46.398 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:16:46.398 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6978
+2026-12-09 04:16:46.398 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:16:46.398 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6978
+2026-12-09 04:16:46.398 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:16:46.398 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:16:46.398 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:16:47.398 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:16:47.399 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6998
+2026-12-09 04:16:47.399 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:16:47.399 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6998
+2026-12-09 04:16:47.399 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:16:47.399 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:16:47.399 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:16:48.399 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:16:48.400 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E69B8
+2026-12-09 04:16:48.400 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:16:48.400 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E69B8
+2026-12-09 04:16:48.400 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:16:48.400 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:16:48.400 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:16:49.400 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:16:49.401 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E69D8
+2026-12-09 04:16:49.401 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:16:49.401 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E69D8
+2026-12-09 04:16:49.401 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:16:49.401 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:16:49.401 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:16:50.401 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:16:50.402 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E69F8
+2026-12-09 04:16:50.402 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:16:50.402 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E69F8
+2026-12-09 04:16:50.402 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:16:50.402 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:16:50.402 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:16:51.402 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:16:51.403 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6A18
+2026-12-09 04:16:51.403 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:16:51.403 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6A18
+2026-12-09 04:16:51.403 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:16:51.403 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:16:51.403 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:16:52.403 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:16:52.403 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6A38
+2026-12-09 04:16:52.403 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:16:52.403 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6A38
+2026-12-09 04:16:52.403 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:16:52.403 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:16:52.403 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:16:53.404 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:16:53.404 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6A58
+2026-12-09 04:16:53.404 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:16:53.404 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6A58
+2026-12-09 04:16:53.404 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:16:53.404 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:16:53.404 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:16:54.404 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:16:54.405 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6A78
+2026-12-09 04:16:54.405 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:16:54.405 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6A78
+2026-12-09 04:16:54.405 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:16:54.405 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:16:54.405 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:16:55.405 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:16:55.406 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6A98
+2026-12-09 04:16:55.406 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:16:55.406 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6A98
+2026-12-09 04:16:55.406 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:16:55.406 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:16:55.406 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:16:56.406 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:16:56.407 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6AB8
+2026-12-09 04:16:56.407 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:16:56.407 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6AB8
+2026-12-09 04:16:56.407 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:16:56.407 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:16:56.407 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:16:57.407 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:16:57.408 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6AD8
+2026-12-09 04:16:57.408 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:16:57.408 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6AD8
+2026-12-09 04:16:57.408 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:16:57.408 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:16:57.408 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:16:58.408 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:16:58.409 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6B30
+2026-12-09 04:16:58.409 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:16:58.409 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6B30
+2026-12-09 04:16:58.409 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:16:58.409 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:16:58.409 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:16:59.409 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:16:59.409 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6B50
+2026-12-09 04:16:59.409 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:16:59.409 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6B50
+2026-12-09 04:16:59.409 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:16:59.409 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:16:59.409 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:17:00.409 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:17:00.410 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6B70
+2026-12-09 04:17:00.410 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:00.410 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6B70
+2026-12-09 04:17:00.410 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:00.410 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:17:00.410 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:17:01.410 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:17:01.411 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6B90
+2026-12-09 04:17:01.411 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:01.411 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6B90
+2026-12-09 04:17:01.411 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:01.411 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:17:01.411 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:17:02.411 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:17:02.412 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6BB0
+2026-12-09 04:17:02.412 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:02.412 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6BB0
+2026-12-09 04:17:02.412 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:02.412 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:17:02.412 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:17:03.412 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:17:03.412 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6BD0
+2026-12-09 04:17:03.412 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:03.412 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6BD0
+2026-12-09 04:17:03.412 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:03.412 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:17:03.412 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:17:04.413 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:17:04.413 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6BF0
+2026-12-09 04:17:04.413 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:04.413 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6BF0
+2026-12-09 04:17:04.413 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:04.413 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:17:04.413 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:17:05.413 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:17:05.414 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6C10
+2026-12-09 04:17:05.414 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:05.414 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6C10
+2026-12-09 04:17:05.414 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:05.414 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:17:05.414 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:17:06.414 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:17:06.415 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6C30
+2026-12-09 04:17:06.415 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:06.415 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6C30
+2026-12-09 04:17:06.415 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:06.415 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:17:06.415 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:17:07.415 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:17:07.416 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6C50
+2026-12-09 04:17:07.416 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:07.416 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6C50
+2026-12-09 04:17:07.416 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:07.416 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:17:07.416 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:17:08.416 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:17:08.417 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6C70
+2026-12-09 04:17:08.417 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:08.417 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6C70
+2026-12-09 04:17:08.417 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:08.417 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:17:08.417 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:17:09.417 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:17:09.418 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6C90
+2026-12-09 04:17:09.418 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:09.418 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6C90
+2026-12-09 04:17:09.418 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:09.418 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:17:09.418 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:17:10.418 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:17:10.418 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6CB0
+2026-12-09 04:17:10.418 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:10.419 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6CB0
+2026-12-09 04:17:10.419 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:10.419 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:17:10.419 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:17:11.419 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:17:11.419 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6CD0
+2026-12-09 04:17:11.419 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:11.419 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6CD0
+2026-12-09 04:17:11.419 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:11.419 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:17:11.419 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:17:12.420 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:17:12.420 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6CF0
+2026-12-09 04:17:12.420 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:12.420 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6CF0
+2026-12-09 04:17:12.420 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:12.420 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:17:12.420 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:17:13.420 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:17:13.421 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6D10
+2026-12-09 04:17:13.421 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:13.421 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6D10
+2026-12-09 04:17:13.421 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:13.421 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:17:13.421 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:17:14.421 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:17:14.422 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6D30
+2026-12-09 04:17:14.422 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:14.422 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6D30
+2026-12-09 04:17:14.422 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:14.422 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:17:14.422 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:17:15.422 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:17:15.423 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6D50
+2026-12-09 04:17:15.423 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:15.423 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6D50
+2026-12-09 04:17:15.423 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:15.423 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:17:15.423 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:17:16.423 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:17:16.424 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6D70
+2026-12-09 04:17:16.424 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:16.424 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6D70
+2026-12-09 04:17:16.424 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:16.424 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:17:16.424 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:17:17.424 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:17:17.425 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6D90
+2026-12-09 04:17:17.425 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:17.425 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6D90
+2026-12-09 04:17:17.425 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:17.425 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:17:17.425 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:17:18.425 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:17:18.426 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6DB0
+2026-12-09 04:17:18.426 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:18.426 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6DB0
+2026-12-09 04:17:18.426 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:18.426 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:17:18.426 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:17:19.426 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:17:19.428 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6E08
+2026-12-09 04:17:19.428 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:19.428 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6E08
+2026-12-09 04:17:19.428 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:19.428 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:17:19.428 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:17:20.428 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:17:20.429 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6E28
+2026-12-09 04:17:20.429 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:20.429 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6E28
+2026-12-09 04:17:20.429 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:20.429 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:17:20.429 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:17:21.429 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:17:21.429 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6E48
+2026-12-09 04:17:21.429 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:21.429 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6E48
+2026-12-09 04:17:21.429 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:21.429 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:17:21.429 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:17:22.430 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:17:22.430 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6E68
+2026-12-09 04:17:22.430 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:22.430 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6E68
+2026-12-09 04:17:22.430 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:22.430 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:17:22.430 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:17:23.430 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:17:23.431 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6E88
+2026-12-09 04:17:23.431 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:23.431 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6E88
+2026-12-09 04:17:23.431 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:23.431 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:17:23.431 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:17:24.431 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:17:24.432 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6EA8
+2026-12-09 04:17:24.432 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:24.432 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6EA8
+2026-12-09 04:17:24.432 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:24.432 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:17:24.432 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:17:25.432 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:17:25.433 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6EC8
+2026-12-09 04:17:25.433 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:25.433 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6EC8
+2026-12-09 04:17:25.433 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:25.433 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:17:25.433 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:17:26.433 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:17:26.434 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6EE8
+2026-12-09 04:17:26.434 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:26.434 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6EE8
+2026-12-09 04:17:26.434 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:26.434 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:17:26.434 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:17:27.434 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:17:27.434 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6F08
+2026-12-09 04:17:27.434 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:27.434 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6F08
+2026-12-09 04:17:27.434 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:27.434 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:17:27.434 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:17:28.436 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:17:28.438 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6F28
+2026-12-09 04:17:28.438 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:28.438 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6F28
+2026-12-09 04:17:28.438 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:28.438 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:17:28.438 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:17:29.439 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:17:29.439 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6F48
+2026-12-09 04:17:29.439 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:29.439 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6F48
+2026-12-09 04:17:29.439 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:29.439 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:17:29.439 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-09 04:17:30.439 UTC [1345] LOG:  checkpoint starting: time
+2026-12-09 04:17:30.440 UTC [1345] LOG:  request to flush past end of generated WAL; request 0/1A949F88, current position 0/1A8E6F68
+2026-12-09 04:17:30.440 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:30.440 UTC [1345] ERROR:  xlog flush request 0/1A949F88 is not satisfied --- flushed only to 0/1A8E6F68
+2026-12-09 04:17:30.440 UTC [1345] CONTEXT:  writing block 0 of relation "base/16384/16678_vm"
+2026-12-09 04:17:30.440 UTC [1345] WARNING:  could not write block 0 of base/16384/16678_vm
+2026-12-09 04:17:30.440 UTC [1345] DETAIL:  Multiple failures --- write error might be permanent.
