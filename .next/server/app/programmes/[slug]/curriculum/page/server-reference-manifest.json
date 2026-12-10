@@ -1,0 +1,205 @@
+{
+  "node": {
+    "8021e343e3ef69fb98a5f6f072dd685ffd8c009ccd": {
+      "workers": {
+        "app/programmes/[slug]/curriculum/page": {
+          "moduleId": 37871,
+          "async": true
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_0",
+      "filename": "src/server/queries/catalog.ts"
+    },
+    "8029a81c25a0d5e0e3c7180346ffe1f5d2dd6435b3": {
+      "workers": {
+        "app/programmes/[slug]/curriculum/page": {
+          "moduleId": 37871,
+          "async": true
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_18",
+      "filename": "src/server/queries/catalog.ts"
+    },
+    "8031904beac7e975f3f06333df71897f3116582acb": {
+      "workers": {
+        "app/programmes/[slug]/curriculum/page": {
+          "moduleId": 37871,
+          "async": true
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_15",
+      "filename": "src/server/queries/catalog.ts"
+    },
+    "807e756e0a2b740deab974a2e45ca9f2ca00ef635f": {
+      "workers": {
+        "app/programmes/[slug]/curriculum/page": {
+          "moduleId": 37871,
+          "async": true
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_3",
+      "filename": "src/server/queries/catalog.ts"
+    },
+    "80a1f37f415c3a9c90ed3b1ee12ae7961c6b091b74": {
+      "workers": {
+        "app/programmes/[slug]/curriculum/page": {
+          "moduleId": 37871,
+          "async": true
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_12",
+      "filename": "src/server/queries/catalog.ts"
+    },
+    "80ba41121e5873d3d37f4a1e0ce57e9e8b026c9029": {
+      "workers": {
+        "app/programmes/[slug]/curriculum/page": {
+          "moduleId": 37871,
+          "async": true
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_5",
+      "filename": "src/server/queries/catalog.ts"
+    },
+    "80d03ce1b90a9e04d65b1cf7d178d21bd197087a8c": {
+      "workers": {
+        "app/programmes/[slug]/curriculum/page": {
+          "moduleId": 37871,
+          "async": true
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_2",
+      "filename": "src/server/queries/catalog.ts"
+    },
+    "80f9d5abc5b716b0b9038cb5e2d74ad2fe4180ccba": {
+      "workers": {
+        "app/programmes/[slug]/curriculum/page": {
+          "moduleId": 37871,
+          "async": true
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_10",
+      "filename": "src/server/queries/catalog.ts"
+    },
+    "c030dcd84559a02adda66c8495b7ee2ad6f9b70565": {
+      "workers": {
+        "app/programmes/[slug]/curriculum/page": {
+          "moduleId": 37871,
+          "async": true
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_13",
+      "filename": "src/server/queries/catalog.ts"
+    },
+    "c04d222a63b43f6929f7064e70da30db382a0d3c96": {
+      "workers": {
+        "app/programmes/[slug]/curriculum/page": {
+          "moduleId": 37871,
+          "async": true
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_1",
+      "filename": "src/server/queries/catalog.ts"
+    },
+    "c056511fbcccee3cedf8c30afd6319e5da9332c526": {
+      "workers": {
+        "app/programmes/[slug]/curriculum/page": {
+          "moduleId": 37871,
+          "async": true
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_6",
+      "filename": "src/server/queries/catalog.ts"
+    },
+    "c079243ea1a3b7f013509d4d7472e5b75fe60a0709": {
+      "workers": {
+        "app/programmes/[slug]/curriculum/page": {
+          "moduleId": 37871,
+          "async": true
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_7",
+      "filename": "src/server/queries/catalog.ts"
+    },
+    "c08b9bc6b1a1217d3c24576cfa482a317d8d5d54c8": {
+      "workers": {
+        "app/programmes/[slug]/curriculum/page": {
+          "moduleId": 37871,
+          "async": true
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_9",
+      "filename": "src/server/queries/catalog.ts"
+    },
+    "c08fd011cebb86194d170f122fabc046156c404f5d": {
+      "workers": {
+        "app/programmes/[slug]/curriculum/page": {
+          "moduleId": 37871,
+          "async": true
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_4",
+      "filename": "src/server/queries/catalog.ts"
+    },
+    "c0978643fcbcc82494aa2b7b636e711c4ef1add68d": {
+      "workers": {
+        "app/programmes/[slug]/curriculum/page": {
+          "moduleId": 37871,
+          "async": true
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_11",
+      "filename": "src/server/queries/catalog.ts"
+    },
+    "c0c18aed95762d795db115e8876b9e98f8a6dc1b19": {
+      "workers": {
+        "app/programmes/[slug]/curriculum/page": {
+          "moduleId": 37871,
+          "async": true
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_17",
+      "filename": "src/server/queries/catalog.ts"
+    },
+    "c0d27869fab0f4624e4b2457a952bf329aa04ce692": {
+      "workers": {
+        "app/programmes/[slug]/curriculum/page": {
+          "moduleId": 37871,
+          "async": true
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_19",
+      "filename": "src/server/queries/catalog.ts"
+    },
+    "c0e114282392ec8f65f33c28da6b834334edf73087": {
+      "workers": {
+        "app/programmes/[slug]/curriculum/page": {
+          "moduleId": 37871,
+          "async": true
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_8",
+      "filename": "src/server/queries/catalog.ts"
+    },
+    "e0341f505af1ddcdcc5acbbfe7db9da4f21d48e277": {
+      "workers": {
+        "app/programmes/[slug]/curriculum/page": {
+          "moduleId": 37871,
+          "async": true
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_16",
+      "filename": "src/server/queries/catalog.ts"
+    },
+    "e09d4a20ed64cc5dd55b269e0b28e81a485609dd8c": {
+      "workers": {
+        "app/programmes/[slug]/curriculum/page": {
+          "moduleId": 37871,
+          "async": true
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_14",
+      "filename": "src/server/queries/catalog.ts"
+    }
+  },
+  "edge": {}
+}

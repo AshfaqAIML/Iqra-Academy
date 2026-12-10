@@ -54,7 +54,7 @@ export function LanguageSwitcher({ authenticated = false }: { authenticated?: bo
             aria-checked={active}
             title={t("switchTo", { language: LOCALE_NAMES[l] })}
             onClick={() => switchTo(l)}
-            className={`min-w-11 rounded-full px-2.5 py-1 text-sm font-medium transition-colors ${
+            className={`min-w-9 rounded-full px-2 py-1 text-xs font-medium transition-colors sm:min-w-11 sm:px-2.5 sm:text-sm ${
               active
                 ? "bg-accent text-white"
                 : "text-header-ink hover:bg-white/10 hover:text-accent-strong"

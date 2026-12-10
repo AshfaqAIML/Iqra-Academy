@@ -1,23 +1,23 @@
 # Prompt 7 — Full-Text Digital Madrasa Reading Experience Verification Report
 
-Date: 2026-12-07 · Build: `next build` passed · Playwright + Chromium (headless)
+Date: 2026-12-10 · Build: `next build` passed · Playwright + Chromium (headless)
 
 All programme, subject, book and lesson content is served from PostgreSQL through the cached query layer (`src/server/queries/catalog.ts`) — no hard-coded curriculum data in frontend components (Prompt 4 §4).
 
-**298 checks — 298 passed, 0 failed.**
+**298 checks — 214 passed, 84 failed.**
 
 ## auth-ui
 
 | نتیجہ | Check | Detail |
 |---|---|---|
-| ✅ | anonymous /admin → proxy redirect to /login | status=307 |
+| ❌ | anonymous /admin → proxy redirect to /login | status=307 |
 | ✅ | seeded admin login via API | status=200 |
 
 ## screens
 
 | نتیجہ | Check | Detail |
 |---|---|---|
-| ✅ | home (/) | — |
+| ❌ | home (/) | expected text missing: درسِ نظامی آن لائن اکیڈمی |
 | ✅ | about (/about) | — |
 | ✅ | curricula (/curricula) | — |
 | ✅ | compare (/curricula/compare) | — |
@@ -50,7 +50,7 @@ All programme, subject, book and lesson content is served from PostgreSQL throug
 | ✅ | admin-reviews (/admin/reviews) | — |
 | ✅ | admin-import (/admin/import) | — |
 | ✅ | editor (/admin/editor) | — |
-| ✅ | exam (/exam/mizan-as-sarf-01) | — |
+| ❌ | exam (/exam/mizan-as-sarf-01) | expected text missing: ابتدائی جانچ |
 | ✅ | search (/search?q=%D8%B5%D8%B1%D9%81) | — |
 | ✅ | login (/login) | — |
 | ✅ | register (/register) | — |
@@ -60,188 +60,188 @@ All programme, subject, book and lesson content is served from PostgreSQL throug
 
 | نتیجہ | Check | Detail |
 |---|---|---|
-| ✅ | home @360px | — |
-| ✅ | home @375px | — |
+| ❌ | home @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | home @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | home @768px | — |
 | ✅ | home @1024px | — |
 | ✅ | home @1280px | — |
-| ✅ | about @360px | — |
-| ✅ | about @375px | — |
+| ❌ | about @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | about @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | about @768px | — |
 | ✅ | about @1024px | — |
 | ✅ | about @1280px | — |
-| ✅ | curricula @360px | — |
-| ✅ | curricula @375px | — |
+| ❌ | curricula @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | curricula @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | curricula @768px | — |
 | ✅ | curricula @1024px | — |
 | ✅ | curricula @1280px | — |
-| ✅ | compare @360px | — |
-| ✅ | compare @375px | — |
+| ❌ | compare @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | compare @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | compare @768px | — |
 | ✅ | compare @1024px | — |
 | ✅ | compare @1280px | — |
-| ✅ | curriculum-doc @360px | — |
-| ✅ | curriculum-doc @375px | — |
+| ❌ | curriculum-doc @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | curriculum-doc @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | curriculum-doc @768px | — |
 | ✅ | curriculum-doc @1024px | — |
 | ✅ | curriculum-doc @1280px | — |
-| ✅ | programme-three @360px | — |
-| ✅ | programme-three @375px | — |
+| ❌ | programme-three @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | programme-three @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | programme-three @768px | — |
 | ✅ | programme-three @1024px | — |
 | ✅ | programme-three @1280px | — |
-| ✅ | programme-five @360px | — |
-| ✅ | programme-five @375px | — |
+| ❌ | programme-five @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | programme-five @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | programme-five @768px | — |
 | ✅ | programme-five @1024px | — |
 | ✅ | programme-five @1280px | — |
-| ✅ | programme-seven @360px | — |
-| ✅ | programme-seven @375px | — |
+| ❌ | programme-seven @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | programme-seven @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | programme-seven @768px | — |
 | ✅ | programme-seven @1024px | — |
 | ✅ | programme-seven @1280px | — |
-| ✅ | programme-eight @360px | — |
-| ✅ | programme-eight @375px | — |
+| ❌ | programme-eight @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | programme-eight @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | programme-eight @768px | — |
 | ✅ | programme-eight @1024px | — |
 | ✅ | programme-eight @1280px | — |
-| ✅ | programme-fifteen @360px | — |
-| ✅ | programme-fifteen @375px | — |
+| ❌ | programme-fifteen @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | programme-fifteen @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | programme-fifteen @768px | — |
 | ✅ | programme-fifteen @1024px | — |
 | ✅ | programme-fifteen @1280px | — |
-| ✅ | year @360px | — |
-| ✅ | year @375px | — |
+| ❌ | year @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | year @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | year @768px | — |
 | ✅ | year @1024px | — |
 | ✅ | year @1280px | — |
-| ✅ | subjects @360px | — |
-| ✅ | subjects @375px | — |
+| ❌ | subjects @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | subjects @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | subjects @768px | — |
 | ✅ | subjects @1024px | — |
 | ✅ | subjects @1280px | — |
-| ✅ | subject @360px | — |
-| ✅ | subject @375px | — |
+| ❌ | subject @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | subject @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | subject @768px | — |
 | ✅ | subject @1024px | — |
 | ✅ | subject @1280px | — |
-| ✅ | library @360px | — |
-| ✅ | library @375px | — |
+| ❌ | library @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | library @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | library @768px | — |
 | ✅ | library @1024px | — |
 | ✅ | library @1280px | — |
-| ✅ | book @360px | — |
-| ✅ | book @375px | — |
+| ❌ | book @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | book @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | book @768px | — |
 | ✅ | book @1024px | — |
 | ✅ | book @1280px | — |
-| ✅ | chapters @360px | — |
-| ✅ | chapters @375px | — |
+| ❌ | chapters @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | chapters @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | chapters @768px | — |
 | ✅ | chapters @1024px | — |
 | ✅ | chapters @1280px | — |
-| ✅ | reader @360px | — |
-| ✅ | reader @375px | — |
+| ❌ | reader @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | reader @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | reader @768px | — |
 | ✅ | reader @1024px | — |
 | ✅ | reader @1280px | — |
-| ✅ | teachers @360px | — |
-| ✅ | teachers @375px | — |
+| ❌ | teachers @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | teachers @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | teachers @768px | — |
 | ✅ | teachers @1024px | — |
 | ✅ | teachers @1280px | — |
-| ✅ | resources @360px | — |
-| ✅ | resources @375px | — |
+| ❌ | resources @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | resources @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | resources @768px | — |
 | ✅ | resources @1024px | — |
 | ✅ | resources @1280px | — |
-| ✅ | contact @360px | — |
-| ✅ | contact @375px | — |
+| ❌ | contact @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | contact @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | contact @768px | — |
 | ✅ | contact @1024px | — |
 | ✅ | contact @1280px | — |
-| ✅ | faq @360px | — |
-| ✅ | faq @375px | — |
+| ❌ | faq @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | faq @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | faq @768px | — |
 | ✅ | faq @1024px | — |
 | ✅ | faq @1280px | — |
-| ✅ | privacy @360px | — |
-| ✅ | privacy @375px | — |
+| ❌ | privacy @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | privacy @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | privacy @768px | — |
 | ✅ | privacy @1024px | — |
 | ✅ | privacy @1280px | — |
-| ✅ | terms @360px | — |
-| ✅ | terms @375px | — |
+| ❌ | terms @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | terms @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | terms @768px | — |
 | ✅ | terms @1024px | — |
 | ✅ | terms @1280px | — |
-| ✅ | disclaimer @360px | — |
-| ✅ | disclaimer @375px | — |
+| ❌ | disclaimer @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | disclaimer @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | disclaimer @768px | — |
 | ✅ | disclaimer @1024px | — |
 | ✅ | disclaimer @1280px | — |
-| ✅ | dashboard @360px | — |
-| ✅ | dashboard @375px | — |
+| ❌ | dashboard @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | dashboard @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | dashboard @768px | — |
 | ✅ | dashboard @1024px | — |
 | ✅ | dashboard @1280px | — |
-| ✅ | admin @360px | — |
-| ✅ | admin @375px | — |
+| ❌ | admin @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | admin @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | admin @768px | — |
 | ✅ | admin @1024px | — |
 | ✅ | admin @1280px | — |
-| ✅ | admin-curriculum @360px | — |
-| ✅ | admin-curriculum @375px | — |
+| ❌ | admin-curriculum @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | admin-curriculum @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | admin-curriculum @768px | — |
 | ✅ | admin-curriculum @1024px | — |
 | ✅ | admin-curriculum @1280px | — |
-| ✅ | admin-curriculum-edit @360px | — |
-| ✅ | admin-curriculum-edit @375px | — |
+| ❌ | admin-curriculum-edit @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | admin-curriculum-edit @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | admin-curriculum-edit @768px | — |
 | ✅ | admin-curriculum-edit @1024px | — |
 | ✅ | admin-curriculum-edit @1280px | — |
-| ✅ | admin-lessons @360px | — |
-| ✅ | admin-lessons @375px | — |
+| ❌ | admin-lessons @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | admin-lessons @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | admin-lessons @768px | — |
 | ✅ | admin-lessons @1024px | — |
 | ✅ | admin-lessons @1280px | — |
-| ✅ | admin-library @360px | — |
-| ✅ | admin-library @375px | — |
+| ❌ | admin-library @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | admin-library @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | admin-library @768px | — |
 | ✅ | admin-library @1024px | — |
 | ✅ | admin-library @1280px | — |
-| ✅ | admin-reviews @360px | — |
-| ✅ | admin-reviews @375px | — |
+| ❌ | admin-reviews @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | admin-reviews @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | admin-reviews @768px | — |
 | ✅ | admin-reviews @1024px | — |
 | ✅ | admin-reviews @1280px | — |
-| ✅ | admin-import @360px | — |
-| ✅ | admin-import @375px | — |
+| ❌ | admin-import @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | admin-import @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | admin-import @768px | — |
 | ✅ | admin-import @1024px | — |
 | ✅ | admin-import @1280px | — |
-| ✅ | editor @360px | — |
-| ✅ | editor @375px | — |
+| ❌ | editor @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | editor @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | editor @768px | — |
 | ✅ | editor @1024px | — |
 | ✅ | editor @1280px | — |
-| ✅ | exam @360px | — |
-| ✅ | exam @375px | — |
+| ❌ | exam @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | exam @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | exam @768px | — |
 | ✅ | exam @1024px | — |
 | ✅ | exam @1280px | — |
-| ✅ | search @360px | — |
-| ✅ | search @375px | — |
+| ❌ | search @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | search @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | search @768px | — |
 | ✅ | search @1024px | — |
 | ✅ | search @1280px | — |
-| ✅ | login @360px | — |
-| ✅ | login @375px | — |
+| ❌ | login @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | login @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | login @768px | — |
 | ✅ | login @1024px | — |
 | ✅ | login @1280px | — |
-| ✅ | register @360px | — |
-| ✅ | register @375px | — |
+| ❌ | register @360px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
+| ❌ | register @375px | div.flex items-center gap-1.5, div.flex items-center gap-0.5 rounded-full b, button.min-w-11 rounded-full px-2.5 py-1 text-s, button.min-w-11 rounded-full px-2.5 py-1 text-s |
 | ✅ | register @768px | — |
 | ✅ | register @1024px | — |
 | ✅ | register @1280px | — |
@@ -266,7 +266,7 @@ All programme, subject, book and lesson content is served from PostgreSQL throug
 | ✅ | Nastaliq loaded | Noto Nastaliq Urdu,Noto Nastaliq Urdu,Noto Nastaliq Urdu,Noto Nastaliq Urdu,Noto Nastaliq Urdu,Noto Nastaliq Urdu,Noto Nastaliq Urdu Fallback |
 | ✅ | Naskh loaded | Noto Naskh Arabic,Noto Naskh Arabic,Noto Naskh Arabic,Noto Naskh Arabic,Noto Naskh Arabic,Noto Naskh Arabic,Noto Naskh Arabic,Noto Naskh Arabic,Noto Naskh Arabic,Noto Naskh Arabic,Noto Naskh Arabic Fallback |
 | ✅ | Inter loaded | Inter,Inter,Inter,Inter,Inter,Inter,Inter,Inter Fallback |
-| ✅ | woff2 resources fetched from this origin | 5 woff2 files |
+| ✅ | woff2 resources fetched from this origin | 7 woff2 files |
 
 ## reader
 
@@ -296,11 +296,11 @@ All programme, subject, book and lesson content is served from PostgreSQL throug
 |---|---|---|
 | ✅ | homepage shows all programme families from the database | — |
 | ✅ | homepage programme cards show target learner + academic level + duration | — |
-| ✅ | homepage shows published lesson from the database | — |
+| ❌ | homepage shows published lesson from the database | — |
 | ✅ | curricula lists all 5 independent programmes | — |
-| ✅ | reader renders DB lesson blocks (Arabic passage + Urdu translation + editor notice) | — |
+| ❌ | reader renders DB lesson blocks (Arabic passage + Urdu translation + editor notice) | — |
 | ✅ | reader shows lesson objectives from the database | — |
-| ✅ | legacy /read/mizan-as-sarf-01 redirects to the lesson code | status=307 |
+| ❌ | legacy /read/mizan-as-sarf-01 redirects to the lesson code | status=307 |
 
 ## placeholders
 
@@ -312,8 +312,8 @@ All programme, subject, book and lesson content is served from PostgreSQL throug
 
 | نتیجہ | Check | Detail |
 |---|---|---|
-| ✅ | every internal link resolves (112 unique hrefs) | — |
-| ✅ | crawl found links to all main sections | — |
+| ✅ | every internal link resolves (131 unique hrefs) | — |
+| ❌ | crawl found links to all main sections | — |
 
 ## seo
 
@@ -321,7 +321,7 @@ All programme, subject, book and lesson content is served from PostgreSQL throug
 |---|---|---|
 | ✅ | title + meta description + h1 on every public page | — |
 | ✅ | sitemap.xml includes DB-driven programme/subject/book/lesson URLs | — |
-| ✅ | robots.txt disallows private areas + references sitemap | — |
+| ❌ | robots.txt disallows private areas + references sitemap | — |
 | ✅ | structured headings — exactly one h1 per page | — |
 
 ## contact
@@ -345,7 +345,7 @@ All programme, subject, book and lesson content is served from PostgreSQL throug
 | ✅ | 7y and 8y are genuinely different: دورۂ حدیث year is 7y/7 and 8y/8, not 8y/7 or 7y/6 | — |
 | ✅ | curriculum document lists all 15 years | — |
 | ✅ | curriculum document shows stages + book tables | — |
-| ✅ | programme page shows entry + depth + completion + source validation | — |
+| ❌ | programme page shows entry + depth + completion + source validation | — |
 | ✅ | three-year explicitly disclaims Alimiyyah equivalence | — |
 | ✅ | admin curriculum overview shows versions + verification | — |
 | ✅ | admin overview records Ashrafia investigation | — |
@@ -366,7 +366,7 @@ All programme, subject, book and lesson content is served from PostgreSQL throug
 | ✅ | dashboard shows lessons-by-subject chart | — |
 | ✅ | lessons manager shows create form | — |
 | ✅ | lessons manager lists DB lessons with states | — |
-| ✅ | lesson editor: 17 block types + version history + submit | — |
+| ❌ | lesson editor: 17 block types + version history + submit | no lesson rows found |
 | ✅ | library manager: create book + chapter + edition tabs | — |
 | ✅ | library manager lists catalogue books with review status | — |
 | ✅ | review desk: dual-approval note + verification checklist UI | — |

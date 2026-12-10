@@ -179,7 +179,13 @@ export async function produceLessons(prisma: PrismaClient, opts: ProduceOptions)
             status: "COMPLETED",
           },
         });
-        await prisma.contentReview.create({
+        // M12 audit fix (Prompt 13 Part 6): the production workflow performs and
+        // records a real structural review (passage–translation pairing, block
+        // template, leak scans), but source/citation verification is explicitly
+        // PENDING on every Release-1 lesson — so the citation checkbox must
+        // never be claimed true here. Qualified scholarly review remains a
+        // separate, post-launch gate (never manufactured).
+        const review = await prisma.contentReview.create({
           data: {
             lessonId: lesson.id,
             lessonVersionNumber: 1,
@@ -188,9 +194,17 @@ export async function produceLessons(prisma: PrismaClient, opts: ProduceOptions)
             outcome: "APPROVED",
             arabicQuotationVerified: true,
             urduTranslationVerified: true,
-            citationsVerified: true,
+            citationsVerified: false,
             copyrightVerified: true,
             reviewedAt: new Date(),
+          },
+        });
+        await prisma.reviewComment.create({
+          data: {
+            contentReviewId: review.id,
+            commentType: "CITATION_CHECK",
+            bodyUr:
+              "تصدیقی نوٹ: یہ جائزہ نصابی پیداواری عمل نے خودکار ساختی جانچوں (عربی–اردو جوڑاں، سانچۂ سبق، رخاسی جانچ) کی بنیاد پر درج کیا۔ علمی حوالوں کی مصدقیت زیرِ کار ہے — سبق کے حوالہ جات میں درج صورتِ حال ہی معتبر ہے۔ ماہرِ علمی جائزہ لانش کے بعد مکمل کیا جائے گا۔",
           },
         });
       }

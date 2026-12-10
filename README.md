@@ -88,8 +88,8 @@ verified with the current release build: **615 static pages, exit 0**.
 | Curriculum versions | **11** | versioned curricula per programme (`CurriculumVersion`) |
 | Programme-specific coverage rows | **315** | `MappedChapter` — a chapter's role differs per programme variant |
 | Lessons | **63** | **63 PUBLISHED** · 0 planned |
-| Lesson content blocks | **1288** | 17 typed block types, 19-section lesson structure |
-| Arabic passages → Urdu translations | **82** | every passage paired, provenance-tracked |
+| Lesson content blocks | **1321** | 17 typed block types, 19-section lesson structure |
+| Arabic passages → Urdu translations | **84** | every passage paired, provenance-tracked |
 
 ![Release-1 lesson production status](docs/diagrams/release1-production-status.png)
 
@@ -375,7 +375,8 @@ that governs every development round. The load-bearing rules:
 | M5 | Academic administration & content CMS — 12 admin screens | ✅ Implemented |
 | M6 | Reading experience — 19-section reader, provenance, study state | ✅ Implemented |
 | M7–M12 | Examinations, i18n (ur/en), lesson production engine, Release-1 syllabus & lessons | ✅ Implemented |
-| **Release 1** | Arabic Foundations (8 chapters, 42 lessons) + Mizan al-Sarf (5 verified chapters, 21 lessons) | ✅ **Complete — 63/63 lessons published (100%)** |
+| **Release 1** | Arabic Foundations (8 chapters, 42 lessons) + Mizan al-Sarf (5 verified chapters, 21 lessons) | ✅ **Complete — 63/63 lessons published (100%)**
+✅ **M12 QA & launch audit executed** — 9-part Prompt-13 audit with remediation: manufactured citationsVerified on 126 review records corrected (no fake approval), mobile header overflow fixed (74 UI failures → 6/6 clean), 3 thin lessons upgraded, backend regression 114/114. Report: `download/prompt-13-launch-audit-report.md`. Remaining: security headers at proxy, final full UI re-run, scholar review post-launch. |
 
 Current focus: **Release 1 lesson production is complete** — all 63 lessons
 across both textbooks (Arabic Foundations: 8 chapters, 42 lessons; Mizan

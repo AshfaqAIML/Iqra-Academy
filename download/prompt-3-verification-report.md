@@ -1,8 +1,8 @@
 # Prompt 3 — Backend, Database & Authentication Verification Report
 
-Database: **real embedded PostgreSQL 19** (disposable test DB `darsacademy_test`) · Prisma 7.10.1 · 113 checks
+Database: **real embedded PostgreSQL 19** (disposable test DB `darsacademy_test`) · Prisma 7.10.1 · 114 checks
 
-**113/113 checks passed.**
+**114/114 checks passed.**
 
 ## health
 
@@ -70,13 +70,13 @@ Database: **real embedded PostgreSQL 19** (disposable test DB `darsacademy_test`
 | ✅ | global book created once | — |
 | ✅ | 3 canonical chapters on the shared book | — |
 | ✅ | translation without its Arabic block → 400 | — |
-| ✅ | lesson created with paired Arabic+translation blocks | 201 {"ok":true,"data":{"lesson":{"id":"cmxcj2467002txpsoba548foz","uniqueLessonCode":"SARF-TEST-01","bookId":"cmxcj23ri001fxpsohtdrnxkg","chapterId":null,"moduleId":null,"subjectId":"cmxcj22ea0032wvsoot8fclco","orderIndex":1,"titleUr":"تعریفِ علمِ صرف — ٹیسٹ","est |
+| ✅ | lesson created with paired Arabic+translation blocks | 201 {"ok":true,"data":{"lesson":{"id":"cmxh0rj6y002tusm9zrqn2ktk","uniqueLessonCode":"SARF-TEST-01","bookId":"cmxh0riqq001fusm9ltvmwbqw","chapterId":null,"moduleId":null,"subjectId":"cmxh0rh6f0039txm972d350l0","orderIndex":1,"titleUr":"تعریفِ علمِ صرف — ٹیسٹ","est |
 
 ## shared-book
 
 | نتیجہ | Check | Detail |
 |---|---|---|
-| ✅ | same book mapped to both programmes — no duplication, own chapters (3 vs 2) | bookId=drnxkg, ch7=3, ch8=2 |
+| ✅ | same book mapped to both programmes — no duplication, own chapters (3 vs 2) | bookId=vmwbqw, ch7=3, ch8=2 |
 | ✅ | chapters from another book → 400 | — |
 
 ## curriculum-mgmt
@@ -157,20 +157,21 @@ Database: **real embedded PostgreSQL 19** (disposable test DB `darsacademy_test`
 | ✅ | highlight + bookmark on the same block both persist | — |
 | ✅ | block-anchored private note persisted | — |
 | ✅ | invalid sectionKey → 400 | — |
-| ✅ | NARRATORS block with sectionKey accepted | 201 {"ok":true,"data":{"lesson":{"id":"cmxcj24p4003uxpsom1rp2994","uniqueLessonCode":"HDT-TEST-01","bookId":"cmxcj23ri001fxpsohtdrnxkg","chapterId":null,"moduleId":null,"subjectId":"cmxcj22ea0032wvsoot8fc |
-| ✅ | 220-block long lesson created | 201 {"ok":true,"data":{"lesson":{"id":"cmxcj24pi003yxpso4a58u0yx","uniqueLessonCode":"SARF-TEST-LNG-J24PC","bookId":"cmxcj23ri001fxpsohtdrnxkg","chapterId":null,"moduleId":null,"subjectId":"cmxcj22ea0032w |
+| ✅ | NARRATORS block with sectionKey accepted | 201 {"ok":true,"data":{"lesson":{"id":"cmxh0rji3003uusm94ck746lw","uniqueLessonCode":"HDT-TEST-01","bookId":"cmxh0riqq001fusm9ltvmwbqw","chapterId":null,"moduleId":null,"subjectId":"cmxh0rh6f0039txm972d35 |
+| ✅ | 220-block long lesson created | 201 {"ok":true,"data":{"lesson":{"id":"cmxh0rjij003yusm9jq0b6ncx","uniqueLessonCode":"SARF-TEST-LNG-0RJIC","bookId":"cmxh0riqq001fusm9ltvmwbqw","chapterId":null,"moduleId":null,"subjectId":"cmxh0rh6f0039t |
 | ✅ | long lesson published through dual review | — |
-| ✅ | 220-block lesson page renders in 82ms (§9) with numbering + chunks note | 82ms status=200 len=229279 hasفقرہ=true |
-| ✅ | book progress endpoint: completed lessons + total + last lesson | 200 {"book":{"id":"cmxcj23ri001fxpsohtdrnxkg"},"completedCodes":["SARF-TEST-01"],"total":2,"lastLessonCode":"SARF-TEST-01","lastLessonTitleUr":"تعریفِ علمِ صرف — ٹی |
+| ✅ | 220-block lesson page renders in 414ms (§9) with numbering + chunks note | 414ms status=200 len=427158 hasفقرہ=true |
+| ✅ | book progress endpoint: completed lessons + total + last lesson | 200 {"book":{"id":"cmxh0riqq001fusm9ltvmwbqw"},"completedCodes":["SARF-TEST-01"],"total":2,"lastLessonCode":"SARF-TEST-01","lastLessonTitleUr":"تعریفِ علمِ صرف — ٹی |
 
 ## assessment
 
 | نتیجہ | Check | Detail |
 |---|---|---|
 | ✅ | question created with options + answer key | — |
+| ✅ | question approved for assembly | — |
 | ✅ | examination configured (ACTIVE) | — |
 | ✅ | attempt started, questions without answer key | — |
-| ✅ | auto-graded submission: 1/1, passed | {"status":"GRADED","autoScore":1,"totalPossible":1,"passed":true} |
+| ✅ | auto-graded submission: 2/2, passed | {"result":{"status":"GRADED","score":2,"passed":true,"totalPossible":2},"detail":{"id":"cmxh0rk4n00ggusm9vu9raxvr","attemptNumber":1,"status":"GRADED","score":2,"passed":true,"totalMarks":2,"passingScore":1,"submittedAt":"2026-12-10T03:50:38.018Z","perQuestion":[{"answerId":"cmxh0rk4n00ghusm9s5tb159p","questionId":"cmxh0rk3200g8usm9vvkiago9","type":"MCQ","bodyUr":"«ضَرَبَ» کس قسم کا فعل ہے؟","bodyAr":null,"learningObjectiveUr":null,"marks":2,"studentAnswer":{"index":0},"options":[{"orderIndex":1,"optionTextUr":"فعل ماضی","optionTextAr":null,"matchingKey":null},{"orderIndex":2,"optionTextUr":"فعل مضارع","optionTextAr":null,"matchingKey":null}],"autoScore":2,"teacherScore":null,"teacherFeedbackUr":null,"correctAnswer":{"index":0},"explanationUr":"گزرا ہوا کام — ماضی۔","gradingMode":"AUTO"}]}} |
 | ✅ | second attempt allowed (new attempt number) | — |
 | ✅ | wrong answer graded 0, not passed | — |
 
@@ -187,7 +188,7 @@ Database: **real embedded PostgreSQL 19** (disposable test DB `darsacademy_test`
 
 | نتیجہ | Check | Detail |
 |---|---|---|
-| ✅ | sensitive actions audit-logged (login, program create, publish, review, enrol) | user.login, user.password.reset.completed, user.password.reset.requested, exam.attempt.start, exam.create, exam.question.create, lesson.status.change, review.outcome |
+| ✅ | sensitive actions audit-logged (login, program create, publish, review, enrol) | user.login, user.password.reset.completed, user.password.reset.requested, exam.attempt.submit, exam.attempt.start, exam.create, exam.question.approved, exam.question.create |
 
 ## search
 

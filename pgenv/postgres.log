@@ -89009,3 +89009,36 @@
 2026-12-10 02:52:51.712 UTC [1200] LOG:  database system is ready to accept connections
 2026-12-10 02:57:51.803 UTC [1203] LOG:  checkpoint starting: time
 2026-12-10 02:57:52.005 UTC [1203] LOG:  checkpoint complete: time: wrote 2 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.201 s, sync=0.001 s, total=0.202 s; sync files=2, longest=0.001 s, average=0.001 s; distance=12 kB, estimate=12 kB; lsn=0/1BDD3E60, redo lsn=0/1BDD3E08
+2026-12-10 04:55:40.084 UTC [7212] LOG:  starting PostgreSQL 19.0 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0, 64-bit
+2026-12-10 04:55:40.084 UTC [7212] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-12-10 04:55:40.084 UTC [7212] LOG:  listening on Unix socket "/home/z/my-project/pgenv/sock/.s.PGSQL.5433"
+2026-12-10 04:55:40.087 UTC [7217] LOG:  database system was interrupted; last known up at 2026-12-10 02:57:52 UTC
+2026-12-10 04:55:40.114 UTC [7217] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-10 04:55:40.116 UTC [7217] LOG:  redo starts at 0/1BDD3E08
+2026-12-10 04:55:40.126 UTC [7217] LOG:  invalid record length at 0/1C190A00: expected at least 24, got 0
+2026-12-10 04:55:40.126 UTC [7217] LOG:  redo done at 0/1C1909C8 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.01 s
+2026-12-10 04:55:40.128 UTC [7215] LOG:  checkpoint starting: end-of-recovery fast wait
+2026-12-10 04:55:40.132 UTC [7215] LOG:  checkpoint complete: end-of-recovery fast wait: wrote 486 buffers (3.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 1 recycled; write=0.005 s, sync=0.001 s, total=0.005 s; sync files=72, longest=0.001 s, average=0.000 s; distance=3826 kB, estimate=3826 kB; lsn=0/1C190A00, redo lsn=0/1C190A00
+2026-12-10 04:55:40.134 UTC [7212] LOG:  database system is ready to accept connections
+2026-12-10 04:56:01.175 UTC [7243] ERROR:  syntax error at or near "AS" at character 110
+2026-12-10 04:56:01.175 UTC [7243] STATEMENT:  SELECT "citationsVerified", count(*) FROM "ContentReview" GROUP BY 1; (SELECT count(*) FROM "ReviewComment") AS comments;
+2026-12-10 04:56:01.179 UTC [7243] LOG:  could not receive data from client: Connection reset by peer
+2026-12-10 04:56:13.690 UTC [7297] WARNING:  page is not marked all-visible but visibility map bit is set
+2026-12-10 04:56:13.690 UTC [7297] CONTEXT:  relation "ReviewComment", page 0
+2026-12-10 04:56:13.691 UTC [7297] WARNING:  page is not marked all-visible but visibility map bit is set
+2026-12-10 04:56:13.691 UTC [7297] CONTEXT:  relation "ReviewComment", page 1
+2026-12-10 04:56:13.691 UTC [7297] WARNING:  page is not marked all-visible but visibility map bit is set
+2026-12-10 04:56:13.691 UTC [7297] CONTEXT:  relation "ReviewComment", page 2
+2026-12-10 04:56:13.691 UTC [7297] WARNING:  page is not marked all-visible but visibility map bit is set
+2026-12-10 04:56:13.691 UTC [7297] CONTEXT:  relation "ReviewComment", page 3
+2026-12-10 04:56:13.691 UTC [7297] WARNING:  page is not marked all-visible but visibility map bit is set
+2026-12-10 04:56:13.691 UTC [7297] CONTEXT:  relation "ReviewComment", page 4
+2026-12-10 04:56:13.691 UTC [7297] WARNING:  page is not marked all-visible but visibility map bit is set
+2026-12-10 04:56:13.691 UTC [7297] CONTEXT:  relation "ReviewComment", page 5
+2026-12-10 04:56:13.691 UTC [7297] WARNING:  page is not marked all-visible but visibility map bit is set
+2026-12-10 04:56:13.691 UTC [7297] CONTEXT:  relation "ReviewComment", page 6
+2026-12-10 04:56:13.691 UTC [7297] WARNING:  page is not marked all-visible but visibility map bit is set
+2026-12-10 04:56:13.691 UTC [7297] CONTEXT:  relation "ReviewComment", page 7
+2026-12-10 04:56:13.691 UTC [7297] WARNING:  page is not marked all-visible but visibility map bit is set
+2026-12-10 04:56:13.691 UTC [7297] CONTEXT:  relation "ReviewComment", page 8
+2026-12-10 05:00:40.226 UTC [7215] LOG:  checkpoint starting: time

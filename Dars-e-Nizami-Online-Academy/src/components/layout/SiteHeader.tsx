@@ -91,8 +91,8 @@ export function SiteHeader() {
 
   return (
     <header className="site-header sticky top-0 z-40 border-b border-line/40 bg-primary-deep text-header-ink shadow-raised">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-4">
-        <div className="flex items-center gap-3">
+      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-2 px-3 sm:gap-3 sm:px-4">
+        <div className="flex items-center gap-2 sm:gap-3">
           <button
             type="button"
             aria-label={t("openMenu")}
@@ -102,9 +102,9 @@ export function SiteHeader() {
           >
             <span aria-hidden className="text-2xl leading-none">{open ? "✕" : "☰"}</span>
           </button>
-          <Link href="/" className="flex items-center gap-2.5">
+          <Link href="/" className="flex items-center gap-2 sm:gap-2.5">
             <LogoMark />
-            <span className="text-lg leading-tight">
+            <span className="text-base leading-tight sm:text-lg">
               {brandPrimary}
               <span className={`block text-xs opacity-70 tracking-wide ${secondaryFont}`}>{brandSecondary}</span>
             </span>
@@ -120,7 +120,7 @@ export function SiteHeader() {
           ))}
         </nav>
 
-        <div className="flex items-center gap-1.5">
+        <div className="flex items-center gap-1 sm:gap-1.5">
           <Link
             href="/search"
             aria-label={t("searchAria")}

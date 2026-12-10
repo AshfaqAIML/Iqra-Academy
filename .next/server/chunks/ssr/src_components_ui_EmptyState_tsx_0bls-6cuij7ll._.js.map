@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/components/ui/EmptyState.tsx"],"sourcesContent":["import type { ReactNode } from \"react\";\n\n/** Honest empty state — never fake data. */\nexport function EmptyState({\n  title,\n  body,\n  action,\n}: {\n  title: string;\n  body?: string;\n  action?: ReactNode;\n}) {\n  return (\n    <div className=\"grid place-items-center rounded-lg border border-dashed border-line bg-surface-alt/40 px-6 py-10 text-center\">\n      <span aria-hidden className=\"mb-3 grid size-12 place-items-center rounded-full bg-surface-alt text-2xl text-ink-muted\">\n        ✦\n      </span>\n      <p className=\"text-lg font-bold\">{title}</p>\n      {body && <p className=\"mt-1 max-w-md text-base text-ink-muted\">{body}</p>}\n      {action && <div className=\"mt-4\">{action}</div>}\n    </div>\n  );\n}\n"],"names":["EmptyState","title","body","action","className"],"mappings":"4BAGO,SAAoB,AAAXA,OACdC,CAAK,MACLC,CAAI,QACJC,CAAM,CAKP,EACC,MACE,CAAA,EAAA,EAAA,IAAA,EAAC,MAAA,CAAIC,UAAU,yHACb,CAAA,EAAA,EAAA,GAAA,EAAC,OAAA,CAAK,aAAW,CAAA,CAAA,EAACA,UAAU,oGAA2F,MAGvH,CAAA,EAAA,EAAA,GAAA,EAAC,IAAA,CAAEA,UAAU,6BAAqBH,IACjCC,GAAQ,CAAA,EAAA,EAAA,GAAA,EAAC,IAAA,CAAEE,UAAU,kDAA0CF,IAC/DC,GAAU,CAAA,EAAA,EAAA,GAAA,EAAC,MAAA,CAAIC,UAAU,gBAAQD,MAGxC"}},
+    {"offset": {"line": 0, "column": 605}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

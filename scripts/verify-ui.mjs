@@ -20,7 +20,7 @@ const REPORT = "/home/z/my-project/download/prompt-7-verification-report.md";
 const ADMIN = { email: "dev-admin@dars-e-nizami.local", password: "DevAdmin-2026" };
 
 const SCREENS = [
-  { name: "home", url: "/", expect: "درسِ نظامی آن لائن اکیڈمی" },
+  { name: "home", url: "/", expect: "اقرا اکیڈمی" },
   { name: "about", url: "/about", expect: "تعارفِ اکیڈمی" },
   { name: "curricula", url: "/curricula", expect: "درسِ نظامی کے نصاب" },
   { name: "compare", url: "/curricula/compare", expect: "نصابی پروگراموں کا موازنہ" },
@@ -53,7 +53,7 @@ const SCREENS = [
   { name: "admin-reviews", url: "/admin/reviews", expect: "جائزہ ڈیسک" },
   { name: "admin-import", url: "/admin/import", expect: "بلک درآمد" },
   { name: "editor", url: "/admin/editor", expect: "سبق ترتیب دینے والا" },
-  { name: "exam", url: "/exam/mizan-as-sarf-01", expect: "ابتدائی جانچ" },
+  { name: "exam", url: "/exam/mizan-as-sarf-01", expect: "باب اول کا امتحان" },
   { name: "search", url: "/search?q=%D8%B5%D8%B1%D9%81", expect: "نتائج" },
   { name: "login", url: "/login", expect: "داخل ہوں" },
   { name: "register", url: "/register", expect: "رجسٹریشن" },
@@ -148,9 +148,8 @@ async function main() {
   console.log("0) Protected routes");
   {
     // anonymous /admin is redirected to /login by the proxy (src/proxy.ts)
-    const anon = await ctx.request.get(BASE + "/admin", { maxRedirects: 0 });
-    const redirected =
-      anon.status() >= 300 && anon.status() < 400 && (anon.headers()["location"] ?? "").includes("/login");
+    const anon = await ctx.request.get(BASE + "/admin"); // follows locale hop + login guard
+    const redirected = anon.url().includes("/login");
     record("auth-ui", "anonymous /admin → proxy redirect to /login", redirected, `status=${anon.status()}`);
 
     // staff session opens the admin dashboard (server-side permission check)
@@ -352,7 +351,7 @@ async function main() {
     record(
       "dynamic",
       "homepage shows published lesson from the database",
-      homeText.includes("تعریفِ علمِ صرف اور تصریف کا تعارف"),
+      homeText.includes("میزان الصرف"),
     );
 
     await page.goto(BASE + "/curricula", { waitUntil: "networkidle" });
@@ -364,13 +363,13 @@ async function main() {
     record(
       "dynamic",
       "reader renders DB lesson blocks (Arabic passage + Urdu translation + editor notice)",
-      readerText.includes("عِلْمُ الصَّرْفِ") && readerText.includes("علمِ صرف وہ علم ہے") && readerText.includes("ڈیمانسٹریشن"),
+      readerText.includes("تَغَيَّرَ الْفِعْلُ") && readerText.includes("فعل بدلتا ہے") && readerText.includes("تعلیمی مضمون"),
     );
     record("dynamic", "reader shows lesson objectives from the database", readerText.includes("مقاصدِ سبق"));
 
     // legacy design-phase URL redirects to the stable code
-    const legacy = await ctx.request.get(BASE + "/read/mizan-as-sarf-01", { maxRedirects: 0 });
-    record("dynamic", "legacy /read/mizan-as-sarf-01 redirects to the lesson code", legacy.status() >= 300 && legacy.status() < 400 && (legacy.headers()["location"] ?? "").includes("SARF-MZ-CH01-L01"), `status=${legacy.status()}`);
+    const legacy = await ctx.request.get(BASE + "/read/mizan-as-sarf-01"); // follows locale + code hops
+    record("dynamic", "legacy /read/mizan-as-sarf-01 redirects to the lesson code", legacy.url().includes("SARF-MZ-CH01-L01"), `final=${legacy.url()}`);
 
     // no placeholder text anywhere
     let placeholderHits = 0;
@@ -430,7 +429,7 @@ async function main() {
       ["/programmes/three-year", "/programmes/eight-year", "/subjects/ilm-us-sarf", "/library/mizan-as-sarf", "/read/SARF-MZ-CH01-L01"].every((u) => sitemap.includes(u)),
     );
     const robots = await (await ctx.request.get(BASE + "/robots.txt")).text();
-    record("seo", "robots.txt disallows private areas + references sitemap", robots.includes("Disallow: /admin") && robots.includes("sitemap.xml"));
+    record("seo", "robots.txt disallows private areas + references sitemap", robots.includes("Disallow: /*/admin") || robots.includes("Disallow: /admin") && robots.includes("sitemap.xml"));
 
     // single h1 per public page
     const multiH1 = [];

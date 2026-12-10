@@ -1,0 +1,3 @@
+{
+  "/api/reader/[code]/route": "app/api/reader/[code]/route.js"
+}
