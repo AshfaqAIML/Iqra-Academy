@@ -85,11 +85,11 @@ full UI suite **298/298**, backend suite **114/114**.
 | Programmes | **5** | 3y, 5y, 7y, 8y, 15y — the 7y and 8y variants are genuinely independent |
 | Subjects | **22** | across all programme families |
 | Books (catalogue) | **50** | only works with certain/verifiable authorship — no edition claims |
-| Book chapters | **184** | with required-topic inventories (`requiredTopicsUr`) |
-| Curriculum versions | **11** | versioned curricula per programme (`CurriculumVersion`) |
-| Programme-specific coverage rows | **315** | `MappedChapter` — a chapter's role differs per programme variant |
-| Lessons | **63** | **63 PUBLISHED** · 0 planned |
-| Lesson content blocks | **1321** | 17 typed block types, 19-section lesson structure |
+| Book chapters | **192** | with required-topic inventories (`requiredTopicsUr`) |
+| Curriculum versions | **16** | versioned curricula per programme (`CurriculumVersion`) |
+| Programme-specific coverage rows | **371** | `MappedChapter` — a chapter's role differs per programme variant |
+| Lessons | **102** | **63 PUBLISHED** (Release 1) · **39 planned DRAFT** (Release 2 — نحوِ میر) |
+| Lesson content blocks | **1321** | 17 typed block types, 19-section lesson structure (Release 1) |
 | Arabic passages → Urdu translations | **84** | every passage paired, provenance-tracked |
 
 ![Release-1 lesson production status](docs/diagrams/release1-production-status.png)
@@ -286,7 +286,7 @@ Dependency discipline: nothing beyond this table without a recorded reason
 │   ├── scripts/                    # verify-*.mjs audit suites (P9–P12, Release 1)
 │   ├── messages/                   # ur.json, en.json (next-intl)
 │   └── DEPLOYMENT.md               # verified Vercel deployment guide
-├── docs/                           # 11 architecture documents + design references
+├── docs/                           # 12 architecture documents + design references
 ├── scripts/                        # pg-ctl.sh, recover-env.sh, verify-ui/api suites,
 │                                   #   docxgen/ document generators
 ├── pgenv/                          # embedded PostgreSQL runtime + data
@@ -335,9 +335,11 @@ refreshed, never duplicated or re-published.
 | Command (in `Dars-e-Nizami-Online-Academy/`) | Purpose |
 |---|---|
 | `npx tsx prisma/populate-release1-syllabus.ts` | Apply the verified Release-1 syllabus — chapters, topic inventories, planned DRAFT lessons, coverage rows, curriculum versions |
+| `npx tsx prisma/populate-release2-syllabus.ts` | Apply the verified Release-2 syllabus (نحوِ میر — Nahw Mir) — 8 chapters, 39 planned DRAFT lessons, 56 coverage rows |
 | `npx tsx prisma/produce-lessons-p12.ts` | Produce the Mizan al-Sarf lessons through the publication workflow (uses the shared engine) |
 | `npx tsx prisma/produce-release1-lessons.ts` | Produce the Arabic Foundations lesson batches through the publication workflow |
-| `node scripts/verify-release1-syllabus.mjs` | Audit the syllabus — structure, coverage, integrity |
+| `node scripts/verify-release1-syllabus.mjs` | Audit the Release-1 syllabus — structure, coverage, integrity |
+| `node scripts/verify-release2-syllabus.mjs` | Audit the Release-2 syllabus — 35 checks incl. 7y/8y coverage independence |
 | `node scripts/verify-release1-lessons.mjs` | Audit lessons — per-topic coverage, review records, passage/translation pairing |
 | `npm run build` | Full production build (615 static pages currently) |
 
@@ -385,6 +387,7 @@ that governs every development round. The load-bearing rules:
 | M6 | Reading experience — 19-section reader, provenance, study state | ✅ Implemented |
 | M7–M12 | Examinations, i18n (ur/en), lesson production engine, Release-1 syllabus & lessons, QA & launch audit | ✅ Implemented |
 | **Release 1** | Arabic Foundations (8 chapters, 42 lessons) + Mizan al-Sarf (5 verified chapters, 21 lessons) | ✅ **Complete — 63/63 lessons published (100%)** |
+| **Release 2** | نحوِ میر (Nahw Mir) — the first nahw primer, next in the verified classical sequence | 🔄 **In progress — verified syllabus populated** (8 chapters, 4 modules, 39 planned DRAFT lessons, 56 coverage rows); lesson production pending — see [RELEASE2_PLAN](./docs/RELEASE2_PLAN.md) |
 
 **M12 QA & launch audit — closed.** The 9-part Prompt-13 audit
 ([report](./download/prompt-13-launch-audit-report.md)) surfaced and closed:
@@ -399,11 +402,15 @@ findings, and re-ran everything on the final build: **full UI suite 298/298**.
 scholar review of the published religious content (a human step by design),
 and domain/HTTPS at deployment time.
 
-Current focus: **Release 1 lesson production is complete** — all 63 lessons
-across both textbooks (Arabic Foundations: 8 chapters, 42 lessons; Mizan
-al-Sarf: 5 chapters, 21 lessons) are published, audited and building at 100%.
-Next: academic review of linguistic content and Release 2 planning. See
-[docs/DEVELOPMENT_ROADMAP.md](./docs/DEVELOPMENT_ROADMAP.md).
+Current focus: **Release 1 is complete — all 63 lessons across both textbooks
+(Arabic Foundations: 8 chapters, 42 lessons; Mizan al-Sarf: 5 chapters, 21
+lessons) are published, audited and building at 100%. Release 2 (نحوِ میر)
+has begun**: the verified syllabus is populated and audited (35-section
+edition structure, 8 teaching chapters, 39 planned DRAFT lessons), and lesson
+production runs next through the same publication workflow. Also pending:
+academic review of linguistic content and scholar review of religious content.
+See [docs/DEVELOPMENT_ROADMAP.md](./docs/DEVELOPMENT_ROADMAP.md) and
+[docs/RELEASE2_PLAN.md](./docs/RELEASE2_PLAN.md).
 
 ---
 
@@ -421,6 +428,7 @@ Next: academic review of linguistic content and Release 2 planning. See
 | [MIGRATIONS_AND_BACKUPS](./docs/MIGRATIONS_AND_BACKUPS.md) | Migration policy and backup strategy |
 | [UI_UX_DESIGN_SYSTEM](./docs/UI_UX_DESIGN_SYSTEM.md) | Design system, three themes, RTL rules |
 | [ACADEMIC_INTEGRITY](./docs/ACADEMIC_INTEGRITY.md) | The 20-rule academic charter |
+| [RELEASE2_PLAN](./docs/RELEASE2_PLAN.md) | Release 2 — نحوِ میر scope, source verification, production batches |
 | [DEVELOPMENT_ROADMAP](./docs/DEVELOPMENT_ROADMAP.md) | Milestones M1–M12 and release plan |
 
 ## License
