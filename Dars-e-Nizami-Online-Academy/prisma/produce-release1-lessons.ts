@@ -28,6 +28,7 @@ import { RELEASE1_AF_CH8_LESSONS } from "./content/release1-af-lessons-ch8";
 import { RELEASE1_MIZAN_CH1_LESSONS } from "./content/release1-mizan-lessons-ch1";
 import { RELEASE1_MIZAN_CH3_LESSONS } from "./content/release1-mizan-lessons-ch3";
 import { RELEASE1_MIZAN_CH4_LESSONS } from "./content/release1-mizan-lessons-ch4";
+import { RELEASE1_MIZAN_CH5_LESSONS } from "./content/release1-mizan-lessons-ch5";
 
 const prisma = new PrismaClient({
   adapter: new PrismaPg({
@@ -145,6 +146,16 @@ async function main() {
     subjectSlug: "ilm-us-sarf",
     lessons: RELEASE1_MIZAN_CH4_LESSONS,
     moduleByChapter: { 4: 3 }, // MIZAN_MODULES: M3 = [CH4]
+    workflowLabel: "ریلیز-۱ سبق سازی (میزان الصرف)",
+  });
+
+  // میزان الصرف باب پنجم — تشعیب و منشعب (ماڈیول ۴: جداولی مشق)
+  console.log("12) میزان الصرف — باب پنجم: تشعیب و منشعب (4 lessons)");
+  await produceLessons(prisma, {
+    bookSlug: "mizan-as-sarf",
+    subjectSlug: "ilm-us-sarf",
+    lessons: RELEASE1_MIZAN_CH5_LESSONS,
+    moduleByChapter: { 5: 4 }, // MIZAN_MODULES: M4 = [CH5]
     workflowLabel: "ریلیز-۱ سبق سازی (میزان الصرف)",
   });
 
