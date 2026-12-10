@@ -77,19 +77,18 @@ publish), with Arabic teaching passages (تعلیمی متن) labelled as such,
 immediate Urdu translations, exercises with answer keys, and honest
 references. Proposed batches:
 
-| Batch | Chapters | Lessons | Est. blocks |
-|---|---|---|---|
-| R2-1 | باب ۱–۲ | 7 | ~120 |
-| R2-2 | باب ۳ | 7 | ~130 |
-| R2-3 | باب ۴ | 6 | ~120 |
-| R2-4 | باب ۵ | 5 | ~100 |
-| R2-5 | باب ۶ | 6 | ~120 |
-| R2-6 | باب ۷–۸ | 8 | ~150 |
+| Batch | Chapters | Lessons | Blocks | Status |
+|---|---|---|---|---|
+| R2-1 | باب ۱–۲ | 7 | 168 (actual) | ✅ **Produced & audited** — 24 blocks/lesson, `verify-release2-lessons.mjs` 11/11, CH1–CH2 full topic coverage |
+| R2-2 | باب ۳ | 7 | ~130 | pending |
+| R2-3 | باب ۴ | 6 | ~120 | pending |
+| R2-4 | باب ۵ | 5 | ~100 | pending |
+| R2-5 | باب ۶ | 6 | ~120 | pending |
+| R2-6 | باب ۷–۸ | 8 | ~150 | pending |
 
 Definition of done per batch: every lesson in the batch PUBLISHED with review
 records, per-topic coverage complete (coveredTopicsUr ⊇ chapter's
-requiredTopicsUr), passage/translation pairing 100%, `verify-release1-lessons.mjs`
-extended to the Nahw Mir book (or a parallel `verify-release2-lessons.mjs`)
+requiredTopicsUr), passage/translation pairing 100%, `verify-release2-lessons.mjs`
 green, and the full build green. **The Release-2 CurriculumVersion is activated
 only after all 39 lessons are published and the scholar-review requirement for
 religious content is met.**
