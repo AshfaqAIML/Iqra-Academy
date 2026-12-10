@@ -74,5 +74,16 @@ node scripts/verify-release1-lessons.mjs # topic coverage + workflow integrity
 npm run build                           # 615 static pages currently
 ```
 
-Historical per-milestone verification reports (UI and backend suites) are
-archived in [`../download/`](../download) as `prompt-*-verification-report.md`.
+Monorepo-level suites (run from the repo root; they start their own servers):
+
+```bash
+node scripts/verify-ui.mjs              # full UI suite — 298 checks
+node scripts/verify-api.mjs            # backend suite on a disposable DB — 114 checks
+node scripts/m12-targeted-ui-check.mjs  # launch-readiness checks — security headers,
+                                        #   360/375px overflow, source-validation card
+```
+
+**Final record (M12 close-out):** UI **298/298** · backend **114/114** ·
+targeted **11/11** · build **615/615 pages, exit 0**. Historical per-milestone
+verification reports (UI and backend suites) are archived in
+[`../download/`](../download) as `prompt-*-verification-report.md`.

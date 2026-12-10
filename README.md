@@ -77,7 +77,8 @@ platform, not a generic LMS.
 ## Product metrics
 
 All figures below are read live from the database (not marketing numbers), last
-verified with the current release build: **615 static pages, exit 0**.
+verified with the current release build: **615 static pages, build exit 0**,
+full UI suite **298/298**, backend suite **114/114**.
 
 | Area | Count | Notes |
 |---|---:|---|
@@ -266,6 +267,7 @@ placement, verified by test).
 | Validation | Zod at every boundary (shared schemas) |
 | Testing | Playwright UI suites + integration suite on a disposable test database |
 | Document pipeline | Node `docx`/ReportLab-based generators for Urdu syllabus documents and audit reports (`scripts/docxgen/`) |
+| Security headers | `next.config.ts` — `nosniff`, `Referrer-Policy`, `Permissions-Policy`, HSTS, CSP `frame-ancestors` (curl-verified) |
 
 Dependency discipline: nothing beyond this table without a recorded reason
 ([TECHNICAL_ARCHITECTURE.md](./docs/TECHNICAL_ARCHITECTURE.md) §2).
@@ -285,7 +287,8 @@ Dependency discipline: nothing beyond this table without a recorded reason
 │   ├── messages/                   # ur.json, en.json (next-intl)
 │   └── DEPLOYMENT.md               # verified Vercel deployment guide
 ├── docs/                           # 11 architecture documents + design references
-├── scripts/                        # pg-ctl.sh (embedded PostgreSQL), docxgen/
+├── scripts/                        # pg-ctl.sh, recover-env.sh, verify-ui/api suites,
+│                                   #   docxgen/ document generators
 ├── pgenv/                          # embedded PostgreSQL runtime + data
 ├── download/                       # delivery artifacts: syllabi, audit reports
 └── upload/                         # source materials (read-only inputs)
@@ -342,10 +345,16 @@ refreshed, never duplicated or re-published.
 
 | Suite | Scope |
 |---|---|
-| Playwright UI suites | RTL, responsive 360–1280 px, three themes, link crawl, SEO assertions, DB-content assertions — documented per milestone in `download/prompt-*-verification-report.md` |
-| Integration suite | 65+ checks on a disposable test database (`darsacademy_test`): migrations, auth, RBAC, rate limiting, publication state machine |
-| Release audits | `scripts/verify-prompt9..12.mjs`, `verify-i18n.mjs`, `verify-release1-*.mjs` — i18n completeness, lesson production integrity, topic coverage |
+| Full UI suite (`scripts/verify-ui.mjs`) | 298 checks — screens × 3 themes, responsive 360–1280 px, night/reading modes, exam flow, link crawl, SEO, DB-content assertions; reports to `download/prompt-7-verification-report.md` |
+| Backend suite (`scripts/verify-api.mjs`) | 114 checks on a disposable test database — migrations, auth, RBAC, rate limiting, publication state machine, search, assessment |
+| Targeted checks (`scripts/m12-targeted-ui-check.mjs`) | 11 launch-readiness checks — security headers, zero overflow at 360/375 px, source-validation card, robots |
+| Release audits | `verify-prompt9..12.mjs`, `verify-i18n.mjs`, `verify-release1-*.mjs` — i18n completeness, lesson production integrity, topic coverage |
 | Document pipeline checks | `scripts/check-final-docs.py`, `check-syllabus-pages.py` — generated Urdu documents match database state |
+
+**Final record (M12 close-out):** full UI suite **298/298**, backend suite
+**114/114**, targeted checks **11/11**, production build **615/615 pages, exit 0**
+— all on the same release build. Per-milestone history is archived in
+`download/prompt-*-verification-report.md`.
 
 ## Academic integrity framework
 
@@ -374,9 +383,21 @@ that governs every development round. The load-bearing rules:
 | M4 | Curriculum structures — 5 programmes, 173 subject mappings, 7y/8y independence | ✅ Implemented |
 | M5 | Academic administration & content CMS — 12 admin screens | ✅ Implemented |
 | M6 | Reading experience — 19-section reader, provenance, study state | ✅ Implemented |
-| M7–M12 | Examinations, i18n (ur/en), lesson production engine, Release-1 syllabus & lessons | ✅ Implemented |
-| **Release 1** | Arabic Foundations (8 chapters, 42 lessons) + Mizan al-Sarf (5 verified chapters, 21 lessons) | ✅ **Complete — 63/63 lessons published (100%)**
-✅ **M12 QA & launch audit executed** — 9-part Prompt-13 audit with remediation: manufactured citationsVerified on 126 review records corrected (no fake approval), mobile header overflow fixed (74 UI failures → 6/6 clean), 3 thin lessons upgraded, backend regression 114/114. Report: `download/prompt-13-launch-audit-report.md`. Follow-up: security headers configured + verified, ESLint fully clean, mobile header wrap fix, full UI-suite re-run green. Remaining: scholar review post-launch, domain/HTTPS at deploy. |
+| M7–M12 | Examinations, i18n (ur/en), lesson production engine, Release-1 syllabus & lessons, QA & launch audit | ✅ Implemented |
+| **Release 1** | Arabic Foundations (8 chapters, 42 lessons) + Mizan al-Sarf (5 verified chapters, 21 lessons) | ✅ **Complete — 63/63 lessons published (100%)** |
+
+**M12 QA & launch audit — closed.** The 9-part Prompt-13 audit
+([report](./download/prompt-13-launch-audit-report.md)) surfaced and closed:
+manufactured `citationsVerified` flags on 126 review records (corrected to
+honest `false` — no fake approvals), a mobile header overflow defect
+(74 UI failures → zero), three thin lessons upgraded to full textbook units,
+and a backend regression fixed (**114/114**). The follow-up round then
+configured and curl-verified the security headers, cleaned ESLint to zero
+findings, and re-ran everything on the final build: **full UI suite 298/298**.
+
+**Remaining before public go-live** (neither blocks the codebase): qualified
+scholar review of the published religious content (a human step by design),
+and domain/HTTPS at deployment time.
 
 Current focus: **Release 1 lesson production is complete** — all 63 lessons
 across both textbooks (Arabic Foundations: 8 chapters, 42 lessons; Mizan
@@ -391,6 +412,7 @@ Next: academic review of linguistic content and Release 2 planning. See
 | Document | Contents |
 |---|---|
 | [PROJECT_OVERVIEW](./docs/PROJECT_OVERVIEW.md) | Product vision and scope |
+| [PRODUCT_REQUIREMENTS](./docs/PRODUCT_REQUIREMENTS.md) | Product requirements |
 | [TECHNICAL_ARCHITECTURE](./docs/TECHNICAL_ARCHITECTURE.md) | Stack decisions and dependency discipline |
 | [DATABASE_ARCHITECTURE](./docs/DATABASE_ARCHITECTURE.md) | Data layer design |
 | [BACKEND_SCHEMA](./docs/BACKEND_SCHEMA.md) | 64-model schema documentation |
