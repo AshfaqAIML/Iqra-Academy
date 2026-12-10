@@ -81,7 +81,7 @@ references. Proposed batches:
 |---|---|---|---|---|
 | R2-1 | باب ۱–۲ | 7 | 168 (actual) | ✅ **Produced & audited** — 24 blocks/lesson, full topic coverage CH1–CH2 |
 | R2-2 | باب ۳ | 7 | 168 (actual) | ✅ **Produced & audited** — 24 blocks/lesson, CH3 full topic coverage, build 643/643 |
-| R2-3 | باب ۴ | 6 | ~120 | pending |
+| R2-3 | باب ۴ | 6 | 144 (actual) | ✅ **Produced & audited** — actual matn text quoted (usul.ai digitization); CH4 full topic coverage; ch3 L05/L06 refreshed to the matn's own lists |
 | R2-4 | باب ۵ | 5 | ~100 | pending |
 | R2-5 | باب ۶ | 6 | ~120 | pending |
 | R2-6 | باب ۷–۸ | 8 | ~150 | pending |

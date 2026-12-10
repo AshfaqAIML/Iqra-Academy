@@ -1,15 +1,18 @@
 /**
- * Release 2 — lesson production run, batch R2-2 (باب ۳ of نحوِ میر).
+ * Release 2 — lesson production run, batch R2-3 (باب ۴ of نحوِ میر).
  *
- * Produces the 7 Nahw Mir lessons of chapter 3 through the real publication
- * workflow (shared Prompt-12 engine: reviews + approvals + versioning) — same
- * as every production batch since Prompt 12. Batches R2-1 (chapters 1–2)
- * ran earlier from this same script; the engine is idempotent, so switching
- * the lesson list is safe.
+ * Produces the 6 Nahw Mir lessons of chapter 4 (اسم متمکن کی سولہ اقسام +
+ * اعرابِ مضارع) through the real publication workflow (shared Prompt-12
+ * engine). Batches R2-1/R2-2 ran earlier from this same script; the engine is
+ * idempotent, so switching the lesson list is safe.
  *
- * Integrity: Arabic passages are academy-authored pedagogical sentences
- * (تعلیمی متن), never claimed as quotations from the matn; citation
- * verification stays honestly PENDING on every lesson.
+ * Integrity upgrade for this batch: Arabic passages are the ACTUAL matn text
+ * from the usul.ai digitization (Maktabat al-Faisal ed. 1408 AH) — quoted
+ * by section title, never by Bushra-edition page numbers (different
+ * edition). Explanations/tables/exercises remain academy-authored. The same
+ * refresh was applied to ch3 L05/L06 (their passages now carry the matn's
+ * own seven-type معرفہ and four علاماتِ تانیث lists). See
+ * docs/RELEASE2_MATN_NOTES.md.
  *
  * Idempotent: safe to re-run (upserts by code; re-runs only refresh content).
  *
@@ -20,14 +23,13 @@ import { PrismaClient } from "../src/generated/prisma/client";
 import { PrismaPg } from "@prisma/adapter-pg";
 import { NAHW_MIR_CHAPTERS } from "./content/release2-nahw-mir-syllabus";
 import {
-  ch3L01,
-  ch3L02,
-  ch3L03,
-  ch3L04,
-  ch3L05,
-  ch3L06,
-  ch3L07,
-} from "./content/release2-nahw-lessons-ch3";
+  ch4L01,
+  ch4L02,
+  ch4L03,
+  ch4L04,
+  ch4L05,
+  ch4L06,
+} from "./content/release2-nahw-lessons-ch4";
 import { produceLessons } from "./lesson-production";
 
 const prisma = new PrismaClient({
@@ -37,7 +39,7 @@ const prisma = new PrismaClient({
 });
 
 async function main() {
-  console.log("Release 2 — lesson production run (batch R2-2: نحوِ میر، باب ۳)");
+  console.log("Release 2 — lesson production run (batch R2-3: نحوِ میر، باب ۴)");
 
   const nahwMir = await prisma.book.findUnique({ where: { slug: "nahw-mir" } });
   if (!nahwMir) throw new Error("nahw-mir missing — run populate-release2-syllabus first");
@@ -60,13 +62,13 @@ async function main() {
   console.log("   verified nahw-mir topic inventories written (8 chapters, Release-2 syllabus)");
 
   /* ---------- 2. produce the batch through the shared workflow ---------- */
-  console.log("2) R2-2 lessons — produced through the publication workflow (shared engine)");
+  console.log("2) R2-3 lessons — produced through the publication workflow (shared engine)");
   await produceLessons(prisma, {
     bookSlug: "nahw-mir",
     subjectSlug: "ilm-un-nahw",
-    lessons: [ch3L01, ch3L02, ch3L03, ch3L04, ch3L05, ch3L06, ch3L07],
-    moduleByChapter: { 3: 2 }, // chapter 3 sits in syllabus module 2 (اسم کی تقسیمات)
-    workflowLabel: "ریلیز-۲ سبق سازی — بیچ R2-2",
+    lessons: [ch4L01, ch4L02, ch4L03, ch4L04, ch4L05, ch4L06],
+    moduleByChapter: { 4: 2 }, // chapter 4 sits in syllabus module 2 (اسم کی تقسیمات)
+    workflowLabel: "ریلیز-۲ سبق سازی — بیچ R2-3",
   });
 
   const nahwLessons = await prisma.lesson.count({
@@ -74,7 +76,7 @@ async function main() {
   });
   const total = await prisma.lesson.count({ where: { publicationStatus: "PUBLISHED" } });
   console.log(`   nahw-mir published: ${nahwLessons} (planned 39) — platform total published: ${total}`);
-  console.log("Release 2 production run (batch R2-2) complete.");
+  console.log("Release 2 production run (batch R2-3) complete.");
 }
 
 main()
