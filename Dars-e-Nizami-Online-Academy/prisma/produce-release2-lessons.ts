@@ -1,9 +1,11 @@
 /**
- * Release 2 — lesson production run, batch R2-1 (باب ۱–۲ of نحوِ میر).
+ * Release 2 — lesson production run, batch R2-2 (باب ۳ of نحوِ میر).
  *
- * Produces the 7 Nahw Mir lessons of chapters 1–2 THROUGH the real
- * publication workflow (shared Prompt-12 engine: reviews + approvals +
- * versioning) — same as every production batch since Prompt 12.
+ * Produces the 7 Nahw Mir lessons of chapter 3 through the real publication
+ * workflow (shared Prompt-12 engine: reviews + approvals + versioning) — same
+ * as every production batch since Prompt 12. Batches R2-1 (chapters 1–2)
+ * ran earlier from this same script; the engine is idempotent, so switching
+ * the lesson list is safe.
  *
  * Integrity: Arabic passages are academy-authored pedagogical sentences
  * (تعلیمی متن), never claimed as quotations from the matn; citation
@@ -17,8 +19,15 @@ import "dotenv/config";
 import { PrismaClient } from "../src/generated/prisma/client";
 import { PrismaPg } from "@prisma/adapter-pg";
 import { NAHW_MIR_CHAPTERS } from "./content/release2-nahw-mir-syllabus";
-import { ch1L01, ch1L02, ch1L03, ch1L04 } from "./content/release2-nahw-lessons-ch1";
-import { ch2L01, ch2L02, ch2L03 } from "./content/release2-nahw-lessons-ch2";
+import {
+  ch3L01,
+  ch3L02,
+  ch3L03,
+  ch3L04,
+  ch3L05,
+  ch3L06,
+  ch3L07,
+} from "./content/release2-nahw-lessons-ch3";
 import { produceLessons } from "./lesson-production";
 
 const prisma = new PrismaClient({
@@ -28,7 +37,7 @@ const prisma = new PrismaClient({
 });
 
 async function main() {
-  console.log("Release 2 — lesson production run (batch R2-1: نحوِ میر، باب ۱–۲)");
+  console.log("Release 2 — lesson production run (batch R2-2: نحوِ میر، باب ۳)");
 
   const nahwMir = await prisma.book.findUnique({ where: { slug: "nahw-mir" } });
   if (!nahwMir) throw new Error("nahw-mir missing — run populate-release2-syllabus first");
@@ -51,13 +60,13 @@ async function main() {
   console.log("   verified nahw-mir topic inventories written (8 chapters, Release-2 syllabus)");
 
   /* ---------- 2. produce the batch through the shared workflow ---------- */
-  console.log("2) R2-1 lessons — produced through the publication workflow (shared engine)");
+  console.log("2) R2-2 lessons — produced through the publication workflow (shared engine)");
   await produceLessons(prisma, {
     bookSlug: "nahw-mir",
     subjectSlug: "ilm-un-nahw",
-    lessons: [ch1L01, ch1L02, ch1L03, ch1L04, ch2L01, ch2L02, ch2L03],
-    moduleByChapter: { 1: 1, 2: 1 }, // both chapters sit in syllabus module 1 (مبانیِ نحو)
-    workflowLabel: "ریلیز-۲ سبق سازی — بیچ R2-1",
+    lessons: [ch3L01, ch3L02, ch3L03, ch3L04, ch3L05, ch3L06, ch3L07],
+    moduleByChapter: { 3: 2 }, // chapter 3 sits in syllabus module 2 (اسم کی تقسیمات)
+    workflowLabel: "ریلیز-۲ سبق سازی — بیچ R2-2",
   });
 
   const nahwLessons = await prisma.lesson.count({
@@ -65,7 +74,7 @@ async function main() {
   });
   const total = await prisma.lesson.count({ where: { publicationStatus: "PUBLISHED" } });
   console.log(`   nahw-mir published: ${nahwLessons} (planned 39) — platform total published: ${total}`);
-  console.log("Release 2 production run (batch R2-1) complete.");
+  console.log("Release 2 production run (batch R2-2) complete.");
 }
 
 main()

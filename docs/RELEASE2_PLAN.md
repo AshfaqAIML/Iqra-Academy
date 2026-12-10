@@ -79,8 +79,8 @@ references. Proposed batches:
 
 | Batch | Chapters | Lessons | Blocks | Status |
 |---|---|---|---|---|
-| R2-1 | باب ۱–۲ | 7 | 168 (actual) | ✅ **Produced & audited** — 24 blocks/lesson, `verify-release2-lessons.mjs` 11/11, CH1–CH2 full topic coverage |
-| R2-2 | باب ۳ | 7 | ~130 | pending |
+| R2-1 | باب ۱–۲ | 7 | 168 (actual) | ✅ **Produced & audited** — 24 blocks/lesson, full topic coverage CH1–CH2 |
+| R2-2 | باب ۳ | 7 | 168 (actual) | ✅ **Produced & audited** — 24 blocks/lesson, CH3 full topic coverage, build 643/643 |
 | R2-3 | باب ۴ | 6 | ~120 | pending |
 | R2-4 | باب ۵ | 5 | ~100 | pending |
 | R2-5 | باب ۶ | 6 | ~120 | pending |
