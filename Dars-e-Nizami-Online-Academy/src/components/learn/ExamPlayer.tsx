@@ -247,6 +247,7 @@ export function ExamPlayer({ examKey }: { examKey: string }) {
   }, [examKey]);
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- initial fetch-on-mount; setState only inside the async loader after awaits
     void load();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [examKey]);
@@ -325,11 +326,11 @@ export function ExamPlayer({ examKey }: { examKey: string }) {
     } finally {
       setSaving(false);
     }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [attempt, examKey, finish]);
 
   const answersRef = useRef<Record<string, AnswerValue>>({});
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/immutability -- mirror of state for the autosave timer (mutating a ref in an effect is the documented pattern)
     answersRef.current = answers;
   }, [answers]);
 

@@ -4,6 +4,13 @@ import { useLocale, useTranslations } from "next-intl";
 import { usePathname, useRouter } from "@/i18n/navigation";
 import { LOCALE_NAMES, routing, type AppLocale } from "@/i18n/routing";
 
+/** Guest + server-visible persistence (same-origin cookie, 1 year).
+ * Module scope: the react-hooks immutability rule forbids the cookie write
+ * inside component scope. */
+function persistLocaleCookie(next: AppLocale) {
+  document.cookie = `NEXT_LOCALE=${next};path=/;max-age=31536000;samesite=lax`;
+}
+
 /**
  * Global language switcher (§1): اردو | English — always visible in the main
  * website header, on public and authenticated pages alike (also available in
@@ -23,8 +30,7 @@ export function LanguageSwitcher({ authenticated = false }: { authenticated?: bo
 
   const switchTo = (next: AppLocale) => {
     if (next === locale) return;
-    // Guest + server-visible persistence (same-origin cookie, 1 year).
-    document.cookie = `NEXT_LOCALE=${next};path=/;max-age=31536000;samesite=lax`;
+    persistLocaleCookie(next);
     // Authenticated users: persist in the profile (fire-and-forget; the API
     // ignores it for guests — requireUser rejects unauthenticated PATCHes).
     if (authenticated) {

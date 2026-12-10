@@ -19,12 +19,12 @@ mkdir -p pgenv/data/pg_notify pgenv/data/pg_stat pgenv/data/pg_stat_tmp \
   pgenv/data/pg_dynshmem pgenv/data/pg_subtrans \
   pgenv/data/pg_logical/snapshots pgenv/data/pg_logical/mappings \
   pgenv/data/pg_wal/archive_status
-rm -f pgenv/data/postmaster.pid  # stale after an unclean recycle
 
 echo "== 3) start postgres =="
 if bash scripts/pg-ctl.sh sql darsacademy 'SELECT 1' >/dev/null 2>&1; then
   echo "already up"
 else
+  rm -f pgenv/data/postmaster.pid  # stale only — a live pidfile would kill the running server
   bash scripts/pg-ctl.sh start || { echo "pg start FAILED — see pgenv/postgres.log"; exit 1; }
   sleep 3
   bash scripts/pg-ctl.sh sql darsacademy 'SELECT 1' >/dev/null 2>&1 || { echo "pg not reachable"; exit 1; }

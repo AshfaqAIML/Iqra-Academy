@@ -940,6 +940,15 @@ async function main() {
     const questionId = q.json?.data?.question?.id;
     record("assessment", "question created with options + answer key", q.status === 201 && Boolean(questionId));
 
+    // M12 fix: the exam-configuration API only assembles APPROVED questions
+    // (unreviewed material is never treated as complete — project rule 19),
+    // so approve the freshly created question first.
+    const approve = await api("PATCH", "/api/admin/exams/questions", {
+      cookie: adminCookie,
+      body: { questionId, reviewStatus: "APPROVED", noteUr: "آڈٹ جانچ — سوال تصدیق شدہ" },
+    });
+    record("assessment", "question approved for assembly", approve.status === 200);
+
     const exam = await api("PUT", "/api/admin/exams", {
       cookie: adminCookie,
       body: {
@@ -963,13 +972,14 @@ async function main() {
 
     const start = await api("POST", `/api/exams/${examId}`, { cookie: cookieA });
     const attempt = start.json?.data?.attempt;
-    record("assessment", "attempt started, questions without answer key", start.status === 201 && attempt?.questions?.[0]?.options?.length === 2 && !("key" in (attempt?.questions?.[0] ?? {})));
+    record("assessment", "attempt started, questions without answer key", start.status === 201 && attempt?.answers?.[0]?.safeQuestion?.options?.length === 2 && !("key" in (attempt?.answers?.[0] ?? {})) && !(attempt?.answers?.[0]?.safeQuestion?.options ?? []).some((o) => "isCorrect" in o));
 
     const submit = await api("PUT", `/api/exams/${examId}`, {
       cookie: cookieA,
       body: { answers: [{ questionId, answer: { index: 0 } }] },
     });
-    record("assessment", "auto-graded submission: 1/1, passed", submit.status === 200 && submit.json?.data?.autoScore === 1 && submit.json?.data?.passed === true, JSON.stringify(submit.json?.data ?? {}));
+    // the question carries 2 marks → full submission scores 2/2
+    record("assessment", "auto-graded submission: 2/2, passed", submit.status === 200 && submit.json?.data?.result?.score === 2 && submit.json?.data?.result?.passed === true, JSON.stringify(submit.json?.data ?? {}));
 
     const again = await api("POST", `/api/exams/${examId}`, { cookie: cookieA });
     record("assessment", "second attempt allowed (new attempt number)", again.status === 201 && again.json?.data?.attempt?.attemptNumber === 2);
@@ -977,7 +987,7 @@ async function main() {
       cookie: cookieA,
       body: { answers: [{ questionId, answer: { index: 1 } }] },
     });
-    record("assessment", "wrong answer graded 0, not passed", submit2.json?.data?.autoScore === 0 && submit2.json?.data?.passed === false);
+    record("assessment", "wrong answer graded 0, not passed", submit2.json?.data?.result?.score === 0 && submit2.json?.data?.result?.passed === false);
   }
 
   /* ---------- 10. student privacy ---------- */
@@ -1064,14 +1074,15 @@ async function main() {
   /* ---------- 13. search with normalisation ---------- */
   console.log("13) Search");
   {
+    const groupOf = (r, type) => (r.json?.data?.groups ?? []).find((g) => g.type === type)?.items ?? [];
     const withDiacritics = await api("GET", `/api/search?q=${encodeURIComponent("كِتَابُ الصَّرْفِ")}`);
-    record("search", "diacritics-stripped Arabic query finds the book", withDiacritics.status === 200 && withDiacritics.json?.data?.results?.books?.some((b) => b.slug === "kitab-un-sarf-test"));
+    record("search", "diacritics-stripped Arabic query finds the book", withDiacritics.status === 200 && groupOf(withDiacritics, "book").some((b) => b.href === "/library/kitab-un-sarf-test"));
 
     const urdu = await api("GET", `/api/search?q=${encodeURIComponent("کتاب الصرف")}`);
-    record("search", "Urdu query matches Arabic title variants", urdu.json?.data?.results?.books?.length > 0);
+    record("search", "Urdu query matches Arabic title variants", groupOf(urdu, "book").length > 0);
 
     const lessonHit = await api("GET", `/api/search?q=${encodeURIComponent("تعریفِ علمِ صرف")}`);
-    record("search", "published lesson searchable", lessonHit.json?.data?.results?.lessons?.some((l) => l.code === "SARF-TEST-01"));
+    record("search", "published lesson searchable", groupOf(lessonHit, "lesson").some((l) => l.href === `/read/SARF-TEST-01`));
   }
 
   /* ---------- 14. logout ---------- */

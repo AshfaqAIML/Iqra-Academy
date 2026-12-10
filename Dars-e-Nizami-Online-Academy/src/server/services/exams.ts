@@ -200,7 +200,7 @@ export async function startAttempt(userId: string, examinationKey: string) {
     })) + 1;
 
   // Randomised examination (§4): per-attempt question order snapshot.
-  let ordered = [...usable];
+  const ordered = [...usable];
   if (exam.shuffleQuestions) {
     for (let i = ordered.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));

@@ -91,7 +91,7 @@ export function SiteHeader() {
 
   return (
     <header className="site-header sticky top-0 z-40 border-b border-line/40 bg-primary-deep text-header-ink shadow-raised">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-2 px-3 sm:gap-3 sm:px-4">
+      <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2 px-3 py-2 sm:h-16 sm:gap-3 sm:px-4 sm:py-0">
         <div className="flex items-center gap-2 sm:gap-3">
           <button
             type="button"

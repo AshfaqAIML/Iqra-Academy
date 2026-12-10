@@ -70,13 +70,13 @@ Database: **real embedded PostgreSQL 19** (disposable test DB `darsacademy_test`
 | ✅ | global book created once | — |
 | ✅ | 3 canonical chapters on the shared book | — |
 | ✅ | translation without its Arabic block → 400 | — |
-| ✅ | lesson created with paired Arabic+translation blocks | 201 {"ok":true,"data":{"lesson":{"id":"cmxh0rj6y002tusm9zrqn2ktk","uniqueLessonCode":"SARF-TEST-01","bookId":"cmxh0riqq001fusm9ltvmwbqw","chapterId":null,"moduleId":null,"subjectId":"cmxh0rh6f0039txm972d350l0","orderIndex":1,"titleUr":"تعریفِ علمِ صرف — ٹیسٹ","est |
+| ✅ | lesson created with paired Arabic+translation blocks | 201 {"ok":true,"data":{"lesson":{"id":"cmxh5sle3002tx8nfk8t1u47k","uniqueLessonCode":"SARF-TEST-01","bookId":"cmxh5skto001fx8nfk58lfvzw","chapterId":null,"moduleId":null,"subjectId":"cmxh5siou0039w8nfzeo0qaic","orderIndex":1,"titleUr":"تعریفِ علمِ صرف — ٹیسٹ","est |
 
 ## shared-book
 
 | نتیجہ | Check | Detail |
 |---|---|---|
-| ✅ | same book mapped to both programmes — no duplication, own chapters (3 vs 2) | bookId=vmwbqw, ch7=3, ch8=2 |
+| ✅ | same book mapped to both programmes — no duplication, own chapters (3 vs 2) | bookId=8lfvzw, ch7=3, ch8=2 |
 | ✅ | chapters from another book → 400 | — |
 
 ## curriculum-mgmt
@@ -157,11 +157,11 @@ Database: **real embedded PostgreSQL 19** (disposable test DB `darsacademy_test`
 | ✅ | highlight + bookmark on the same block both persist | — |
 | ✅ | block-anchored private note persisted | — |
 | ✅ | invalid sectionKey → 400 | — |
-| ✅ | NARRATORS block with sectionKey accepted | 201 {"ok":true,"data":{"lesson":{"id":"cmxh0rji3003uusm94ck746lw","uniqueLessonCode":"HDT-TEST-01","bookId":"cmxh0riqq001fusm9ltvmwbqw","chapterId":null,"moduleId":null,"subjectId":"cmxh0rh6f0039txm972d35 |
-| ✅ | 220-block long lesson created | 201 {"ok":true,"data":{"lesson":{"id":"cmxh0rjij003yusm9jq0b6ncx","uniqueLessonCode":"SARF-TEST-LNG-0RJIC","bookId":"cmxh0riqq001fusm9ltvmwbqw","chapterId":null,"moduleId":null,"subjectId":"cmxh0rh6f0039t |
+| ✅ | NARRATORS block with sectionKey accepted | 201 {"ok":true,"data":{"lesson":{"id":"cmxh5sm6z003ux8nfm8r3627x","uniqueLessonCode":"HDT-TEST-01","bookId":"cmxh5skto001fx8nfk58lfvzw","chapterId":null,"moduleId":null,"subjectId":"cmxh5siou0039w8nfzeo0q |
+| ✅ | 220-block long lesson created | 201 {"ok":true,"data":{"lesson":{"id":"cmxh5sm7i003yx8nfyb8kxzav","uniqueLessonCode":"SARF-TEST-LNG-5SM79","bookId":"cmxh5skto001fx8nfk58lfvzw","chapterId":null,"moduleId":null,"subjectId":"cmxh5siou0039w |
 | ✅ | long lesson published through dual review | — |
-| ✅ | 220-block lesson page renders in 414ms (§9) with numbering + chunks note | 414ms status=200 len=427158 hasفقرہ=true |
-| ✅ | book progress endpoint: completed lessons + total + last lesson | 200 {"book":{"id":"cmxh0riqq001fusm9ltvmwbqw"},"completedCodes":["SARF-TEST-01"],"total":2,"lastLessonCode":"SARF-TEST-01","lastLessonTitleUr":"تعریفِ علمِ صرف — ٹی |
+| ✅ | 220-block lesson page renders in 167ms (§9) with numbering + chunks note | 167ms status=200 len=427558 hasفقرہ=true |
+| ✅ | book progress endpoint: completed lessons + total + last lesson | 200 {"book":{"id":"cmxh5skto001fx8nfk58lfvzw"},"completedCodes":["SARF-TEST-01"],"total":2,"lastLessonCode":"SARF-TEST-01","lastLessonTitleUr":"تعریفِ علمِ صرف — ٹی |
 
 ## assessment
 
@@ -171,7 +171,7 @@ Database: **real embedded PostgreSQL 19** (disposable test DB `darsacademy_test`
 | ✅ | question approved for assembly | — |
 | ✅ | examination configured (ACTIVE) | — |
 | ✅ | attempt started, questions without answer key | — |
-| ✅ | auto-graded submission: 2/2, passed | {"result":{"status":"GRADED","score":2,"passed":true,"totalPossible":2},"detail":{"id":"cmxh0rk4n00ggusm9vu9raxvr","attemptNumber":1,"status":"GRADED","score":2,"passed":true,"totalMarks":2,"passingScore":1,"submittedAt":"2026-12-10T03:50:38.018Z","perQuestion":[{"answerId":"cmxh0rk4n00ghusm9s5tb159p","questionId":"cmxh0rk3200g8usm9vvkiago9","type":"MCQ","bodyUr":"«ضَرَبَ» کس قسم کا فعل ہے؟","bodyAr":null,"learningObjectiveUr":null,"marks":2,"studentAnswer":{"index":0},"options":[{"orderIndex":1,"optionTextUr":"فعل ماضی","optionTextAr":null,"matchingKey":null},{"orderIndex":2,"optionTextUr":"فعل مضارع","optionTextAr":null,"matchingKey":null}],"autoScore":2,"teacherScore":null,"teacherFeedbackUr":null,"correctAnswer":{"index":0},"explanationUr":"گزرا ہوا کام — ماضی۔","gradingMode":"AUTO"}]}} |
+| ✅ | auto-graded submission: 2/2, passed | {"result":{"status":"GRADED","score":2,"passed":true,"totalPossible":2},"detail":{"id":"cmxh5smta00ggx8nflnz8hi14","attemptNumber":1,"status":"GRADED","score":2,"passed":true,"totalMarks":2,"passingScore":1,"submittedAt":"2026-12-10T06:11:26.229Z","perQuestion":[{"answerId":"cmxh5smtb00ghx8nfetm81mh8","questionId":"cmxh5smrl00g8x8nfe33o3ars","type":"MCQ","bodyUr":"«ضَرَبَ» کس قسم کا فعل ہے؟","bodyAr":null,"learningObjectiveUr":null,"marks":2,"studentAnswer":{"index":0},"options":[{"orderIndex":1,"optionTextUr":"فعل ماضی","optionTextAr":null,"matchingKey":null},{"orderIndex":2,"optionTextUr":"فعل مضارع","optionTextAr":null,"matchingKey":null}],"autoScore":2,"teacherScore":null,"teacherFeedbackUr":null,"correctAnswer":{"index":0},"explanationUr":"گزرا ہوا کام — ماضی۔","gradingMode":"AUTO"}]}} |
 | ✅ | second attempt allowed (new attempt number) | — |
 | ✅ | wrong answer graded 0, not passed | — |
 

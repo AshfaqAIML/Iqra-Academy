@@ -179,6 +179,7 @@ export function VideoManager({
   }, []);
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- initial fetch-on-mount; setState only inside the async loaders after awaits
     void loadVideos(1);
     void loadPlaylists();
   }, [loadVideos, loadPlaylists]);

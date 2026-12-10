@@ -34,12 +34,12 @@ for (const url of ["/", "/curricula", "/library/mizan-as-sarf"]) {
 
 // 2. programme source-validation card (stray-version fix)
 const page = await browser.newPage();
-await page.goto(BASE + "/programmes/three-year", { waitUntil: "networkidle" });
+await page.goto(BASE + "/ur/programmes/three-year", { waitUntil: "networkidle" });
 const pText = await page.evaluate(() => document.body.innerText);
 check("source validation card renders (نصاب کا ماخذ و تصدیق)", pText.includes("نصاب کا ماخذ و تصدیق"));
 
 // 3. security headers on the running production server
-const res = await page.request.get(BASE + "/");
+const res = await page.request.get(BASE + "/ur");
 const h = res.headers();
 check("X-Frame-Options / frame-ancestors present", Boolean(h["x-frame-options"] || (h["content-security-policy"] ?? "").includes("frame-ancestors")));
 check("X-Content-Type-Options: nosniff", h["x-content-type-options"] === "nosniff");

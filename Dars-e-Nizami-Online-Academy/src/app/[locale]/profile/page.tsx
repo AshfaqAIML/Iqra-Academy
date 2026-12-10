@@ -36,7 +36,7 @@ async function Profile({ locale }: { locale: AppLocale }) {
     }),
   ]);
 
-  const [t, tCommon] = await Promise.all([
+  const [t] = await Promise.all([
     getTranslations({ locale, namespace: "profile" }),
     getTranslations({ locale, namespace: "common" }),
   ]);

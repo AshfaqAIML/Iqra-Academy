@@ -89042,3 +89042,1495 @@
 2026-12-10 04:56:13.691 UTC [7297] WARNING:  page is not marked all-visible but visibility map bit is set
 2026-12-10 04:56:13.691 UTC [7297] CONTEXT:  relation "ReviewComment", page 8
 2026-12-10 05:00:40.226 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:01:30.432 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59D758
+2026-12-10 05:01:30.432 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:30.432 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59D758
+2026-12-10 05:01:30.432 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:31.432 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:01:31.433 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59D778
+2026-12-10 05:01:31.433 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:31.433 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59D778
+2026-12-10 05:01:31.433 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:31.433 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:01:31.433 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:01:32.433 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:01:32.434 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59D798
+2026-12-10 05:01:32.434 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:32.434 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59D798
+2026-12-10 05:01:32.434 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:32.434 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:01:32.434 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:01:33.434 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:01:33.435 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59D7B8
+2026-12-10 05:01:33.435 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:33.435 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59D7B8
+2026-12-10 05:01:33.435 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:33.435 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:01:33.435 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:01:34.435 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:01:34.435 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59D7D8
+2026-12-10 05:01:34.435 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:34.435 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59D7D8
+2026-12-10 05:01:34.435 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:34.435 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:01:34.435 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:01:35.436 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:01:35.436 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59D7F8
+2026-12-10 05:01:35.436 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:35.436 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59D7F8
+2026-12-10 05:01:35.436 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:35.436 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:01:35.436 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:01:36.436 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:01:36.437 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59D818
+2026-12-10 05:01:36.437 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:36.437 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59D818
+2026-12-10 05:01:36.437 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:36.437 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:01:36.437 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:01:37.437 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:01:37.438 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59D838
+2026-12-10 05:01:37.438 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:37.438 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59D838
+2026-12-10 05:01:37.438 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:37.438 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:01:37.438 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:01:38.438 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:01:38.439 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59D858
+2026-12-10 05:01:38.439 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:38.439 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59D858
+2026-12-10 05:01:38.439 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:38.439 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:01:38.439 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:01:39.439 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:01:39.440 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59D878
+2026-12-10 05:01:39.440 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:39.440 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59D878
+2026-12-10 05:01:39.440 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:39.440 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:01:39.440 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:01:40.440 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:01:40.440 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59D898
+2026-12-10 05:01:40.440 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:40.440 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59D898
+2026-12-10 05:01:40.440 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:40.440 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:01:40.440 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:01:41.440 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:01:41.441 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59D8F0
+2026-12-10 05:01:41.441 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:41.441 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59D8F0
+2026-12-10 05:01:41.441 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:41.441 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:01:41.441 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:01:42.441 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:01:42.442 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59D910
+2026-12-10 05:01:42.442 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:42.442 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59D910
+2026-12-10 05:01:42.442 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:42.442 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:01:42.442 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:01:43.442 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:01:43.443 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59D930
+2026-12-10 05:01:43.443 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:43.443 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59D930
+2026-12-10 05:01:43.443 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:43.443 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:01:43.443 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:01:44.443 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:01:44.444 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59D950
+2026-12-10 05:01:44.444 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:44.444 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59D950
+2026-12-10 05:01:44.444 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:44.444 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:01:44.444 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:01:45.444 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:01:45.445 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59D970
+2026-12-10 05:01:45.445 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:45.445 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59D970
+2026-12-10 05:01:45.445 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:45.445 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:01:45.445 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:01:46.445 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:01:46.445 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59D990
+2026-12-10 05:01:46.445 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:46.445 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59D990
+2026-12-10 05:01:46.445 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:46.445 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:01:46.445 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:01:47.445 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:01:47.446 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59D9B0
+2026-12-10 05:01:47.446 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:47.446 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59D9B0
+2026-12-10 05:01:47.446 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:47.446 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:01:47.446 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:01:48.446 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:01:48.447 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59D9D0
+2026-12-10 05:01:48.447 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:48.447 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59D9D0
+2026-12-10 05:01:48.447 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:48.447 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:01:48.447 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:01:49.447 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:01:49.448 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59D9F0
+2026-12-10 05:01:49.448 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:49.448 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59D9F0
+2026-12-10 05:01:49.448 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:49.448 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:01:49.448 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:01:50.448 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:01:50.449 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DA10
+2026-12-10 05:01:50.449 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:50.449 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DA10
+2026-12-10 05:01:50.449 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:50.449 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:01:50.449 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:01:51.449 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:01:51.449 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DA30
+2026-12-10 05:01:51.449 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:51.449 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DA30
+2026-12-10 05:01:51.449 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:51.449 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:01:51.449 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:01:52.449 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:01:52.450 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DA50
+2026-12-10 05:01:52.450 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:52.450 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DA50
+2026-12-10 05:01:52.450 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:52.450 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:01:52.450 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:01:53.450 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:01:53.451 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DA70
+2026-12-10 05:01:53.451 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:53.451 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DA70
+2026-12-10 05:01:53.451 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:53.451 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:01:53.451 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:01:54.451 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:01:54.452 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DA90
+2026-12-10 05:01:54.452 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:54.452 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DA90
+2026-12-10 05:01:54.452 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:54.452 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:01:54.452 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:01:55.452 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:01:55.452 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DAB0
+2026-12-10 05:01:55.452 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:55.453 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DAB0
+2026-12-10 05:01:55.453 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:55.453 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:01:55.453 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:01:56.453 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:01:56.453 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DAD0
+2026-12-10 05:01:56.453 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:56.453 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DAD0
+2026-12-10 05:01:56.453 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:56.453 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:01:56.453 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:01:57.453 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:01:57.454 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DAF0
+2026-12-10 05:01:57.454 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:57.454 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DAF0
+2026-12-10 05:01:57.454 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:57.454 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:01:57.454 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:01:58.454 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:01:58.455 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DB10
+2026-12-10 05:01:58.455 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:58.455 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DB10
+2026-12-10 05:01:58.455 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:58.455 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:01:58.455 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:01:59.455 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:01:59.456 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DB30
+2026-12-10 05:01:59.456 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:59.456 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DB30
+2026-12-10 05:01:59.456 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:01:59.456 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:01:59.456 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:00.456 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:00.456 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DB50
+2026-12-10 05:02:00.456 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:00.456 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DB50
+2026-12-10 05:02:00.456 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:00.456 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:00.456 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:01.456 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:01.457 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DBA8
+2026-12-10 05:02:01.457 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:01.457 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DBA8
+2026-12-10 05:02:01.457 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:01.457 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:01.457 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:02.457 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:02.458 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DBC8
+2026-12-10 05:02:02.458 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:02.458 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DBC8
+2026-12-10 05:02:02.458 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:02.458 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:02.458 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:03.458 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:03.459 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DBE8
+2026-12-10 05:02:03.459 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:03.459 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DBE8
+2026-12-10 05:02:03.459 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:03.459 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:03.459 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:04.463 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:04.464 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DC08
+2026-12-10 05:02:04.464 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:04.464 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DC08
+2026-12-10 05:02:04.464 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:04.464 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:04.464 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:05.464 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:05.465 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DC28
+2026-12-10 05:02:05.465 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:05.465 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DC28
+2026-12-10 05:02:05.465 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:05.465 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:05.465 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:06.465 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:06.466 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DC48
+2026-12-10 05:02:06.466 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:06.466 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DC48
+2026-12-10 05:02:06.466 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:06.466 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:06.466 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:07.466 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:07.466 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DC68
+2026-12-10 05:02:07.466 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:07.466 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DC68
+2026-12-10 05:02:07.466 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:07.466 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:07.466 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:08.466 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:08.467 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DC88
+2026-12-10 05:02:08.467 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:08.467 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DC88
+2026-12-10 05:02:08.467 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:08.467 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:08.467 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:09.467 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:09.468 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DCA8
+2026-12-10 05:02:09.468 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:09.468 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DCA8
+2026-12-10 05:02:09.468 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:09.468 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:09.468 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:10.468 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:10.469 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DCC8
+2026-12-10 05:02:10.469 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:10.469 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DCC8
+2026-12-10 05:02:10.469 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:10.469 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:10.469 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:11.469 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:11.470 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DCE8
+2026-12-10 05:02:11.470 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:11.470 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DCE8
+2026-12-10 05:02:11.470 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:11.470 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:11.470 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:12.470 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:12.470 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DD08
+2026-12-10 05:02:12.470 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:12.470 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DD08
+2026-12-10 05:02:12.470 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:12.470 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:12.470 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:13.471 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:13.471 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DD28
+2026-12-10 05:02:13.471 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:13.471 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DD28
+2026-12-10 05:02:13.471 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:13.471 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:13.471 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:14.471 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:14.472 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DD48
+2026-12-10 05:02:14.472 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:14.472 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DD48
+2026-12-10 05:02:14.472 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:14.472 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:14.472 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:15.472 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:15.473 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DD68
+2026-12-10 05:02:15.473 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:15.473 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DD68
+2026-12-10 05:02:15.473 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:15.473 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:15.473 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:16.473 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:16.474 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DD88
+2026-12-10 05:02:16.474 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:16.474 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DD88
+2026-12-10 05:02:16.474 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:16.474 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:16.474 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:17.474 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:17.474 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DDA8
+2026-12-10 05:02:17.474 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:17.474 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DDA8
+2026-12-10 05:02:17.474 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:17.474 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:17.474 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:18.475 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:18.475 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DDC8
+2026-12-10 05:02:18.475 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:18.475 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DDC8
+2026-12-10 05:02:18.475 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:18.475 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:18.475 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:19.475 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:19.476 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DDE8
+2026-12-10 05:02:19.476 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:19.476 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DDE8
+2026-12-10 05:02:19.476 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:19.476 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:19.476 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:20.476 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:20.477 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DE08
+2026-12-10 05:02:20.477 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:20.477 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DE08
+2026-12-10 05:02:20.477 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:20.477 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:20.477 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:21.477 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:21.478 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DE28
+2026-12-10 05:02:21.478 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:21.478 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DE28
+2026-12-10 05:02:21.478 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:21.478 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:21.478 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:22.478 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:22.479 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DE80
+2026-12-10 05:02:22.479 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:22.479 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DE80
+2026-12-10 05:02:22.479 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:22.479 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:22.479 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:23.479 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:23.480 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DEA0
+2026-12-10 05:02:23.480 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:23.480 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DEA0
+2026-12-10 05:02:23.480 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:23.480 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:23.480 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:24.480 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:24.480 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DEC0
+2026-12-10 05:02:24.480 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:24.480 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DEC0
+2026-12-10 05:02:24.480 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:24.480 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:24.480 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:25.480 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:25.481 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DEE0
+2026-12-10 05:02:25.481 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:25.481 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DEE0
+2026-12-10 05:02:25.481 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:25.481 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:25.481 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:26.481 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:26.482 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DF00
+2026-12-10 05:02:26.482 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:26.482 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DF00
+2026-12-10 05:02:26.482 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:26.482 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:26.482 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:27.482 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:27.483 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DF20
+2026-12-10 05:02:27.483 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:27.483 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DF20
+2026-12-10 05:02:27.483 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:27.483 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:27.483 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:28.483 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:28.484 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DF40
+2026-12-10 05:02:28.484 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:28.484 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DF40
+2026-12-10 05:02:28.484 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:28.484 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:28.484 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:29.484 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:29.484 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DF60
+2026-12-10 05:02:29.484 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:29.485 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DF60
+2026-12-10 05:02:29.485 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:29.485 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:29.485 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:30.485 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:30.485 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DF80
+2026-12-10 05:02:30.485 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:30.485 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DF80
+2026-12-10 05:02:30.485 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:30.485 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:30.485 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:31.485 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:31.486 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DFA0
+2026-12-10 05:02:31.486 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:31.486 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DFA0
+2026-12-10 05:02:31.486 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:31.486 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:31.486 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:32.486 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:32.487 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DFC0
+2026-12-10 05:02:32.487 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:32.487 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DFC0
+2026-12-10 05:02:32.487 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:32.487 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:32.487 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:33.487 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:33.488 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59DFE0
+2026-12-10 05:02:33.488 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:33.488 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59DFE0
+2026-12-10 05:02:33.488 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:33.488 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:33.488 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:34.488 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:34.489 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E000
+2026-12-10 05:02:34.489 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:34.489 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E000
+2026-12-10 05:02:34.489 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:34.489 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:34.489 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:35.489 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:35.489 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E038
+2026-12-10 05:02:35.489 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:35.489 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E038
+2026-12-10 05:02:35.489 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:35.489 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:35.489 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:36.490 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:36.490 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E058
+2026-12-10 05:02:36.490 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:36.490 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E058
+2026-12-10 05:02:36.490 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:36.490 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:36.490 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:37.490 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:37.491 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E078
+2026-12-10 05:02:37.491 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:37.491 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E078
+2026-12-10 05:02:37.491 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:37.491 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:37.491 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:38.491 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:38.492 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E098
+2026-12-10 05:02:38.492 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:38.492 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E098
+2026-12-10 05:02:38.492 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:38.492 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:38.492 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:39.492 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:39.493 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E0B8
+2026-12-10 05:02:39.493 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:39.493 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E0B8
+2026-12-10 05:02:39.493 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:39.493 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:39.493 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:40.493 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:40.494 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E0D8
+2026-12-10 05:02:40.494 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:40.494 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E0D8
+2026-12-10 05:02:40.494 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:40.494 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:40.494 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:41.494 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:41.494 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E0F8
+2026-12-10 05:02:41.494 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:41.494 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E0F8
+2026-12-10 05:02:41.494 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:41.494 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:41.494 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:42.495 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:42.495 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E150
+2026-12-10 05:02:42.495 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:42.495 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E150
+2026-12-10 05:02:42.495 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:42.495 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:42.495 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:43.495 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:43.496 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E170
+2026-12-10 05:02:43.496 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:43.496 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E170
+2026-12-10 05:02:43.496 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:43.496 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:43.496 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:44.496 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:44.497 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E190
+2026-12-10 05:02:44.497 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:44.497 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E190
+2026-12-10 05:02:44.497 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:44.497 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:44.497 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:45.497 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:45.498 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E1B0
+2026-12-10 05:02:45.498 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:45.498 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E1B0
+2026-12-10 05:02:45.498 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:45.498 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:45.498 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:46.498 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:46.498 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E1D0
+2026-12-10 05:02:46.498 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:46.499 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E1D0
+2026-12-10 05:02:46.499 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:46.499 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:46.499 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:47.499 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:47.499 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E1F0
+2026-12-10 05:02:47.499 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:47.499 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E1F0
+2026-12-10 05:02:47.499 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:47.500 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:47.500 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:48.500 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:48.500 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E210
+2026-12-10 05:02:48.500 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:48.500 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E210
+2026-12-10 05:02:48.500 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:48.500 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:48.500 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:49.500 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:49.501 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E230
+2026-12-10 05:02:49.501 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:49.501 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E230
+2026-12-10 05:02:49.501 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:49.501 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:49.501 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:50.501 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:50.502 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E250
+2026-12-10 05:02:50.502 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:50.502 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E250
+2026-12-10 05:02:50.502 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:50.502 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:50.502 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:51.502 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:51.503 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E270
+2026-12-10 05:02:51.503 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:51.503 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E270
+2026-12-10 05:02:51.503 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:51.503 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:51.503 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:52.503 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:52.504 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E290
+2026-12-10 05:02:52.504 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:52.504 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E290
+2026-12-10 05:02:52.504 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:52.504 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:52.504 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:53.504 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:53.504 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E2B0
+2026-12-10 05:02:53.504 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:53.504 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E2B0
+2026-12-10 05:02:53.504 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:53.504 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:53.504 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:54.505 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:54.505 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E2D0
+2026-12-10 05:02:54.505 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:54.505 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E2D0
+2026-12-10 05:02:54.505 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:54.505 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:54.505 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:55.506 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:55.506 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E2F0
+2026-12-10 05:02:55.506 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:55.506 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E2F0
+2026-12-10 05:02:55.506 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:55.506 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:55.506 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:56.506 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:56.507 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E310
+2026-12-10 05:02:56.507 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:56.507 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E310
+2026-12-10 05:02:56.507 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:56.507 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:56.507 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:57.507 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:57.508 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E330
+2026-12-10 05:02:57.508 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:57.508 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E330
+2026-12-10 05:02:57.508 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:57.508 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:57.508 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:58.508 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:58.509 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E350
+2026-12-10 05:02:58.509 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:58.509 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E350
+2026-12-10 05:02:58.509 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:58.509 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:58.509 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:02:59.509 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:02:59.510 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E370
+2026-12-10 05:02:59.510 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:59.510 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E370
+2026-12-10 05:02:59.510 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:02:59.510 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:02:59.510 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:00.510 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:00.510 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E390
+2026-12-10 05:03:00.510 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:00.510 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E390
+2026-12-10 05:03:00.510 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:00.510 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:00.510 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:01.510 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:01.511 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E3B0
+2026-12-10 05:03:01.511 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:01.511 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E3B0
+2026-12-10 05:03:01.511 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:01.511 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:01.511 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:02.511 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:02.512 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E3D0
+2026-12-10 05:03:02.512 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:02.512 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E3D0
+2026-12-10 05:03:02.512 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:02.512 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:02.512 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:03.512 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:03.513 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E428
+2026-12-10 05:03:03.513 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:03.513 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E428
+2026-12-10 05:03:03.513 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:03.513 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:03.513 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:04.513 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:04.514 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E448
+2026-12-10 05:03:04.514 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:04.514 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E448
+2026-12-10 05:03:04.514 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:04.514 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:04.514 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:05.514 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:05.514 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E468
+2026-12-10 05:03:05.514 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:05.514 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E468
+2026-12-10 05:03:05.514 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:05.514 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:05.514 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:06.515 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:06.515 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E488
+2026-12-10 05:03:06.515 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:06.515 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E488
+2026-12-10 05:03:06.515 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:06.515 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:06.515 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:07.515 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:07.516 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E4A8
+2026-12-10 05:03:07.516 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:07.516 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E4A8
+2026-12-10 05:03:07.516 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:07.516 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:07.516 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:08.516 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:08.517 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E4C8
+2026-12-10 05:03:08.517 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:08.517 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E4C8
+2026-12-10 05:03:08.517 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:08.517 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:08.517 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:09.517 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:09.518 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E4E8
+2026-12-10 05:03:09.518 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:09.518 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E4E8
+2026-12-10 05:03:09.518 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:09.518 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:09.518 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:10.518 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:10.518 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E508
+2026-12-10 05:03:10.518 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:10.519 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E508
+2026-12-10 05:03:10.519 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:10.519 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:10.519 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:11.519 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:11.519 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E528
+2026-12-10 05:03:11.519 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:11.519 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E528
+2026-12-10 05:03:11.519 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:11.519 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:11.519 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:12.519 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:12.520 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E548
+2026-12-10 05:03:12.520 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:12.520 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E548
+2026-12-10 05:03:12.520 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:12.520 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:12.520 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:13.520 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:13.521 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E568
+2026-12-10 05:03:13.521 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:13.521 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E568
+2026-12-10 05:03:13.521 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:13.521 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:13.521 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:14.521 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:14.522 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E588
+2026-12-10 05:03:14.522 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:14.522 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E588
+2026-12-10 05:03:14.522 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:14.522 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:14.522 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:15.522 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:15.523 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E5A8
+2026-12-10 05:03:15.523 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:15.523 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E5A8
+2026-12-10 05:03:15.523 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:15.523 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:15.523 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:16.523 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:16.523 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E5C8
+2026-12-10 05:03:16.523 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:16.523 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E5C8
+2026-12-10 05:03:16.523 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:16.523 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:16.523 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:17.524 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:17.524 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E5E8
+2026-12-10 05:03:17.524 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:17.524 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E5E8
+2026-12-10 05:03:17.524 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:17.524 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:17.524 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:18.524 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:18.525 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E608
+2026-12-10 05:03:18.525 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:18.525 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E608
+2026-12-10 05:03:18.525 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:18.525 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:18.525 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:19.525 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:19.526 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E628
+2026-12-10 05:03:19.526 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:19.526 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E628
+2026-12-10 05:03:19.526 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:19.526 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:19.526 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:20.526 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:20.527 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E648
+2026-12-10 05:03:20.527 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:20.527 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E648
+2026-12-10 05:03:20.527 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:20.527 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:20.527 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:21.527 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:21.527 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E668
+2026-12-10 05:03:21.527 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:21.527 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E668
+2026-12-10 05:03:21.527 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:21.527 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:21.527 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:22.528 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:22.528 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E688
+2026-12-10 05:03:22.528 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:22.528 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E688
+2026-12-10 05:03:22.528 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:22.528 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:22.528 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:23.528 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:23.529 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E6E0
+2026-12-10 05:03:23.529 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:23.529 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E6E0
+2026-12-10 05:03:23.529 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:23.529 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:23.529 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:24.529 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:24.530 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E700
+2026-12-10 05:03:24.530 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:24.530 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E700
+2026-12-10 05:03:24.530 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:24.530 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:24.530 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:25.530 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:25.531 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E720
+2026-12-10 05:03:25.531 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:25.531 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E720
+2026-12-10 05:03:25.531 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:25.531 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:25.531 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:26.531 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:26.532 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E740
+2026-12-10 05:03:26.532 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:26.532 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E740
+2026-12-10 05:03:26.532 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:26.532 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:26.532 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:27.532 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:27.533 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E760
+2026-12-10 05:03:27.533 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:27.533 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E760
+2026-12-10 05:03:27.533 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:27.533 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:27.533 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:28.533 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:28.533 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E780
+2026-12-10 05:03:28.533 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:28.534 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E780
+2026-12-10 05:03:28.534 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:28.534 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:28.534 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:29.534 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:29.534 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E7A0
+2026-12-10 05:03:29.534 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:29.534 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E7A0
+2026-12-10 05:03:29.534 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:29.534 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:29.534 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:30.534 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:30.535 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E7C0
+2026-12-10 05:03:30.535 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:30.535 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E7C0
+2026-12-10 05:03:30.535 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:30.535 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:30.535 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:31.535 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:31.536 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E7E0
+2026-12-10 05:03:31.536 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:31.536 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E7E0
+2026-12-10 05:03:31.536 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:31.536 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:31.536 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:32.536 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:32.537 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E800
+2026-12-10 05:03:32.537 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:32.537 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E800
+2026-12-10 05:03:32.537 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:32.537 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:32.537 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:33.537 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:33.538 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E820
+2026-12-10 05:03:33.538 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:33.538 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E820
+2026-12-10 05:03:33.538 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:33.538 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:33.538 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:34.538 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:34.538 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E840
+2026-12-10 05:03:34.538 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:34.539 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E840
+2026-12-10 05:03:34.539 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:34.539 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:34.539 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:35.539 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:35.539 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E860
+2026-12-10 05:03:35.539 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:35.539 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E860
+2026-12-10 05:03:35.539 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:35.539 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:35.539 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:36.539 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:36.540 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E880
+2026-12-10 05:03:36.540 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:36.540 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E880
+2026-12-10 05:03:36.540 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:36.540 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:36.540 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:37.540 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:37.541 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E8A0
+2026-12-10 05:03:37.541 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:37.541 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E8A0
+2026-12-10 05:03:37.541 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:37.541 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:37.541 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:38.541 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:38.542 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E8C0
+2026-12-10 05:03:38.542 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:38.542 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E8C0
+2026-12-10 05:03:38.542 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:38.542 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:38.542 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:39.542 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:39.543 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E8E0
+2026-12-10 05:03:39.543 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:39.543 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E8E0
+2026-12-10 05:03:39.543 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:39.543 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:39.543 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:40.543 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:40.544 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E900
+2026-12-10 05:03:40.544 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:40.544 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E900
+2026-12-10 05:03:40.544 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:40.544 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:40.544 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:41.544 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:41.545 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E920
+2026-12-10 05:03:41.545 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:41.545 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E920
+2026-12-10 05:03:41.545 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:41.545 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:41.545 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:42.545 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:42.545 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E940
+2026-12-10 05:03:42.545 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:42.545 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E940
+2026-12-10 05:03:42.545 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:42.545 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:42.545 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:43.546 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:43.546 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E998
+2026-12-10 05:03:43.546 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:43.546 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E998
+2026-12-10 05:03:43.546 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:43.546 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:43.546 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:44.546 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:44.547 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E9B8
+2026-12-10 05:03:44.547 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:44.547 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E9B8
+2026-12-10 05:03:44.547 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:44.547 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:44.547 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:45.547 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:45.548 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E9D8
+2026-12-10 05:03:45.548 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:45.548 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E9D8
+2026-12-10 05:03:45.548 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:45.548 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:45.548 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:46.548 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:46.549 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59E9F8
+2026-12-10 05:03:46.549 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:46.549 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59E9F8
+2026-12-10 05:03:46.549 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:46.549 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:46.549 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:47.549 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:47.550 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EA18
+2026-12-10 05:03:47.550 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:47.550 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EA18
+2026-12-10 05:03:47.550 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:47.550 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:47.550 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:48.550 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:48.551 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EA38
+2026-12-10 05:03:48.551 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:48.551 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EA38
+2026-12-10 05:03:48.551 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:48.551 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:48.551 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:49.563 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:49.564 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EA58
+2026-12-10 05:03:49.564 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:49.564 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EA58
+2026-12-10 05:03:49.564 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:49.564 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:49.564 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:50.564 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:50.565 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EA78
+2026-12-10 05:03:50.565 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:50.565 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EA78
+2026-12-10 05:03:50.565 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:50.565 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:50.565 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:51.565 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:51.566 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EA98
+2026-12-10 05:03:51.566 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:51.566 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EA98
+2026-12-10 05:03:51.566 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:51.566 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:51.566 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:52.566 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:52.567 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EAB8
+2026-12-10 05:03:52.567 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:52.567 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EAB8
+2026-12-10 05:03:52.567 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:52.567 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:52.567 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:53.567 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:53.567 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EAD8
+2026-12-10 05:03:53.567 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:53.568 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EAD8
+2026-12-10 05:03:53.568 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:53.568 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:53.568 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:54.568 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:54.568 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EAF8
+2026-12-10 05:03:54.568 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:54.568 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EAF8
+2026-12-10 05:03:54.568 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:54.568 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:54.568 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:55.569 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:55.569 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EB18
+2026-12-10 05:03:55.569 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:55.569 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EB18
+2026-12-10 05:03:55.569 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:55.569 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:55.569 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:56.569 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:56.570 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EB38
+2026-12-10 05:03:56.570 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:56.570 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EB38
+2026-12-10 05:03:56.570 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:56.570 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:56.570 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:57.570 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:57.571 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EB58
+2026-12-10 05:03:57.571 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:57.571 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EB58
+2026-12-10 05:03:57.571 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:57.571 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:57.571 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:58.571 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:58.572 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EB78
+2026-12-10 05:03:58.572 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:58.572 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EB78
+2026-12-10 05:03:58.572 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:58.572 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:58.572 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:03:59.572 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:03:59.573 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EB98
+2026-12-10 05:03:59.573 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:59.573 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EB98
+2026-12-10 05:03:59.573 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:03:59.573 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:03:59.573 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:00.573 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:00.574 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EBB8
+2026-12-10 05:04:00.574 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:00.574 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EBB8
+2026-12-10 05:04:00.574 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:00.574 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:00.574 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:01.574 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:01.575 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EBD8
+2026-12-10 05:04:01.575 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:01.575 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EBD8
+2026-12-10 05:04:01.575 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:01.575 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:01.575 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:02.575 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:02.576 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EBF8
+2026-12-10 05:04:02.576 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:02.576 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EBF8
+2026-12-10 05:04:02.576 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:02.576 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:02.576 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:03.576 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:03.577 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EC18
+2026-12-10 05:04:03.577 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:03.577 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EC18
+2026-12-10 05:04:03.577 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:03.577 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:03.577 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:04.577 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:04.577 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EC70
+2026-12-10 05:04:04.577 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:04.577 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EC70
+2026-12-10 05:04:04.577 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:04.577 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:04.577 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:05.577 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:05.579 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EC90
+2026-12-10 05:04:05.579 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:05.579 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EC90
+2026-12-10 05:04:05.579 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:05.579 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:05.579 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:06.579 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:06.580 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59ECB0
+2026-12-10 05:04:06.580 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:06.580 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59ECB0
+2026-12-10 05:04:06.580 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:06.580 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:06.580 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:07.580 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:07.581 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59ECD0
+2026-12-10 05:04:07.581 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:07.581 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59ECD0
+2026-12-10 05:04:07.581 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:07.581 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:07.581 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:08.581 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:08.582 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59ECF0
+2026-12-10 05:04:08.582 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:08.582 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59ECF0
+2026-12-10 05:04:08.582 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:08.582 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:08.582 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:09.582 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:09.583 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59ED10
+2026-12-10 05:04:09.583 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:09.583 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59ED10
+2026-12-10 05:04:09.583 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:09.583 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:09.583 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:10.583 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:10.584 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59ED30
+2026-12-10 05:04:10.584 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:10.584 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59ED30
+2026-12-10 05:04:10.584 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:10.584 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:10.584 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:11.584 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:11.585 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59ED50
+2026-12-10 05:04:11.585 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:11.585 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59ED50
+2026-12-10 05:04:11.585 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:11.585 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:11.585 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:12.585 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:12.585 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59ED70
+2026-12-10 05:04:12.585 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:12.586 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59ED70
+2026-12-10 05:04:12.586 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:12.586 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:12.586 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:13.586 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:13.586 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59ED90
+2026-12-10 05:04:13.586 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:13.586 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59ED90
+2026-12-10 05:04:13.586 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:13.586 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:13.586 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:14.587 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:14.587 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EDB0
+2026-12-10 05:04:14.587 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:14.587 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EDB0
+2026-12-10 05:04:14.587 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:14.587 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:14.587 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:15.587 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:15.588 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EDD0
+2026-12-10 05:04:15.588 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:15.588 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EDD0
+2026-12-10 05:04:15.588 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:15.588 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:15.588 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:16.588 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:16.591 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EDF0
+2026-12-10 05:04:16.591 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:16.591 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EDF0
+2026-12-10 05:04:16.591 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:16.591 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:16.591 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:17.591 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:17.592 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EE10
+2026-12-10 05:04:17.592 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:17.592 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EE10
+2026-12-10 05:04:17.592 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:17.592 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:17.592 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:18.592 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:18.593 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EE30
+2026-12-10 05:04:18.593 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:18.593 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EE30
+2026-12-10 05:04:18.593 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:18.593 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:18.593 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:19.593 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:19.594 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EE50
+2026-12-10 05:04:19.594 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:19.594 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EE50
+2026-12-10 05:04:19.594 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:19.594 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:19.594 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:20.594 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:20.594 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EE70
+2026-12-10 05:04:20.594 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:20.594 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EE70
+2026-12-10 05:04:20.594 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:20.594 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:20.594 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:21.595 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:21.595 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EE90
+2026-12-10 05:04:21.595 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:21.595 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EE90
+2026-12-10 05:04:21.595 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:21.595 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:21.595 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:22.595 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:22.596 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EEB0
+2026-12-10 05:04:22.596 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:22.596 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EEB0
+2026-12-10 05:04:22.596 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:22.596 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:22.596 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:23.596 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:23.597 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EED0
+2026-12-10 05:04:23.597 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:23.597 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EED0
+2026-12-10 05:04:23.597 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:23.597 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:23.597 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:24.597 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:24.598 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EF28
+2026-12-10 05:04:24.598 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:24.598 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EF28
+2026-12-10 05:04:24.598 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:24.598 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:24.598 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:25.598 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:25.599 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EF48
+2026-12-10 05:04:25.599 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:25.599 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EF48
+2026-12-10 05:04:25.599 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:25.599 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:25.599 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:26.599 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:26.600 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EF68
+2026-12-10 05:04:26.600 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:26.600 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EF68
+2026-12-10 05:04:26.600 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:26.600 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:26.600 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:27.600 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:27.600 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EF88
+2026-12-10 05:04:27.600 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:27.600 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EF88
+2026-12-10 05:04:27.600 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:27.600 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:27.600 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:28.601 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:28.601 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EFA8
+2026-12-10 05:04:28.601 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:28.601 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EFA8
+2026-12-10 05:04:28.601 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:28.601 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:28.601 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:29.601 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:29.602 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EFC8
+2026-12-10 05:04:29.602 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:29.602 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EFC8
+2026-12-10 05:04:29.602 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:29.602 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:29.602 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:30.602 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:30.603 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59EFE8
+2026-12-10 05:04:30.603 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:30.603 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59EFE8
+2026-12-10 05:04:30.603 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:30.603 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:30.603 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:31.603 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:31.604 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59F008
+2026-12-10 05:04:31.604 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:31.604 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59F008
+2026-12-10 05:04:31.604 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:31.604 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:31.604 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:32.604 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:32.605 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59F028
+2026-12-10 05:04:32.605 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:32.605 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59F028
+2026-12-10 05:04:32.605 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:32.605 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:32.605 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:33.605 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:33.606 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59F048
+2026-12-10 05:04:33.606 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:33.606 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59F048
+2026-12-10 05:04:33.606 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:33.606 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:33.606 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:34.606 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:34.606 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59F068
+2026-12-10 05:04:34.606 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:34.606 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59F068
+2026-12-10 05:04:34.606 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:34.606 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:34.606 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:35.607 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:35.607 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59F088
+2026-12-10 05:04:35.607 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:35.607 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59F088
+2026-12-10 05:04:35.607 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:35.607 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:35.607 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:36.607 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:36.608 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59F0A8
+2026-12-10 05:04:36.608 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:36.608 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59F0A8
+2026-12-10 05:04:36.608 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:36.608 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:36.608 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:37.608 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:37.609 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59F0C8
+2026-12-10 05:04:37.609 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:37.609 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59F0C8
+2026-12-10 05:04:37.609 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:37.609 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:37.609 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:38.609 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:38.610 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59F0E8
+2026-12-10 05:04:38.610 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:38.610 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59F0E8
+2026-12-10 05:04:38.610 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:38.610 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:38.610 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:39.610 UTC [7215] LOG:  checkpoint starting: time
+2026-12-10 05:04:39.611 UTC [7215] LOG:  request to flush past end of generated WAL; request 0/1CC827B8, current position 0/1C59F108
+2026-12-10 05:04:39.611 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:39.611 UTC [7215] ERROR:  xlog flush request 0/1CC827B8 is not satisfied --- flushed only to 0/1C59F108
+2026-12-10 05:04:39.611 UTC [7215] CONTEXT:  writing block 2 of relation "base/16384/17348_fsm"
+2026-12-10 05:04:39.611 UTC [7215] WARNING:  could not write block 2 of base/16384/17348_fsm
+2026-12-10 05:04:39.611 UTC [7215] DETAIL:  Multiple failures --- write error might be permanent.
+2026-12-10 05:04:40.583 UTC [7212] LOG:  could not open file "postmaster.pid": No such file or directory
+2026-12-10 05:04:40.583 UTC [7212] LOG:  performing immediate shutdown because data directory lock file is invalid
+2026-12-10 05:04:40.583 UTC [7212] LOG:  received immediate shutdown request
+2026-12-10 05:04:40.583 UTC [7212] LOG:  could not open file "postmaster.pid": No such file or directory
+2026-12-10 05:04:40.590 UTC [7212] LOG:  database system is shut down
+2026-12-10 05:06:57.009 UTC [8586] LOG:  starting PostgreSQL 19.0 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0, 64-bit
+2026-12-10 05:06:57.009 UTC [8586] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-12-10 05:06:57.009 UTC [8586] LOG:  listening on Unix socket "/home/z/my-project/pgenv/sock/.s.PGSQL.5433"
+2026-12-10 05:06:57.013 UTC [8591] LOG:  database system was interrupted; last known up at 2026-12-10 04:55:40 UTC
+2026-12-10 05:06:57.052 UTC [8591] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-10 05:06:57.054 UTC [8591] LOG:  redo starts at 0/1C190A80
+2026-12-10 05:06:57.066 UTC [8591] LOG:  invalid record length at 0/1C59F108: expected at least 24, got 0
+2026-12-10 05:06:57.066 UTC [8591] LOG:  redo done at 0/1C59F0E8 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.01 s
+2026-12-10 05:06:57.068 UTC [8589] LOG:  checkpoint starting: end-of-recovery fast wait
+2026-12-10 05:06:57.072 UTC [8589] LOG:  checkpoint complete: end-of-recovery fast wait: wrote 529 buffers (3.2%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.004 s, sync=0.001 s, total=0.005 s; sync files=77, longest=0.001 s, average=0.000 s; distance=4153 kB, estimate=4153 kB; lsn=0/1C59F108, redo lsn=0/1C59F108
+2026-12-10 05:06:57.074 UTC [8586] LOG:  database system is ready to accept connections
+2026-12-10 05:11:57.172 UTC [8589] LOG:  checkpoint starting: time
+2026-12-10 05:12:13.602 UTC [8589] LOG:  checkpoint complete: time: wrote 164 buffers (1.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=16.429 s, sync=0.001 s, total=16.430 s; sync files=10, longest=0.001 s, average=0.001 s; distance=1137 kB, estimate=3852 kB; lsn=0/1C6BB718, redo lsn=0/1C6BB688
+2026-12-10 05:16:57.697 UTC [8589] LOG:  checkpoint starting: time
+2026-12-10 05:17:00.102 UTC [8589] LOG:  checkpoint complete: time: wrote 24 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=2.405 s, sync=0.001 s, total=2.406 s; sync files=21, longest=0.001 s, average=0.001 s; distance=131 kB, estimate=3480 kB; lsn=0/1C6DC570, redo lsn=0/1C6DC4E0
+2026-12-10 05:21:57.198 UTC [8589] LOG:  checkpoint starting: time
+2026-12-10 05:21:58.902 UTC [8589] LOG:  checkpoint complete: time: wrote 17 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.704 s, sync=0.001 s, total=1.704 s; sync files=16, longest=0.001 s, average=0.001 s; distance=69 kB, estimate=3139 kB; lsn=0/1C6F0800, redo lsn=0/1C6EDAD8
+2026-12-10 05:26:57.997 UTC [8589] LOG:  checkpoint starting: time
+2026-12-10 05:27:00.102 UTC [8589] LOG:  checkpoint complete: time: wrote 21 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=2.105 s, sync=0.001 s, total=2.105 s; sync files=21, longest=0.001 s, average=0.001 s; distance=75 kB, estimate=2832 kB; lsn=0/1C7009C8, redo lsn=0/1C700970
+2026-12-10 05:30:39.093 UTC [10757] ERROR:  duplicate key value violates unique constraint "CurriculumProgram_familyKey_variantKey_key"
+2026-12-10 05:30:39.093 UTC [10757] DETAIL:  Key ("familyKey", "variantKey")=(C, SEVEN_YEAR) already exists.
+2026-12-10 05:30:39.093 UTC [10757] STATEMENT:  INSERT INTO "public"."CurriculumProgram" ("id","familyKey","variantKey","titleUr","titleEn","durationYears","classification","descriptionUr","createdAt","updatedAt") VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10) RETURNING "public"."CurriculumProgram"."id"
+2026-12-10 05:30:39.171 UTC [10757] ERROR:  duplicate key value violates unique constraint "ProgramSubjectMapping_academicYearId_subjectId_key"
+2026-12-10 05:30:39.171 UTC [10757] DETAIL:  Key ("academicYearId", "subjectId")=(cmxh4c6mj0014afm9ljgduafx, cmxh4c4lj00399lm9qt5vugtd) already exists.
+2026-12-10 05:30:39.171 UTC [10757] STATEMENT:  INSERT INTO "public"."ProgramSubjectMapping" ("id","academicYearId","subjectId","sortOrder") VALUES ($1,$2,$3,$4) RETURNING "public"."ProgramSubjectMapping"."id", "public"."ProgramSubjectMapping"."academicYearId", "public"."ProgramSubjectMapping"."subjectId", "public"."ProgramSubjectMapping"."objectivesUr", "public"."ProgramSubjectMapping"."learningHours", "public"."ProgramSubjectMapping"."assessmentRequirementsUr", "public"."ProgramSubjectMapping"."sortOrder"
+2026-12-10 05:30:42.611 UTC [10758] FATAL:  terminating connection due to administrator command
+2026-12-10 05:30:42.611 UTC [10758] DETAIL:  Signal sent by PID 10784, UID 1001.
+2026-12-10 05:30:42.613 UTC [10760] FATAL:  terminating connection due to administrator command
+2026-12-10 05:30:42.613 UTC [10760] DETAIL:  Signal sent by PID 10784, UID 1001.
+2026-12-10 05:30:42.615 UTC [10766] FATAL:  terminating connection due to administrator command
+2026-12-10 05:30:42.615 UTC [10766] DETAIL:  Signal sent by PID 10784, UID 1001.
+2026-12-10 05:30:42.617 UTC [10765] FATAL:  terminating connection due to administrator command
+2026-12-10 05:30:42.617 UTC [10765] DETAIL:  Signal sent by PID 10784, UID 1001.
+2026-12-10 05:30:42.617 UTC [10763] FATAL:  terminating connection due to administrator command
+2026-12-10 05:30:42.617 UTC [10763] DETAIL:  Signal sent by PID 10784, UID 1001.
+2026-12-10 05:30:42.619 UTC [10768] FATAL:  terminating connection due to administrator command
+2026-12-10 05:30:42.619 UTC [10768] DETAIL:  Signal sent by PID 10784, UID 1001.
+2026-12-10 05:30:42.619 UTC [10764] FATAL:  terminating connection due to administrator command
+2026-12-10 05:30:42.619 UTC [10764] DETAIL:  Signal sent by PID 10784, UID 1001.
+2026-12-10 05:30:42.620 UTC [10762] FATAL:  terminating connection due to administrator command
+2026-12-10 05:30:42.620 UTC [10762] DETAIL:  Signal sent by PID 10784, UID 1001.
+2026-12-10 05:30:42.622 UTC [10761] FATAL:  terminating connection due to administrator command
+2026-12-10 05:30:42.622 UTC [10761] DETAIL:  Signal sent by PID 10784, UID 1001.
+2026-12-10 05:30:42.622 UTC [10767] FATAL:  terminating connection due to administrator command
+2026-12-10 05:30:42.622 UTC [10767] DETAIL:  Signal sent by PID 10784, UID 1001.
+2026-12-10 05:30:42.623 UTC [10759] FATAL:  terminating connection due to administrator command
+2026-12-10 05:30:42.623 UTC [10759] DETAIL:  Signal sent by PID 10784, UID 1001.
+2026-12-10 05:30:42.625 UTC [10773] FATAL:  terminating connection due to administrator command
+2026-12-10 05:30:42.625 UTC [10773] DETAIL:  Signal sent by PID 10784, UID 1001.
+2026-12-10 05:30:42.627 UTC [10771] FATAL:  terminating connection due to administrator command
+2026-12-10 05:30:42.627 UTC [10771] DETAIL:  Signal sent by PID 10784, UID 1001.
+2026-12-10 05:30:42.628 UTC [10769] FATAL:  terminating connection due to administrator command
+2026-12-10 05:30:42.628 UTC [10769] DETAIL:  Signal sent by PID 10784, UID 1001.
+2026-12-10 05:30:42.629 UTC [10770] FATAL:  terminating connection due to administrator command
+2026-12-10 05:30:42.629 UTC [10770] DETAIL:  Signal sent by PID 10784, UID 1001.
+2026-12-10 05:30:42.629 UTC [10772] FATAL:  terminating connection due to administrator command
+2026-12-10 05:30:42.629 UTC [10772] DETAIL:  Signal sent by PID 10784, UID 1001.
+2026-12-10 05:30:42.631 UTC [10774] FATAL:  terminating connection due to administrator command
+2026-12-10 05:30:42.631 UTC [10774] DETAIL:  Signal sent by PID 10784, UID 1001.
+2026-12-10 05:30:42.634 UTC [8589] LOG:  checkpoint starting: fast force wait
+2026-12-10 05:30:42.635 UTC [8589] LOG:  checkpoint complete: fast force wait: wrote 15 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.001 s, total=0.002 s; sync files=16, longest=0.001 s, average=0.000 s; distance=7419 kB, estimate=7419 kB; lsn=0/1CE3F8B8, redo lsn=0/1CE3F860
+2026-12-10 05:35:42.745 UTC [8589] LOG:  checkpoint starting: time
+2026-12-10 05:35:46.454 UTC [8589] LOG:  checkpoint complete: time: wrote 37 buffers (0.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=3.708 s, sync=0.001 s, total=3.709 s; sync files=30, longest=0.001 s, average=0.001 s; distance=171 kB, estimate=6694 kB; lsn=0/1CE6A748, redo lsn=0/1CE6A6F0
+2026-12-10 05:40:42.563 UTC [8589] LOG:  checkpoint starting: time
+2026-12-10 05:40:46.772 UTC [8589] LOG:  checkpoint complete: time: wrote 42 buffers (0.3%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=4.209 s, sync=0.001 s, total=4.209 s; sync files=39, longest=0.001 s, average=0.001 s; distance=145 kB, estimate=6039 kB; lsn=0/1CE8EDC0, redo lsn=0/1CE8ED30
+2026-12-10 05:45:42.871 UTC [8589] LOG:  checkpoint starting: time
+2026-12-10 05:45:44.776 UTC [8589] LOG:  checkpoint complete: time: wrote 19 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.905 s, sync=0.001 s, total=1.905 s; sync files=20, longest=0.001 s, average=0.001 s; distance=93 kB, estimate=5445 kB; lsn=0/1CEA64F0, redo lsn=0/1CEA6498
+2026-12-10 06:05:37.344 UTC [1297] FATAL:  could not open directory "pg_notify": No such file or directory
+2026-12-10 06:05:37.345 UTC [1297] LOG:  database system is shut down
+2026-12-10 06:07:15.100 UTC [1391] LOG:  starting PostgreSQL 19.0 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0, 64-bit
+2026-12-10 06:07:15.100 UTC [1391] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-12-10 06:07:15.100 UTC [1391] LOG:  listening on Unix socket "/home/z/my-project/pgenv/sock/.s.PGSQL.5433"
+2026-12-10 06:07:15.102 UTC [1396] LOG:  database system was interrupted; last known up at 2026-12-09 06:56:53 UTC
+2026-12-10 06:07:15.102 UTC [1396] LOG:  creating missing WAL directory "pg_wal/archive_status"
+2026-12-10 06:07:15.102 UTC [1396] LOG:  creating missing WAL directory "pg_wal/summaries"
+2026-12-10 06:07:15.132 UTC [1396] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-10 06:07:15.133 UTC [1396] LOG:  redo starts at 0/1BDD0AB0
+2026-12-10 06:07:15.204 UTC [1396] LOG:  invalid record length at 0/1CEC6F38: expected at least 24, got 0
+2026-12-10 06:07:15.204 UTC [1396] LOG:  redo done at 0/1CEC6F00 system usage: CPU: user: 0.02 s, system: 0.04 s, elapsed: 0.07 s
+2026-12-10 06:07:15.206 UTC [1394] LOG:  checkpoint starting: end-of-recovery fast wait
+2026-12-10 06:07:15.206 UTC [1394] ERROR:  could not open directory "pg_logical/snapshots": No such file or directory
+2026-12-10 06:07:15.206 UTC [1396] FATAL:  checkpoint request failed
+2026-12-10 06:07:15.206 UTC [1396] HINT:  Consult recent messages in the server log for details.
+2026-12-10 06:07:15.208 UTC [1391] LOG:  startup process (PID 1396) exited with exit code 1
+2026-12-10 06:07:15.208 UTC [1391] LOG:  terminating any other active server processes
+2026-12-10 06:07:15.208 UTC [1391] LOG:  shutting down due to startup process failure
+2026-12-10 06:07:15.211 UTC [1391] LOG:  database system is shut down
+2026-12-10 06:07:33.670 UTC [1417] LOG:  starting PostgreSQL 19.0 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0, 64-bit
+2026-12-10 06:07:33.670 UTC [1417] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-12-10 06:07:33.671 UTC [1417] LOG:  listening on Unix socket "/home/z/my-project/pgenv/sock/.s.PGSQL.5433"
+2026-12-10 06:07:33.673 UTC [1422] LOG:  database system shutdown was interrupted; last known up at 2026-12-10 06:07:15 UTC
+2026-12-10 06:07:33.717 UTC [1422] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-10 06:07:33.718 UTC [1422] LOG:  redo starts at 0/1BDD0AB0
+2026-12-10 06:07:33.801 UTC [1422] LOG:  invalid record length at 0/1CEC6F38: expected at least 24, got 0
+2026-12-10 06:07:33.801 UTC [1422] LOG:  redo done at 0/1CEC6F00 system usage: CPU: user: 0.02 s, system: 0.05 s, elapsed: 0.08 s
+2026-12-10 06:07:33.803 UTC [1420] LOG:  checkpoint starting: end-of-recovery fast wait
+2026-12-10 06:07:33.809 UTC [1420] LOG:  checkpoint complete: end-of-recovery fast wait: wrote 646 buffers (3.9%), wrote 3 SLRU buffers; 0 WAL file(s) added, 1 removed, 0 recycled; write=0.004 s, sync=0.001 s, total=0.006 s; sync files=136, longest=0.001 s, average=0.000 s; distance=17369 kB, estimate=17369 kB; lsn=0/1CEC6F38, redo lsn=0/1CEC6F38
+2026-12-10 06:07:33.810 UTC [1417] LOG:  database system is ready to accept connections
+2026-12-10 06:08:33.890 UTC [1417] LOG:  could not open file "postmaster.pid": No such file or directory
+2026-12-10 06:08:33.890 UTC [1417] LOG:  performing immediate shutdown because data directory lock file is invalid
+2026-12-10 06:08:33.890 UTC [1417] LOG:  received immediate shutdown request
+2026-12-10 06:08:33.890 UTC [1417] LOG:  could not open file "postmaster.pid": No such file or directory
+2026-12-10 06:08:33.901 UTC [1417] LOG:  database system is shut down
+2026-12-10 06:09:04.965 UTC [1745] LOG:  starting PostgreSQL 19.0 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0, 64-bit
+2026-12-10 06:09:04.965 UTC [1745] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-12-10 06:09:04.965 UTC [1745] LOG:  listening on Unix socket "/home/z/my-project/pgenv/sock/.s.PGSQL.5433"
+2026-12-10 06:09:04.968 UTC [1750] LOG:  database system was interrupted; last known up at 2026-12-10 06:07:33 UTC
+2026-12-10 06:09:05.019 UTC [1750] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-10 06:09:05.021 UTC [1750] LOG:  redo starts at 0/1CEC6FB8
+2026-12-10 06:09:05.022 UTC [1750] LOG:  invalid record length at 0/1CECFF10: expected at least 24, got 0
+2026-12-10 06:09:05.023 UTC [1750] LOG:  redo done at 0/1CECFED8 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-10 06:09:05.024 UTC [1748] LOG:  checkpoint starting: end-of-recovery fast wait
+2026-12-10 06:09:05.025 UTC [1748] LOG:  checkpoint complete: end-of-recovery fast wait: wrote 7 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=4, longest=0.001 s, average=0.001 s; distance=35 kB, estimate=35 kB; lsn=0/1CECFF10, redo lsn=0/1CECFF10
+2026-12-10 06:09:05.026 UTC [1745] LOG:  database system is ready to accept connections
+2026-12-10 06:11:23.307 UTC [2506] ERROR:  duplicate key value violates unique constraint "CurriculumProgram_familyKey_variantKey_key"
+2026-12-10 06:11:23.307 UTC [2506] DETAIL:  Key ("familyKey", "variantKey")=(C, SEVEN_YEAR) already exists.
+2026-12-10 06:11:23.307 UTC [2506] STATEMENT:  INSERT INTO "public"."CurriculumProgram" ("id","familyKey","variantKey","titleUr","titleEn","durationYears","classification","descriptionUr","createdAt","updatedAt") VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10) RETURNING "public"."CurriculumProgram"."id"
+2026-12-10 06:11:23.511 UTC [2506] ERROR:  duplicate key value violates unique constraint "ProgramSubjectMapping_academicYearId_subjectId_key"
+2026-12-10 06:11:23.511 UTC [2506] DETAIL:  Key ("academicYearId", "subjectId")=(cmxh5skn90014x8nfnnlynb9a, cmxh5siou0039w8nfzeo0qaic) already exists.
+2026-12-10 06:11:23.511 UTC [2506] STATEMENT:  INSERT INTO "public"."ProgramSubjectMapping" ("id","academicYearId","subjectId","sortOrder") VALUES ($1,$2,$3,$4) RETURNING "public"."ProgramSubjectMapping"."id", "public"."ProgramSubjectMapping"."academicYearId", "public"."ProgramSubjectMapping"."subjectId", "public"."ProgramSubjectMapping"."objectivesUr", "public"."ProgramSubjectMapping"."learningHours", "public"."ProgramSubjectMapping"."assessmentRequirementsUr", "public"."ProgramSubjectMapping"."sortOrder"
+2026-12-10 06:11:26.803 UTC [2507] FATAL:  terminating connection due to administrator command
+2026-12-10 06:11:26.803 UTC [2507] DETAIL:  Signal sent by PID 2525, UID 1001.
+2026-12-10 06:11:26.804 UTC [2509] FATAL:  terminating connection due to administrator command
+2026-12-10 06:11:26.804 UTC [2509] DETAIL:  Signal sent by PID 2525, UID 1001.
+2026-12-10 06:11:26.805 UTC [2508] FATAL:  terminating connection due to administrator command
+2026-12-10 06:11:26.805 UTC [2508] DETAIL:  Signal sent by PID 2525, UID 1001.
+2026-12-10 06:11:26.805 UTC [2510] FATAL:  terminating connection due to administrator command
+2026-12-10 06:11:26.805 UTC [2510] DETAIL:  Signal sent by PID 2525, UID 1001.
+2026-12-10 06:11:26.807 UTC [2514] FATAL:  terminating connection due to administrator command
+2026-12-10 06:11:26.807 UTC [2514] DETAIL:  Signal sent by PID 2525, UID 1001.
+2026-12-10 06:11:26.807 UTC [2513] FATAL:  terminating connection due to administrator command
+2026-12-10 06:11:26.807 UTC [2513] DETAIL:  Signal sent by PID 2525, UID 1001.
+2026-12-10 06:11:26.807 UTC [2515] FATAL:  terminating connection due to administrator command
+2026-12-10 06:11:26.807 UTC [2515] DETAIL:  Signal sent by PID 2525, UID 1001.
+2026-12-10 06:11:26.807 UTC [2512] FATAL:  terminating connection due to administrator command
+2026-12-10 06:11:26.807 UTC [2512] DETAIL:  Signal sent by PID 2525, UID 1001.
+2026-12-10 06:11:26.808 UTC [2516] FATAL:  terminating connection due to administrator command
+2026-12-10 06:11:26.808 UTC [2516] DETAIL:  Signal sent by PID 2525, UID 1001.
+2026-12-10 06:11:26.808 UTC [2511] FATAL:  terminating connection due to administrator command
+2026-12-10 06:11:26.808 UTC [2511] DETAIL:  Signal sent by PID 2525, UID 1001.
+2026-12-10 06:11:26.810 UTC [2517] FATAL:  terminating connection due to administrator command
+2026-12-10 06:11:26.810 UTC [2517] DETAIL:  Signal sent by PID 2525, UID 1001.
+2026-12-10 06:11:26.811 UTC [2522] FATAL:  terminating connection due to administrator command
+2026-12-10 06:11:26.811 UTC [2522] DETAIL:  Signal sent by PID 2525, UID 1001.
+2026-12-10 06:11:26.812 UTC [2520] FATAL:  terminating connection due to administrator command
+2026-12-10 06:11:26.812 UTC [2520] DETAIL:  Signal sent by PID 2525, UID 1001.
+2026-12-10 06:11:26.812 UTC [2521] FATAL:  terminating connection due to administrator command
+2026-12-10 06:11:26.812 UTC [2521] DETAIL:  Signal sent by PID 2525, UID 1001.
+2026-12-10 06:11:26.813 UTC [2518] FATAL:  terminating connection due to administrator command
+2026-12-10 06:11:26.813 UTC [2518] DETAIL:  Signal sent by PID 2525, UID 1001.
+2026-12-10 06:11:26.813 UTC [2519] FATAL:  terminating connection due to administrator command
+2026-12-10 06:11:26.813 UTC [2519] DETAIL:  Signal sent by PID 2525, UID 1001.
+2026-12-10 06:11:26.814 UTC [2523] FATAL:  terminating connection due to administrator command
+2026-12-10 06:11:26.814 UTC [2523] DETAIL:  Signal sent by PID 2525, UID 1001.
+2026-12-10 06:11:26.916 UTC [1748] LOG:  checkpoint starting: fast force wait
+2026-12-10 06:11:26.918 UTC [1748] LOG:  checkpoint complete: fast force wait: wrote 165 buffers (1.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 1 removed, 0 recycled; write=0.002 s, sync=0.001 s, total=0.003 s; sync files=27, longest=0.001 s, average=0.000 s; distance=8489 kB, estimate=8489 kB; lsn=0/1D71A708, redo lsn=0/1D71A6B0
+2026-12-10 06:16:26.961 UTC [1748] LOG:  checkpoint starting: time
+2026-12-10 06:16:30.468 UTC [1748] LOG:  checkpoint complete: time: wrote 35 buffers (0.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=3.507 s, sync=0.001 s, total=3.508 s; sync files=30, longest=0.001 s, average=0.001 s; distance=160 kB, estimate=7656 kB; lsn=0/1D742840, redo lsn=0/1D7427E8
+2026-12-10 06:21:26.538 UTC [1748] LOG:  checkpoint starting: time
+2026-12-10 06:21:30.547 UTC [1748] LOG:  checkpoint complete: time: wrote 40 buffers (0.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=4.008 s, sync=0.001 s, total=4.009 s; sync files=37, longest=0.001 s, average=0.001 s; distance=139 kB, estimate=6905 kB; lsn=0/1D7654C0, redo lsn=0/1D765468

@@ -1,4 +1,4 @@
-import { handle, ok, readJson, ApiError } from "@/server/http";
+import { handle, ok, readJson } from "@/server/http";
 import { requirePermission } from "@/server/auth/guards";
 import { currentUser } from "@/server/auth/session";
 import { audit } from "@/server/audit";

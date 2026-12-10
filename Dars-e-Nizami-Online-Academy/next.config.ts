@@ -4,6 +4,23 @@ import createNextIntlPlugin from "next-intl/plugin";
 const nextConfig: NextConfig = {
   /* config options here */
   cacheComponents: true,
+  // Production security headers (M12 audit §13-1). frame-ancestors instead of
+  // X-Frame-Options: the sandbox preview gateway (*.space-z.ai) can embed the
+  // app while all other framing is blocked.
+  async headers() {
+    return [
+      {
+        source: "/:path*",
+        headers: [
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+          { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
+          { key: "Strict-Transport-Security", value: "max-age=31536000; includeSubDomains" },
+          { key: "Content-Security-Policy", value: "frame-ancestors 'self' *.space-z.ai" },
+        ],
+      },
+    ];
+  },
   partialPrefetching: true,
   // Dev-mode origin allowlist: local checks (127.0.0.1) and the sandbox preview
   // gateway (*.space-z.ai) — Next.js dev blocks cross-origin /_next resources

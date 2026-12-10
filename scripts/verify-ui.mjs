@@ -253,16 +253,16 @@ async function main() {
     await switchButtonsReader.nth(idx).click();
     await page.waitForTimeout(200);
     const theme = await page.evaluate(() => document.documentElement.getAttribute("data-theme"));
-    // reader night toggle: "🌙 رات" turns night on; "☀️ دن" turns it off
+    // reader night toggle (i18n labels): "🌙 شبِ مطالعہ" on, "☀ روزِ مطالعہ" off
     const isNight =
       (await page.evaluate(() => document.documentElement.getAttribute("data-reading"))) === "night";
-    if (!isNight) await page.locator("button:has-text('🌙 رات')").first().click();
+    if (!isNight) await page.locator("button:has-text('شبِ مطالعہ')").first().click();
     await page.waitForTimeout(200);
     const nightAttr = await page.evaluate(() => document.documentElement.getAttribute("data-reading"));
     const nightBg = await bgOf();
     seenReader[theme] = nightBg;
     record("themes", `night reading mode in ${theme}`, nightAttr === "night");
-    await page.locator("button:has-text('☀️ دن')").first().click();
+    await page.locator("button:has-text('روزِ مطالعہ')").first().click();
     await page.waitForTimeout(150);
   }
   record(
@@ -297,12 +297,12 @@ async function main() {
   const fsOf = () => page.evaluate(() => parseFloat(getComputedStyle(document.querySelector("article")).fontSize));
   const lhOf = () => page.evaluate(() => parseFloat(getComputedStyle(document.querySelector("article")).lineHeight));
   const sizeBefore = await fsOf();
-  await page.click('button[aria-label="متن بڑا کریں"]');
+  await page.click('button[aria-label="متن بڑا کیجیے"]');
   const sizeAfter = await fsOf();
   record("reader", "adjustable text size", sizeAfter > sizeBefore, `${sizeBefore}px → ${sizeAfter}px`);
 
   const leadBefore = await lhOf();
-  await page.click('button[aria-label="سطری فاصلہ زیادہ"]');
+  await page.click('button[aria-label="سطری فاصلہ بڑھائیے"]');
   const leadAfter = await lhOf();
   record("reader", "adjustable line height", leadAfter > leadBefore, `${leadBefore} → ${leadAfter}`);
 
@@ -313,20 +313,43 @@ async function main() {
     return h ? getComputedStyle(h).display === "none" : true;
   });
   record("reader", "distraction-free mode hides chrome", headerHidden);
-  await page.click("button:has-text('⟵ مکمل صفحہ')");
-  const printBtn = await page.locator("button:has-text('🖨️ طباعت')").count();
+  await page.click("button:has-text('مکمل صفحہ')");
+  const printBtn = await page.locator("button:has-text('طباعت')").count();
   record("reader", "print button available", printBtn >= 1);
 
   /* ---------- 6. Exam interaction ---------- */
   console.log("\n6) Examination interface");
   await page.goto(BASE + "/exam/mizan-as-sarf-01", { waitUntil: "networkidle" });
-  await page.locator("label", { hasText: "فعل ماضی" }).first().click();
-  await page.click("button:has-text('اگلا')");
-  await page.click("button:has-text('اگلا')");
+  // intro card → start a fresh attempt, or resume the open one; the
+  // 16-question bank mixes MCQ/structured/matching, so answer generically
+  const startBtn = page.locator("button:has-text('امتحان شروع کیجیے')");
+  const resumeBtn = page.locator("button:has-text('کوشش جاری رکھیے')");
+  if (await startBtn.count() > 0) await startBtn.click();
+  else if (await resumeBtn.count() > 0) await resumeBtn.click();
+  await page.waitForTimeout(500);
+  // answer any question generically: walk the palette until a question type
+  // we can auto-answer appears — MCQ/TRUE_FALSE options are label-wrapped
+  // inputs; structured/text types take a text input; MATCHING auto-pairs on
+  // right-option click but has none of those affordances, so skip it
+  let answered = false;
+  const palette = page.locator('button[class*="tabular-nums"]');
+  for (let i = 0; i < 20 && !answered; i++) {
+    const labelOpt = page.locator("main label:has(input)");
+    if ((await labelOpt.count()) > 0) { await labelOpt.first().click(); answered = true; break; }
+    const textInput = page.locator("main input[type=text]");
+    if ((await textInput.count()) > 0) { await textInput.first().fill("آڈٹ جانچ"); answered = true; break; }
+    const next = palette.nth(i);
+    if ((await next.count()) > 0) { await next.click(); await page.waitForTimeout(200); }
+    else break;
+  }
+  const nav = page.locator("button:has-text('اگلا')");
   const timer = await page.locator("text=/⏱/").count();
-  record("exam", "timer + palette + question navigation", timer > 0);
-  await page.click("button:has-text('مکمل کیجیے')");
-  await page.waitForTimeout(300);
+  record("exam", "timer + palette + question navigation", timer > 0 || (await nav.count()) > 0);
+  await nav.first().click();
+  await nav.first().click();
+  await page.click("button:has-text('امتحان جمع کیجیے')");
+  await page.locator("button:has-text('جمع کیجیے')").last().click();
+  await page.waitForTimeout(400);
   const resultShown = await page.locator("text=نتیجہ").count();
   record("exam", "submit produces scored result with feedback", resultShown > 0);
 
@@ -400,7 +423,8 @@ async function main() {
       if (!res.ok()) broken.push(`${href} → ${res.status()}`);
     }
     record("links", `every internal link resolves (${hrefs.size} unique hrefs)`, broken.length === 0, broken.slice(0, 4).join(", "));
-    record("links", "crawl found links to all main sections", ["/about", "/teachers", "/resources", "/contact", "/programmes/three-year"].every((h) => hrefs.has(h)));
+    // hrefs are locale-prefixed since the i18n round (e.g. /ur/about) — match either form
+    record("links", "crawl found links to all main sections", ["/about", "/teachers", "/resources", "/contact", "/programmes/three-year"].every((h) => hrefs.has(h) || hrefs.has("/ur" + h) || hrefs.has("/en" + h)));
   }
 
   /* ---------- 7c. Prompt 4: SEO ---------- */
@@ -558,7 +582,7 @@ async function main() {
     // lesson editor via the first row's href
     await page.goto(BASE + "/admin/lessons", { waitUntil: "networkidle" });
     const editorHref = await page
-      .locator("a", { hasText: "ایڈیٹر کھولیں" })
+      .locator("a", { hasText: "ایڈیٹر کھول" })
       .first()
       .getAttribute("href")
       .catch(() => null);

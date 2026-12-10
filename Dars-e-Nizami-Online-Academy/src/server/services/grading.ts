@@ -72,7 +72,6 @@ async function finaliseAttempt(
       answers: { include: { question: { include: { key: true } } } },
     },
   });
-  const marks = marksFor(attempt.examination);
   let total = 0;
   let pending = false;
   for (const sa of attempt.answers) {

@@ -1,3 +1,0 @@
-{
-  "/api/books/[slug]/search/route": "app/api/books/[slug]/search/route.js"
-}
