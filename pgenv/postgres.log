@@ -90671,3 +90671,19 @@
 2026-12-11 04:36:19.714 UTC [1174] LOG:  checkpoint starting: shutdown fast
 2026-12-11 04:36:19.716 UTC [1174] LOG:  checkpoint complete: shutdown fast: wrote 151 buffers (0.9%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.001 s, total=0.003 s; sync files=73, longest=0.001 s, average=0.000 s; distance=970 kB, estimate=970 kB; lsn=0/1DDD35D0, redo lsn=0/1DDD35D0
 2026-12-11 04:36:19.721 UTC [1171] LOG:  database system is shut down
+2026-12-11 05:19:05.669 UTC [2401] LOG:  starting PostgreSQL 19.0 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0, 64-bit
+2026-12-11 05:19:05.669 UTC [2401] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-12-11 05:19:05.669 UTC [2401] LOG:  listening on Unix socket "/home/z/my-project/pgenv/sock/.s.PGSQL.5433"
+2026-12-11 05:19:05.671 UTC [2406] LOG:  database system was shut down at 2026-12-11 04:36:19 UTC
+2026-12-11 05:19:05.672 UTC [2401] LOG:  database system is ready to accept connections
+2026-12-11 05:24:05.734 UTC [2404] LOG:  checkpoint starting: time
+2026-12-11 05:24:05.735 UTC [2404] LOG:  checkpoint complete: time: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=2, longest=0.001 s, average=0.001 s; distance=0 kB, estimate=0 kB; lsn=0/1DDD36E0, redo lsn=0/1DDD3688
+2026-12-11 05:39:06.017 UTC [2404] LOG:  checkpoint starting: time
+2026-12-11 05:39:31.675 UTC [2404] LOG:  checkpoint complete: time: wrote 256 buffers (1.6%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=25.657 s, sync=0.001 s, total=25.658 s; sync files=71, longest=0.001 s, average=0.000 s; distance=1909 kB, estimate=1909 kB; lsn=0/1E05C9A8, redo lsn=0/1DFB0C28
+2026-12-11 05:41:15.829 UTC [2401] LOG:  received fast shutdown request
+2026-12-11 05:41:15.829 UTC [2401] LOG:  aborting any active transactions
+2026-12-11 05:41:15.830 UTC [2401] LOG:  background worker "logical replication launcher" (PID 2409) exited with exit code 1
+2026-12-11 05:41:15.831 UTC [2404] LOG:  shutting down
+2026-12-11 05:41:15.831 UTC [2404] LOG:  checkpoint starting: shutdown fast
+2026-12-11 05:41:15.832 UTC [2404] LOG:  checkpoint complete: shutdown fast: wrote 85 buffers (0.5%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 1 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=13, longest=0.001 s, average=0.000 s; distance=687 kB, estimate=1787 kB; lsn=0/1E05CA60, redo lsn=0/1E05CA60
+2026-12-11 05:41:15.837 UTC [2401] LOG:  database system is shut down
