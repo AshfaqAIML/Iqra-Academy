@@ -1,17 +1,18 @@
 /**
- * Release 2 — lesson production run, batch R2-4 (باب ۵ of نحوِ میر).
+ * Release 2 — lesson production run, batch R2-5 (باب ۶ of نحوِ میر).
  *
- * Produces the 5 Nahw Mir lessons of chapter 5 (حروفِ عاملہ: جر، مشبہ بفعل،
- * لائے نفیِ جنس، ندا، نواصب، جوازم) through the real publication workflow
- * (shared Prompt-12 engine). Batches R2-1…R2-3 ran earlier from this same
+ * Produces the 6 Nahw Mir lessons of chapter 6 (فعل اور اس کے معمولات —
+ * کتاب کا بابِ دوم: فعل معروف/مجہول، فاعل، معمولات، اقسامِ متعدی،
+ * ناقصہ، مقاربہ، مدح و ذم، تعجب) through the real publication workflow
+ * (shared Prompt-12 engine). Batches R2-1…R2-4 ran earlier from this same
  * script; the engine is idempotent, so switching the lesson list is safe.
  *
- * Integrity: as in R2-3, Arabic passages quote the ACTUAL matn (فصل فی
- * عوامل الإعراب — الباب الأول: الحروف العاملة) from the usul.ai
- * digitization (Maktabat al-Faisal ed. 1408 AH); citations by section title,
- * never Bushra-edition page numbers. NOTE: this digitization ends at this
- * باب — chapters 6–8 (افعال/اسماء عاملہ) will need another source in their
- * batches (see docs/RELEASE2_MATN_NOTES.md).
+ * Integrity: source gap RESOLVED in R2-5 — the usul.ai digitization carries
+ * the FULL matn; book pages 22–47 render at /ps/t/nahw-mir/21…/47 (landing
+ * page truncates at 21; verbatim harvest in
+ * docs/release2-matn-usul-pages-22-47.txt). Chapter 6 quotes the actual
+ * matn from الباب الثانی: فی عمل الأفعال; citations by section title,
+ * never Bushra-edition page numbers. Explanations remain academy-authored.
  *
  * Idempotent: safe to re-run (upserts by code; re-runs only refresh content).
  *
@@ -22,12 +23,13 @@ import { PrismaClient } from "../src/generated/prisma/client";
 import { PrismaPg } from "@prisma/adapter-pg";
 import { NAHW_MIR_CHAPTERS } from "./content/release2-nahw-mir-syllabus";
 import {
-  ch5L01,
-  ch5L02,
-  ch5L03,
-  ch5L04,
-  ch5L05,
-} from "./content/release2-nahw-lessons-ch5";
+  ch6L01,
+  ch6L02,
+  ch6L03,
+  ch6L04,
+  ch6L05,
+  ch6L06,
+} from "./content/release2-nahw-lessons-ch6";
 import { produceLessons } from "./lesson-production";
 
 const prisma = new PrismaClient({
@@ -37,7 +39,7 @@ const prisma = new PrismaClient({
 });
 
 async function main() {
-  console.log("Release 2 — lesson production run (batch R2-4: نحوِ میر، باب ۵)");
+  console.log("Release 2 — lesson production run (batch R2-5: نحوِ میر، باب ۶)");
 
   const nahwMir = await prisma.book.findUnique({ where: { slug: "nahw-mir" } });
   if (!nahwMir) throw new Error("nahw-mir missing — run populate-release2-syllabus first");
@@ -60,13 +62,13 @@ async function main() {
   console.log("   verified nahw-mir topic inventories written (8 chapters, Release-2 syllabus)");
 
   /* ---------- 2. produce the batch through the shared workflow ---------- */
-  console.log("2) R2-4 lessons — produced through the publication workflow (shared engine)");
+  console.log("2) R2-5 lessons — produced through the publication workflow (shared engine)");
   await produceLessons(prisma, {
     bookSlug: "nahw-mir",
     subjectSlug: "ilm-un-nahw",
-    lessons: [ch5L01, ch5L02, ch5L03, ch5L04, ch5L05],
-    moduleByChapter: { 5: 3 }, // chapter 5 sits in syllabus module 3 (عواملِ لفظیہ)
-    workflowLabel: "ریلیز-۲ سبق سازی — بیچ R2-4",
+    lessons: [ch6L01, ch6L02, ch6L03, ch6L04, ch6L05, ch6L06],
+    moduleByChapter: { 6: 3 }, // chapter 6 sits in syllabus module 3 (عواملِ لفظیہ — chapters 5-6)
+    workflowLabel: "ریلیز-۲ سبق سازی — بیچ R2-5",
   });
 
   const nahwLessons = await prisma.lesson.count({
@@ -74,7 +76,7 @@ async function main() {
   });
   const total = await prisma.lesson.count({ where: { publicationStatus: "PUBLISHED" } });
   console.log(`   nahw-mir published: ${nahwLessons} (planned 39) — platform total published: ${total}`);
-  console.log("Release 2 production run (batch R2-4) complete.");
+  console.log("Release 2 production run (batch R2-5) complete.");
 }
 
 main()

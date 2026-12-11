@@ -62,8 +62,8 @@ const lessons = await rows(`
 const drafts = lessons.filter((l) => l.publicationStatus === "DRAFT");
 const published = lessons.filter((l) => l.publicationStatus === "PUBLISHED");
 check("39 lessons planned", lessons.length === 39, `found ${lessons.length}`);
-// batches R2-1..R2-4 (chapters 1–5) produced; chapters 6–8 await their batches
-check("25 published (R2-1..R2-4) + 14 DRAFT", drafts.length === 14 && published.length === 25, `draft=${drafts.length} published=${published.length}`);
+// batches R2-1..R2-5 (chapters 1–6) produced; chapters 7–8 await their batches
+check("31 published (R2-1..R2-5) + 8 DRAFT", drafts.length === 8 && published.length === 31, `draft=${drafts.length} published=${published.length}`);
 check("nothing unreviewed published", published.every((l) => l.academicReviewStatus === "APPROVED" && l.languageReviewStatus === "APPROVED"));
 check("orderIndex contiguous 1..39", lessons.map((l) => l.orderIndex).join(",") === Array.from({ length: 39 }, (_, i) => i + 1).join(","));
 check("codes follow NAHW-NM-CHxx-Lxx", lessons.every((l) => /^NAHW-NM-CH\d{2}-L\d{2}$/.test(l.uniqueLessonCode)));
@@ -171,7 +171,7 @@ const totals = await rows(`
 const t = totals[0];
 console.log(`lessons=${t.all_lessons} published=${t.published} release1Published=${t.r1_published} mappedChapters=${t.mapped} bookChapters=${t.chapters}`);
 check("global lessons = 102 (63 release-1 + 39 release-2)", Number(t.all_lessons) === 102, `found ${t.all_lessons}`);
-check("global published = 88 (63 release-1 + 25 release-2)", Number(t.published) === 88, `found ${t.published}`);
+check("global published = 94 (63 release-1 + 31 release-2)", Number(t.published) === 94, `found ${t.published}`);
 check("release-1 published untouched (63)", Number(t.r1_published) === 63, `found ${t.r1_published}`);
 check("mappedChapters = 371 (315 + 56)", Number(t.mapped) === 371, `found ${t.mapped}`);
 check("bookChapters = 192 (184 + 8)", Number(t.chapters) === 192, `found ${t.chapters}`);
