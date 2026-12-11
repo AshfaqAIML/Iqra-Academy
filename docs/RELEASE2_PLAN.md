@@ -84,7 +84,7 @@ references. Proposed batches:
 | R2-3 | باب ۴ | 6 | 144 (actual) | ✅ **Produced & audited** — actual matn text quoted (usul.ai digitization); CH4 full topic coverage; ch3 L05/L06 refreshed to the matn's own lists |
 | R2-4 | باب ۵ | 5 | 120 (actual) | ✅ **Produced & audited** — matn text (فصل عوامل الإعراب: حروف جارہ/مشبہ بفعل/لا نفی جنس/ندا/نواصب/جوازم + حاشیات: أنِ مقدرہ، ادواتِ شرط); CH5 full topic coverage |
 | R2-5 | باب ۶ | 6 | 220 (actual) | ✅ **Produced & audited** — matn text (الباب الثانی: فعل معروف/مجہول، فاعل و اقسامہ، چھ معمولات کی تعریفات، اقسامِ متعدی چارہ، ناقصہ ۱۷، مقاربہ ۴، مدح و ذم، تعجب دونوں صیغے)؛ SOURCE RESOLVED: usul.ai carries the full matn (pages 22–47 at /N URLs — harvest in docs/)؛ CH6 full topic coverage |
-| R2-6 | باب ۷–۸ | 8 | ~150 | pending |
+| R2-6 | باب ۷–۸ | 8 | 285 (actual) | ✅ **Produced & audited** — matn text (باب سوم: ۱۱ اقسامِ اسمائے عاملہ + شرطِ اعتماد کے چھ سہارے + عواملِ معنوی + «تمت عوامل النحو»؛ خاتمہ: توابعِ خمسہ — صفت کا ۱۰/۵ اتباع، تاکید لفظی/معنوی، بدلِ اربعہ، عطفِ نسق و بیان؛ منصرف/غیر منصرف + اسبابِ نہہ (قائم مقامِ سببین سمیت)؛ حروفِ غیر عاملہ + «تمت»))؛ CH8-L02 میں پوری کتاب کا جامع مراجعہ + ایڈیشن گنتی کا فرق (۱۶/۱۷) درج؛ CH7–CH8 full topic coverage |
 
 Definition of done per batch: every lesson in the batch PUBLISHED with review
 records, per-topic coverage complete (coveredTopicsUr ⊇ chapter's

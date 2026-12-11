@@ -77,7 +77,7 @@ platform, not a generic LMS.
 ## Product metrics
 
 All figures below are read live from the database (not marketing numbers), last
-verified with the current release build: **677 static pages, build exit 0**,
+verified with the current release build: **693 static pages, build exit 0**,
 full UI suite **298/298**, backend suite **114/114**.
 
 | Area | Count | Notes |
@@ -88,9 +88,9 @@ full UI suite **298/298**, backend suite **114/114**.
 | Book chapters | **192** | with required-topic inventories (`requiredTopicsUr`) |
 | Curriculum versions | **16** | versioned curricula per programme (`CurriculumVersion`) |
 | Programme-specific coverage rows | **371** | `MappedChapter` — a chapter's role differs per programme variant |
-| Lessons | **102** | **94 PUBLISHED** (63 Release 1 + 31 Release 2) · **8 planned DRAFT** (Release 2 — نحوِ میر) |
-| Lesson content blocks | **2065** | 17 typed block types, 19-section lesson structure |
-| Arabic passages → Urdu translations | **115** | every passage paired, provenance-tracked |
+| Lessons | **102** | **102 PUBLISHED** (63 Release 1 + 39 Release 2) · **0 DRAFT** — نحوِ میر complete |
+| Lesson content blocks | **2257** | 17 typed block types, 19-section lesson structure |
+| Arabic passages → Urdu translations | **123** | every passage paired, provenance-tracked |
 
 ![Release-1 lesson production status](docs/diagrams/release1-production-status.png)
 
@@ -338,12 +338,12 @@ refreshed, never duplicated or re-published.
 | `npx tsx prisma/populate-release2-syllabus.ts` | Apply the verified Release-2 syllabus (نحوِ میر — Nahw Mir) — 8 chapters, 39 planned DRAFT lessons, 56 coverage rows |
 | `npx tsx prisma/produce-lessons-p12.ts` | Produce the Mizan al-Sarf lessons through the publication workflow (uses the shared engine) |
 | `npx tsx prisma/produce-release1-lessons.ts` | Produce the Arabic Foundations lesson batches through the publication workflow |
-| `npx tsx prisma/produce-release2-lessons.ts` | Produce the نحوِ میر lesson batches (currently R2-5: chapter 6) through the publication workflow |
+| `npx tsx prisma/produce-release2-lessons.ts` | Produce the نحوِ میر lesson batches (currently R2-6: chapters 7–8, the final batch — re-runs are idempotent refreshes) |
 | `node scripts/verify-release1-syllabus.mjs` | Audit the Release-1 syllabus — structure, coverage, integrity |
 | `node scripts/verify-release2-syllabus.mjs` | Audit the Release-2 syllabus — 37 checks incl. 7y/8y coverage independence |
 | `node scripts/verify-release1-lessons.mjs` | Audit lessons — per-topic coverage, review records, passage/translation pairing |
 | `node scripts/verify-release2-lessons.mjs` | Audit the نحوِ میر lessons — topic coverage, workflow records, passage pairing |
-| `npm run build` | Full production build (677 static pages currently) |
+| `npm run build` | Full production build (693 static pages currently) |
 
 ## Verification & testing
 
@@ -389,7 +389,7 @@ that governs every development round. The load-bearing rules:
 | M6 | Reading experience — 19-section reader, provenance, study state | ✅ Implemented |
 | M7–M12 | Examinations, i18n (ur/en), lesson production engine, Release-1 syllabus & lessons, QA & launch audit | ✅ Implemented |
 | **Release 1** | Arabic Foundations (8 chapters, 42 lessons) + Mizan al-Sarf (5 verified chapters, 21 lessons) | ✅ **Complete — 63/63 lessons published (100%)** |
-| **Release 2** | نحوِ میر (Nahw Mir) — the first nahw primer, next in the verified classical sequence | 🔄 **In progress — 31/39 lessons published** (R2-1…R2-5: chapters 1–6); chapters 4–6 lessons quote the actual matn text from a verified digitization (which R2-5 proved carries the FULL book); batch R2-6 (chapters 7–8) pending — see [RELEASE2_PLAN](./docs/RELEASE2_PLAN.md) |
+| **Release 2** | نحوِ میر (Nahw Mir) — the first nahw primer, next in the verified classical sequence | ✅ **COMPLETE — 39/39 lessons published** (R2-1…R2-6: all eight chapters); chapters 4–8 lessons quote the actual matn text from a verified digitization (proven in R2-5 to carry the FULL book). Remaining open items: scholarly review of religious content and matn-audit backlog — see [RELEASE2_PLAN](./docs/RELEASE2_PLAN.md) |
 
 **M12 QA & launch audit — closed.** The 9-part Prompt-13 audit
 ([report](./download/prompt-13-launch-audit-report.md)) surfaced and closed:
@@ -406,12 +406,13 @@ and domain/HTTPS at deployment time.
 
 Current focus: **Release 1 complete (63/63)** and **Release 2 (نحوِ میر) under
 production**: the verified syllabus is populated (35-section edition structure,
-8 teaching chapters, 39 planned lessons) and **31/39 lessons are published —
-R2-1…R2-5 (chapters 1–6)** through the full editorial workflow. Chapters 4–6
-quote the actual matn text (اعراب، حروفِ عاملہ، عمل الأفعال — usul.ai
-digitization of the Maktabat al-Faisal edition, proven in R2-5 to carry the
-FULL book; no page numbers claimed across editions); the final batch R2-6
-(chapters 7–8) follows from the same harvested source. Also pending: academic review of linguistic content
+8 teaching chapters, 39 planned lessons) and **ALL 39/39 lessons are published —
+R2-1…R2-6** through the full editorial workflow. Chapters 4–8 quote the
+actual matn text (اعراب، حروفِ عاملہ، عمل الأفعال، الأسماء العاملة، خاتمہ —
+usul.ai digitization of the Maktabat al-Faisal edition, proven in R2-5 to
+carry the FULL book; no page numbers claimed across editions). Open follow-ups
+beyond content production: scholarly review of religious content and the
+matn-audit backlog. Also pending: academic review of linguistic content
 and scholar review of religious content. See
 [docs/DEVELOPMENT_ROADMAP.md](./docs/DEVELOPMENT_ROADMAP.md) and
 [docs/RELEASE2_PLAN.md](./docs/RELEASE2_PLAN.md).

@@ -46,7 +46,7 @@ for (const ch of chapters) {
         : `${missing.length} uncovered`;
   console.log(`CH${ch.ch} [${state}]: ${ch.titleUr}`);
   for (const m of missing) console.log(`     - ${m}`);
-  if (ch.ch <= 6) {
+  if (ch.ch <= 8) { // all chapters produced (R2-6 complete)
     check(`CH${ch.ch} full topic coverage`, missing.length === 0, `${ch.requiredTopicsUr.length} topics`);
   }
 }
@@ -66,7 +66,7 @@ for (const r of lessons) {
 }
 check("39 lesson rows (7 published + 32 planned DRAFT)", lessons.length === 39, `found ${lessons.length}`);
 const published = lessons.filter((l) => l.pub === "PUBLISHED");
-check("exactly 31 published (R2-1..R2-5)", published.length === 31, `found ${published.length}`);
+check("exactly 39 published (R2-1..R2-6 — نحوِ میر مکمل)", published.length === 39, `found ${published.length}`);
 check(
   "every published lesson APPROVED (acad+lang) with 2 reviews, 5-step chain, 1 version",
   published.every(
@@ -122,8 +122,8 @@ const t = (await q(`
    (SELECT count(*) FROM "Lesson" WHERE "publicationStatus"='PUBLISHED') AS platform_pub,
    (SELECT count(*) FROM "LessonBlock" lb JOIN "Lesson" l ON l.id=lb."lessonId" JOIN "Book" b ON b.id=l."bookId" WHERE b.slug='nahw-mir') AS nm_blocks`))[0];
 console.log(`nahw-mir: ${t.nm_pub} published / ${t.nm_draft} planned DRAFT (total ${t.nm_total}); ${t.nm_blocks} blocks; platform published: ${t.platform_pub}`);
-check("nahw-mir totals honest (31 + 8 = 39)", Number(t.nm_pub) === 31 && Number(t.nm_draft) === 8);
-check("platform published = 94 (63 release-1 + 31 release-2)", Number(t.platform_pub) === 94, `found ${t.platform_pub}`);
+check("nahw-mir totals honest (39 + 0 = 39)", Number(t.nm_pub) === 39 && Number(t.nm_draft) === 0);
+check("platform published = 102 (63 release-1 + 39 release-2)", Number(t.platform_pub) === 102, `found ${t.platform_pub}`);
 
 await c.end();
 

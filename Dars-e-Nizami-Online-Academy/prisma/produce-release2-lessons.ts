@@ -1,18 +1,22 @@
 /**
- * Release 2 — lesson production run, batch R2-5 (باب ۶ of نحوِ میر).
+ * Release 2 — lesson production run, batch R2-6 (باب ۷–۸ of نحوِ میر — FINAL).
  *
- * Produces the 6 Nahw Mir lessons of chapter 6 (فعل اور اس کے معمولات —
- * کتاب کا بابِ دوم: فعل معروف/مجہول، فاعل، معمولات، اقسامِ متعدی،
- * ناقصہ، مقاربہ، مدح و ذم، تعجب) through the real publication workflow
- * (shared Prompt-12 engine). Batches R2-1…R2-4 ran earlier from this same
+ * Produces the last 8 Nahw Mir lessons — chapter 7 (اسمائے عاملہ کے ۱۱
+ * خاندان + عواملِ معنوی + توابعِ خمسہ) and chapter 8 (منصرف/غیر منصرف +
+ * اسبابِ منعِ صرف + حروفِ غیر عاملہ + پوری کتاب کا جامع مراجعہ) — through
+ * the real publication workflow (shared Prompt-12 engine). Completes the
+ * book at 39/39 lessons. Batches R2-1…R2-5 ran earlier from this same
  * script; the engine is idempotent, so switching the lesson list is safe.
  *
- * Integrity: source gap RESOLVED in R2-5 — the usul.ai digitization carries
- * the FULL matn; book pages 22–47 render at /ps/t/nahw-mir/21…/47 (landing
- * page truncates at 21; verbatim harvest in
- * docs/release2-matn-usul-pages-22-47.txt). Chapter 6 quotes the actual
- * matn from الباب الثانی: فی عمل الأفعال; citations by section title,
- * never Bushra-edition page numbers. Explanations remain academy-authored.
+ * Integrity: all quotes come from the usul.ai digitization (Maktabat
+ * al-Faisal ed. 1408 AH), which R2-5 proved carries the FULL matn —
+ * chapter 7 = الباب الثالث (الأسماء العاملة) + العوامل المعنوية +
+ * خاتمہ الفصل الأول (التوابع); chapter 8 = خاتمہ الفصل الثاني والثالث
+ * (المنصرف/غیر المنصرف + الحروف غیر العاملة, ending with «تمت»).
+ * Verbatim harvest: docs/release2-matn-usul-pages-22-47.txt. Citations by
+ * باب/فصل title, never Bushra-edition page numbers; the edition-count
+ * difference (16 vs 17 non-operative letter families) is noted inside
+ * CH08-L02 itself. Explanations remain academy-authored.
  *
  * Idempotent: safe to re-run (upserts by code; re-runs only refresh content).
  *
@@ -23,13 +27,14 @@ import { PrismaClient } from "../src/generated/prisma/client";
 import { PrismaPg } from "@prisma/adapter-pg";
 import { NAHW_MIR_CHAPTERS } from "./content/release2-nahw-mir-syllabus";
 import {
-  ch6L01,
-  ch6L02,
-  ch6L03,
-  ch6L04,
-  ch6L05,
-  ch6L06,
-} from "./content/release2-nahw-lessons-ch6";
+  ch7L01,
+  ch7L02,
+  ch7L03,
+  ch7L04,
+  ch7L05,
+  ch7L06,
+} from "./content/release2-nahw-lessons-ch7";
+import { ch8L01, ch8L02 } from "./content/release2-nahw-lessons-ch8";
 import { produceLessons } from "./lesson-production";
 
 const prisma = new PrismaClient({
@@ -39,7 +44,7 @@ const prisma = new PrismaClient({
 });
 
 async function main() {
-  console.log("Release 2 — lesson production run (batch R2-5: نحوِ میر، باب ۶)");
+  console.log("Release 2 — lesson production run (batch R2-6: نحوِ میر، باب ۷–۸ — FINAL)");
 
   const nahwMir = await prisma.book.findUnique({ where: { slug: "nahw-mir" } });
   if (!nahwMir) throw new Error("nahw-mir missing — run populate-release2-syllabus first");
@@ -62,13 +67,16 @@ async function main() {
   console.log("   verified nahw-mir topic inventories written (8 chapters, Release-2 syllabus)");
 
   /* ---------- 2. produce the batch through the shared workflow ---------- */
-  console.log("2) R2-5 lessons — produced through the publication workflow (shared engine)");
+  console.log("2) R2-6 lessons — produced through the publication workflow (shared engine)");
   await produceLessons(prisma, {
     bookSlug: "nahw-mir",
     subjectSlug: "ilm-un-nahw",
-    lessons: [ch6L01, ch6L02, ch6L03, ch6L04, ch6L05, ch6L06],
-    moduleByChapter: { 6: 3 }, // chapter 6 sits in syllabus module 3 (عواملِ لفظیہ — chapters 5-6)
-    workflowLabel: "ریلیز-۲ سبق سازی — بیچ R2-5",
+    lessons: [
+      ch7L01, ch7L02, ch7L03, ch7L04, ch7L05, ch7L06,
+      ch8L01, ch8L02,
+    ],
+    moduleByChapter: { 7: 4, 8: 4 }, // chapters 7-8 sit in syllabus module 4 (اسمائے عاملہ، توابع اور خاتمہ)
+    workflowLabel: "ریلیز-۲ سبق سازی — بیچ R2-6 (آخری)",
   });
 
   const nahwLessons = await prisma.lesson.count({
@@ -76,7 +84,7 @@ async function main() {
   });
   const total = await prisma.lesson.count({ where: { publicationStatus: "PUBLISHED" } });
   console.log(`   nahw-mir published: ${nahwLessons} (planned 39) — platform total published: ${total}`);
-  console.log("Release 2 production run (batch R2-5) complete.");
+  console.log("Release 2 production run (batch R2-6) complete — نحوِ میر مکمل.");
 }
 
 main()
