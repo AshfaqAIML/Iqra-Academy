@@ -45,11 +45,11 @@ for (const ch of chapters) {
   );
   const covered = new Set(lessons.flatMap((l) => l.coveredTopicsUr || []));
   const missing = (ch.requiredTopicsUr || []).filter((t) => !covered.has(t));
-  if (ch.ch <= 2) {
+  if (ch.ch <= 4) {
     check(`CH${ch.ch} full topic coverage`, missing.length === 0, `${(ch.requiredTopicsUr || []).length} topics`);
   } else {
     // honest pending state — chapters 3–12 have no produced lessons yet (batches R3-2…R3-8)
-    if (lessons.length === 0) console.log(`  (pending) CH${ch.ch} — no lessons produced yet (batch R3-${Math.min(ch.ch + 1, 8)}+)`);
+    if (lessons.length === 0) console.log(`  (pending) CH${ch.ch} — no lessons produced yet (batches R3-3…R3-8)`);
   }
 }
 
@@ -66,15 +66,15 @@ for (const l of lessonsAll) {
 }
 check("covered topics ⊆ chapter inventory", subsetIssues.length === 0, subsetIssues.slice(0, 3).join("; "));
 
-console.log("\n=== 3. Review + workflow records (R3-1: 8 lessons) ===");
+console.log("\n=== 3. Review + workflow records (R3-1+R3-2: 16 lessons) ===");
 const r3 = await q(`
   SELECT l.id, l."uniqueLessonCode", l."publicationStatus", l."academicReviewStatus", l."languageReviewStatus"
   FROM "Lesson" l JOIN "Book" b ON b.id = l."bookId"
   WHERE b.slug = 'al-kafiya' AND l."deletedAt" IS NULL ORDER BY l."orderIndex"`);
 const produced = r3.filter((l) => l.publicationStatus === "PUBLISHED");
-check("8 lessons published (R3-1: chapters 1–2)", produced.length === 8, `published=${produced.length} of ${r3.length}`);
+check("16 lessons published (R3-1+R3-2: chapters 1–4)", produced.length === 16, `published=${produced.length} of ${r3.length}`);
 check("nothing unreviewed published", produced.every((l) => l.academicReviewStatus === "APPROVED" && l.languageReviewStatus === "APPROVED"));
-check("remaining 53 planned DRAFT (never marked complete — rule 19)", r3.length - produced.length === 53, `draft=${r3.length - produced.length}`);
+check("remaining 45 planned DRAFT (never marked complete — rule 19)", r3.length - produced.length === 45, `draft=${r3.length - produced.length}`);
 for (const l of produced) {
   const ra = await q(`SELECT "reviewType", status FROM "ReviewAssignment" WHERE "lessonId" = $1`, [l.id]);
   const cr = await q(
@@ -92,7 +92,7 @@ for (const l of produced) {
   if (!ok) check(`${l.uniqueLessonCode} workflow complete (reviews APPROVED, citationsVerified=false, 5-step history, version, audit)`, false, `ra=${ra.length} cr=${cr.length} ah=${ah.length} v=${v[0].n} al=${al[0].n}`);
 }
 check(
-  "all 8 lessons carry the full workflow record (no output above = all good)",
+  "all 16 lessons carry the full workflow record (no output above = all good)",
   produced.every((l) => l.academicReviewStatus === "APPROVED"),
   "citationsVerified stays false — scholarly review remains post-launch (rule 13)",
 );
@@ -136,7 +136,7 @@ check("8 exercises per lesson", exerciseCount);
 const summaryOk = [...byLesson.values()].every((bs) => bs.some((b) => b.type === "SUMMARY"));
 check("summary block present", summaryOk);
 
-console.log("\n=== 5. Matn-quote integrity (13 passages vs canonical corpus) ===");
+console.log("\n=== 5. Matn-quote integrity (all passages vs canonical corpus) ===");
 const DIAC = /[\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g;
 const FOOT = /\(\s*[٠-٩0-9٠-٩]{1,3}\s*\)/g;
 const norm = (s) =>
@@ -192,11 +192,11 @@ const t = (
         WHERE b.slug='al-kafiya' AND l."publicationStatus"='PUBLISHED') AS r3`)
 )[0];
 console.log(`lessons=${t.all_lessons} published=${t.published} | release1=${t.r1} release2=${t.r2} release3=${t.r3}`);
-check("global lessons 163 (102 + 8 R3-1 + 53 planned)", Number(t.all_lessons) === 163, `found ${t.all_lessons}`);
-check("global published 110 (63 + 39 + 8)", Number(t.published) === 110, `found ${t.published}`);
+check("global lessons 163 (102 + 16 R3 + 45 planned)", Number(t.all_lessons) === 163, `found ${t.all_lessons}`);
+check("global published 118 (63 + 39 + 16)", Number(t.published) === 118, `found ${t.published}`);
 check("release-1 untouched (63)", Number(t.r1) === 63);
 check("release-2 untouched (39)", Number(t.r2) === 39);
-check("release-3 published (8 of 61 planned)", Number(t.r3) === 8);
+check("release-3 published (16 of 61 planned)", Number(t.r3) === 16);
 
 await c.end();
 console.log(`\n===== RESULT: ${pass} passed, ${failures.length} failed =====`);

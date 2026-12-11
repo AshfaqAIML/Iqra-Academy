@@ -342,7 +342,7 @@ refreshed, never duplicated or re-published.
 | `node scripts/verify-release2-matn-quotes.mjs` | Matn-quote integrity audit: every matn-sourced نحوِ میر passage anchored against the full usul.ai API corpus |
 | `npx tsx prisma/populate-release3-syllabus.ts` | Populate the verified الکافیہ (Release 3) syllabus — 12 chapters, 6 modules, 61 planned DRAFT lessons, coverage rows, ریلیز-۳ versions (idempotent) |
 | `node scripts/verify-release3-syllabus.mjs` | Audit the Release-3 (al-Kafiya) syllabus state — chapters, modules, lessons, coverage, versions, global integrity (38 checks) |
-| `npx tsx prisma/produce-release3-lessons.ts` | Produce Release-3 (الکافیہ) lesson batches through the shared Prompt-12 editorial workflow (currently batch R3-1) |
+| `npx tsx prisma/produce-release3-lessons.ts` | Produce Release-3 (الکافیہ) lesson batches through the shared Prompt-12 editorial workflow (currently batch R3-2) |
 | `node scripts/verify-release3-lessons.mjs` | Audit the produced Kafiya lessons — topic coverage, workflow records, block pairing, matn-quote verbatim integrity vs the canonical corpus (21 checks) |
 | `node scripts/verify-release1-syllabus.mjs` | Audit the Release-1 syllabus — structure, coverage, integrity |
 | `node scripts/verify-release2-syllabus.mjs` | Audit the Release-2 syllabus — 37 checks incl. 7y/8y coverage independence |
@@ -409,16 +409,17 @@ findings, and re-ran everything on the final build: **full UI suite 298/298**.
 scholar review of the published religious content (a human step by design),
 and domain/HTTPS at deployment time.
 
-Current focus: **Release 3 (الکافیہ) in production — R3-1 complete: 8/61
-lessons published** (chapters ۱–۲), and Release 2 (نحوِ میر) complete at
-39/39 with the whole-book matn audit green. R3-1's 8 lessons carry 13
-matn passages taken VERBATIM from the canonical corpus
-(docs/release3-matn-usul-kafiya.txt — the Maktabat al-Adab 2010 edition
-harvested from usul.ai's official API), each paired with its Urdu
-translation, full editorial workflow records (citationsVerified honestly
-false), and `verify-release3-lessons.mjs` is green at 21/21. Remaining:
-batches R3-2…R3-8 (53 planned DRAFT lessons) + scholar review (see
-[RELEASE3_PLAN](./docs/RELEASE3_PLAN.md)). Chapters 4–8 quote the
+Current focus: **Release 3 (الکافیہ) in production — R3-1 + R3-2
+complete: 16/61 lessons published** (chapters ۱–۴), and Release 2 (نحوِ
+میر) complete at 39/39 with the whole-book matn audit green. The 25 matn
+passages across the produced lessons are VERBATIM spans of the canonical
+corpus (docs/release3-matn-usul-kafiya.txt — the Maktabat al-Adab 2010
+edition harvested from usul.ai's official API) — each verified against the
+corpus with the documented normalization before production, each paired
+with its Urdu translation, full editorial workflow records
+(citationsVerified honestly false), and `verify-release3-lessons.mjs` is
+green at 23/23. Remaining: batches R3-3…R3-8 (45 planned DRAFT lessons) +
+scholar review (see [RELEASE3_PLAN](./docs/RELEASE3_PLAN.md)). Chapters 4–8 quote the
 actual matn text (اعراب، حروفِ عاملہ، عمل الأفعال، الأسماء العاملة، خاتمہ —
 usul.ai digitization of the Maktabat al-Faisal edition, proven in R2-5 to
 carry the FULL book; no page numbers claimed across editions). The sole Release-2 open item (scholar review of

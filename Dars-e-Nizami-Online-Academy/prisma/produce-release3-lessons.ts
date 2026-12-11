@@ -1,12 +1,13 @@
 /**
- * Release 3 — lesson production run, batch R3-1 (باب ۱–۲ of الکافیہ).
+ * Release 3 — lesson production run, batch R3-2 (باب ۳–۴ of الکافیہ).
  *
- * Produces the first 8 Kafiya lessons — chapter 1 (تعارفِ الکافیہ: مصنف و
- * کتاب، کلمہ و کلام، اعراب و بناء و علامات، ممنوع من الصرف) and chapter 2
- * (مرفوعات ۱: فاعل و اقسامہ، تنازع، مفعول ما لم یسم فاعلہ) — through the
- * real publication workflow (shared Prompt-12 engine). Batches R3-2…R3-8 run
- * later from this same script pattern; the engine is idempotent, so switching
- * the lesson list is safe.
+ * Produces the second batch of 8 Kafiya lessons — chapter 3 (مبتدأ و خبر:
+ * تعریفیں و اصلِ تقدیم، مسوغاتِ ابتدائے بالنکرہ، جملۂ خبر و عائد و تعددِ خبر،
+ * وجوبِ تقدیمِ مبتدأ و خبر، دخولِ فاء و حذفِ مبتدأ و خبر) and chapter 4
+ * (حروفِ داخلہ بر مبتدأ: خبرِ إنّ و اخواتہا، خبرِ لا نافیۂ جنس، اسم و خبرِ
+ * ما و لا مشبہتین بلیس) — through the real publication workflow (shared
+ * Prompt-12 engine). Batches R3-3…R3-8 run later from this same script
+ * pattern; the engine is idempotent, so switching the lesson list is safe.
  *
  * Integrity: every matn quotation comes VERBATIM from the canonical corpus
  * docs/release3-matn-usul-kafiya.txt (usul.ai digitization of the Maktabat
@@ -20,14 +21,21 @@
  *
  * Idempotent: safe to re-run (upserts by code; re-runs only refresh content).
  *
+ * Integrity for THIS batch: 12 matn passages, all VERBATIM spans of the
+ * canonical corpus (verified against docs/release3-matn-usul-kafiya.txt with
+ * the documented normalization BEFORE production); the Quranic verses quoted
+ * inside lessons carry their surah/verse references (البقرة ۲۲۱، الأنبياء ۹۴،
+ * يوسف ۳۱، البقرة ۱۶) and the شرطیہ/تمامیہ application in CH02-L04 remains
+ * labelled Academy commentary.
+ *
  * Run: npx tsx prisma/produce-release3-lessons.ts
  */
 import "dotenv/config";
 import { PrismaClient } from "../src/generated/prisma/client";
 import { PrismaPg } from "@prisma/adapter-pg";
 import { KAFIYA_CHAPTERS } from "./content/release3-kafiya-syllabus";
-import { ch1L01, ch1L02, ch1L03, ch1L04 } from "./content/release3-kafiya-lessons-ch1";
-import { ch2L01, ch2L02, ch2L03, ch2L04 } from "./content/release3-kafiya-lessons-ch2";
+import { ch3L01, ch3L02, ch3L03, ch3L04, ch3L05 } from "./content/release3-kafiya-lessons-ch3";
+import { ch4L01, ch4L02, ch4L03 } from "./content/release3-kafiya-lessons-ch4";
 import { produceLessons } from "./lesson-production";
 
 const prisma = new PrismaClient({
@@ -37,7 +45,7 @@ const prisma = new PrismaClient({
 });
 
 async function main() {
-  console.log("Release 3 — lesson production run (batch R3-1: الکافیہ، باب ۱–۲)");
+  console.log("Release 3 — lesson production run (batch R3-2: الکافیہ، باب ۳–۴)");
 
   const kafiya = await prisma.book.findUnique({ where: { slug: "al-kafiya" } });
   if (!kafiya) throw new Error("al-kafiya missing — run populate-release3-syllabus first");
@@ -60,13 +68,13 @@ async function main() {
   console.log("   verified al-kafiya topic inventories written (12 chapters, Release-3 syllabus)");
 
   /* ---------- 2. produce the batch through the shared workflow ---------- */
-  console.log("2) R3-1 lessons — produced through the publication workflow (shared engine)");
+  console.log("2) R3-2 lessons — produced through the publication workflow (shared engine)");
   await produceLessons(prisma, {
     bookSlug: "al-kafiya",
     subjectSlug: "ilm-un-nahw",
-    lessons: [ch1L01, ch1L02, ch1L03, ch1L04, ch2L01, ch2L02, ch2L03, ch2L04],
-    moduleByChapter: { 1: 1, 2: 2 }, // chapters 1-2 sit in syllabus modules 1-2 (مبانیِ کافیہ / المرفوعات)
-    workflowLabel: "ریلیز-۳ سبق سازی — بیچ R3-1",
+  lessons: [ch3L01, ch3L02, ch3L03, ch3L04, ch3L05, ch4L01, ch4L02, ch4L03],
+    moduleByChapter: { 3: 2, 4: 2 }, // chapters 3-4 sit in syllabus module 2 (المرفوعات — فاعل تا حروفِ داخلہ)
+    workflowLabel: "ریلیز-۳ سبق سازی — بیچ R3-2",
   });
 
   /* ---------- 3. honest batch summary ---------- */
@@ -77,8 +85,8 @@ async function main() {
     where: { bookId: kafiya.id, publicationStatus: "DRAFT" },
   });
   console.log(`\nsummary: kafiya published=${published} (of 61 planned), remaining DRAFT=${draft}`);
-  if (published < 8 || published > 61) throw new Error(`unexpected published count: ${published}`);
-  console.log("Release 3 (al-Kafiya) batch R3-1 complete.");
+  if (published < 16 || published > 61) throw new Error(`unexpected published count: ${published}`);
+  console.log("Release 3 (al-Kafiya) batch R3-2 complete.");
 }
 
 main()
