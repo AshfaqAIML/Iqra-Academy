@@ -1,5 +1,13 @@
 # Release 2 — نحوِ میر matn source notes
 
+**SUPERSEDED as corpus by the full-book API harvest** (2026-12-11): the
+official API `https://api.usul.ai/book/nahw-mir` returns the COMPLETE text
+(47 digitized pages) — saved as `docs/release2-matn-usul-full.txt`, the single
+canonical harvest. The whole-book matn-quote integrity audit built on it is
+`scripts/verify-release2-matn-quotes.mjs` — result and repairs documented in
+`docs/RELEASE2_MATN_AUDIT.md` (14/14 green). The notes below remain the
+research record.
+
 Working research record for Release 2 lesson production. Extracted 2026-12-10
 from the usul.ai digitization of نحو مير:
 

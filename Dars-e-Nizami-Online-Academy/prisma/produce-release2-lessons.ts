@@ -35,6 +35,7 @@ import {
   ch7L06,
 } from "./content/release2-nahw-lessons-ch7";
 import { ch8L01, ch8L02 } from "./content/release2-nahw-lessons-ch8";
+import { ch4L03 } from "./content/release2-nahw-lessons-ch4"; // matn-audit repair (see RELEASE2_MATN_AUDIT.md)
 import { produceLessons } from "./lesson-production";
 
 const prisma = new PrismaClient({
@@ -77,6 +78,22 @@ async function main() {
     ],
     moduleByChapter: { 7: 4, 8: 4 }, // chapters 7-8 sit in syllabus module 4 (اسمائے عاملہ، توابع اور خاتمہ)
     workflowLabel: "ریلیز-۲ سبق سازی — بیچ R2-6 (آخری)",
+  });
+
+  /* ---------- 3. matn-audit repair refresh ----------
+   * The R2 close-out matn audit (scripts/verify-release2-matn-quotes.mjs
+   * against the full usul.ai API corpus, docs/release2-matn-usul-full.txt)
+   * found four passages with small drift from the matn's exact wording.
+   * Three were ch7–8 lessons (refreshed above, same run); ch4-L03 sits in
+   * an earlier batch, so it is re-published here from its corrected source
+   * file. See docs/RELEASE2_MATN_AUDIT.md. */
+  console.log("3) Matn-audit repair — re-publish the corrected R2-3 lesson (CH04-L03)");
+  await produceLessons(prisma, {
+    bookSlug: "nahw-mir",
+    subjectSlug: "ilm-un-nahw",
+    lessons: [ch4L03],
+    moduleByChapter: { 4: 2 }, // chapter 4 sits in syllabus module 2 (اسم کی تقسیمات — chapters 3-4)
+    workflowLabel: "ریلیز-۲ متن-آڈٹ اصلاح",
   });
 
   const nahwLessons = await prisma.lesson.count({

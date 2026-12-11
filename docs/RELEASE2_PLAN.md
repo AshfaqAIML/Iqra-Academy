@@ -103,3 +103,11 @@ religious content is met.**
 4. Mobile + RTL rendering verified for new lesson pages (rule 17).
 5. Qualified scholar review of the published content (rule 13) — this is the
    known human dependency; the platform carries it as an explicit status.
+6. **Matn-quote integrity audit — COMPLETE (2026-12-11):** every matn-sourced
+   passage (27 of 39; the other 12 are labelled academy تعلیمی متن) verified
+   sentence-by-sentence against the COMPLETE book text fetched from usul.ai's
+   official API (docs/release2-matn-usul-full.txt — the canonical harvest).
+   Four small wording drifts found and repaired (ch4-L03, ch7-L02, ch7-L06,
+   ch8-L02 — none changed meaning; all aligned to the source's exact wording).
+   Suite `scripts/verify-release2-matn-quotes.mjs` green (14/14); method and
+   findings in docs/RELEASE2_MATN_AUDIT.md.
