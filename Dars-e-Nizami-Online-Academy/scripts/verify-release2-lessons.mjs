@@ -123,7 +123,7 @@ const t = (await q(`
    (SELECT count(*) FROM "LessonBlock" lb JOIN "Lesson" l ON l.id=lb."lessonId" JOIN "Book" b ON b.id=l."bookId" WHERE b.slug='nahw-mir') AS nm_blocks`))[0];
 console.log(`nahw-mir: ${t.nm_pub} published / ${t.nm_draft} planned DRAFT (total ${t.nm_total}); ${t.nm_blocks} blocks; platform published: ${t.platform_pub}`);
 check("nahw-mir totals honest (39 + 0 = 39)", Number(t.nm_pub) === 39 && Number(t.nm_draft) === 0);
-check("platform published = 102 (63 release-1 + 39 release-2)", Number(t.platform_pub) === 102, `found ${t.platform_pub}`);
+check("platform published = 110 (63 release-1 + 39 release-2 + 8 release-3 R3-1)", Number(t.platform_pub) === 110, `found ${t.platform_pub}`);
 
 await c.end();
 

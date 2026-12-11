@@ -171,7 +171,7 @@ const t = totals[0];
 console.log(`lessons=${t.all_lessons} published=${t.published} release1Published=${t.r1_published} mappedChapters=${t.mapped} bookChapters=${t.chapters}`);
 // release-3 (al-Kafiya, R3-0 syllabus round) adds 61 planned DRAFT lessons
 check("global lessons = 163 (102 published + 61 planned DRAFT release-3)", Number(t.all_lessons) === 163, `found ${t.all_lessons}`);
-check("global published = 102 (63 release-1 + 39 release-2)", Number(t.published) === 102, `found ${t.published}`);
+check("global published = 110 (63 release-1 + 39 release-2 + 8 release-3)", Number(t.published) === 110, `found ${t.published}`);
 check("release-1 published untouched (63)", Number(t.r1_published) === 63, `found ${t.r1_published}`);
 check("mappedChapters = 431 (371 + 60 release-3)", Number(t.mapped) === 431, `found ${t.mapped}`);
 check("bookChapters = 204 (192 + 12 release-3)", Number(t.chapters) === 204, `found ${t.chapters}`);

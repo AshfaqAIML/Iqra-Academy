@@ -85,7 +85,7 @@ with the edition named.
 
 | Batch | Chapters | Lessons | Status |
 |---|---|---|---|
-| R3-1 | ۱–۲ | 8 | ⏳ planned |
+| R3-1 | ۱–۲ | 8 | ✅ **COMPLETE** — 8/8 published, 13/13 matn passages verbatim (verify-release3-lessons.mjs 21/21) |
 | R3-2 | ۳–۴ | 8 | ⏳ planned |
 | R3-3 | ۵–۶ | 10 | ⏳ planned |
 | R3-4 | ۷–۸ | 8 | ⏳ planned |

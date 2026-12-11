@@ -61,7 +61,8 @@ const lessons = await rows(`
   WHERE b.slug = 'al-kafiya' AND l."deletedAt" IS NULL ORDER BY l."orderIndex"`);
 const drafts = lessons.filter((l) => l.publicationStatus === "DRAFT");
 check("61 lessons planned", lessons.length === 61, `found ${lessons.length}`);
-check("all 61 DRAFT, 0 published (rule 19 — never marked complete before review)", drafts.length === 61, `draft=${drafts.length}`);
+const published = lessons.filter((l) => l.publicationStatus === "PUBLISHED");
+check("production state: 8 published (R3-1) + 53 DRAFT — remaining never marked complete (rule 19)", drafts.length === 53 && published.length === 8, `draft=${drafts.length} published=${published.length}`);
 check("orderIndex contiguous 1..61", lessons.map((l) => l.orderIndex).join(",") === Array.from({ length: 61 }, (_, i) => i + 1).join(","));
 check("codes follow NAHW-KF-CHxx-Lxx", lessons.every((l) => /^NAHW-KF-CH\d{2}-L\d{2}$/.test(l.uniqueLessonCode)));
 check("codes unique", new Set(lessons.map((l) => l.uniqueLessonCode)).size === 61);
@@ -168,7 +169,7 @@ const totals = await rows(`
 const t = totals[0];
 console.log(`lessons=${t.all_lessons} published=${t.published} release1Published=${t.r1_published} release2Published=${t.r2_published} mappedChapters=${t.mapped} bookChapters=${t.chapters}`);
 check("global lessons = 163 (102 published + 61 planned DRAFT)", Number(t.all_lessons) === 163, `found ${t.all_lessons}`);
-check("global published still 102 (release-3 production not started)", Number(t.published) === 102, `found ${t.published}`);
+check("global published 110 (102 + 8 R3-1 lessons)", Number(t.published) === 110, `found ${t.published}`);
 check("release-1 published untouched (63)", Number(t.r1_published) === 63, `found ${t.r1_published}`);
 check("release-2 published untouched (39)", Number(t.r2_published) === 39, `found ${t.r2_published}`);
 check("mappedChapters = 431 (371 + 60)", Number(t.mapped) === 431, `found ${t.mapped}`);
