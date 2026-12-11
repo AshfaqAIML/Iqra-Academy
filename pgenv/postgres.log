@@ -90656,3 +90656,18 @@
 2026-12-10 09:19:13.467 UTC [3156] LOG:  checkpoint starting: shutdown fast
 2026-12-10 09:19:13.469 UTC [3156] LOG:  checkpoint complete: shutdown fast: wrote 120 buffers (0.7%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.001 s, total=0.002 s; sync files=67, longest=0.001 s, average=0.000 s; distance=862 kB, estimate=862 kB; lsn=0/1DCE0CD0, redo lsn=0/1DCE0CD0
 2026-12-10 09:19:13.475 UTC [3153] LOG:  database system is shut down
+2026-12-11 04:13:56.014 UTC [1171] LOG:  starting PostgreSQL 19.0 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0, 64-bit
+2026-12-11 04:13:56.014 UTC [1171] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-12-11 04:13:56.014 UTC [1171] LOG:  listening on Unix socket "/home/z/my-project/pgenv/sock/.s.PGSQL.5433"
+2026-12-11 04:13:56.016 UTC [1176] LOG:  database system was shut down at 2026-12-10 09:19:13 UTC
+2026-12-11 04:13:56.016 UTC [1176] LOG:  creating missing WAL directory "pg_wal/summaries"
+2026-12-11 04:13:56.018 UTC [1171] LOG:  database system is ready to accept connections
+2026-12-11 04:18:56.105 UTC [1174] LOG:  checkpoint starting: time
+2026-12-11 04:18:56.107 UTC [1174] LOG:  checkpoint complete: time: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=2, longest=0.001 s, average=0.001 s; distance=0 kB, estimate=0 kB; lsn=0/1DCE0DE0, redo lsn=0/1DCE0D88
+2026-12-11 04:36:19.712 UTC [1171] LOG:  received fast shutdown request
+2026-12-11 04:36:19.712 UTC [1171] LOG:  aborting any active transactions
+2026-12-11 04:36:19.714 UTC [1171] LOG:  background worker "logical replication launcher" (PID 1179) exited with exit code 1
+2026-12-11 04:36:19.714 UTC [1174] LOG:  shutting down
+2026-12-11 04:36:19.714 UTC [1174] LOG:  checkpoint starting: shutdown fast
+2026-12-11 04:36:19.716 UTC [1174] LOG:  checkpoint complete: shutdown fast: wrote 151 buffers (0.9%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.001 s, total=0.003 s; sync files=73, longest=0.001 s, average=0.000 s; distance=970 kB, estimate=970 kB; lsn=0/1DDD35D0, redo lsn=0/1DDD35D0
+2026-12-11 04:36:19.721 UTC [1171] LOG:  database system is shut down
