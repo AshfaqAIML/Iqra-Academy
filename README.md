@@ -340,6 +340,8 @@ refreshed, never duplicated or re-published.
 | `npx tsx prisma/produce-release1-lessons.ts` | Produce the Arabic Foundations lesson batches through the publication workflow |
 | `npx tsx prisma/produce-release2-lessons.ts` | Produce the نحوِ میر lesson batches (R2-6: chapters 7–8 + the matn-audit repair refresh — re-runs are idempotent) |
 | `node scripts/verify-release2-matn-quotes.mjs` | Matn-quote integrity audit: every matn-sourced نحوِ میر passage anchored against the full usul.ai API corpus |
+| `npx tsx prisma/populate-release3-syllabus.ts` | Populate the verified الکافیہ (Release 3) syllabus — 12 chapters, 6 modules, 61 planned DRAFT lessons, coverage rows, ریلیز-۳ versions (idempotent) |
+| `node scripts/verify-release3-syllabus.mjs` | Audit the Release-3 (al-Kafiya) syllabus state — chapters, modules, lessons, coverage, versions, global integrity (38 checks) |
 | `node scripts/verify-release1-syllabus.mjs` | Audit the Release-1 syllabus — structure, coverage, integrity |
 | `node scripts/verify-release2-syllabus.mjs` | Audit the Release-2 syllabus — 37 checks incl. 7y/8y coverage independence |
 | `node scripts/verify-release1-lessons.mjs` | Audit lessons — per-topic coverage, review records, passage/translation pairing |
@@ -405,17 +407,20 @@ findings, and re-ran everything on the final build: **full UI suite 298/298**.
 scholar review of the published religious content (a human step by design),
 and domain/HTTPS at deployment time.
 
-Current focus: **Release 1 complete (63/63)** and **Release 2 (نحوِ میر) under
-production**: the verified syllabus is populated (35-section edition structure,
-8 teaching chapters, 39 planned lessons) and **ALL 39/39 lessons are published —
-R2-1…R2-6** through the full editorial workflow. Chapters 4–8 quote the
+Current focus: **Release 2 (نحوِ میر) COMPLETE — 39/39 lessons published +
+whole-book matn audit green (14/14)**, and **Release 3 (الکافیہ) syllabus
+round (R3-0) complete**: the verified structure (Maktabat al-Adab 2010
+edition — 102 page-anchored matn headings + the FULL text harvested from
+usul.ai's official API to docs/release3-matn-usul-kafiya.txt; Bilal
+Academy's 138-video series; Wifaq درجہ ثالثہ placement) is populated as 12
+chapters, 6 modules, 61 planned DRAFT lessons, 60 coverage rows, ریلیز-۳
+CurriculumVersions DRAFT (`verify-release3-syllabus.mjs` 38/38). Next:
+lesson production batches R3-1…R3-8 (see
+[RELEASE3_PLAN](./docs/RELEASE3_PLAN.md)). Chapters 4–8 quote the
 actual matn text (اعراب، حروفِ عاملہ، عمل الأفعال، الأسماء العاملة، خاتمہ —
 usul.ai digitization of the Maktabat al-Faisal edition, proven in R2-5 to
-carry the FULL book; no page numbers claimed across editions). Open follow-ups
-beyond content production: the matn-quote integrity audit is COMPLETE
-(14/14 — four small wording drifts found and repaired, see
-[RELEASE2_MATN_AUDIT](./docs/RELEASE2_MATN_AUDIT.md)); the sole remaining
-open item is scholarly review of religious content. See
+carry the FULL book; no page numbers claimed across editions). The sole Release-2 open item (scholar review of
+religious content) remains the human dependency. See
 [docs/DEVELOPMENT_ROADMAP.md](./docs/DEVELOPMENT_ROADMAP.md) and
 [docs/RELEASE2_PLAN.md](./docs/RELEASE2_PLAN.md).
 

@@ -184,7 +184,7 @@ async function main() {
         resolvedKeys.add(key);
 
         // ProgrammeBookMapping exists from Prompt 10 — verify it points at this book
-        let bookMapping = mapping.bookMappings.find((bm) => bm.bookId === nahwMir.id);
+        const bookMapping = mapping.bookMappings.find((bm) => bm.bookId === nahwMir.id);
         if (!bookMapping) {
           throw new Error(
             `P10 book mapping for nahw-mir missing at ${key} — run populate-curriculum-mapping first`,

@@ -150,7 +150,6 @@ try {
   // ---------- student context ----------
   const ctxS = await browser.newContext({ viewport: { width: 1280, height: 900 } });
   const reg = await ctxS.request.post(`${BASE}/api/auth/register`, { data: STUDENT });
-  const regBody = await reg.json().catch(() => null);
   check("1. register: fresh student via API (preferredLanguage ur)", reg.status() === 201 || reg.status() === 200, `status=${reg.status()}`);
   const me = (await (await ctxS.request.get(`${BASE}/api/auth/me`)).json())?.data?.user;
   created.studentId = me?.id ?? null;
@@ -162,7 +161,7 @@ try {
   try {
     examPageResp = await pageS.goto(`${BASE}/en/exam/${EXAM_SLUG}`, { waitUntil: "domcontentloaded", timeout: 60000 });
     await pageS.waitForTimeout(1500);
-  } catch (e) { /* recorded below */ }
+  } catch { /* recorded below */ }
   const examPageStatus = examPageResp?.status() ?? 0;
   if (realPlayer) {
     check("2. UI: /en/exam/mizan-as-sarf-01 renders (200) for the student", examPageStatus === 200, `status=${examPageStatus}`);
@@ -334,7 +333,6 @@ try {
   created.subjectExamId = (await mkExam.json())?.data?.exam?.id ?? null;
   check("11. certificate: SUBJECT-scope exam created from 2 seeded questions", mkExam.status() === 201 && Boolean(created.subjectExamId), `status=${mkExam.status()}`);
   const sStart = await ctxS.request.post(`${BASE}/api/exams/${created.subjectExamSlug}`);
-  const sAttempt = (await sStart.json())?.data?.attempt;
   const sSubmit = await ctxS.request.put(`${BASE}/api/exams/${created.subjectExamSlug}`, {
     data: { answers: correctAnswers(twoQs) },
   });
