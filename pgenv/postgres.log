@@ -90722,3 +90722,114 @@
 2026-12-11 07:14:33.823 UTC [1182] LOG:  checkpoint starting: shutdown fast
 2026-12-11 07:14:33.825 UTC [1182] LOG:  checkpoint complete: shutdown fast: wrote 311 buffers (1.9%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.003 s, sync=0.001 s, total=0.003 s; sync files=44, longest=0.001 s, average=0.000 s; distance=2143 kB, estimate=2143 kB; lsn=0/1E277A98, redo lsn=0/1E277A98
 2026-12-11 07:14:33.831 UTC [1179] LOG:  database system is shut down
+2026-12-11 08:06:55.224 UTC [2156] LOG:  starting PostgreSQL 19.0 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0, 64-bit
+2026-12-11 08:06:55.224 UTC [2156] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-12-11 08:06:55.224 UTC [2156] LOG:  listening on Unix socket "/home/z/my-project/pgenv/sock/.s.PGSQL.5433"
+2026-12-11 08:06:55.226 UTC [2161] LOG:  database system was shut down at 2026-12-11 07:14:33 UTC
+2026-12-11 08:06:55.228 UTC [2156] LOG:  database system is ready to accept connections
+2026-12-11 08:07:09.566 UTC [2241] ERROR:  unterminated quoted identifier at or near ""om
+	    ORDER BY total_years DESC, null" at character 395
+2026-12-11 08:07:09.566 UTC [2241] STATEMENT:  
+	    SELECT b.slug, b."titleUr", s."nameUr" subject, count(*) FILTER (WHERE y."orderIndex" <= 2) AS early_years,
+	           count(*) AS total_years
+	    FROM "ProgramBookMapping" m
+	    JOIN "Book" b ON b.id = m."bookId"
+	    JOIN "AcademicYear" y ON y.id = m."yearId"
+	    JOIN "CurriculumProgram" p ON p.id = y."programId"
+	    LEFT JOIN "Subject" s ON s.id = m."subjectId"
+	    GROUP BY b.slug, b."om
+	    ORDER BY total_years DESC, null
+2026-12-11 08:07:09.569 UTC [2241] LOG:  could not receive data from client: Connection reset by peer
+2026-12-11 08:07:14.576 UTC [2251] ERROR:  column m.yearId does not exist at character 270
+2026-12-11 08:07:14.576 UTC [2251] STATEMENT:  
+	    SELECT b.slug, b."titleUr", s."nameUr" AS subject,
+	           count(*) FILTER (WHERE y."orderIndex" <= 2) AS early_years,
+	           count(*) AS total_years
+	    FROM "ProgramBookMapping" m
+	    JOIN "Book" b ON b.id = m."bookId"
+	    JOIN "AcademicYear" y ON y.id = m."yearId"
+	    LEFT JOIN "Subject" s ON s.id = m."subjectId"
+	    GROUP BY b.slug, b."titleUr", s."nameUr"
+	    ORDER BY early_years DESC, total_years DESC
+2026-12-11 08:07:14.579 UTC [2251] LOG:  could not receive data from client: Connection reset by peer
+2026-12-11 08:07:24.971 UTC [2271] ERROR:  column sm.yearId does not exist at character 287
+2026-12-11 08:07:24.971 UTC [2271] STATEMENT:  
+	    SELECT b.slug, b."titleUr", s."nameUr" AS subject, p."nameUr" AS programme,
+	           y."yearNumber" AS yr, sm."yearId" IS NOT NULL AS has_year
+	    FROM "ProgramBookMapping" m
+	    JOIN "ProgramSubjectMapping" sm ON sm.id = m."subjectMappingId"
+	    JOIN "AcademicYear" y ON y.id = sm."yearId"
+	    JOIN "CurriculumProgram" p ON p.id = y."programId"
+	    JOIN "Book" b ON b.id = m."bookId"
+	    LEFT JOIN "Subject" s ON s.id = sm."subjectId"
+	    ORDER BY b.slug, p.slug, y."yearNumber"
+2026-12-11 08:07:24.974 UTC [2271] LOG:  could not receive data from client: Connection reset by peer
+2026-12-11 08:07:28.450 UTC [2286] ERROR:  column p.nameUr does not exist at character 57
+2026-12-11 08:07:28.450 UTC [2286] HINT:  Perhaps you meant to reference the column "s.nameUr".
+2026-12-11 08:07:28.450 UTC [2286] STATEMENT:  
+	    SELECT b.slug, b."titleUr", s."nameUr" AS subject, p."nameUr" AS programme,
+	           y."yearNumber" AS yr, sm."academicYearId" IS NOT NULL AS has_year
+	    FROM "ProgramBookMapping" m
+	    JOIN "ProgramSubjectMapping" sm ON sm.id = m."subjectMappingId"
+	    JOIN "AcademicYear" y ON y.id = sm."academicYearId"
+	    JOIN "CurriculumProgram" p ON p.id = y."programId"
+	    JOIN "Book" b ON b.id = m."bookId"
+	    LEFT JOIN "Subject" s ON s.id = sm."subjectId"
+	    ORDER BY b.slug, p.slug, y."yearNumber"
+2026-12-11 08:07:30.865 UTC [2304] ERROR:  column p.slug does not exist at character 456
+2026-12-11 08:07:30.865 UTC [2304] HINT:  Perhaps you meant to reference the column "b.slug" or the column "s.slug".
+2026-12-11 08:07:30.865 UTC [2304] STATEMENT:  
+	    SELECT b.slug, b."titleUr", s."nameUr" AS subject,
+	           y."yearNumber" AS yr, sm."academicYearId" IS NOT NULL AS has_year
+	    FROM "ProgramBookMapping" m
+	    JOIN "ProgramSubjectMapping" sm ON sm.id = m."subjectMappingId"
+	    JOIN "AcademicYear" y ON y.id = sm."academicYearId"
+	    JOIN "CurriculumProgram" p ON p.id = y."programId"
+	    JOIN "Book" b ON b.id = m."bookId"
+	    LEFT JOIN "Subject" s ON s.id = sm."subjectId"
+	    ORDER BY b.slug, p.slug, y."yearNumber"
+2026-12-11 08:07:54.764 UTC [2324] ERROR:  column p.variantId does not exist at character 361
+2026-12-11 08:07:54.764 UTC [2324] HINT:  Perhaps you meant to reference the column "p.variantKey".
+2026-12-11 08:07:54.764 UTC [2324] STATEMENT:  
+	    SELECT b.slug, p.titleUr AS prog, pv."nameUr" AS variant, y."yearNumber" AS yr, s."nameUr" AS subj
+	    FROM "ProgramBookMapping" m
+	    JOIN "ProgramSubjectMapping" sm ON sm.id = m."subjectMappingId"
+	    JOIN "AcademicYear" y ON y.id = sm."academicYearId"
+	    JOIN "CurriculumProgram" p ON p.id = y."programId"
+	    LEFT JOIN "ProgramVariant" pv ON pv.id = p."variantId"
+	    JOIN "Book" b ON b.id = m."bookId"
+	    LEFT JOIN "Subject" s ON s.id = sm."subjectId"
+	    WHERE b.slug IN ('al-kafiya','noor-ul-idah','aqeedah-tahawiyyah','qanoon-e-shariat','sirat-e-halabiyya','nahw-mir')
+	    ORDER BY b.slug, p.titleUr, y."yearNumber"
+2026-12-11 08:07:54.767 UTC [2324] LOG:  could not receive data from client: Connection reset by peer
+2026-12-11 08:07:57.123 UTC [2335] ERROR:  column p.titleur does not exist at character 21
+2026-12-11 08:07:57.123 UTC [2335] HINT:  Perhaps you meant to reference the column "p.titleUr".
+2026-12-11 08:07:57.123 UTC [2335] STATEMENT:  
+	    SELECT b.slug, p.titleUr AS prog, p."variantKey" AS variant, y."yearNumber" AS yr, s."nameUr" AS subj
+	    FROM "ProgramBookMapping" m
+	    JOIN "ProgramSubjectMapping" sm ON sm.id = m."subjectMappingId"
+	    JOIN "AcademicYear" y ON y.id = sm."academicYearId"
+	    JOIN "CurriculumProgram" p ON p.id = y."programId"
+	    
+	    JOIN "Book" b ON b.id = m."bookId"
+	    LEFT JOIN "Subject" s ON s.id = sm."subjectId"
+	    WHERE b.slug IN ('al-kafiya','noor-ul-idah','aqeedah-tahawiyyah','qanoon-e-shariat','sirat-e-halabiyya','nahw-mir')
+	    ORDER BY b.slug, p.titleUr, y."yearNumber"
+2026-12-11 08:07:57.127 UTC [2335] LOG:  could not receive data from client: Connection reset by peer
+2026-12-11 08:11:55.326 UTC [2159] LOG:  checkpoint starting: time
+2026-12-11 08:11:55.728 UTC [2159] LOG:  checkpoint complete: time: wrote 4 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.402 s, sync=0.001 s, total=0.402 s; sync files=3, longest=0.001 s, average=0.001 s; distance=23 kB, estimate=23 kB; lsn=0/1E27D910, redo lsn=0/1E27D8B8
+2026-12-11 08:19:16.245 UTC [2888] ERROR:  duplicate key value violates unique constraint "Lesson_bookId_orderIndex_key"
+2026-12-11 08:19:16.245 UTC [2888] DETAIL:  Key ("bookId", "orderIndex")=(cmxbxc2li006khvqa66ah5y1i, 1) already exists.
+2026-12-11 08:19:16.245 UTC [2888] STATEMENT:  INSERT INTO "public"."Lesson" ("id","uniqueLessonCode","bookId","chapterId","moduleId","subjectId","orderIndex","titleUr","estimatedDurationMinutes","learningObjectivesUr","prerequisitesUr","academicReviewStatus","languageReviewStatus","sourceVerificationStatus","publicationStatus","searchTextNormalized","createdAt","updatedAt") VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16,$17,$18) ON CONFLICT ("uniqueLessonCode") DO UPDATE SET "titleUr" = $19, "chapterId" = $20, "moduleId" = $21, "estimatedDurationMinutes" = $22, "learningObjectivesUr" = $23, "prerequisitesUr" = $24, "searchTextNormalized" = $25, "updatedAt" = $26 WHERE ("public"."Lesson"."uniqueLessonCode" = $27 AND 1=1) RETURNING "public"."Lesson"."id", "public"."Lesson"."uniqueLessonCode", "public"."Lesson"."bookId", "public"."Lesson"."chapterId", "public"."Lesson"."moduleId", "public"."Lesson"."subjectId", "public"."Lesson"."orderIndex", "public"."Lesson"."titleUr", "public"."Lesson"."estimatedDurationMinutes", "public"."Lesson"."learningObjectivesUr", "public"."Lesson"."prerequisitesUr", "public"."Lesson"."coveredTopicsUr", "public"."Lesson"."academicReviewStatus", "public"."Lesson"."languageReviewStatus", "public"."Lesson"."sourceVerificationStatus", "public"."Lesson"."publicationStatus", "public"."Lesson"."searchTextNormalized", "public"."Lesson"."createdAt", "public"."Lesson"."updatedAt", "public"."Lesson"."deletedAt"
+2026-12-11 08:19:24.009 UTC [2933] ERROR:  duplicate key value violates unique constraint "Lesson_bookId_orderIndex_key"
+2026-12-11 08:19:24.009 UTC [2933] DETAIL:  Key ("bookId", "orderIndex")=(cmxbxc2li006khvqa66ah5y1i, 1) already exists.
+2026-12-11 08:19:24.009 UTC [2933] STATEMENT:  INSERT INTO "public"."Lesson" ("id","uniqueLessonCode","bookId","chapterId","moduleId","subjectId","orderIndex","titleUr","estimatedDurationMinutes","learningObjectivesUr","prerequisitesUr","academicReviewStatus","languageReviewStatus","sourceVerificationStatus","publicationStatus","searchTextNormalized","createdAt","updatedAt") VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16,$17,$18) ON CONFLICT ("uniqueLessonCode") DO UPDATE SET "titleUr" = $19, "chapterId" = $20, "moduleId" = $21, "estimatedDurationMinutes" = $22, "learningObjectivesUr" = $23, "prerequisitesUr" = $24, "searchTextNormalized" = $25, "updatedAt" = $26 WHERE ("public"."Lesson"."uniqueLessonCode" = $27 AND 1=1) RETURNING "public"."Lesson"."id", "public"."Lesson"."uniqueLessonCode", "public"."Lesson"."bookId", "public"."Lesson"."chapterId", "public"."Lesson"."moduleId", "public"."Lesson"."subjectId", "public"."Lesson"."orderIndex", "public"."Lesson"."titleUr", "public"."Lesson"."estimatedDurationMinutes", "public"."Lesson"."learningObjectivesUr", "public"."Lesson"."prerequisitesUr", "public"."Lesson"."coveredTopicsUr", "public"."Lesson"."academicReviewStatus", "public"."Lesson"."languageReviewStatus", "public"."Lesson"."sourceVerificationStatus", "public"."Lesson"."publicationStatus", "public"."Lesson"."searchTextNormalized", "public"."Lesson"."createdAt", "public"."Lesson"."updatedAt", "public"."Lesson"."deletedAt"
+2026-12-11 08:21:55.913 UTC [2159] LOG:  checkpoint starting: time
+2026-12-11 08:22:10.942 UTC [2159] LOG:  checkpoint complete: time: wrote 150 buffers (0.9%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=15.029 s, sync=0.001 s, total=15.030 s; sync files=57, longest=0.001 s, average=0.001 s; distance=959 kB, estimate=959 kB; lsn=0/1E393E10, redo lsn=0/1E36D648
+2026-12-11 08:25:16.862 UTC [2156] LOG:  received fast shutdown request
+2026-12-11 08:25:16.862 UTC [2156] LOG:  aborting any active transactions
+2026-12-11 08:25:16.863 UTC [2156] LOG:  background worker "logical replication launcher" (PID 2164) exited with exit code 1
+2026-12-11 08:25:16.864 UTC [2159] LOG:  shutting down
+2026-12-11 08:25:16.864 UTC [2159] LOG:  checkpoint starting: shutdown fast
+2026-12-11 08:25:16.865 UTC [2159] LOG:  checkpoint complete: shutdown fast: wrote 16 buffers (0.1%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.001 s; sync files=2, longest=0.000 s, average=0.000 s; distance=154 kB, estimate=878 kB; lsn=0/1E393EC8, redo lsn=0/1E393EC8
+2026-12-11 08:25:16.870 UTC [2156] LOG:  database system is shut down
