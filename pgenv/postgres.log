@@ -90833,3 +90833,21 @@
 2026-12-11 08:25:16.864 UTC [2159] LOG:  checkpoint starting: shutdown fast
 2026-12-11 08:25:16.865 UTC [2159] LOG:  checkpoint complete: shutdown fast: wrote 16 buffers (0.1%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.001 s; sync files=2, longest=0.000 s, average=0.000 s; distance=154 kB, estimate=878 kB; lsn=0/1E393EC8, redo lsn=0/1E393EC8
 2026-12-11 08:25:16.870 UTC [2156] LOG:  database system is shut down
+2026-12-11 08:26:08.730 UTC [3646] LOG:  starting PostgreSQL 19.0 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0, 64-bit
+2026-12-11 08:26:08.730 UTC [3646] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-12-11 08:26:08.730 UTC [3646] LOG:  listening on Unix socket "/home/z/my-project/pgenv/sock/.s.PGSQL.5433"
+2026-12-11 08:26:08.733 UTC [3651] LOG:  database system was shut down at 2026-12-11 08:25:16 UTC
+2026-12-11 08:26:08.735 UTC [3646] LOG:  database system is ready to accept connections
+2026-12-11 08:31:08.826 UTC [3649] LOG:  checkpoint starting: time
+2026-12-11 08:31:08.827 UTC [3649] LOG:  checkpoint complete: time: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=2, longest=0.001 s, average=0.001 s; distance=0 kB, estimate=0 kB; lsn=0/1E393FD8, redo lsn=0/1E393F80
+2026-12-11 08:51:09.167 UTC [3649] LOG:  checkpoint starting: time
+2026-12-11 08:51:25.999 UTC [3649] LOG:  checkpoint complete: time: wrote 168 buffers (1.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=16.832 s, sync=0.001 s, total=16.832 s; sync files=77, longest=0.001 s, average=0.000 s; distance=1132 kB, estimate=1132 kB; lsn=0/1E4AF0C8, redo lsn=0/1E4AF038
+2026-12-11 08:56:10.070 UTC [3649] LOG:  checkpoint starting: time
+2026-12-11 08:56:34.918 UTC [3649] LOG:  checkpoint complete: time: wrote 248 buffers (1.5%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=24.848 s, sync=0.001 s, total=24.848 s; sync files=49, longest=0.001 s, average=0.000 s; distance=1911 kB, estimate=1911 kB; lsn=0/1E7DA590, redo lsn=0/1E68CC40
+2026-12-11 08:59:57.676 UTC [3646] LOG:  received fast shutdown request
+2026-12-11 08:59:57.676 UTC [3646] LOG:  aborting any active transactions
+2026-12-11 08:59:57.678 UTC [3646] LOG:  background worker "logical replication launcher" (PID 3654) exited with exit code 1
+2026-12-11 08:59:57.678 UTC [3649] LOG:  shutting down
+2026-12-11 08:59:57.678 UTC [3649] LOG:  checkpoint starting: shutdown fast
+2026-12-11 08:59:57.680 UTC [3649] LOG:  checkpoint complete: shutdown fast: wrote 228 buffers (1.4%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.001 s, total=0.003 s; sync files=50, longest=0.001 s, average=0.000 s; distance=1521 kB, estimate=1872 kB; lsn=0/1E809218, redo lsn=0/1E809218
+2026-12-11 08:59:57.686 UTC [3646] LOG:  database system is shut down
