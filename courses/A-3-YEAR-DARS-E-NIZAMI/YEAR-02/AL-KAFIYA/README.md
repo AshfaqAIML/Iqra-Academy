@@ -51,7 +51,7 @@
 | ۹ | باب نہم: مبنی — ضمائر تا ظروف | ۸ | ۶ اسباق تیار، اشاعت زیرِ التوا | [CHAPTER-09-MABNI-PRONOUNS-TO-ADVERBS](./CHAPTER-09-MABNI-PRONOUNS-TO-ADVERBS.md) |
 | ۱۰ | باب دہم: اسم کی تقسیمات اور مشتقات | ۹ | ۷ اسباق تیار، اشاعت زیرِ التوا | [CHAPTER-10-DIVISIONS-AND-DERIVATIVES-OF-ISM](./CHAPTER-10-DIVISIONS-AND-DERIVATIVES-OF-ISM.md) |
 | ۱۱ | باب یازدہم: افعال — اقسام و احکام | ۱۰ | ۸ اسباق تیار، اشاعت زیرِ التوا | [CHAPTER-11-FIIL-KINDS-AND-RULINGS](./CHAPTER-11-FIIL-KINDS-AND-RULINGS.md) |
-| ۱۲ | باب دوازدہم: حروف — عاملہ و غیر عاملہ | ۱۴ | زیرِ تولید | [CHAPTER-12-HUROOF-OPERATIVE-AND-NON-OPERATIVE](./CHAPTER-12-HUROOF-OPERATIVE-AND-NON-OPERATIVE.md) |
+| ۱۲ | باب دوازدہم: حروف — عاملہ و غیر عاملہ | ۱۴ | ۶ اسباق تیار، اشاعت زیرِ التوا | [CHAPTER-12-HUROOF-OPERATIVE-AND-NON-OPERATIVE](./CHAPTER-12-HUROOF-OPERATIVE-AND-NON-OPERATIVE.md) |
 
 ## پروگرام وار احاطۂ نصاب (coverage)
 
@@ -77,5 +77,6 @@
 - اسباق کے ماخذ (باب ۹): [`website/prisma/content/release3-kafiya-lessons-ch9.ts`](../../../../website/prisma/content/release3-kafiya-lessons-ch9.ts)
 - اسباق کے ماخذ (باب ۱۰): [`website/prisma/content/release3-kafiya-lessons-ch10.ts`](../../../../website/prisma/content/release3-kafiya-lessons-ch10.ts)
 - اسباق کا ماخذ — باب ۱۱ (اشاعت زیرِ التوا): [`website/prisma/content/release3-kafiya-lessons-ch11.ts`](../../../../website/prisma/content/release3-kafiya-lessons-ch11.ts)
+- اسباق کا ماخذ — باب ۱۲ (اشاعت زیرِ التوا): [`website/prisma/content/release3-kafiya-lessons-ch12.ts`](../../../../website/prisma/content/release3-kafiya-lessons-ch12.ts)
 
 > اصل درسی مواد انہی ماخذ فائلوں سے پیدا ہوتا ہے — یہ فولڈر اس کا قابلِ مطالعہ عکس ہے۔ مواد میں کوئی تبدیلی ماخذ فائلوں میں ہوتی ہے، پھر یہاں تازہ کیا جاتا ہے۔
