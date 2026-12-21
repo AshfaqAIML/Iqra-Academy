@@ -1,13 +1,9 @@
 /**
  * Release 3 — lesson production run, batch R3-3 (ابواب ۵–۶ of الکافیہ; R3-2 is included for idempotent refresh).
  *
- * Reasserts the R3-2 set and adds ten expanded R3-3 lessons — chapter 3 (مبتدأ و خبر:
- * تعریفیں و اصلِ تقدیم، مسوغاتِ ابتدائے بالنکرہ، جملۂ خبر و عائد و تعددِ خبر،
- * وجوبِ تقدیمِ مبتدأ و خبر، دخولِ فاء و حذفِ مبتدأ و خبر) and chapter 4
- * (حروفِ داخلہ بر مبتدأ: خبرِ إنّ و اخواتہا، خبرِ لا نافیۂ جنس، اسم و خبرِ
- * ما و لا مشبہتین بلیس) — through the real publication workflow (shared
- * Prompt-12 engine). R3-4…R3-8 extend this same script pattern; the engine is idempotent, so the
- * existing chapter lessons can be safely refreshed.
+ * Reasserts the existing R3-2 lessons (chapters 3–4) idempotently and adds
+ * ten expanded R3-3 lessons for chapters 5–6 through the shared Prompt-12
+ * publication engine. R3-4…R3-8 extend this same production pattern.
  *
  * Integrity: every matn quotation comes VERBATIM from the canonical corpus
  * docs/release3-matn-usul-kafiya.txt (usul.ai digitization of the Maktabat
@@ -36,7 +32,6 @@ import { PrismaPg } from "@prisma/adapter-pg";
 import { KAFIYA_CHAPTERS } from "./content/release3-kafiya-syllabus";
 import { ch3L01, ch3L02, ch3L03, ch3L04, ch3L05 } from "./content/release3-kafiya-lessons-ch3";
 import { ch4L01, ch4L02, ch4L03 } from "./content/release3-kafiya-lessons-ch4";
-import { KAFIYA_CH05_LESSONS, KAFIYA_CH06_LESSONS } from "./content/release3-kafiya-lessons-ch5-ch6";
 import { KAFIYA_CH05_LESSONS, KAFIYA_CH06_LESSONS } from "./content/release3-kafiya-lessons-ch5-ch6";
 import { produceLessons } from "./lesson-production";
 
