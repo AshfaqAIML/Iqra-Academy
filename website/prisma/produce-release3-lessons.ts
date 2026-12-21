@@ -1,8 +1,8 @@
 /**
- * Release 3 — lesson production run, batch R3-4 (ابواب ۷–۸; R3-2 and R3-3 are included for idempotent refresh).
+ * Release 3 — lesson production run, batch R3-5 (باب ۹; prior batches are included for idempotent refresh).
  *
- * Reasserts R3-2 (chapters 3–4) and R3-3 (chapters 5–6) idempotently, then
- * adds eight expanded R3-4 lessons for chapters 7–8 through the shared
+ * Reasserts the earlier content batches idempotently, then
+ * adds six expanded R3-5 lessons for chapter 9 through the shared
  * Prompt-12 publication engine. R3-5…R3-8 extend this same production pattern.
  *
  * Integrity: every matn quotation comes VERBATIM from the canonical corpus
@@ -17,8 +17,8 @@
  *
  * Idempotent: safe to re-run (upserts by code; re-runs only refresh content).
  *
- * R3-4 contains eight expanded chapter 7–8 lessons. Its matn passages were
- * checked as continuous spans against the canonical corpus before commit.
+ * R3-5 contains six expanded chapter 9 lessons. Every matn passage was
+ * checked as a continuous span against the canonical corpus before commit.
  * Quranic examples include their surah/verse references. Explanations,
  * tables and exercises remain Academy-authored; scholar review is pending.
  *
@@ -33,6 +33,7 @@ import { ch4L01, ch4L02, ch4L03 } from "./content/release3-kafiya-lessons-ch4";
 import { KAFIYA_CH05_LESSONS, KAFIYA_CH06_LESSONS } from "./content/release3-kafiya-lessons-ch5-ch6";
 import { KAFIYA_CH07_LESSONS } from "./content/release3-kafiya-lessons-ch7";
 import { KAFIYA_CH08_LESSONS } from "./content/release3-kafiya-lessons-ch8";
+import { KAFIYA_CH09_LESSONS } from "./content/release3-kafiya-lessons-ch9";
 import { produceLessons } from "./lesson-production";
 
 const prisma = new PrismaClient({
@@ -42,7 +43,7 @@ const prisma = new PrismaClient({
 });
 
 async function main() {
-  console.log("Release 3 — lesson production run (batch R3-3: الکافیہ، ابواب ۳–۶ (محفوظ idempotent refresh))");
+  console.log("Release 3 — lesson production run (batch R3-5: الکافیہ، باب ۹ (محفوظ idempotent refresh))");
 
   const kafiya = await prisma.book.findUnique({ where: { slug: "al-kafiya" } });
   if (!kafiya) throw new Error("al-kafiya missing — run populate-release3-syllabus first");
@@ -65,13 +66,13 @@ async function main() {
   console.log("   verified al-kafiya topic inventories written (12 chapters, Release-3 syllabus)");
 
   /* ---------- 2. produce the batch through the shared workflow ---------- */
-  console.log("2) R3-3 lessons — chapters 5–6 added; previous chapter batches refreshed idempotently");
+  console.log("2) R3-5 lessons — chapter 9 added; previous chapter batches refreshed idempotently");
   await produceLessons(prisma, {
     bookSlug: "al-kafiya",
     subjectSlug: "ilm-un-nahw",
-  lessons: [ch3L01, ch3L02, ch3L03, ch3L04, ch3L05, ch4L01, ch4L02, ch4L03, ...KAFIYA_CH05_LESSONS, ...KAFIYA_CH06_LESSONS, ...KAFIYA_CH07_LESSONS, ...KAFIYA_CH08_LESSONS],
-    moduleByChapter: { 3: 2, 4: 2, 5: 3, 6: 3, 7: 3, 8: 4 }, // ch7 completes module 3; ch8 begins module 4 (المجرورات)
-    workflowLabel: "ریلیز-۳ سبق سازی — بیچ R3-4",
+  lessons: [ch3L01, ch3L02, ch3L03, ch3L04, ch3L05, ch4L01, ch4L02, ch4L03, ...KAFIYA_CH05_LESSONS, ...KAFIYA_CH06_LESSONS, ...KAFIYA_CH07_LESSONS, ...KAFIYA_CH08_LESSONS, ...KAFIYA_CH09_LESSONS],
+    moduleByChapter: { 3: 2, 4: 2, 5: 3, 6: 3, 7: 3, 8: 4, 9: 4 }, // chapters 8–9 belong to module 4 (المجرورات و المبني)
+    workflowLabel: "ریلیز-۳ سبق سازی — بیچ R3-5",
   });
 
   /* ---------- 3. honest batch summary ---------- */
@@ -82,8 +83,8 @@ async function main() {
     where: { bookId: kafiya.id, publicationStatus: "DRAFT" },
   });
   console.log(`\nsummary: kafiya published=${published} (of 61 planned), remaining DRAFT=${draft}`);
-  if (published < 34 || published > 61) throw new Error(`unexpected published count after R3-4: ${published}`);
-  console.log("Release 3 (al-Kafiya) batch R3-4 complete.");
+  if (published < 40 || published > 61) throw new Error(`unexpected published count after R3-5: ${published}`);
+  console.log("Release 3 (al-Kafiya) batch R3-5 complete.");
 }
 
 main()
