@@ -8,7 +8,7 @@
 | مقررہ متن / بنیاد | مختصر القدوری — منتخب ابوابِ بیوع و نکاح |
 | سالانہ وقت | 110 گھنٹے |
 | نوعیت | مقررہ متن پر مبنی تدریسی مضمون |
-| حالت | ابواب ۱ تا ۳ کے ۱۳ تفصیلی اسباق کے مسودے تیار؛ علمی نظرِ ثانی اور database publication باقی |
+| حالت | ابواب ۱ تا ۴ کے ۱۸ تفصیلی اسباق کے مسودے تیار؛ علمی نظرِ ثانی اور database publication باقی |
 
 ## تعارف اور مقصد
 
@@ -27,6 +27,9 @@
 - مذہبی و فقہی مواد کی اشاعت سے پہلے اہلِ تخصص حنفی عالم کا علمی جائزہ ضروری ہے۔
 
 ## تیار شدہ درسی مسودے
+- **باب ۴ — پانچ اسباق:** [مکمل اردو مسودہ](./CHAPTER-04-KHIYAR-DEFECT-RESCISSION-LESSONS.md)۔
+- Typed lesson source: [`website/prisma/content/year03-mukhtasar-quduri-lessons-ch4.ts`](../../../../website/prisma/content/year03-mukhtasar-quduri-lessons-ch4.ts)۔
+- حیثیت: source manuscript تیار؛ اختلافِ نسخ پر اہلِ تخصص کی تحقیق اور database publication باقی۔
 - **باب ۳ — پانچ اسباق:** [مکمل اردو مسودہ](./CHAPTER-03-SALE-APPURTENANCES-FRUIT-AND-DELIVERY-LESSONS.md)۔
 - Typed lesson source: [`website/prisma/content/year03-mukhtasar-quduri-lessons-ch3.ts`](../../../../website/prisma/content/year03-mukhtasar-quduri-lessons-ch3.ts)۔
 - حیثیت: source manuscript تیار؛ scholarly review اور database production باقی۔
