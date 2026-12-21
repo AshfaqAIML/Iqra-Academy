@@ -49,7 +49,7 @@
 | ۷ | باب ہفتم: منصوبات (۳) — مستثنی، خبرِ کان، اسمِ إنّ اور متعلقاتِ ما و لا | ۵ | ۴ اسباق تیار، اشاعت زیرِ التوا | [CHAPTER-07-MANSUBAT-3-MUSTASNA-KHABAR-E-KAANA-ISM-E-INNA-MA-AND-LA](./CHAPTER-07-MANSUBAT-3-MUSTASNA-KHABAR-E-KAANA-ISM-E-INNA-MA-AND-LA.md) |
 | ۸ | باب ہشتم: مجرورات — توابعِ خمسہ | ۶ | ۴ اسباق تیار، اشاعت زیرِ التوا | [CHAPTER-08-MAJROORAT-TAWABE-E-KHAMSA](./CHAPTER-08-MAJROORAT-TAWABE-E-KHAMSA.md) |
 | ۹ | باب نہم: مبنی — ضمائر تا ظروف | ۸ | ۶ اسباق تیار، اشاعت زیرِ التوا | [CHAPTER-09-MABNI-PRONOUNS-TO-ADVERBS](./CHAPTER-09-MABNI-PRONOUNS-TO-ADVERBS.md) |
-| ۱۰ | باب دہم: اسم کی تقسیمات اور مشتقات | ۹ | زیرِ تولید | [CHAPTER-10-DIVISIONS-AND-DERIVATIVES-OF-ISM](./CHAPTER-10-DIVISIONS-AND-DERIVATIVES-OF-ISM.md) |
+| ۱۰ | باب دہم: اسم کی تقسیمات اور مشتقات | ۹ | ۷ اسباق تیار، اشاعت زیرِ التوا | [CHAPTER-10-DIVISIONS-AND-DERIVATIVES-OF-ISM](./CHAPTER-10-DIVISIONS-AND-DERIVATIVES-OF-ISM.md) |
 | ۱۱ | باب یازدہم: افعال — اقسام و احکام | ۱۰ | زیرِ تولید | [CHAPTER-11-FIIL-KINDS-AND-RULINGS](./CHAPTER-11-FIIL-KINDS-AND-RULINGS.md) |
 | ۱۲ | باب دوازدہم: حروف — عاملہ و غیر عاملہ | ۱۴ | زیرِ تولید | [CHAPTER-12-HUROOF-OPERATIVE-AND-NON-OPERATIVE](./CHAPTER-12-HUROOF-OPERATIVE-AND-NON-OPERATIVE.md) |
 
