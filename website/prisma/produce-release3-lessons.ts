@@ -36,6 +36,7 @@ import { PrismaPg } from "@prisma/adapter-pg";
 import { KAFIYA_CHAPTERS } from "./content/release3-kafiya-syllabus";
 import { ch3L01, ch3L02, ch3L03, ch3L04, ch3L05 } from "./content/release3-kafiya-lessons-ch3";
 import { ch4L01, ch4L02, ch4L03 } from "./content/release3-kafiya-lessons-ch4";
+import { KAFIYA_CH05_LESSONS, KAFIYA_CH06_LESSONS } from "./content/release3-kafiya-lessons-ch5-ch6";
 import { produceLessons } from "./lesson-production";
 
 const prisma = new PrismaClient({
@@ -45,7 +46,7 @@ const prisma = new PrismaClient({
 });
 
 async function main() {
-  console.log("Release 3 — lesson production run (batch R3-2: الکافیہ، باب ۳–۴)");
+  console.log("Release 3 — lesson production run (batch R3-3: الکافیہ، ابواب ۳–۶ (محفوظ idempotent refresh))");
 
   const kafiya = await prisma.book.findUnique({ where: { slug: "al-kafiya" } });
   if (!kafiya) throw new Error("al-kafiya missing — run populate-release3-syllabus first");
@@ -68,13 +69,13 @@ async function main() {
   console.log("   verified al-kafiya topic inventories written (12 chapters, Release-3 syllabus)");
 
   /* ---------- 2. produce the batch through the shared workflow ---------- */
-  console.log("2) R3-2 lessons — produced through the publication workflow (shared engine)");
+  console.log("2) R3-3 lessons — chapters 5–6 added; previous chapter batches refreshed idempotently");
   await produceLessons(prisma, {
     bookSlug: "al-kafiya",
     subjectSlug: "ilm-un-nahw",
-  lessons: [ch3L01, ch3L02, ch3L03, ch3L04, ch3L05, ch4L01, ch4L02, ch4L03],
-    moduleByChapter: { 3: 2, 4: 2 }, // chapters 3-4 sit in syllabus module 2 (المرفوعات — فاعل تا حروفِ داخلہ)
-    workflowLabel: "ریلیز-۳ سبق سازی — بیچ R3-2",
+  lessons: [ch3L01, ch3L02, ch3L03, ch3L04, ch3L05, ch4L01, ch4L02, ch4L03, ...KAFIYA_CH05_LESSONS, ...KAFIYA_CH06_LESSONS],
+    moduleByChapter: { 3: 2, 4: 2, 5: 3, 6: 3 }, // chapters 5-6 sit in module 3 (المنصوبات)
+    workflowLabel: "ریلیز-۳ سبق سازی — بیچ R3-3",
   });
 
   /* ---------- 3. honest batch summary ---------- */
@@ -85,8 +86,8 @@ async function main() {
     where: { bookId: kafiya.id, publicationStatus: "DRAFT" },
   });
   console.log(`\nsummary: kafiya published=${published} (of 61 planned), remaining DRAFT=${draft}`);
-  if (published < 16 || published > 61) throw new Error(`unexpected published count: ${published}`);
-  console.log("Release 3 (al-Kafiya) batch R3-2 complete.");
+  if (published < 26 || published > 61) throw new Error(`unexpected published count after R3-3: ${published}`);
+  console.log("Release 3 (al-Kafiya) batch R3-3 complete.");
 }
 
 main()

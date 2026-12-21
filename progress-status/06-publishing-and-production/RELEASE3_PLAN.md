@@ -87,7 +87,7 @@ with the edition named.
 |---|---|---|---|
 | R3-1 | ۱–۲ | 8 | ✅ **COMPLETE** — 8/8 published, 13/13 matn passages verbatim (verify-release3-lessons.mjs 21/21) |
 | R3-2 | ۳–۴ | 8 | ✅ **COMPLETE** — 8/8 published, 12/12 matn passages verbatim (suite 23/23), cumulative 16/61 |
-| R3-3 | ۵–۶ | 10 | ⏳ planned |
+| R3-3 | ۵–۶ | 10 | 📝 **Expanded lesson source drafted and integrated** — database production + verification pending |
 | R3-4 | ۷–۸ | 8 | ⏳ planned |
 | R3-5 | ۹ | 6 | ⏳ planned |
 | R3-6 | ۱۰ | 7 | ⏳ planned |
