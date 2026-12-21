@@ -37,6 +37,7 @@ import { KAFIYA_CHAPTERS } from "./content/release3-kafiya-syllabus";
 import { ch3L01, ch3L02, ch3L03, ch3L04, ch3L05 } from "./content/release3-kafiya-lessons-ch3";
 import { ch4L01, ch4L02, ch4L03 } from "./content/release3-kafiya-lessons-ch4";
 import { KAFIYA_CH05_LESSONS, KAFIYA_CH06_LESSONS } from "./content/release3-kafiya-lessons-ch5-ch6";
+import { KAFIYA_CH05_LESSONS, KAFIYA_CH06_LESSONS } from "./content/release3-kafiya-lessons-ch5-ch6";
 import { produceLessons } from "./lesson-production";
 
 const prisma = new PrismaClient({

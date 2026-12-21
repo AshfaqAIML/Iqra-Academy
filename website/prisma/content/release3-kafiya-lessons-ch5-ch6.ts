@@ -6,8 +6,18 @@
  */
 import type { P12Block, P12LessonDef } from "./prompt12-lessons";
 
-function buildLesson(s) {
- const blocks=[
+type LessonSpec = {
+  code: string; orderIndex: number; chapter: number; title: string; mins: number;
+  objectives: string[]; prerequisite: string[]; topics: string[]; intro: string;
+  ar: string; ur: string; source: string; concepts: [string, string][];
+  glossary: [string, string, string][];
+  table: { caption: string; headers: string[]; rows: string[][] };
+  examples: [string, string][]; exercises: [string, string][];
+  summary: string[]; refs: string[];
+};
+
+function buildLesson(s: LessonSpec): P12LessonDef {
+ const blocks: P12Block[] = [
  {type:"EDITOR_NOTE",sectionKey:"INTRODUCTION",data:{text:"یہ سبق اکادمی کی مفصل تدریسی تحریر ہے۔ عربی اقتباسات متنِ الکافیہ کی usul.ai ڈیجیٹل نقل (مکتبۃ الآداب، قاہرہ، ۲۰۱۰ء) سے نقل کیے گئے ہیں؛ ہر اقتباس کے فوراً بعد اردو ترجمہ ہے۔ تشریح، مثالیں، جدول اور مشقیں اکادمی کی تصنیف ہیں۔ ماہرِ علمی جائزہ ابھی باقی ہے۔"}},
  {type:"EXPLANATION_UR",sectionKey:"INTRODUCTION",data:{title:"تمہید",text:s.intro}},
  {type:"EXPLANATION_UR",sectionKey:"PREREQUISITES",data:{title:"سابقہ معلومات",text:s.prerequisite.join("؛ ")+"۔"}},
@@ -25,6 +35,22 @@ function buildLesson(s) {
    blocks.push({type:"ARABIC_PASSAGE",sectionKey:"ARABIC_TEXT",data:{textAr:extra.ar,source:"متنِ الکافیہ، "+extra.source+"؛ usul.ai — مکتبۃ الآداب ۲۰۱۰ء۔"}});
    blocks.push({type:"URDU_TRANSLATION",sectionKey:"ARABIC_TEXT",data:{textUr:extra.ur,arabicBlockOrder:6}});
  }
+
+ if(s.chapter===6 && s.orderIndex===22) {
+   const extra = {ar:"ويختار الرّفع بالابتداء عند عدم قرينة خلافه، أو عند وجود أقوى منها، ك (إمّا) مع غير الطّلب، و(إذا) للمفاجأة. ويختار النّصب بالعطف على جملة فعليّة للتّناسب، وبعد حرف النّفي، وحرف الاستفهام، و(إذا) الشّرطيّة، و(حيث)، وفي الأمر والنّهي؛ إذ هي مواقع الفعل.",ur:"نصب کے خلاف قرینہ نہ ہو یا رفع کے حق میں زیادہ قوی قرینہ ہو تو مبتدأ بنانے کی وجہ سے رفع اختیار کیا جاتا ہے؛ جیسے غیر طلبیہ کلام میں «إمّا» اور مفاجأت کے معنی میں «إذا»۔ فعلیہ جملے سے مناسبت اور نفی، استفہام، شرطیہ «إذا»، «حيث»، امر و نہی کے سیاق میں نصب کو اختیار کیا جاتا ہے۔",source:"«[الاشتغال]»، ص ۲۰"};
+   blocks.push({type:"ARABIC_PASSAGE",sectionKey:"ARABIC_TEXT",data:{textAr:extra.ar,source:"متنِ الکافیہ، "+extra.source+"؛ usul.ai — مکتبۃ الآداب ۲۰۱۰ء۔"}});
+   blocks.push({type:"URDU_TRANSLATION",sectionKey:"ARABIC_TEXT",data:{textUr:extra.ur,arabicBlockOrder:blocks.length}});
+ }
+ if(s.chapter===6 && s.orderIndex===25) {
+   const extra = {ar:"المفعول معه: هو المذكور بعد الواو لمصاحبة معمول فعل لفظا أو معنى، فإن كان الفعل لفظا، وجاز العطف، فالوجهان مثل: (جئت أنا وزيد-وزيدا)، وإن لم يجز العطف تعيّن النصب مثل: (جئت وزيدا). وإن كان الفعل معنى، وجاز العطف تعيّن العطف، مثل: (ما لزيد وعمرو؟)، وإلاّ تعيّن النّصب مثل: (ما لك وزيدا؟). و(ما شأنك وعمرا؟)؛ لأنّ المعنى: ما تصنع؟",ur:"مفعول معہ وہ اسم ہے جو واو کے بعد آئے اور فعل کے معمول کے ساتھ لفظی یا معنوی مصاحبت رکھتا ہو۔ اگر فعل لفظاً موجود ہو اور عطف جائز ہو تو دونوں صورتیں آ سکتی ہیں؛ اگر عطف جائز نہ ہو تو نصب متعین ہے۔ اگر فعل صرف معنی میں ہو تو عطف کے جائز ہونے پر عطف متعین ہے، ورنہ نصب متعین ہوتا ہے؛ جیسے «ما لك وزيدًا؟»۔",source:"«[المفعول معه]»، ص ۲۱"};
+   blocks.push({type:"ARABIC_PASSAGE",sectionKey:"ARABIC_TEXT",data:{textAr:extra.ar,source:"متنِ الکافیہ، "+extra.source+"؛ usul.ai — مکتبۃ الآداب ۲۰۱۰ء۔"}});
+   blocks.push({type:"URDU_TRANSLATION",sectionKey:"ARABIC_TEXT",data:{textUr:extra.ur,arabicBlockOrder:blocks.length}});
+ }
+ if(s.chapter===6 && s.orderIndex===26) {
+   const extra = {ar:"التّمييز: ما يرفع الإبهام المستقرّ عن ذات مذكورة أو مقدّرة. فالأوّل: عن مفرد مقدار غالبا إما في عدد نحو: (عشرون درهما) وسيأتي، وإما في غيره نحو: (رطل زيتا) و(منوان سمنا) و(على التّمرة مثلها زبدا). فيفرد إن كان جنسا، إلاّ أن يقصد الأنواع، ويجمع في غيره. ثمّ إن كان بالتّنوين، أو بنون التّثنية جازت الإضافة، وإلاّ فلا. وعن غير مقدار، مثل: (خاتم حديدا)، والخفض أكثر. والثّاني: عن نسبة في جملة، أو ما ضاهاها، مثل (طاب زيد نفسا)؛ و(زيد طيّب أبا، وأبوّة، ودارا، وعلما)، أو في إضافة مثل: (يعجبني طيبه أبا وأبوّة ودارا وعلما)، و(لله درّه فارسا). ولا يتقدّم التّمييز على عامله، والأصحّ أن لا يتقدّم على الفعل.",ur:"تمییز وہ ہے جو مذکور یا مقدر ذات سے قائم ابہام دور کرے۔ پہلی قسم مقدار والے مفرد کے ابہام کو واضح کرتی ہے، جیسے عدد میں «بیس درہم» یا دوسری مقداروں میں رطل تیل اور دو من گھی۔ اگر تمییز جنس ہو تو مفرد آتا ہے، الا یہ کہ انواع مقصود ہوں؛ بعض دوسری صورتوں میں جمع بھی آتا ہے۔ تنوین یا تثنیہ کے نون کے ساتھ اضافت کی اجازت ہے، ورنہ نہیں۔ مقدار کے بغیر بھی تمییز آتا ہے، جیسے لوہے کی انگوٹھی۔ دوسری قسم جملے کی نسبت کا ابہام دور کرتی ہے، جیسے «طاب زيد نفسًا»۔ تمییز اپنے عامل سے پہلے نہیں آتا اور اصح قول کے مطابق فعل سے بھی پہلے نہیں آتا۔",source:"«[التمييز]»، ص ۲۲–۲۳"};
+   blocks.push({type:"ARABIC_PASSAGE",sectionKey:"ARABIC_TEXT",data:{textAr:extra.ar,source:"متنِ الکافیہ، "+extra.source+"؛ usul.ai — مکتبۃ الآداب ۲۰۱۰ء۔"}});
+   blocks.push({type:"URDU_TRANSLATION",sectionKey:"ARABIC_TEXT",data:{textUr:extra.ur,arabicBlockOrder:blocks.length}});
+ }
  blocks.push({type:"CALLOUT",sectionKey:"TERMS",data:{variant:s.orderIndex===23?"warning":"note",title:"مرکزی قاعدہ",text:s.concepts[0][1]}});
  blocks.push({type:"GLOSSARY",sectionKey:"TERMS",data:{items:s.glossary.map(g=>({ar:g[0],ur:g[1],note:g[2]}))}});
  blocks.push({type:"TABLE",sectionKey:"ANALYSIS",data:{caption:s.table.caption,headers:s.table.headers,rows:s.table.rows}});
@@ -40,7 +66,7 @@ function buildLesson(s) {
  };
 }
 
-const LESSONS: P12LessonDef[] = [
+const SPECS: LessonSpec[] = [
   {
     "code": "NAHW-KF-CH05-L01",
     "orderIndex": 17,
@@ -1714,5 +1740,5 @@ const LESSONS: P12LessonDef[] = [
   }
 ] as P12LessonDef[];
 
-export const KAFIYA_CH05_LESSONS: P12LessonDef[] = LESSONS.filter((x) => x.chapter === 5);
-export const KAFIYA_CH06_LESSONS: P12LessonDef[] = LESSONS.filter((x) => x.chapter === 6);
+export const KAFIYA_CH05_LESSONS: P12LessonDef[] = SPECS.filter((x) => x.chapter === 5).map(buildLesson);
+export const KAFIYA_CH06_LESSONS: P12LessonDef[] = SPECS.filter((x) => x.chapter === 6).map(buildLesson);
