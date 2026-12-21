@@ -8,7 +8,7 @@
 | مقررہ متن / بنیاد | مختصر القدوری — منتخب ابوابِ بیوع و نکاح |
 | سالانہ وقت | 110 گھنٹے |
 | نوعیت | مقررہ متن پر مبنی تدریسی مضمون |
-| حالت | ابواب ۱ تا ۸ کے ۳۷ تفصیلی اسباق کے مسودے تیار؛ علمی نظرِ ثانی اور database publication باقی |
+| حالت | ابواب ۱ تا ۹ کے ۴۲ تفصیلی اسباق کے مسودے تیار؛ علمی نظرِ ثانی اور database publication باقی |
 
 ## تعارف اور مقصد
 
@@ -27,6 +27,9 @@
 - مذہبی و فقہی مواد کی اشاعت سے پہلے اہلِ تخصص حنفی عالم کا علمی جائزہ ضروری ہے۔
 
 ## تیار شدہ درسی مسودے
+- **باب ۹ — پانچ اسباق:** [مکمل اردو مسودہ](./CHAPTER-09-MAHR-MAHR-MITHL-AND-CONDITIONS-LESSONS.md)۔
+- Typed lesson source: [`website/prisma/content/year03-mukhtasar-quduri-lessons-ch9.ts`](../../../../website/prisma/content/year03-mukhtasar-quduri-lessons-ch9.ts)۔
+- حیثیت: source manuscript تیار؛ scholarly review اور database publication باقی۔
 - **باب ۸ — پانچ اسباق:** [مکمل اردو مسودہ](./CHAPTER-08-WILAYAH-CONSENT-KAFAAHA-LESSONS.md)۔
 - Typed lesson source: [`website/prisma/content/year03-mukhtasar-quduri-lessons-ch8.ts`](../../../../website/prisma/content/year03-mukhtasar-quduri-lessons-ch8.ts)。
 - حیثیت: source manuscript تیار؛ نسخہ جاتی مقابلہ، scholarly review اور database publication باقی۔
@@ -65,7 +68,7 @@
 | 06 | نکاح کا عقد، صیغہ اور گواہی | [باب کا خاکہ](./CHAPTER-06-NIKAH-CONTRACT-FORMULA-WITNESSES.md) |
 | 07 | محرماتِ نکاح اور جمع بین النساء کے احکام | [باب کا خاکہ](./CHAPTER-07-PROHIBITED-DEGREES-AND-COMBINATION.md) |
 | 08 | ولایت، رضامندی اور کفائت | [مکمل مسودہ](./CHAPTER-08-WILAYAH-CONSENT-KAFAAHA-LESSONS.md) · [باب کا خاکہ](./CHAPTER-08-WILAYAH-CONSENT-KAFAAHA.md) |
-| 09 | مہر، مہرِ مثل اور عقد کی مالی شرائط | [باب کا خاکہ](./CHAPTER-09-MAHR-MAHR-MITHL-AND-CONDITIONS.md) |
+| 09 | مہر، مہرِ مثل اور عقد کی مالی شرائط | [مکمل مسودہ](./CHAPTER-09-MAHR-MAHR-MITHL-AND-CONDITIONS-LESSONS.md) · [باب کا خاکہ](./CHAPTER-09-MAHR-MAHR-MITHL-AND-CONDITIONS.md) |
 | 10 | کتاب النکاح کے متفرق مسائل اور جامع مراجعہ | [باب کا خاکہ](./CHAPTER-10-NIKAH-SELECTED-ISSUES-REVISION.md) |
 
 ## تدریسی و امتحانی طریقہ
