@@ -1738,7 +1738,8 @@ const SPECS: LessonSpec[] = [
       "تمییز کی اقتباسی عبارت: «[التمييز]»، ص ۲۲–۲۳۔ تفصیلی تشریح، مثالیں اور جدول اکادمی کی تصنیف؛ ماہرِ علمی جائزہ ابھی باقی ہے۔"
     ]
   }
-] as P12LessonDef[];
+
+];
 
 export const KAFIYA_CH05_LESSONS: P12LessonDef[] = SPECS.filter((x) => x.chapter === 5).map(buildLesson);
 export const KAFIYA_CH06_LESSONS: P12LessonDef[] = SPECS.filter((x) => x.chapter === 6).map(buildLesson);

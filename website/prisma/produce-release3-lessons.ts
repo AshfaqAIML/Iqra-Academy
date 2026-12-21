@@ -1,13 +1,13 @@
 /**
- * Release 3 — lesson production run, batch R3-2 (باب ۳–۴ of الکافیہ).
+ * Release 3 — lesson production run, batch R3-3 (ابواب ۵–۶ of الکافیہ; R3-2 is included for idempotent refresh).
  *
- * Produces the second batch of 8 Kafiya lessons — chapter 3 (مبتدأ و خبر:
+ * Reasserts the R3-2 set and adds ten expanded R3-3 lessons — chapter 3 (مبتدأ و خبر:
  * تعریفیں و اصلِ تقدیم، مسوغاتِ ابتدائے بالنکرہ، جملۂ خبر و عائد و تعددِ خبر،
  * وجوبِ تقدیمِ مبتدأ و خبر، دخولِ فاء و حذفِ مبتدأ و خبر) and chapter 4
  * (حروفِ داخلہ بر مبتدأ: خبرِ إنّ و اخواتہا، خبرِ لا نافیۂ جنس، اسم و خبرِ
  * ما و لا مشبہتین بلیس) — through the real publication workflow (shared
- * Prompt-12 engine). Batches R3-3…R3-8 run later from this same script
- * pattern; the engine is idempotent, so switching the lesson list is safe.
+ * Prompt-12 engine). R3-4…R3-8 extend this same script pattern; the engine is idempotent, so the
+ * existing chapter lessons can be safely refreshed.
  *
  * Integrity: every matn quotation comes VERBATIM from the canonical corpus
  * docs/release3-matn-usul-kafiya.txt (usul.ai digitization of the Maktabat
