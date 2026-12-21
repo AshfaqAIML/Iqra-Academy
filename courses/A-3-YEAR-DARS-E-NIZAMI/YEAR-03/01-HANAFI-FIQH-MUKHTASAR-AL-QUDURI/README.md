@@ -8,7 +8,7 @@
 | مقررہ متن / بنیاد | مختصر القدوری — منتخب ابوابِ بیوع و نکاح |
 | سالانہ وقت | 110 گھنٹے |
 | نوعیت | مقررہ متن پر مبنی تدریسی مضمون |
-| حالت | باب ۱ کے تین تفصیلی اسباق کا ماخذ اور مسودہ تیار؛ مطبوعہ نسخہ کی توثیق، علمی نظرِ ثانی اور database publication باقی |
+| حالت | ابواب ۱ تا ۳ کے ۱۳ تفصیلی اسباق کے مسودے تیار؛ علمی نظرِ ثانی اور database publication باقی |
 
 ## تعارف اور مقصد
 
@@ -27,6 +27,9 @@
 - مذہبی و فقہی مواد کی اشاعت سے پہلے اہلِ تخصص حنفی عالم کا علمی جائزہ ضروری ہے۔
 
 ## تیار شدہ درسی مسودے
+- **باب ۳ — پانچ اسباق:** [مکمل اردو مسودہ](./CHAPTER-03-SALE-APPURTENANCES-FRUIT-AND-DELIVERY-LESSONS.md)۔
+- Typed lesson source: [`website/prisma/content/year03-mukhtasar-quduri-lessons-ch3.ts`](../../../../website/prisma/content/year03-mukhtasar-quduri-lessons-ch3.ts)۔
+- حیثیت: source manuscript تیار؛ scholarly review اور database production باقی۔
 - **باب ۲ — پانچ اسباق:** [مکمل اردو مسودہ](./CHAPTER-02-SALE-PRICE-SUBJECT-MAALUMIYAT-LESSONS.md)۔
 - Typed lesson source: [`website/prisma/content/year03-mukhtasar-quduri-lessons-ch2.ts`](../../../../website/prisma/content/year03-mukhtasar-quduri-lessons-ch2.ts)۔
 - حیثیت: source manuscript تیار؛ scholarly review، printed-edition verification اور database production باقی۔
@@ -41,7 +44,7 @@
 |---|---|---|
 | 01 | بیع کا تعارف، عقد اور ایجاب و قبول | [باب کا خاکہ](./CHAPTER-01-SALE-CONTRACT-IJAB-QABUL.md) |
 | 02 | مبیع، ثمن اور معلومیت کی شرائط | [باب کا خاکہ](./CHAPTER-02-SALE-PRICE-SUBJECT-MAALUMIYAT.md) |
-| 03 | مقدار، پیمائش، وزن اور فروخت کی مخصوص صورتیں | [باب کا خاکہ](./CHAPTER-03-MEASURE-WEIGHT-QUANTITY-SALE-FORMS.md) |
+| 03 | مبیع کے توابع، پھل کی فروخت اور تسلیم کے مسائل | [باب کا خاکہ](./CHAPTER-03-SALE-APPURTENANCES-FRUIT-AND-DELIVERY.md) |
 | 04 | خیار، عیب اور فسخِ بیع | [باب کا خاکہ](./CHAPTER-04-KHIYAR-DEFECT-RESCISSION.md) |
 | 05 | بیعِ فاسد، باطل اور ممنوع صورتیں | [باب کا خاکہ](./CHAPTER-05-FASID-BATIL-AND-PROHIBITED-SALES.md) |
 | 06 | نکاح کا عقد، صیغہ اور گواہی | [باب کا خاکہ](./CHAPTER-06-NIKAH-CONTRACT-FORMULA-WITNESSES.md) |
