@@ -972,7 +972,7 @@ export const MUKHTASAR_QUDURI_CH06_LESSONS: P12LessonDef[] = [
         "type": "REFERENCE",
         "sectionKey": "REFERENCES",
         "data": {
-          "citationUr": "مختصر القدوري، كتاب النكاح، مطبوعہ ص ١٤٥: «ولا يعقد نكاح المسلمين إلا بحضور شاهدين حرين بالغين عاقلين مسلمين أو رجل وامرأتين عدولا كانوا غير عدول أو محدودين في قذف»۔ PDF: https://darsenizamipdf.com/wp-content/uploads/2026/03/Al-Mukhtasar-Al-Quduri-Fil-Fiqh-Al-Hanafi.pdf#page=145۔"
+          "citationUr": "مختصر القدوري، كتاب النكاح، مطبوعہ ص ١٤٥: «ولا يعقد نكاح المسلمين إلا بحضور شاهدين حرين بالغين عاقلين مسلمين أو رجل وامرأتين عدولا كانوا أو غير عدول أو محدودين في قذف»۔ PDF: https://darsenizamipdf.com/wp-content/uploads/2026/03/Al-Mukhtasar-Al-Quduri-Fil-Fiqh-Al-Hanafi.pdf#page=145۔"
         }
       },
       {

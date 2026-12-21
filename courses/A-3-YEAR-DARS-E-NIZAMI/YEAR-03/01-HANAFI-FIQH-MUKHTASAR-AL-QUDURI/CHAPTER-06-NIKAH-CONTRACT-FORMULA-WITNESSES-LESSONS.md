@@ -499,7 +499,7 @@
 
 ### حوالہ جات
 
-- مختصر القدوري، كتاب النكاح، مطبوعہ ص ١٤٥: «ولا يعقد نكاح المسلمين إلا بحضور شاهدين حرين بالغين عاقلين مسلمين أو رجل وامرأتين عدولا كانوا غير عدول أو محدودين في قذف»۔ PDF: https://darsenizamipdf.com/wp-content/uploads/2026/03/Al-Mukhtasar-Al-Quduri-Fil-Fiqh-Al-Hanafi.pdf#page=145۔
+- مختصر القدوري، كتاب النكاح، مطبوعہ ص ١٤٥: «ولا يعقد نكاح المسلمين إلا بحضور شاهدين حرين بالغين عاقلين مسلمين أو رجل وامرأتين عدولا كانوا أو غير عدول أو محدودين في قذف»۔ PDF: https://darsenizamipdf.com/wp-content/uploads/2026/03/Al-Mukhtasar-Al-Quduri-Fil-Fiqh-Al-Hanafi.pdf#page=145۔
 - ڈیجیٹل متن، التصحيح والترجيح على مختصر القدوري، ص ٣٢٠: https://khzanah.com/books/985?pageIndex=78۔
 
 ---
