@@ -864,7 +864,7 @@ export const MUKHTASAR_QUDURI_CH10_LESSONS: P12LessonDef[] = [
         "data": {
           "question": "مجنون اور خصی کے حکم میں کیا فرق ہے؟",
           "answer": "مجنون کے معاملے میں قاضی فوری تفریق کرتا ہے؛ خصی کو عنین کی طرح ایک سال مہلت دیتا ہے۔",
-          "exerciseType": "COMPARISON"
+          "exerciseType": "DETAILED_QUESTION"
         }
       },
       {
@@ -2278,7 +2278,7 @@ export const MUKHTASAR_QUDURI_CH10_LESSONS: P12LessonDef[] = [
         "data": {
           "question": "موقوف، فاسد اور باطل میں بنیادی فرق کیا ہے؟",
           "answer": "موقوف اجازت کا منتظر؛ فاسد میں عقد کی خرابی کے باوجود بعض آثار زیرِ بحث آ سکتے ہیں؛ باطل کو قدوری بعض صورتوں میں باطل کہتے ہیں، مثلاً نکاحِ متعہ/مؤقت۔",
-          "exerciseType": "COMPARISON"
+          "exerciseType": "DETAILED_QUESTION"
         }
       },
       {
@@ -2287,7 +2287,7 @@ export const MUKHTASAR_QUDURI_CH10_LESSONS: P12LessonDef[] = [
         "data": {
           "question": "مہرِ مسمیٰ، مہرِ مثل اور متعہ میں فرق بیان کریں۔",
           "answer": "مہرِ مسمیٰ عقد میں مقرر رقم؛ مہرِ مثل مماثل عورتوں کے مطابق؛ متعہ بعض طلاقی صورتوں میں الگ مالی فائدہ ہے۔",
-          "exerciseType": "COMPARISON"
+          "exerciseType": "DETAILED_QUESTION"
         }
       },
       {
