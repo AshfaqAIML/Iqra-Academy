@@ -5,8 +5,34 @@ announcements are recorded as sources, never copied as curriculum.**
 
 - Year-by-year structure, subjects, books and completion criteria live in the
   platform database (admin CMS) — code-first sources:
-  [`website/prisma/content/`](../../../website/prisma/content)
+  [`website/prisma/content/`](../../website/prisma/content)
 - Curriculum model:
   [`CURRICULUM_ARCHITECTURE.md`](../../progress-status/01-curriculum-architecture/CURRICULUM_ARCHITECTURE.md)
 - Never falsely attributed to a recognised institution —
   [academic integrity charter](../../progress-status/07-governance-and-safeguarding/ACADEMIC_INTEGRITY.md)
+
+---
+
+## سالانہ صفحات — GitHub پر نیویگیشن
+
+ہر سال کا صفحہ اس سال کے مضامین، کتب، مقاصد، امتحانات اور دستیاب باب فائلوں کے روابط رکھتا ہے:
+
+| سال | ساعات | مضامین | دستیاب باب فائلیں |
+|---|---|---|---|
+| [سالِ ۱](./YEAR-01/README.md) | ۳۷۰ | ۴ | — |
+| [سالِ ۲](./YEAR-02/README.md) | ۳۹۰ | ۴ | بنیادی تعلیمِ عربی — اکیڈمی نصابی کتاب |
+| [سالِ ۳](./YEAR-03/README.md) | ۴۰۰ | ۴ | بنیادی تعلیمِ عربی — اکیڈمی نصابی کتاب · میزان الصرف |
+| [سالِ ۴](./YEAR-04/README.md) | ۴۰۰ | ۴ | میزان الصرف · نحوِ میر |
+| [سالِ ۵](./YEAR-05/README.md) | ۴۲۰ | ۵ | میزان الصرف · نحوِ میر |
+| [سالِ ۶](./YEAR-06/README.md) | ۳۸۰ | ۴ | الكافیہ فی النحو |
+| [سالِ ۷](./YEAR-07/README.md) | ۴۲۰ | ۴ | — |
+| [سالِ ۸](./YEAR-08/README.md) | ۴۱۰ | ۴ | — |
+| [سالِ ۹](./YEAR-09/README.md) | ۴۵۰ | ۵ | — |
+| [سالِ ۱۰](./YEAR-10/README.md) | ۴۱۰ | ۴ | — |
+| [سالِ ۱۱](./YEAR-11/README.md) | ۴۵۰ | ۴ | — |
+| [سالِ ۱۲](./YEAR-12/README.md) | ۴۲۰ | ۴ | — |
+| [سالِ ۱۳](./YEAR-13/README.md) | ۴۰۰ | ۳ | — |
+| [سالِ ۱۴](./YEAR-14/README.md) | ۴۳۰ | ۳ | — |
+| [سالِ ۱۵](./YEAR-15/README.md) | ۴۸۰ | ۳ | — |
+
+اس راہِ تعلیم کے شامل کردہ بنیادی کتب (بنیادی تعلیمِ عربی، میزان الصرف، نحوِ میر، الکافیہ) کی اصل باب فائلیں مشترکہ واحدیں ہیں — انہیں [تین سالہ راہِ تعلیم](../A-3-YEAR-DARS-E-NIZAMI/README.md) کے سال اول و دوم کے فولڈرز میں ایک ہی جگہ رکھا گیا ہے تاکہ مواد کی ایک ہی مصدقہ نقل رہے۔ اوپر ہر سال کے صفحے سے ان فائلوں کے براہِ راست روابط موجود ہیں۔

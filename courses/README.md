@@ -18,3 +18,27 @@ Curriculum architecture:
 [`CURRICULUM_ARCHITECTURE.md`](../progress-status/01-curriculum-architecture/CURRICULUM_ARCHITECTURE.md).
 The 7-year and 8-year variants remain genuinely independent (different
 sequencing and دورۂ حدیث placement) — never cosmetic copies.
+
+---
+
+## نیویگیشن — کورس سے باب کی اصل فائل تک
+
+ہر پروگرام فولڈر اب سال وار صفحات رکھتا ہے، اور ہر کتاب جس کا درسی مواد تیار ہو چکا ہے اس کے اصل باب فائلیں (`CHAPTER-NN-….md`) موجود ہیں۔ مسلسل سلسلہ یہ ہے:
+
+```text
+courses/ → پروگرام (مثلاً A-3-YEAR-DARS-E-NIZAMI)
+        → YEAR-01/README.md          (سال کے مضامین و کتب)
+        → MIZAN-AS-SARF/README.md    (کتاب کے ابواب کا صفحہ)
+        → CHAPTER-01-….md            (اصل باب — مکمل اسباق)
+```
+
+چار کتب کے اصل باب فائلیں حاضر ہیں — ہر باب کی فائل میں مکمل مطبوعہ اسباق شامل ہیں (اصل عربی عبارت، ساتھ ہی اردو ترجمہ، تفصیلی تشریح، جداول، اصطلاحات، مشقیں و جوابات، حوالہ جات):
+
+| کتاب | مصنف | ابواب | مطبوعہ اسباق | مقام |
+|---|---|---|---|---|
+| [بنیادی تعلیمِ عربی — اکیڈمی نصابی کتاب](./A-3-YEAR-DARS-E-NIZAMI/YEAR-01/ARABIC-FOUNDATIONS/README.md) | درسِ نظامی آن لائن اکیڈمی — نصابی مجلس | ۸ | ۴۲ | A-3-YEAR…/YEAR-01 |
+| [میزان الصرف](./A-3-YEAR-DARS-E-NIZAMI/YEAR-01/MIZAN-AS-SARF/README.md) | ملّا نظام الدین سہالوی (روایتی نسبت) | ۵ | ۱۸ | A-3-YEAR…/YEAR-01 |
+| [نحوِ میر](./A-3-YEAR-DARS-E-NIZAMI/YEAR-01/NAHW-MIR/README.md) | میر سید شریف جرجانی | ۸ | ۳۹ | A-3-YEAR…/YEAR-01 |
+| [الكافیہ فی النحو](./A-3-YEAR-DARS-E-NIZAMI/YEAR-02/AL-KAFIYA/README.md) | ابن حاجب | ۱۲ | ۱۶ | A-3-YEAR…/YEAR-02 |
+
+یہ فائلیں اکیڈمی کے typed content sources (`website/prisma/content/`) سے پیدا ہوئی ہیں — مواد میں کوئی تخلیق نہیں ہوئی، صرف قابلِ مطالعہ عکس بنتا ہے۔ ویب ایپلیکیشن میں یہی مواد قاری کے انجن میں موجود ہے (`/ur/library/<کتاب>` · `/ur/read/<سبق کا کوڈ>`)۔

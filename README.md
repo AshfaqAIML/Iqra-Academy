@@ -287,7 +287,9 @@ Dependency discipline: nothing beyond this table without a recorded reason
 │   ├── messages/                   # ur.json, en.json (next-intl)
 │   └── DEPLOYMENT.md               # verified Vercel deployment guide
 ├── courses/                        # per-programme entry points — 5 Dars-e-Nizami
-│                                   #   families (see courses/README.md)
+│                                   #   families; year → subject → book → chapter
+│                                   #   navigation down to the actual CHAPTER-NN
+│                                   #   lesson files (see courses/README.md)
 ├── progress-status/                # numbered project-document categories —
 │                                   #   00 foundation · 01 curriculum · 03 scholarly
 │                                   #   refs · 05 QA · 06 publishing · 07 governance
