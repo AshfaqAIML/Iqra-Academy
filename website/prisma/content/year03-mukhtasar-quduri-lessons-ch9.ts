@@ -752,7 +752,7 @@ export const MUKHTASAR_QUDURI_CH09_LESSONS: P12LessonDef[] = [
         "data": {
           "question": "نامزد مہر اور عدمِ تسمیہ میں طلاق قبل الدخول کا فرق کیا ہے؟",
           "answer": "نامزد مہر میں نصف مقررہ رقم ہے؛ عدمِ تسمیہ میں مہرِ مثل اور متعہ کے الگ ضابطے ہیں۔",
-          "exerciseType": "COMPARISON"
+          "exerciseType": "DETAILED_QUESTION"
         }
       },
       {
@@ -1157,7 +1157,7 @@ export const MUKHTASAR_QUDURI_CH09_LESSONS: P12LessonDef[] = [
         "data": {
           "question": "متعہ اور مہرِ مثل میں بنیادی فرق کیا ہے؟",
           "answer": "مہرِ مثل عدمِ تسمیہ میں مہر کی تعیین ہے؛ متعہ دخول سے پہلے طلاق کی مخصوص صورت میں الگ مالی فائدہ ہے۔",
-          "exerciseType": "COMPARISON"
+          "exerciseType": "DETAILED_QUESTION"
         }
       },
       {
@@ -2114,7 +2114,7 @@ export const MUKHTASAR_QUDURI_CH09_LESSONS: P12LessonDef[] = [
         "data": {
           "question": "غیر موصوف حیوان اور کپڑے میں کیا فرق ہے؟",
           "answer": "حیوان کی جنس متعین ہو تو درمیانی درجہ یا قیمت دی جا سکتی ہے؛ غیر متعین جنس کے کپڑے میں مہرِ مثل ہے۔",
-          "exerciseType": "COMPARISON"
+          "exerciseType": "DETAILED_QUESTION"
         }
       },
       {
