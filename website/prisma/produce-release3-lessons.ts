@@ -1,9 +1,9 @@
 /**
- * Release 3 — lesson production run, batch R3-3 (ابواب ۵–۶ of الکافیہ; R3-2 is included for idempotent refresh).
+ * Release 3 — lesson production run, batch R3-4 (ابواب ۷–۸; R3-2 and R3-3 are included for idempotent refresh).
  *
- * Reasserts the existing R3-2 lessons (chapters 3–4) idempotently and adds
- * ten expanded R3-3 lessons for chapters 5–6 through the shared Prompt-12
- * publication engine. R3-4…R3-8 extend this same production pattern.
+ * Reasserts R3-2 (chapters 3–4) and R3-3 (chapters 5–6) idempotently, then
+ * adds eight expanded R3-4 lessons for chapters 7–8 through the shared
+ * Prompt-12 publication engine. R3-5…R3-8 extend this same production pattern.
  *
  * Integrity: every matn quotation comes VERBATIM from the canonical corpus
  * docs/release3-matn-usul-kafiya.txt (usul.ai digitization of the Maktabat
@@ -17,12 +17,10 @@
  *
  * Idempotent: safe to re-run (upserts by code; re-runs only refresh content).
  *
- * Integrity for THIS batch: 12 matn passages, all VERBATIM spans of the
- * canonical corpus (verified against docs/release3-matn-usul-kafiya.txt with
- * the documented normalization BEFORE production); the Quranic verses quoted
- * inside lessons carry their surah/verse references (البقرة ۲۲۱، الأنبياء ۹۴،
- * يوسف ۳۱، البقرة ۱۶) and the شرطیہ/تمامیہ application in CH02-L04 remains
- * labelled Academy commentary.
+ * R3-4 contains eight expanded chapter 7–8 lessons. Its matn passages were
+ * checked as continuous spans against the canonical corpus before commit.
+ * Quranic examples include their surah/verse references. Explanations,
+ * tables and exercises remain Academy-authored; scholar review is pending.
  *
  * Run: npx tsx prisma/produce-release3-lessons.ts
  */
@@ -33,6 +31,8 @@ import { KAFIYA_CHAPTERS } from "./content/release3-kafiya-syllabus";
 import { ch3L01, ch3L02, ch3L03, ch3L04, ch3L05 } from "./content/release3-kafiya-lessons-ch3";
 import { ch4L01, ch4L02, ch4L03 } from "./content/release3-kafiya-lessons-ch4";
 import { KAFIYA_CH05_LESSONS, KAFIYA_CH06_LESSONS } from "./content/release3-kafiya-lessons-ch5-ch6";
+import { KAFIYA_CH07_LESSONS } from "./content/release3-kafiya-lessons-ch7";
+import { KAFIYA_CH08_LESSONS } from "./content/release3-kafiya-lessons-ch8";
 import { produceLessons } from "./lesson-production";
 
 const prisma = new PrismaClient({
@@ -69,9 +69,9 @@ async function main() {
   await produceLessons(prisma, {
     bookSlug: "al-kafiya",
     subjectSlug: "ilm-un-nahw",
-  lessons: [ch3L01, ch3L02, ch3L03, ch3L04, ch3L05, ch4L01, ch4L02, ch4L03, ...KAFIYA_CH05_LESSONS, ...KAFIYA_CH06_LESSONS],
-    moduleByChapter: { 3: 2, 4: 2, 5: 3, 6: 3 }, // chapters 5-6 sit in module 3 (المنصوبات)
-    workflowLabel: "ریلیز-۳ سبق سازی — بیچ R3-3",
+  lessons: [ch3L01, ch3L02, ch3L03, ch3L04, ch3L05, ch4L01, ch4L02, ch4L03, ...KAFIYA_CH05_LESSONS, ...KAFIYA_CH06_LESSONS, ...KAFIYA_CH07_LESSONS, ...KAFIYA_CH08_LESSONS],
+    moduleByChapter: { 3: 2, 4: 2, 5: 3, 6: 3, 7: 3, 8: 4 }, // ch7 completes module 3; ch8 begins module 4 (المجرورات)
+    workflowLabel: "ریلیز-۳ سبق سازی — بیچ R3-4",
   });
 
   /* ---------- 3. honest batch summary ---------- */
@@ -82,8 +82,8 @@ async function main() {
     where: { bookId: kafiya.id, publicationStatus: "DRAFT" },
   });
   console.log(`\nsummary: kafiya published=${published} (of 61 planned), remaining DRAFT=${draft}`);
-  if (published < 26 || published > 61) throw new Error(`unexpected published count after R3-3: ${published}`);
-  console.log("Release 3 (al-Kafiya) batch R3-3 complete.");
+  if (published < 34 || published > 61) throw new Error(`unexpected published count after R3-4: ${published}`);
+  console.log("Release 3 (al-Kafiya) batch R3-4 complete.");
 }
 
 main()

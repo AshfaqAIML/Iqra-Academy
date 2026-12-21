@@ -46,8 +46,8 @@
 | ۴ | باب چہارم: مرفوعات (۳) — حروفِ داخلہ بر مبتدأ | ۳ | ۳ | [CHAPTER-04-MARFOOAT-3-HUROOF-E-DAKHILA-UPON-MUBTADA](./CHAPTER-04-MARFOOAT-3-HUROOF-E-DAKHILA-UPON-MUBTADA.md) |
 | ۵ | باب پنجم: منصوبات (۱) — مفعول مطلق، مفعول بہ اور منادى | ۶ | زیرِ تولید | [CHAPTER-05-MANSUBAT-1-MAFUL-MUTLAQ-MAFUL-BIH-AND-MUNADA](./CHAPTER-05-MANSUBAT-1-MAFUL-MUTLAQ-MAFUL-BIH-AND-MUNADA.md) |
 | ۶ | باب ششم: منصوبات (۲) — اشتغال، تحذیر، ظروف، حال اور تمییز | ۶ | زیرِ تولید | [CHAPTER-06-MANSUBAT-2-ISTIGHAL-TAHDEER-ZUROOF-HAAL-AND-TAMEEZ](./CHAPTER-06-MANSUBAT-2-ISTIGHAL-TAHDEER-ZUROOF-HAAL-AND-TAMEEZ.md) |
-| ۷ | باب ہفتم: منصوبات (۳) — مستثنی، خبرِ کان، اسمِ إنّ اور متعلقاتِ ما و لا | ۵ | زیرِ تولید | [CHAPTER-07-MANSUBAT-3-MUSTASNA-KHABAR-E-KAANA-ISM-E-INNA-MA-AND-LA](./CHAPTER-07-MANSUBAT-3-MUSTASNA-KHABAR-E-KAANA-ISM-E-INNA-MA-AND-LA.md) |
-| ۸ | باب ہشتم: مجرورات — توابعِ خمسہ | ۶ | زیرِ تولید | [CHAPTER-08-MAJROORAT-TAWABE-E-KHAMSA](./CHAPTER-08-MAJROORAT-TAWABE-E-KHAMSA.md) |
+| ۷ | باب ہفتم: منصوبات (۳) — مستثنی، خبرِ کان، اسمِ إنّ اور متعلقاتِ ما و لا | ۵ | ۴ اسباق تیار، اشاعت زیرِ التوا | [CHAPTER-07-MANSUBAT-3-MUSTASNA-KHABAR-E-KAANA-ISM-E-INNA-MA-AND-LA](./CHAPTER-07-MANSUBAT-3-MUSTASNA-KHABAR-E-KAANA-ISM-E-INNA-MA-AND-LA.md) |
+| ۸ | باب ہشتم: مجرورات — توابعِ خمسہ | ۶ | ۴ اسباق تیار، اشاعت زیرِ التوا | [CHAPTER-08-MAJROORAT-TAWABE-E-KHAMSA](./CHAPTER-08-MAJROORAT-TAWABE-E-KHAMSA.md) |
 | ۹ | باب نہم: مبنی — ضمائر تا ظروف | ۸ | زیرِ تولید | [CHAPTER-09-MABNI-PRONOUNS-TO-ADVERBS](./CHAPTER-09-MABNI-PRONOUNS-TO-ADVERBS.md) |
 | ۱۰ | باب دہم: اسم کی تقسیمات اور مشتقات | ۹ | زیرِ تولید | [CHAPTER-10-DIVISIONS-AND-DERIVATIVES-OF-ISM](./CHAPTER-10-DIVISIONS-AND-DERIVATIVES-OF-ISM.md) |
 | ۱۱ | باب یازدہم: افعال — اقسام و احکام | ۱۰ | زیرِ تولید | [CHAPTER-11-FIIL-KINDS-AND-RULINGS](./CHAPTER-11-FIIL-KINDS-AND-RULINGS.md) |
