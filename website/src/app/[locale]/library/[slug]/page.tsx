@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
-import { getBookDetail } from "@/server/queries/library";
-import { programmeSlug } from "@/server/queries/catalog";
+import { getBookDetailCached } from "@/server/queries/library";
+import { programmeSlug, staticParams } from "@/server/queries/catalog";
 import {
   COPYRIGHT_STATUSES,
   COPYRIGHT_STATUS_LABELS_UR,
@@ -21,14 +21,20 @@ interface Props {
   params: Promise<{ locale: string; slug: string }>;
 }
 
-// Book detail renders getBookDetail (per-request data: admin edits must
-// appear soon) — a blocking dynamic route, never prerendered.
-export const instant = false;
+// Book detail renders from the cached query (getBookDetailCached — minutes
+// cache profile, so admin edits appear soon after a revalidation) and is
+// prerendered at build time per book, exactly like the chapters page: the
+// uncached per-request variant rendered an empty shell on deployments
+// without a runtime database (the navigation course → year → book ends here).
+export async function generateStaticParams() {
+  const { bookSlugs } = await staticParams();
+  return bookSlugs.map((slug) => ({ slug }));
+}
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale: rawLocale, slug } = await params;
   const locale = rawLocale as AppLocale;
-  const [t, book] = await Promise.all([getTranslations({ locale, namespace: "library" }), getBookDetail(slug)]);
+  const [t, book] = await Promise.all([getTranslations({ locale, namespace: "library" }), getBookDetailCached(slug)]);
   return {
     title: book ? pickTitle(locale, book) : t("fallbackTitle"),
     description: book?.descriptionUr,
@@ -48,7 +54,7 @@ export default async function BookPage({ params }: Props) {
   const { locale: rawLocale, slug } = await params;
   const locale = rawLocale as AppLocale;
   setRequestLocale(locale);
-  const book = await getBookDetail(slug);
+  const book = await getBookDetailCached(slug);
   if (!book) notFound();
 
   const [t, tCommon, tNav] = await Promise.all([

@@ -201,6 +201,21 @@ export async function getBookDetail(slug: string) {
   });
 }
 
+/**
+ * Cached variant of getBookDetail for the public book page. With Cache
+ * Components the uncached query forced the whole page to render per
+ * request — on a deployment without a runtime database that streams an
+ * empty shell (the course → year → book navigation ended in a blank
+ * page). Cached on the minutes profile the page prerenders at build time
+ * (same pattern as the chapters page); admin edits still appear within
+ * minutes of a revalidation. Identical data to getBookDetail.
+ */
+export async function getBookDetailCached(slug: string) {
+  "use cache";
+  cacheLife("minutes");
+  return getBookDetail(slug);
+}
+
 /** ---------- author directory (Prompt 10 §2 — never invent biography) ---------- */
 
 export async function listAuthorDirectory() {
