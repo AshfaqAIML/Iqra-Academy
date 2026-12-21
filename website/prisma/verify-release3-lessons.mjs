@@ -235,6 +235,7 @@ async function main() {
             orderBy: { orderIndex: "asc" },
             include: {
               module: { select: { orderIndex: true } },
+              chapter: { select: { orderIndex: true } },
               blocks: {
                 orderBy: { orderIndex: "asc" },
                 include: {
