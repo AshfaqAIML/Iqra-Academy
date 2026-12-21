@@ -50,7 +50,7 @@
 | ۸ | باب ہشتم: مجرورات — توابعِ خمسہ | ۶ | ۴ اسباق تیار، اشاعت زیرِ التوا | [CHAPTER-08-MAJROORAT-TAWABE-E-KHAMSA](./CHAPTER-08-MAJROORAT-TAWABE-E-KHAMSA.md) |
 | ۹ | باب نہم: مبنی — ضمائر تا ظروف | ۸ | ۶ اسباق تیار، اشاعت زیرِ التوا | [CHAPTER-09-MABNI-PRONOUNS-TO-ADVERBS](./CHAPTER-09-MABNI-PRONOUNS-TO-ADVERBS.md) |
 | ۱۰ | باب دہم: اسم کی تقسیمات اور مشتقات | ۹ | ۷ اسباق تیار، اشاعت زیرِ التوا | [CHAPTER-10-DIVISIONS-AND-DERIVATIVES-OF-ISM](./CHAPTER-10-DIVISIONS-AND-DERIVATIVES-OF-ISM.md) |
-| ۱۱ | باب یازدہم: افعال — اقسام و احکام | ۱۰ | زیرِ تولید | [CHAPTER-11-FIIL-KINDS-AND-RULINGS](./CHAPTER-11-FIIL-KINDS-AND-RULINGS.md) |
+| ۱۱ | باب یازدہم: افعال — اقسام و احکام | ۱۰ | ۸ اسباق تیار، اشاعت زیرِ التوا | [CHAPTER-11-FIIL-KINDS-AND-RULINGS](./CHAPTER-11-FIIL-KINDS-AND-RULINGS.md) |
 | ۱۲ | باب دوازدہم: حروف — عاملہ و غیر عاملہ | ۱۴ | زیرِ تولید | [CHAPTER-12-HUROOF-OPERATIVE-AND-NON-OPERATIVE](./CHAPTER-12-HUROOF-OPERATIVE-AND-NON-OPERATIVE.md) |
 
 ## پروگرام وار احاطۂ نصاب (coverage)
