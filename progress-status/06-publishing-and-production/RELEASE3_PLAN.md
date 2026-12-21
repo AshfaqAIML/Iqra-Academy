@@ -96,7 +96,7 @@ with the edition named.
 
 Definition of done per batch: every lesson PUBLISHED with review records,
 per-topic coverage complete, passage/translation pairing 100%,
-`verify-release3-lessons.mjs` green (to be created with R3-1), the matn-quote
+`verify-release3-lessons.mjs` green (database-backed verifier committed at `website/prisma/verify-release3-lessons.mjs`), the matn-quote
 audit green, and the full build green. The Release-3 CurriculumVersion is
 activated only after all 61 lessons are published and the scholar-review
 requirement for religious content is met.
@@ -115,3 +115,65 @@ requirement for religious content is met.
 6. Qualified scholar review of the published content (rule 13) — the known
    human dependency, carried as an explicit status (CurriculumVersion stays
    DRAFT until met).
+
+
+## 6. Post-authoring gate — database production and verification
+
+The 12-chapter source-authoring sequence is complete: 61 planned lesson
+definitions are represented in the committed lesson modules and manuscripts.
+This is **source completion**, not proof that all 61 lessons currently exist
+in the live database or are publicly available.
+
+### Production runner
+
+Run from the `website/` directory after the database has been migrated and
+the Release-3 syllabus has been seeded:
+
+```bash
+npx tsx prisma/produce-release3-lessons.ts
+```
+
+The runner contains the 53 lesson definitions for Chapters 3–12 and relies on
+the first eight lessons from Chapters 1–2 already being present. It refreshes
+the later chapter definitions through the shared production workflow and
+requires the resulting al-Kafiya book total to be exactly 61 PUBLISHED
+lessons. Set `DATABASE_URL` explicitly to the intended PostgreSQL database
+before running it; do not rely on the runner's local-development fallback.
+
+### Database verification
+
+After the production command completes, run:
+
+```bash
+node prisma/verify-release3-lessons.mjs
+```
+
+The verifier is read-only. It checks the 12-chapter/61-lesson inventory,
+lesson codes and global order, module placement, three learning objectives,
+duration range, required-topic coverage, RTL block order, Arabic–Urdu
+passage/translation links, matn-labelled quotation spans against the
+canonical corpus, version snapshots, review assignments, approved review
+records, approval-history transitions, publication audit logs, and all five
+Release-3 CurriculumVersion rows remaining DRAFT.
+
+The verifier's database result is not a substitute for a production build.
+Run the website build only after the database verification succeeds:
+
+```bash
+npm run build
+```
+
+### Human and release gates that remain separate
+
+The shared production engine records operational review and approval rows.
+Those automated/admin-attributed records must not be represented as an
+independent qualified scholar's review. Source/citation verification and
+qualified scholar review remain outstanding until actually performed and
+recorded. The five Release-3 CurriculumVersion rows must remain DRAFT until
+that human gate is met. Mobile/RTL visual QA and the full application build
+must also be completed before activation.
+
+**Execution status in this repository update:** the verifier and this
+runbook are committed; no PostgreSQL production command, database query,
+application build, or scholar review was executed from the GitHub file
+connection. A green source audit is not a green production audit.
