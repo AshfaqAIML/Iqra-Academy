@@ -289,6 +289,8 @@ Dependency discipline: nothing beyond this table without a recorded reason
 ├── docs/                           # 12 architecture documents + design references
 ├── scripts/                        # pg-ctl.sh, recover-env.sh, verify-ui/api suites,
 │                                   #   docxgen/ document generators
+├── archive/                        # superseded prompts 1-7 root snapshot (preserved,
+│                                   #   not deployed — see archive/README.md)
 ├── pgenv/                          # embedded PostgreSQL runtime + data
 ├── download/                       # delivery artifacts: syllabi, audit reports
 └── upload/                         # source materials (read-only inputs)

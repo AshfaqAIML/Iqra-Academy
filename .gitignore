@@ -1,3 +1,10 @@
 skills/
 node_modules/
 .next/
+
+# Repository hygiene (see Dars-e-Nizami-Online-Academy/DEPLOYMENT.md).
+# Already-tracked files remain tracked; these entries stop future
+# accidental commits of local/runtime state at the repo root.
+/.env
+/pgenv/
+/push-tmp/
