@@ -71,5 +71,11 @@
 - اسباقِ مطبوعہ: [`website/prisma/content/release3-kafiya-lessons-ch2.ts`](../../../../website/prisma/content/release3-kafiya-lessons-ch2.ts)
 - اسباقِ مطبوعہ: [`website/prisma/content/release3-kafiya-lessons-ch3.ts`](../../../../website/prisma/content/release3-kafiya-lessons-ch3.ts)
 - اسباقِ مطبوعہ: [`website/prisma/content/release3-kafiya-lessons-ch4.ts`](../../../../website/prisma/content/release3-kafiya-lessons-ch4.ts)
+- اسباق کے ماخذ (ابواب ۵–۶): [`website/prisma/content/release3-kafiya-lessons-ch5-ch6.ts`](../../../../website/prisma/content/release3-kafiya-lessons-ch5-ch6.ts)
+- اسباق کے ماخذ (باب ۷): [`website/prisma/content/release3-kafiya-lessons-ch7.ts`](../../../../website/prisma/content/release3-kafiya-lessons-ch7.ts)
+- اسباق کے ماخذ (باب ۸): [`website/prisma/content/release3-kafiya-lessons-ch8.ts`](../../../../website/prisma/content/release3-kafiya-lessons-ch8.ts)
+- اسباق کے ماخذ (باب ۹): [`website/prisma/content/release3-kafiya-lessons-ch9.ts`](../../../../website/prisma/content/release3-kafiya-lessons-ch9.ts)
+- اسباق کے ماخذ (باب ۱۰): [`website/prisma/content/release3-kafiya-lessons-ch10.ts`](../../../../website/prisma/content/release3-kafiya-lessons-ch10.ts)
+- اسباق کا ماخذ — باب ۱۱ (اشاعت زیرِ التوا): [`website/prisma/content/release3-kafiya-lessons-ch11.ts`](../../../../website/prisma/content/release3-kafiya-lessons-ch11.ts)
 
 > اصل درسی مواد انہی ماخذ فائلوں سے پیدا ہوتا ہے — یہ فولڈر اس کا قابلِ مطالعہ عکس ہے۔ مواد میں کوئی تبدیلی ماخذ فائلوں میں ہوتی ہے، پھر یہاں تازہ کیا جاتا ہے۔
