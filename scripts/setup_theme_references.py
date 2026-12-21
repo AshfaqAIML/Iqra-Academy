@@ -3,7 +3,7 @@
 (theme-01 navy/cream, theme-02 parchment/brown, theme-03 emerald/gold)
 and create the project folder structure:
 
-Dars-e-Nizami-Online-Academy/docs/design-references/
+website/docs/design-references/
   theme-01-navy-cream-modern/
   theme-02-parchment-brown-antique-gold/
   theme-03-emerald-green-gold/
@@ -17,7 +17,7 @@ import os
 
 BASE = "/home/z/my-project"
 UPLOAD = os.path.join(BASE, "upload")
-PROJ = os.path.join(BASE, "Dars-e-Nizami-Online-Academy", "docs", "design-references")
+PROJ = os.path.join(BASE, "website", "docs", "design-references")
 
 WEBP = {
     "theme-01-navy-cream-modern": "theme-01-navy-cream-modern.webp",
@@ -66,7 +66,7 @@ for theme, webp in WEBP.items():
         print(f"  + {clean}")
 
 print("\nFolder structure created:")
-for root, dirs, files in os.walk(os.path.join(BASE, "Dars-e-Nizami-Online-Academy")):
+for root, dirs, files in os.walk(os.path.join(BASE, "website")):
     rel = os.path.relpath(root, BASE)
     print(f"  {rel}/")
     for f in sorted(files):

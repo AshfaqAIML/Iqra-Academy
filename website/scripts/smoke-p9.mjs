@@ -53,7 +53,7 @@ function client() {
 async function cleanup() {
   const { createRequire } = await import("node:module");
   const require = createRequire(import.meta.url);
-  const { Client } = require("/home/z/my-project/Dars-e-Nizami-Online-Academy/node_modules/pg");
+  const { Client } = require("/home/z/my-project/website/node_modules/pg");
   const c = new Client({ host: "127.0.0.1", port: 5433, user: "z", database: "darsacademy" });
   await c.connect();
   await c.query(`DELETE FROM "StudentAnswer" WHERE "questionId" IN (SELECT id FROM "Question" WHERE "learningObjectiveUr" = $$p9-smoke$$)`);
@@ -223,7 +223,7 @@ await step("teacher grades the rubric answer → attempt finalises", async () =>
 await step("certificate auto-issued for the passed SUBJECT exam", async () => {
   const { createRequire } = await import("node:module");
   const require = createRequire(import.meta.url);
-  const { Client } = require("/home/z/my-project/Dars-e-Nizami-Online-Academy/node_modules/pg");
+  const { Client } = require("/home/z/my-project/website/node_modules/pg");
   const c = new Client({ host: "127.0.0.1", port: 5433, user: "z", database: "darsacademy" });
   await c.connect();
   const r = await c.query(

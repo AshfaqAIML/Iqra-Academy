@@ -1,10 +1,10 @@
 #!/usr/bin/env node
 /** True HMR verification: edit a client component while the page is open and
  *  watch the DOM update without any reload. Restores the original file. */
-import { chromium } from "/home/z/my-project/Dars-e-Nizami-Online-Academy/node_modules/playwright/index.mjs";
+import { chromium } from "/home/z/my-project/website/node_modules/playwright/index.mjs";
 import fs from "node:fs";
 
-const FILE = "/home/z/my-project/Dars-e-Nizami-Online-Academy/src/components/layout/FooterYear.tsx";
+const FILE = "/home/z/my-project/website/src/components/layout/FooterYear.tsx";
 const BASE = process.env.PREVIEW_BASE ?? "http://127.0.0.1:3000";
 const original = fs.readFileSync(FILE, "utf8");
 let restored = false;

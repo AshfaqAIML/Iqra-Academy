@@ -1,7 +1,7 @@
 # Deploying to Vercel
 
 This guide documents the verified Vercel deployment for the app in this
-directory (`Dars-e-Nizami-Online-Academy/`). The repo root contains additional
+directory (`website/`). The repo root contains additional
 sandbox artifacts — only this directory is the deployable application, and it
 deploys as the `academy` service declared in the **repo-root `vercel.json`**
 (Vercel services mode: one project, one public service, routing defined by
@@ -26,7 +26,7 @@ Required environment variable: **`DATABASE_URL`** (hosted PostgreSQL).
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "services": {
     "academy": {
-      "root": "Dars-e-Nizami-Online-Academy",
+      "root": "website",
       "framework": "nextjs",
       "buildCommand": "npm run build"
     }
@@ -50,7 +50,7 @@ Required environment variable: **`DATABASE_URL`** (hosted PostgreSQL).
   app and would fail to build as-is (its `build` script lacks
   `prisma generate`).
 - **If your Vercel project was previously configured with Root Directory =
-  `Dars-e-Nizami-Online-Academy`**, change it to the repository root
+  `website`**, change it to the repository root
   (Settings → General → Root Directory → `.`) so the root `vercel.json` is
   picked up.
 

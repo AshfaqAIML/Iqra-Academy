@@ -2,7 +2,7 @@
 """README metrics chart — Release-1 lesson production status by book.
 
 Reads live counts from the embedded PostgreSQL (127.0.0.1:5433) and renders a
-horizontal grouped-bar PNG to docs/diagrams/release1-production-status.png.
+horizontal grouped-bar PNG to progress-status/00-project-foundation/diagrams/release1-production-status.png.
 Palette per charts-skill 'Business Cool' (low saturation, one accent).
 """
 import subprocess
@@ -67,7 +67,7 @@ ax.grid(axis="x", color=GRID, alpha=0.6, zorder=0)
 ax.set_axisbelow(True)
 ax.legend(loc="lower right", frameon=False, fontsize=10)
 
-path = "/home/z/my-project/docs/diagrams/release1-production-status.png"
+path = "/home/z/my-project/progress-status/00-project-foundation/diagrams/release1-production-status.png"
 import os
 os.makedirs(os.path.dirname(path), exist_ok=True)
 fig.savefig(path, facecolor="white")

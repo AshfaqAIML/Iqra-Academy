@@ -10,13 +10,13 @@ L = []
 A = L.append
 A("# Prompt 13 — M12 فائنل کوالٹی ایشورنس اور پروڈکشن آڈٹ رپورٹ")
 A(f"\n**IQRA Academy (Dars-e-Nizami Online Academy) · {now} · تمام اعداد و شمار لائیو ڈیٹا بیس سے**")
-A("\n> 9 حصوں پر مشتمل آڈٹ مکمل: تکنیکی، ویب سائٹ، نصابی پروگرام، عربی/اردو، تعلیمی مواد، علمی جائزہ، ٹیسٹنگ، پروڈکشن تیاری + یہ حتمی رپورٹ۔ تفصیلی خاکہ `docs/DEVELOPMENT_ROADMAP.md` (M12) کے مطابق۔")
+A("\n> 9 حصوں پر مشتمل آڈٹ مکمل: تکنیکی، ویب سائٹ، نصابی پروگرام، عربی/اردو، تعلیمی مواد، علمی جائزہ، ٹیسٹنگ، پروڈکشن تیاری + یہ حتمی رپورٹ۔ تفصیلی خاکہ `progress-status/08-project-management/DEVELOPMENT_ROADMAP.md` (M12) کے مطابق۔")
 
 A("\n## 1۔ تکنیکی آڈٹ (Technical)")
 A("- `npm run build` — **exit 0، 615/615 صفحات** (Turbopack؛ tsc کلین)")
 A("- `npx tsc --noEmit` — **0 errors**؛ ESLint — 6 errors + 5 warnings (React-hooks سخت قاعدے — حصہ ۱۳ میں درج)")
 A("- راز (secrets) اسکین — ریپو ٹریکڈ فائلوں میں **کوئی secret/credential نہیں**؛ `.env` غیر ٹریکڈ")
-A("- PostgreSQL 19 (embedded) + Prisma 7.10.1؛ تمام مائگریشنز اپلائیڈ؛ ڈیٹا بیک اپ دستور دستاویز `docs/MIGRATIONS_AND_BACKUPS.md`")
+A("- PostgreSQL 19 (embedded) + Prisma 7.10.1؛ تمام مائگریشنز اپلائیڈ؛ ڈیٹا بیک اپ دستور دستاویز `progress-status/00-project-foundation/MIGRATIONS_AND_BACKUPS.md`")
 A("- سیکیورٹی ہیڈرز اب `next.config.ts` میں ترتیب شدہ (M12 بندشدہ): nosniff، Referrer-Policy، Permissions-Policy، HSTS، CSP frame-ancestors — curl سے تصدیق شدہ")
 
 A("\n## 2۔ ویب سائٹ آڈٹ (UI/UX)")

@@ -83,7 +83,7 @@ references. Proposed batches:
 | R2-2 | باب ۳ | 7 | 168 (actual) | ✅ **Produced & audited** — 24 blocks/lesson, CH3 full topic coverage, build 643/643 |
 | R2-3 | باب ۴ | 6 | 144 (actual) | ✅ **Produced & audited** — actual matn text quoted (usul.ai digitization); CH4 full topic coverage; ch3 L05/L06 refreshed to the matn's own lists |
 | R2-4 | باب ۵ | 5 | 120 (actual) | ✅ **Produced & audited** — matn text (فصل عوامل الإعراب: حروف جارہ/مشبہ بفعل/لا نفی جنس/ندا/نواصب/جوازم + حاشیات: أنِ مقدرہ، ادواتِ شرط); CH5 full topic coverage |
-| R2-5 | باب ۶ | 6 | 220 (actual) | ✅ **Produced & audited** — matn text (الباب الثانی: فعل معروف/مجہول، فاعل و اقسامہ، چھ معمولات کی تعریفات، اقسامِ متعدی چارہ، ناقصہ ۱۷، مقاربہ ۴، مدح و ذم، تعجب دونوں صیغے)؛ SOURCE RESOLVED: usul.ai carries the full matn (pages 22–47 at /N URLs — harvest in docs/)؛ CH6 full topic coverage |
+| R2-5 | باب ۶ | 6 | 220 (actual) | ✅ **Produced & audited** — matn text (الباب الثانی: فعل معروف/مجہول، فاعل و اقسامہ، چھ معمولات کی تعریفات، اقسامِ متعدی چارہ، ناقصہ ۱۷، مقاربہ ۴، مدح و ذم، تعجب دونوں صیغے)؛ SOURCE RESOLVED: usul.ai carries the full matn (pages 22–47 at /N URLs — harvest in progress-status/03-scholarly-research-and-references/)؛ CH6 full topic coverage |
 | R2-6 | باب ۷–۸ | 8 | 285 (actual) | ✅ **Produced & audited** — matn text (باب سوم: ۱۱ اقسامِ اسمائے عاملہ + شرطِ اعتماد کے چھ سہارے + عواملِ معنوی + «تمت عوامل النحو»؛ خاتمہ: توابعِ خمسہ — صفت کا ۱۰/۵ اتباع، تاکید لفظی/معنوی، بدلِ اربعہ، عطفِ نسق و بیان؛ منصرف/غیر منصرف + اسبابِ نہہ (قائم مقامِ سببین سمیت)؛ حروفِ غیر عاملہ + «تمت»))؛ CH8-L02 میں پوری کتاب کا جامع مراجعہ + ایڈیشن گنتی کا فرق (۱۶/۱۷) درج؛ CH7–CH8 full topic coverage |
 
 Definition of done per batch: every lesson in the batch PUBLISHED with review
@@ -106,8 +106,8 @@ religious content is met.**
 6. **Matn-quote integrity audit — COMPLETE (2026-12-11):** every matn-sourced
    passage (27 of 39; the other 12 are labelled academy تعلیمی متن) verified
    sentence-by-sentence against the COMPLETE book text fetched from usul.ai's
-   official API (docs/release2-matn-usul-full.txt — the canonical harvest).
+   official API (progress-status/03-scholarly-research-and-references/release2-matn-usul-full.txt — the canonical harvest).
    Four small wording drifts found and repaired (ch4-L03, ch7-L02, ch7-L06,
    ch8-L02 — none changed meaning; all aligned to the source's exact wording).
    Suite `scripts/verify-release2-matn-quotes.mjs` green (14/14); method and
-   findings in docs/RELEASE2_MATN_AUDIT.md.
+   findings in progress-status/05-assessment-and-quality-assurance/RELEASE2_MATN_AUDIT.md.

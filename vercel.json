@@ -2,7 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "services": {
     "academy": {
-      "root": "Dars-e-Nizami-Online-Academy",
+      "root": "website",
       "framework": "nextjs",
       "buildCommand": "npm run build"
     }

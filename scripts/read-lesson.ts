@@ -1,5 +1,5 @@
-import { PrismaClient } from "/home/z/my-project/Dars-e-Nizami-Online-Academy/src/generated/prisma/client";
-import { PrismaPg } from "/home/z/my-project/Dars-e-Nizami-Online-Academy/node_modules/@prisma/adapter-pg";
+import { PrismaClient } from "/home/z/my-project/website/src/generated/prisma/client";
+import { PrismaPg } from "/home/z/my-project/website/node_modules/@prisma/adapter-pg";
 
 const prisma = new PrismaClient({
   adapter: new PrismaPg({ connectionString: "postgresql://z@127.0.0.1:5433/darsacademy" }),

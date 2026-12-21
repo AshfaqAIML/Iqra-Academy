@@ -117,7 +117,7 @@ preference (`UserProfiles.theme`, Theme 3 default for visitors), switchable from
 navigation and the student profile, applied server-side from the profile or a signed cookie; a
 blocking inline script prevents a flash of the wrong theme. Night reading mode is a
 reading-surface token overlay available in all three themes, not a fourth theme. Reference
-images live in `docs/design-references/theme-01-navy-cream-modern/`,
+images live in `progress-status/00-project-foundation/design-references/theme-01-navy-cream-modern/`,
 `theme-02-parchment-brown-antique-gold/` and `theme-03-emerald-green-gold/`; they are visual
 guidance only — no lettering is baked into images, all text is editable Unicode.
 
@@ -202,8 +202,8 @@ while critical tests fail (checkpoint rule).
 ## 11. Project structure (complete)
 
 ```
-docs/                         architecture documents (this folder, 8 files)
-docs/design-references/       theme folders: theme-01-navy-cream-modern/,
+progress-status/             architecture documents (this folder, 8 files)
+progress-status/00-project-foundation/design-references/       theme folders: theme-01-navy-cream-modern/,
                               theme-02-parchment-brown-antique-gold/,
                               theme-03-emerald-green-gold/ (webp + mockup images)
 prisma/                       schema.prisma + migrations/ + seed scripts

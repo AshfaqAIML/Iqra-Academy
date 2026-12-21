@@ -15,10 +15,10 @@ translation immediately beneath it. This is a purpose-built Islamic academy
 platform, not a generic LMS.
 
 > **Repository layout** — the deployable application lives in
-> [`Dars-e-Nizami-Online-Academy/`](./Dars-e-Nizami-Online-Academy) (see its
-> [DEPLOYMENT.md](./Dars-e-Nizami-Online-Academy/DEPLOYMENT.md)). The repo root
+> [`website/`](./website) (see its
+> [DEPLOYMENT.md](./website/DEPLOYMENT.md)). The repo root
 > additionally holds the embedded database runtime, document pipeline and
-> delivery artifacts. [Architecture documents](./docs) · [Academic integrity charter](./docs/ACADEMIC_INTEGRITY.md)
+> delivery artifacts. [Architecture documents](./progress-status) · [Academic integrity charter](./progress-status/07-governance-and-safeguarding/ACADEMIC_INTEGRITY.md)
 
 ---
 
@@ -92,7 +92,7 @@ full UI suite **298/298**, backend suite **114/114**.
 | Lesson content blocks | **2257** | 17 typed block types, 19-section lesson structure |
 | Arabic passages → Urdu translations | **123** | every passage paired, provenance-tracked |
 
-![Release-1 lesson production status](docs/diagrams/release1-production-status.png)
+![Release-1 lesson production status](progress-status/00-project-foundation/diagrams/release1-production-status.png)
 
 ## System architecture
 
@@ -149,7 +149,7 @@ flowchart LR
   LC["③ Lesson authoring<br/>content files — 17 block types,<br/>Arabic + Urdu pairs, exercises + keys"] --> ENG["④ Production engine<br/>lesson-production.ts<br/>shared, idempotent"]
   ENG --> DB
   DB --> VER["⑤ Verification audits<br/>verify-release1-*.mjs<br/>topic coverage · workflow integrity"]
-  VER -.->|reports| DOCS["download/ · docs/<br/>Urdu syllabus docs · audit reports"]
+  VER -.->|reports| DOCS["download/ · progress-status/<br/>Urdu syllabus docs · audit reports"]
 ```
 
 Production order per batch:
@@ -206,7 +206,7 @@ complete — the reader renders only `PUBLISHED` lessons.
 ## Data model
 
 64 Prisma models organised in six groups (see
-[docs/BACKEND_SCHEMA.md](./docs/BACKEND_SCHEMA.md)). Core relationships:
+[progress-status/00-project-foundation/BACKEND_SCHEMA.md](./progress-status/00-project-foundation/BACKEND_SCHEMA.md)). Core relationships:
 
 ```mermaid
 erDiagram
@@ -270,12 +270,12 @@ placement, verified by test).
 | Security headers | `next.config.ts` — `nosniff`, `Referrer-Policy`, `Permissions-Policy`, HSTS, CSP `frame-ancestors` (curl-verified) |
 
 Dependency discipline: nothing beyond this table without a recorded reason
-([TECHNICAL_ARCHITECTURE.md](./docs/TECHNICAL_ARCHITECTURE.md) §2).
+([TECHNICAL_ARCHITECTURE.md](./progress-status/00-project-foundation/TECHNICAL_ARCHITECTURE.md) §2).
 
 ## Repository layout
 
 ```text
-├── Dars-e-Nizami-Online-Academy/   # the deployable application
+├── website/                        # the deployable application
 │   ├── src/app/                    # [locale] routes: public site, student area,
 │   │                               #   reader, admin CMS, api/ (55 route files)
 │   ├── src/server/                 # cached queries, domain services
@@ -286,7 +286,12 @@ Dependency discipline: nothing beyond this table without a recorded reason
 │   ├── scripts/                    # verify-*.mjs audit suites (P9–P12, Release 1)
 │   ├── messages/                   # ur.json, en.json (next-intl)
 │   └── DEPLOYMENT.md               # verified Vercel deployment guide
-├── docs/                           # 12 architecture documents + design references
+├── courses/                        # per-programme entry points — 5 Dars-e-Nizami
+│                                   #   families (see courses/README.md)
+├── progress-status/                # numbered project-document categories —
+│                                   #   00 foundation · 01 curriculum · 03 scholarly
+│                                   #   refs · 05 QA · 06 publishing · 07 governance
+│                                   #   · 08 management (see progress-status/README.md)
 ├── scripts/                        # pg-ctl.sh, recover-env.sh, verify-ui/api suites,
 │                                   #   docxgen/ document generators
 ├── archive/                        # superseded prompts 1-7 root snapshot (preserved,
@@ -302,14 +307,14 @@ Prerequisites: Node.js 20+, npm 11+.
 
 ```bash
 # 1. install the application
-cd Dars-e-Nizami-Online-Academy
+cd website
 npm install                       # also runs `prisma generate`
 
 # 2. start the embedded PostgreSQL (from the repo root)
 cd ..
 bash scripts/pg-ctl.sh start      # postgres on 127.0.0.1:5433
 
-# 3. apply migrations and seed (inside Dars-e-Nizami-Online-Academy/)
+# 3. apply migrations and seed (inside website/)
 npx prisma migrate deploy
 DATABASE_URL=postgresql://z@127.0.0.1:5433/darsacademy npx tsx prisma/seed.ts
 
@@ -327,14 +332,14 @@ npm start                         # production server
 
 `DATABASE_URL` is the only required environment variable; the sandbox fallback
 (`postgresql://z@127.0.0.1:5433/darsacademy`) is built in. For hosted
-deployments see [DEPLOYMENT.md](./Dars-e-Nizami-Online-Academy/DEPLOYMENT.md).
+deployments see [DEPLOYMENT.md](./website/DEPLOYMENT.md).
 
 ## Pipeline operations
 
 All pipeline scripts are **idempotent** — safe to re-run; published lessons are
 refreshed, never duplicated or re-published.
 
-| Command (in `Dars-e-Nizami-Online-Academy/`) | Purpose |
+| Command (in `website/`) | Purpose |
 |---|---|
 | `npx tsx prisma/populate-release1-syllabus.ts` | Apply the verified Release-1 syllabus — chapters, topic inventories, planned DRAFT lessons, coverage rows, curriculum versions |
 | `npx tsx prisma/populate-release2-syllabus.ts` | Apply the verified Release-2 syllabus (نحوِ میر — Nahw Mir) — 8 chapters, 39 planned DRAFT lessons, 56 coverage rows |
@@ -370,7 +375,7 @@ refreshed, never duplicated or re-published.
 ## Academic integrity framework
 
 The platform enforces a 20-rule charter
-([AGENTS.md](./AGENTS.md) · [docs/ACADEMIC_INTEGRITY.md](./docs/ACADEMIC_INTEGRITY.md))
+([AGENTS.md](./AGENTS.md) · [progress-status/07-governance-and-safeguarding/ACADEMIC_INTEGRITY.md](./progress-status/07-governance-and-safeguarding/ACADEMIC_INTEGRITY.md))
 that governs every development round. The load-bearing rules:
 
 - Written lessons are the primary resource; YouTube videos are optional.
@@ -396,7 +401,7 @@ that governs every development round. The load-bearing rules:
 | M6 | Reading experience — 19-section reader, provenance, study state | ✅ Implemented |
 | M7–M12 | Examinations, i18n (ur/en), lesson production engine, Release-1 syllabus & lessons, QA & launch audit | ✅ Implemented |
 | **Release 1** | Arabic Foundations (8 chapters, 42 lessons) + Mizan al-Sarf (5 verified chapters, 21 lessons) | ✅ **Complete — 63/63 lessons published (100%)** |
-| **Release 2** | نحوِ میر (Nahw Mir) — the first nahw primer, next in the verified classical sequence | ✅ **COMPLETE — 39/39 lessons published** (R2-1…R2-6: all eight chapters); chapters 4–8 lessons quote the actual matn text from a verified digitization (proven in R2-5 to carry the FULL book). The whole-book matn-quote audit is complete (all 27 quoted passages verified sentence-by-sentence against the full text via usul.ai's API — [RELEASE2_MATN_AUDIT](./docs/RELEASE2_MATN_AUDIT.md)); the sole remaining open item is scholarly review of religious content — see [RELEASE2_PLAN](./docs/RELEASE2_PLAN.md) |
+| **Release 2** | نحوِ میر (Nahw Mir) — the first nahw primer, next in the verified classical sequence | ✅ **COMPLETE — 39/39 lessons published** (R2-1…R2-6: all eight chapters); chapters 4–8 lessons quote the actual matn text from a verified digitization (proven in R2-5 to carry the FULL book). The whole-book matn-quote audit is complete (all 27 quoted passages verified sentence-by-sentence against the full text via usul.ai's API — [RELEASE2_MATN_AUDIT](./progress-status/05-assessment-and-quality-assurance/RELEASE2_MATN_AUDIT.md)); the sole remaining open item is scholarly review of religious content — see [RELEASE2_PLAN](./progress-status/06-publishing-and-production/RELEASE2_PLAN.md) |
 
 **M12 QA & launch audit — closed.** The 9-part Prompt-13 audit
 ([report](./download/prompt-13-launch-audit-report.md)) surfaced and closed:
@@ -415,19 +420,19 @@ Current focus: **Release 3 (الکافیہ) in production — R3-1 + R3-2
 complete: 16/61 lessons published** (chapters ۱–۴), and Release 2 (نحوِ
 میر) complete at 39/39 with the whole-book matn audit green. The 25 matn
 passages across the produced lessons are VERBATIM spans of the canonical
-corpus (docs/release3-matn-usul-kafiya.txt — the Maktabat al-Adab 2010
+corpus (progress-status/03-scholarly-research-and-references/release3-matn-usul-kafiya.txt — the Maktabat al-Adab 2010
 edition harvested from usul.ai's official API) — each verified against the
 corpus with the documented normalization before production, each paired
 with its Urdu translation, full editorial workflow records
 (citationsVerified honestly false), and `verify-release3-lessons.mjs` is
 green at 23/23. Remaining: batches R3-3…R3-8 (45 planned DRAFT lessons) +
-scholar review (see [RELEASE3_PLAN](./docs/RELEASE3_PLAN.md)). Chapters 4–8 quote the
+scholar review (see [RELEASE3_PLAN](./progress-status/06-publishing-and-production/RELEASE3_PLAN.md)). Chapters 4–8 quote the
 actual matn text (اعراب، حروفِ عاملہ، عمل الأفعال، الأسماء العاملة، خاتمہ —
 usul.ai digitization of the Maktabat al-Faisal edition, proven in R2-5 to
 carry the FULL book; no page numbers claimed across editions). The sole Release-2 open item (scholar review of
 religious content) remains the human dependency. See
-[docs/DEVELOPMENT_ROADMAP.md](./docs/DEVELOPMENT_ROADMAP.md) and
-[docs/RELEASE2_PLAN.md](./docs/RELEASE2_PLAN.md).
+[progress-status/08-project-management/DEVELOPMENT_ROADMAP.md](./progress-status/08-project-management/DEVELOPMENT_ROADMAP.md) and
+[progress-status/06-publishing-and-production/RELEASE2_PLAN.md](./progress-status/06-publishing-and-production/RELEASE2_PLAN.md).
 
 ---
 
@@ -435,18 +440,18 @@ religious content) remains the human dependency. See
 
 | Document | Contents |
 |---|---|
-| [PROJECT_OVERVIEW](./docs/PROJECT_OVERVIEW.md) | Product vision and scope |
-| [PRODUCT_REQUIREMENTS](./docs/PRODUCT_REQUIREMENTS.md) | Product requirements |
-| [TECHNICAL_ARCHITECTURE](./docs/TECHNICAL_ARCHITECTURE.md) | Stack decisions and dependency discipline |
-| [DATABASE_ARCHITECTURE](./docs/DATABASE_ARCHITECTURE.md) | Data layer design |
-| [BACKEND_SCHEMA](./docs/BACKEND_SCHEMA.md) | 64-model schema documentation |
-| [API](./docs/API.md) | API domains and route reference |
-| [CURRICULUM_ARCHITECTURE](./docs/CURRICULUM_ARCHITECTURE.md) | Programme families and curriculum model |
-| [MIGRATIONS_AND_BACKUPS](./docs/MIGRATIONS_AND_BACKUPS.md) | Migration policy and backup strategy |
-| [UI_UX_DESIGN_SYSTEM](./docs/UI_UX_DESIGN_SYSTEM.md) | Design system, three themes, RTL rules |
-| [ACADEMIC_INTEGRITY](./docs/ACADEMIC_INTEGRITY.md) | The 20-rule academic charter |
-| [RELEASE2_PLAN](./docs/RELEASE2_PLAN.md) | Release 2 — نحوِ میر scope, source verification, production batches |
-| [DEVELOPMENT_ROADMAP](./docs/DEVELOPMENT_ROADMAP.md) | Milestones M1–M12 and release plan |
+| [PROJECT_OVERVIEW](./progress-status/00-project-foundation/PROJECT_OVERVIEW.md) | Product vision and scope |
+| [PRODUCT_REQUIREMENTS](./progress-status/00-project-foundation/PRODUCT_REQUIREMENTS.md) | Product requirements |
+| [TECHNICAL_ARCHITECTURE](./progress-status/00-project-foundation/TECHNICAL_ARCHITECTURE.md) | Stack decisions and dependency discipline |
+| [DATABASE_ARCHITECTURE](./progress-status/00-project-foundation/DATABASE_ARCHITECTURE.md) | Data layer design |
+| [BACKEND_SCHEMA](./progress-status/00-project-foundation/BACKEND_SCHEMA.md) | 64-model schema documentation |
+| [API](./progress-status/00-project-foundation/API.md) | API domains and route reference |
+| [CURRICULUM_ARCHITECTURE](./progress-status/01-curriculum-architecture/CURRICULUM_ARCHITECTURE.md) | Programme families and curriculum model |
+| [MIGRATIONS_AND_BACKUPS](./progress-status/00-project-foundation/MIGRATIONS_AND_BACKUPS.md) | Migration policy and backup strategy |
+| [UI_UX_DESIGN_SYSTEM](./progress-status/00-project-foundation/UI_UX_DESIGN_SYSTEM.md) | Design system, three themes, RTL rules |
+| [ACADEMIC_INTEGRITY](./progress-status/07-governance-and-safeguarding/ACADEMIC_INTEGRITY.md) | The 20-rule academic charter |
+| [RELEASE2_PLAN](./progress-status/06-publishing-and-production/RELEASE2_PLAN.md) | Release 2 — نحوِ میر scope, source verification, production batches |
+| [DEVELOPMENT_ROADMAP](./progress-status/08-project-management/DEVELOPMENT_ROADMAP.md) | Milestones M1–M12 and release plan |
 
 ## License
 
@@ -455,4 +460,4 @@ chosen, all rights are reserved over the code and the Academy-authored
 curriculum content. Classical and third-party texts referenced in lessons and
 catalogued in the library retain their original rights; the platform records
 the copyright/licensing status of every library resource as a matter of policy
-([docs/ACADEMIC_INTEGRITY.md](./docs/ACADEMIC_INTEGRITY.md), rule 14).
+([progress-status/07-governance-and-safeguarding/ACADEMIC_INTEGRITY.md](./progress-status/07-governance-and-safeguarding/ACADEMIC_INTEGRITY.md), rule 14).

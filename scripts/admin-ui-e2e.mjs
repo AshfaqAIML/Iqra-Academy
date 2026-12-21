@@ -232,7 +232,7 @@ let certId;
 // temporary dot-file that is removed afterwards.
 const { execSync } = await import("node:child_process");
 const { writeFileSync, unlinkSync } = await import("node:fs");
-const REPO = "/home/z/my-project/Dars-e-Nizami-Online-Academy";
+const REPO = "/home/z/my-project/website";
 const cleanupFile = `${REPO}/.e2e-cleanup.mts`;
 writeFileSync(
   cleanupFile,

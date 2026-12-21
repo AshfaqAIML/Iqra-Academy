@@ -28,7 +28,7 @@ successor to نحوِ میر in every programme variant.
    headings (pp. 11–56)**, read from usul.ai's official API
    (`api.usul.ai/book/kafiya-fi-cilm-nahw`). The **FULL text** (55 digitized
    pages, 61,449 chars) is harvested to
-   `docs/release3-matn-usul-kafiya.txt` — the canonical corpus for R3 lesson
+   `progress-status/03-scholarly-research-and-references/release3-matn-usul-kafiya.txt` — the canonical corpus for R3 lesson
    production and future matn-quote audits (the R2 pattern, but with the
    whole book in hand from day one).
 2. **Independent teaching series** — Bilal Academy's "کافیہ" playlist:
@@ -78,7 +78,7 @@ Lesson content will be produced through the shared Prompt-12 engine
 (`prisma/lesson-production.ts`) in batches, each through the real editorial
 workflow (draft → review records → approval → publish). From the start
 (R3-1), Arabic passages quote the actual matn from
-`docs/release3-matn-usul-kafiya.txt` — the corpus is already complete, so
+`progress-status/03-scholarly-research-and-references/release3-matn-usul-kafiya.txt` — the corpus is already complete, so
 no mid-release source discovery is needed (the R2-5 lesson). Citations by
 باب/فصل title; the Maktabat al-Adab edition's page anchors may be cited
 with the edition named.

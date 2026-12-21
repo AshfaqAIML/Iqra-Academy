@@ -13,7 +13,7 @@ import path from "node:path";
 
 const PORT = Number(process.env.UI_PORT ?? 3311);
 const BASE = `http://localhost:${PORT}`;
-const APP = "/home/z/my-project/Dars-e-Nizami-Online-Academy";
+const APP = "/home/z/my-project/website";
 const OUT = "/home/z/my-project/download/prompt-7-screenshots";
 const REPORT = "/home/z/my-project/download/prompt-7-verification-report.md";
 /** Seeded dev admin on the MAIN database (see docs/MIGRATIONS_AND_BACKUPS.md). */

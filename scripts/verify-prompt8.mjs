@@ -8,13 +8,13 @@
  * privacy (ownership) + teacher authorization, profile management, mobile
  * layout, default theme. Screenshots to download/prompt-8-screenshots/.
  */
-import { chromium } from "/home/z/my-project/Dars-e-Nizami-Online-Academy/node_modules/playwright/index.mjs";
+import { chromium } from "/home/z/my-project/website/node_modules/playwright/index.mjs";
 import { createRequire } from "node:module";
 import fs from "node:fs";
 import path from "node:path";
 
 const require = createRequire(import.meta.url);
-const { Client } = require("/home/z/my-project/Dars-e-Nizami-Online-Academy/node_modules/pg");
+const { Client } = require("/home/z/my-project/website/node_modules/pg");
 
 const BASE = process.env.PREVIEW_BASE ?? "http://127.0.0.1:3000";
 const OUT = "/home/z/my-project/download/prompt-8-screenshots";

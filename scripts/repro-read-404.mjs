@@ -8,7 +8,7 @@ import { createWriteStream as cwStream } from "node:fs";
 import pg from "/home/z/my-project/pgenv/node_modules/pg/lib/index.js";
 const { Client } = pg.default ?? pg;
 
-const APP = "/home/z/my-project/Dars-e-Nizami-Online-Academy";
+const APP = "/home/z/my-project/website";
 const TEST_DB = "z_reader_repro";
 const TEST_URL = `postgresql://z@127.0.0.1:5433/${TEST_DB}`;
 const PORT = 3341;

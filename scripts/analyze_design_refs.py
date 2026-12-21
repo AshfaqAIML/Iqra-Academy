@@ -6,7 +6,7 @@ from collections import Counter
 import os
 
 UPLOAD = "/home/z/my-project/upload"
-DEST = "/home/z/my-project/docs/design-references"
+DEST = "/home/z/my-project/progress-status/00-project-foundation/design-references"
 REFS = [
     "Emerald Islamic Academy UI Mockup.png",
     "Dars-e-Nizami Academy Dashboard.png",
@@ -29,10 +29,10 @@ for name in REFS:
     for (r, g, b), n in top:
         pct = 100.0 * n / total
         print(f"  rgb({r},{g},{b})  #{r:02x}{g:02x}{b:02x}  {pct:5.1f}%")
-    # Copy into docs/design-references/ with a clean filename
+    # Copy into progress-status/00-project-foundation/design-references/ with a clean filename
     clean = name.replace(" ", "-").lower()
     dst = os.path.join(DEST, clean)
     im.save(dst)
-    print(f"  -> copied to docs/design-references/{clean}")
+    print(f"  -> copied to progress-status/00-project-foundation/design-references/{clean}")
 
 print("\nDone.")

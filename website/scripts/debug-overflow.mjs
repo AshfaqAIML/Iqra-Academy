@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /** Debug 2: (a) which t() namespace triggers IntlError INVALID_KEY?
  *  (b) which elements overflow the viewport horizontally on EN pages? */
-import { chromium } from "/home/z/my-project/Dars-e-Nizami-Online-Academy/node_modules/playwright/index.mjs";
+import { chromium } from "/home/z/my-project/website/node_modules/playwright/index.mjs";
 import fs from "node:fs";
 
 const BASE = "http://127.0.0.1:3000";

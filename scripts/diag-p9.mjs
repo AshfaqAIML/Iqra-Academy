@@ -3,7 +3,7 @@
  * verbatim answers for every AUTO question, print per-question outcomes. */
 import { createRequire } from "node:module";
 const require = createRequire(import.meta.url);
-const { Client } = require("/home/z/my-project/Dars-e-Nizami-Online-Academy/node_modules/pg");
+const { Client } = require("/home/z/my-project/website/node_modules/pg");
 
 const BASE = "http://127.0.0.1:3000";
 const RUN = Date.now();

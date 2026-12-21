@@ -10,7 +10,7 @@
  * shares the session cookie with its pages, as in verify-prompt9.mjs).
  * Screenshots → /home/z/my-project/download/prompt-10-screenshots/
  */
-import { chromium } from "/home/z/my-project/Dars-e-Nizami-Online-Academy/node_modules/playwright/index.mjs";
+import { chromium } from "/home/z/my-project/website/node_modules/playwright/index.mjs";
 import fs from "node:fs";
 
 const BASE = process.env.PREVIEW_BASE ?? "http://127.0.0.1:3000";

@@ -6,7 +6,7 @@ import { spawn } from "node:child_process";
 
 const PORT = 3399;
 const BASE = `http://localhost:${PORT}`;
-const APP = "/home/z/my-project/Dars-e-Nizami-Online-Academy";
+const APP = "/home/z/my-project/website";
 const ADMIN = { email: "dev-admin@dars-e-nizami.local", password: "DevAdmin-2026" };
 
 const server = spawn("npx", ["next", "start", "-p", String(PORT)], { cwd: APP, detached: true, stdio: "ignore" });

@@ -6,7 +6,7 @@ runtime files are rebuilt by scripts/i18n-build.mjs (run separately)."""
 import json
 import pathlib
 
-ROOT = pathlib.Path("/home/z/my-project/Dars-e-Nizami-Online-Academy")
+ROOT = pathlib.Path("/home/z/my-project/website")
 
 EN_NAV = {
     "questions": "Question bank",

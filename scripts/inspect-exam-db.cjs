@@ -1,4 +1,4 @@
-const { Client } = require("/home/z/my-project/Dars-e-Nizami-Online-Academy/node_modules/pg");
+const { Client } = require("/home/z/my-project/website/node_modules/pg");
 const c = new Client({ host: "127.0.0.1", port: 5433, user: "z", database: "darsacademy" });
 (async () => {
   await c.connect();

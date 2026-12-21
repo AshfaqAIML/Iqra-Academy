@@ -21,7 +21,7 @@ whole-book pass existed.
 - Corpus: **the complete book via usul.ai's official API** —
   `https://api.usul.ai/book/nahw-mir` (GET, paginated `startIndex`/`size`),
   47 digitized pages = the whole text, saved to
-  `docs/release2-matn-usul-full.txt`. This supersedes the browser-scraped
+  `progress-status/03-scholarly-research-and-references/release2-matn-usul-full.txt`. This supersedes the browser-scraped
   harvests: the earlier `release2-matn-usul-pages-22-47.txt` covers only book
   pages 23–48 and stores the page text with literal `\n` sequences (now
   unescaped in place); the landing-page text (book pages 1–22) had never been
@@ -63,6 +63,6 @@ green.** No invented quotations; no mislabelled passages.
 node scripts/verify-release2-matn-quotes.mjs
 ```
 
-The corpus file `docs/release2-matn-usul-full.txt` is the single canonical
+The corpus file `progress-status/03-scholarly-research-and-references/release2-matn-usul-full.txt` is the single canonical
 harvest for نحوِ میر; future lessons (or corrections) must keep the audit
 green.

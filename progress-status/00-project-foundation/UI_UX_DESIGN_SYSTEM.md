@@ -3,7 +3,7 @@
 > One shared design system, **THREE selectable visual themes**. The platform must look like a
 > professional online Islamic university, digital library and traditional madrasa combined —
 > never a generic LMS template. Content is always more important than decoration.
-> Reference images: `docs/design-references/theme-01-navy-cream-modern/`,
+> Reference images: `progress-status/00-project-foundation/design-references/theme-01-navy-cream-modern/`,
 > `theme-02-parchment-brown-antique-gold/`, `theme-03-emerald-green-gold/` (palette analysis
 > in §2).
 

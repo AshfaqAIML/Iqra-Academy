@@ -6,7 +6,7 @@
  * source label:
  *  - MATN-sourced (source cites متنِ نحوِ میر): every sentence of the
  *    Arabic passage must anchor in the verbatim harvest
- *    (docs/release2-matn-usul-pages-22-47.txt) — a sentence counts as
+ *    (progress-status/03-scholarly-research-and-references/release2-matn-usul-pages-22-47.txt) — a sentence counts as
  *    anchored when at least one of its 4-word windows (after
  *    diacritic/orthography normalization) occurs verbatim in the harvest.
  *    Short connective fragments (<4 words) are checked as whole phrases.
@@ -24,7 +24,7 @@ import { join } from "node:path";
 import pg from "/home/z/my-project/pgenv/node_modules/pg/lib/index.js";
 
 const ROOT = join(import.meta.dirname, "..");
-const HARVEST = join(ROOT, "..", "docs/release2-matn-usul-full.txt"); // full book via the official usul.ai API (47 pages)
+const HARVEST = join(ROOT, "..", "progress-status/03-scholarly-research-and-references/release2-matn-usul-full.txt"); // full book via the official usul.ai API (47 pages)
 
 /* ---------- normalization ---------- */
 

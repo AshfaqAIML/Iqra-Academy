@@ -5,7 +5,7 @@
  * integrity, passage/translation pairing, the passage-duplication regression,
  * MATN-QUOTE INTEGRITY (every ARABIC_PASSAGE carrying the matn source label
  * must appear verbatim in the canonical corpus
- * docs/release3-matn-usul-kafiya.txt — with the documented normalization:
+ * progress-status/03-scholarly-research-and-references/release3-matn-usul-kafiya.txt — with the documented normalization:
  * diacritics/tatweel stripped, muhaqqiq footnote markers and footnote blocks
  * removed, standalone TOC heading lines removed, ی/ک unified, spacing around
  * sentence punctuation collapsed), and honest totals (planned vs published).
@@ -156,7 +156,7 @@ const prepCorpus = (raw) => {
   }
   return norm(out.join(" "));
 };
-const corpusPath = path.resolve(import.meta.dirname, "../../docs/release3-matn-usul-kafiya.txt");
+const corpusPath = path.resolve(import.meta.dirname, "../../progress-status/03-scholarly-research-and-references/release3-matn-usul-kafiya.txt");
 const corpus = prepCorpus(fs.readFileSync(corpusPath, "utf-8"));
 const passages = blocks.filter((b) => b.type === "ARABIC_PASSAGE" && String(b.data.source || "").includes("متنِ الکافیہ"));
 let verbatim = 0;

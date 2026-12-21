@@ -14,16 +14,16 @@
  * Screenshots → /home/z/my-project/download/prompt-9-screenshots/
  * Results     → /home/z/my-project/download/prompt-9-verification-results.json
  */
-import { chromium } from "/home/z/my-project/Dars-e-Nizami-Online-Academy/node_modules/playwright/index.mjs";
+import { chromium } from "/home/z/my-project/website/node_modules/playwright/index.mjs";
 import { createRequire } from "node:module";
 import fs from "node:fs";
 import path from "node:path";
 
 const require = createRequire(import.meta.url);
-const { Client } = require("/home/z/my-project/Dars-e-Nizami-Online-Academy/node_modules/pg");
+const { Client } = require("/home/z/my-project/website/node_modules/pg");
 
 const BASE = process.env.PREVIEW_BASE ?? "http://127.0.0.1:3000";
-const ROOT = "/home/z/my-project/Dars-e-Nizami-Online-Academy";
+const ROOT = "/home/z/my-project/website";
 const OUT = "/home/z/my-project/download/prompt-9-screenshots";
 const RESULTS = "/home/z/my-project/download/prompt-9-verification-results.json";
 const ADMIN = { email: "dev-admin@dars-e-nizami.local", password: "DevAdmin-2026" };

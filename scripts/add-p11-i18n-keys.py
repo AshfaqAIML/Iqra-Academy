@@ -2,7 +2,7 @@
 """Add Prompt 11 i18n keys to messages/src/{ur,en}/programmes.json + curricula.json."""
 import json
 
-BASE = "/home/z/my-project/Dars-e-Nizami-Online-Academy/messages/src"
+BASE = "/home/z/my-project/website/messages/src"
 
 def merge(path, additions):
     with open(f"{BASE}/{path}", encoding="utf-8") as f:

@@ -2,10 +2,10 @@
 
 **SUPERSEDED as corpus by the full-book API harvest** (2026-12-11): the
 official API `https://api.usul.ai/book/nahw-mir` returns the COMPLETE text
-(47 digitized pages) — saved as `docs/release2-matn-usul-full.txt`, the single
+(47 digitized pages) — saved as `progress-status/03-scholarly-research-and-references/release2-matn-usul-full.txt`, the single
 canonical harvest. The whole-book matn-quote integrity audit built on it is
 `scripts/verify-release2-matn-quotes.mjs` — result and repairs documented in
-`docs/RELEASE2_MATN_AUDIT.md` (14/14 green). The notes below remain the
+`progress-status/05-assessment-and-quality-assurance/RELEASE2_MATN_AUDIT.md` (14/14 green). The notes below remain the
 research record.
 
 Working research record for Release 2 lesson production. Extracted 2026-12-10
@@ -134,7 +134,7 @@ landing page `/ps/t/nahw-mir` only RENDERS book pages 1–21 (مقدمة → ج�
 The remaining pages 22–47 are at page URLs `/ps/t/nahw-mir/21` … `/47`
 (URL /N renders book page N+1; the page's own number appears in its trailing
 «۱ / N» marker). All harvested and saved verbatim (research reference):
-`docs/release2-matn-usul-pages-22-47.txt`. Section → page map:
+`progress-status/03-scholarly-research-and-references/release2-matn-usul-pages-22-47.txt`. Section → page map:
 
 | Section (our chapter) | Book pages | URL offset |
 | --- | --- | --- |

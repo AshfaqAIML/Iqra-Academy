@@ -1,7 +1,7 @@
 # i18n Migration Guide — Bilingual Platform (Urdu/English)
 
 Read this COMPLETELY before touching any file. Project root:
-`/home/z/my-project/Dars-e-Nizami-Online-Academy`.
+`/home/z/my-project/website`.
 
 The architecture is already in place: `next-intl` with `[locale]` routes (`/ur/...`,
 `/en/...`), a composed proxy (`src/proxy.ts`: locale routing + private-area gate),

@@ -31,7 +31,7 @@ else
 fi
 
 echo "== 4) app deps =="
-cd Dars-e-Nizami-Online-Academy || exit 1
+cd website || exit 1
 if [ ! -x node_modules/.bin/next ]; then
   (bun install --frozen-lockfile || npm install --no-audit --no-fund) || { echo "app install FAILED"; exit 1; }
 fi

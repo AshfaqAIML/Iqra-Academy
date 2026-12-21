@@ -18,7 +18,7 @@ import { spawn, execSync } from "node:child_process";
 import crypto from "node:crypto";
 import fs from "node:fs";
 
-const APP = "/home/z/my-project/Dars-e-Nizami-Online-Academy";
+const APP = "/home/z/my-project/website";
 const PGENV = "/home/z/my-project/pgenv";
 const PORT = 3314;
 const BASE = `http://localhost:${PORT}`;

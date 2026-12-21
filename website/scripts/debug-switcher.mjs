@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /** Debug: why does the language-switcher radio click time out on /en/subjects? */
-import { chromium } from "/home/z/my-project/Dars-e-Nizami-Online-Academy/node_modules/playwright/index.mjs";
+import { chromium } from "/home/z/my-project/website/node_modules/playwright/index.mjs";
 
 const BASE = "http://127.0.0.1:3000";
 const browser = await chromium.launch();

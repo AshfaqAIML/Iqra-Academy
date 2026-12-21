@@ -5,7 +5,7 @@
  * Live dev server (port 3000) + real PostgreSQL + headless Chromium.
  * Screenshots → download/i18n-screenshots/
  */
-import { chromium } from "/home/z/my-project/Dars-e-Nizami-Online-Academy/node_modules/playwright/index.mjs";
+import { chromium } from "/home/z/my-project/website/node_modules/playwright/index.mjs";
 import fs from "node:fs";
 import path from "node:path";
 

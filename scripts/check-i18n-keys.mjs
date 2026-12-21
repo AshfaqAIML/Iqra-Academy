@@ -4,7 +4,7 @@
 // messages/ur.json). Run: node /home/z/my-project/scripts/check-i18n-keys.mjs
 import { readFileSync, existsSync } from "node:fs";
 
-const ROOT = "/home/z/my-project/Dars-e-Nizami-Online-Academy";
+const ROOT = "/home/z/my-project/website";
 const FILES = [
   "src/components/admin/ImportPanel.tsx",
   "src/components/admin/LessonCreateForm.tsx",

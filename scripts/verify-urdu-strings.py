@@ -12,7 +12,7 @@ import re
 import sys
 from pathlib import Path
 
-ROOT = Path("/home/z/my-project/Dars-e-Nizami-Online-Academy")
+ROOT = Path("/home/z/my-project/website")
 UR = ROOT / "messages" / "src" / "ur"
 
 files = [
