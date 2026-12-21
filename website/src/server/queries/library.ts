@@ -2,8 +2,11 @@
  * Prompt 10 — public library, author directory, glossary and video queries.
  *
  * Stable facet/directory data is `"use cache"` on a minutes profile (admin
- * edits appear soon); the filtered catalogue, glossary search and global
- * search run per-request because they answer dynamic searchParams.
+ * edits appear soon); the filtered catalogue answers dynamic searchParams,
+ * but its default (filterless) view is served through the cached wrapper
+ * listLibraryBooksCached below so the library index page prerenders at build
+ * time on deployments without a runtime database. The glossary search and
+ * global search remain per-request.
  */
 import { cacheLife } from "next/cache";
 import { prisma } from "@/server/db";
@@ -147,6 +150,20 @@ export async function listLibraryBooks(query: LibraryQuery) {
   ]);
 
   return { total, books };
+}
+
+/**
+ * Cached variant for the library index page's default (filterless) view.
+ * Same reasoning as getBookDetailCached: the uncached per-request query made
+ * the index page stream an empty shell on deployments without a runtime
+ * database. Cached on the minutes profile the default view prerenders at
+ * build time; filtered views (searchParams) still go through the per-request
+ * listLibraryBooks above. Identical data.
+ */
+export async function listLibraryBooksCached(query: LibraryQuery) {
+  "use cache";
+  cacheLife("minutes");
+  return listLibraryBooks(query);
 }
 
 /** ---------- book detail (Prompt 10 §1 checklist fields) ---------- */
