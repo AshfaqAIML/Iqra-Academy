@@ -1,8 +1,8 @@
 /**
- * Release 3 — lesson production run, batch R3-7 (باب ۱۱; prior batches are included for idempotent refresh).
+ * Release 3 — lesson production run, batch R3-8 (باب ۱۲; prior batches are included for idempotent refresh).
  *
  * Reasserts the earlier content batches idempotently, then
- * adds eight expanded R3-7 lessons for chapter 11 through the shared
+ * adds six expanded R3-8 lessons for chapter 12 through the shared
  * Prompt-12 publication engine. R3-5…R3-8 extend this same production pattern.
  *
  * Integrity: every matn quotation comes VERBATIM from the canonical corpus
@@ -17,7 +17,7 @@
  *
  * Idempotent: safe to re-run (upserts by code; re-runs only refresh content).
  *
- * R3-7 contains eight expanded chapter 11 lessons. Every matn passage was
+ * R3-8 contains six expanded chapter 12 lessons. Every matn passage was
  * checked as a continuous span against the canonical corpus before commit.
  * Quranic examples include their surah/verse references. Explanations,
  * tables and exercises remain Academy-authored; scholar review is pending.
@@ -36,6 +36,7 @@ import { KAFIYA_CH08_LESSONS } from "./content/release3-kafiya-lessons-ch8";
 import { KAFIYA_CH09_LESSONS } from "./content/release3-kafiya-lessons-ch9";
 import { KAFIYA_CH10_LESSONS } from "./content/release3-kafiya-lessons-ch10";
 import { KAFIYA_CH11_LESSONS } from "./content/release3-kafiya-lessons-ch11";
+import { KAFIYA_CH12_LESSONS } from "./content/release3-kafiya-lessons-ch12";
 import { produceLessons } from "./lesson-production";
 
 const prisma = new PrismaClient({
@@ -45,7 +46,7 @@ const prisma = new PrismaClient({
 });
 
 async function main() {
-  console.log("Release 3 — lesson production run (batch R3-7: الکافیہ، باب ۱۱ (محفوظ idempotent refresh))");
+  console.log("Release 3 — lesson production run (batch R3-8: الکافیہ، باب ۱۲ (محفوظ idempotent refresh))");
 
   const kafiya = await prisma.book.findUnique({ where: { slug: "al-kafiya" } });
   if (!kafiya) throw new Error("al-kafiya missing — run populate-release3-syllabus first");
@@ -68,13 +69,13 @@ async function main() {
   console.log("   verified al-kafiya topic inventories written (12 chapters, Release-3 syllabus)");
 
   /* ---------- 2. produce the batch through the shared workflow ---------- */
-  console.log("2) R3-7 lessons — chapter 11 added; previous chapter batches refreshed idempotently");
+  console.log("2) R3-8 lessons — chapter 12 added; previous chapter batches refreshed idempotently");
   await produceLessons(prisma, {
     bookSlug: "al-kafiya",
     subjectSlug: "ilm-un-nahw",
-  lessons: [ch3L01, ch3L02, ch3L03, ch3L04, ch3L05, ch4L01, ch4L02, ch4L03, ...KAFIYA_CH05_LESSONS, ...KAFIYA_CH06_LESSONS, ...KAFIYA_CH07_LESSONS, ...KAFIYA_CH08_LESSONS, ...KAFIYA_CH09_LESSONS, ...KAFIYA_CH10_LESSONS, ...KAFIYA_CH11_LESSONS],
-    moduleByChapter: { 3: 2, 4: 2, 5: 3, 6: 3, 7: 3, 8: 4, 9: 4, 10: 5, 11: 6 }, // chapters 10–11 begin modules 5 and 6
-    workflowLabel: "ریلیز-۳ سبق سازی — بیچ R3-7",
+  lessons: [ch3L01, ch3L02, ch3L03, ch3L04, ch3L05, ch4L01, ch4L02, ch4L03, ...KAFIYA_CH05_LESSONS, ...KAFIYA_CH06_LESSONS, ...KAFIYA_CH07_LESSONS, ...KAFIYA_CH08_LESSONS, ...KAFIYA_CH09_LESSONS, ...KAFIYA_CH10_LESSONS, ...KAFIYA_CH11_LESSONS, ...KAFIYA_CH12_LESSONS],
+    moduleByChapter: { 3: 2, 4: 2, 5: 3, 6: 3, 7: 3, 8: 4, 9: 4, 10: 5, 11: 6, 12: 6 }, // chapters 10–12 complete module 6
+    workflowLabel: "ریلیز-۳ سبق سازی — بیچ R3-8",
   });
 
   /* ---------- 3. honest batch summary ---------- */
@@ -85,8 +86,8 @@ async function main() {
     where: { bookId: kafiya.id, publicationStatus: "DRAFT" },
   });
   console.log(`\nsummary: kafiya published=${published} (of 61 planned), remaining DRAFT=${draft}`);
-  if (published < 55 || published > 61) throw new Error(`unexpected published count after R3-7: ${published}`);
-  console.log("Release 3 (al-Kafiya) batch R3-7 complete.");
+  if (published < 61 || published > 61) throw new Error(`unexpected published count after R3-8: ${published}`);
+  console.log("Release 3 (al-Kafiya) batch R3-8 complete.");
 }
 
 main()
