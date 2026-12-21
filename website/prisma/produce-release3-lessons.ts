@@ -1,5 +1,5 @@
 /**
- * Release 3 — lesson production run, batch R3-7 (باب ۱۰; prior batches are included for idempotent refresh).
+ * Release 3 — lesson production run, batch R3-7 (باب ۱۱; prior batches are included for idempotent refresh).
  *
  * Reasserts the earlier content batches idempotently, then
  * adds eight expanded R3-7 lessons for chapter 11 through the shared
