@@ -90,7 +90,7 @@ with the edition named.
 | R3-3 | ۵–۶ | 10 | 📝 **Expanded lesson source drafted and integrated** — database production + verification pending |
 | R3-4 | ۷–۸ | 8 | 📝 **Expanded lesson source committed** — database production + verification pending |
 | R3-5 | ۹ | 6 | 📝 **Expanded lesson source committed** — database production + verification pending |
-| R3-6 | ۱۰ | 7 | ⏳ planned |
+| R3-6 | ۱۰ | 7 | 📝 **Expanded lesson source committed** — database production + verification pending |
 | R3-7 | ۱۱ | 8 | ⏳ planned |
 | R3-8 | ۱۲ | 6 | ⏳ planned |
 
