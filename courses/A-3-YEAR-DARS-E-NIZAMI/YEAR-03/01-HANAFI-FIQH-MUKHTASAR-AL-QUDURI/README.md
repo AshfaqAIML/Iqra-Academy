@@ -27,6 +27,9 @@
 - مذہبی و فقہی مواد کی اشاعت سے پہلے اہلِ تخصص حنفی عالم کا علمی جائزہ ضروری ہے۔
 
 ## تیار شدہ درسی مسودے
+- **باب ۲ — پانچ اسباق:** [مکمل اردو مسودہ](./CHAPTER-02-SALE-PRICE-SUBJECT-MAALUMIYAT-LESSONS.md)۔
+- Typed lesson source: [`website/prisma/content/year03-mukhtasar-quduri-lessons-ch2.ts`](../../../../website/prisma/content/year03-mukhtasar-quduri-lessons-ch2.ts)۔
+- حیثیت: source manuscript تیار؛ scholarly review، printed-edition verification اور database production باقی۔
 
 - **باب ۱ — تین اسباق:** [مکمل اردو مسودہ](./CHAPTER-01-SALE-CONTRACT-IJAB-QABUL-LESSONS.md)۔
 - Typed lesson source: [`website/prisma/content/year03-mukhtasar-quduri-lessons-ch1.ts`](../../../../website/prisma/content/year03-mukhtasar-quduri-lessons-ch1.ts)۔
