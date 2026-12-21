@@ -96,7 +96,7 @@ with the edition named.
 
 Definition of done per batch: every lesson PUBLISHED with review records,
 per-topic coverage complete, passage/translation pairing 100%,
-`verify-release3-lessons.mjs` green (database-backed verifier committed at `website/prisma/verify-release3-lessons.mjs`), the matn-quote
+`verify-release3-lessons.mjs` executed and green (database-backed verifier committed at `website/prisma/verify-release3-lessons.mjs`), the matn-quote
 audit green, and the full build green. The Release-3 CurriculumVersion is
 activated only after all 61 lessons are published and the scholar-review
 requirement for religious content is met.
