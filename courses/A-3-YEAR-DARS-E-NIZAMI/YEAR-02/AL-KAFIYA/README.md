@@ -78,5 +78,6 @@
 - اسباق کے ماخذ (باب ۱۰): [`website/prisma/content/release3-kafiya-lessons-ch10.ts`](../../../../website/prisma/content/release3-kafiya-lessons-ch10.ts)
 - اسباق کا ماخذ — باب ۱۱ (اشاعت زیرِ التوا): [`website/prisma/content/release3-kafiya-lessons-ch11.ts`](../../../../website/prisma/content/release3-kafiya-lessons-ch11.ts)
 - اسباق کا ماخذ — باب ۱۲ (اشاعت زیرِ التوا): [`website/prisma/content/release3-kafiya-lessons-ch12.ts`](../../../../website/prisma/content/release3-kafiya-lessons-ch12.ts)
+- ڈیٹابیس تصدیقی اسکرپٹ: [`website/prisma/verify-release3-lessons.mjs`](../../../../website/prisma/verify-release3-lessons.mjs) — اشاعت، موضوعاتی احاطہ، عربی–اردو جوڑ، ورک فلو ریکارڈ اور مصدر کے اقتباسات کی read-only جانچ۔
 
 > اصل درسی مواد انہی ماخذ فائلوں سے پیدا ہوتا ہے — یہ فولڈر اس کا قابلِ مطالعہ عکس ہے۔ مواد میں کوئی تبدیلی ماخذ فائلوں میں ہوتی ہے، پھر یہاں تازہ کیا جاتا ہے۔
