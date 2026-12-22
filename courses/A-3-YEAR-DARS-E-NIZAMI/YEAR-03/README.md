@@ -23,7 +23,7 @@
 | **اصولِ فقہ** | اصول الشاشی — مکمل کتاب | 90 | [Subject index](./02-USUL-UL-FIQH-USUL-AL-SHASHI/README.md) · 10 باب · باب 01–10 کے پچاس اردو اسباق اور 500 جواب شدہ مشقیں تیار |
 | **تفسیرِ قرآن** | تفسیر جلالین — منتخب سورتیں؛ کنز الایمان — ترجمۂ قرآن | 80 | [Subject index](./03-TAFSIR-UL-QURAN/README.md) · 8 باب · باب 01–08 کے چالیس اردو اسباق اور 400 جواب شدہ مشقیں تیار؛ باب 03–05 کے سورت انتخاب عارضی ہیں |
 | **حدیث** | الأربعون النووية — 42 احادیث | 90 | [Subject index](./04-HADITH-ARBAEEN-NAWAWIYAH/README.md) · 6 باب |
-| **علمِ بلاغت** | البلاغة الواضحة — منتخب مباحث | 60 | [Subject index](./05-ILM-UL-BALAGHA-AL-BALAGHAH-AL-WADIHAH/README.md) · 9 باب |
+| **علمِ بلاغت** | البلاغة الواضحة — منتخب مباحث | 60 | [Subject index](./05-ILM-UL-BALAGHA-AL-BALAGHAH-AL-WADIHAH/README.md) · 9 باب · [Source audit register](./05-ILM-UL-BALAGHA-AL-BALAGHAH-AL-WADIHAH/SOURCE-AUDIT-AND-CURRICULUM-REVIEW-REGISTER.md) · نصابی ترتیب کا جائزہ مکمل؛ مطبوعہ نسخہ اور علمی منظوری باقی |
 | **تصوف و اخلاق** | Academy-designed مضمون؛ کوئی ایک مقررہ کتاب نہیں | 60 | [Subject index](./06-TASAWWUF-AND-AKHLAQ/README.md) · 8 تفصیلی خاکے اور باب 01–08 کے مکمل اردو-اول درسی مسودے؛ [Source audit register](./06-TASAWWUF-AND-AKHLAQ/SOURCE-AUDIT-AND-SCHOLARLY-REVIEW-REGISTER.md) · مطبوعہ متون کی مقابَلہ خوانی اور علمی منظوری باقی |
 
 **کل: 490 گھنٹے · 6 مضامین · 51 باب وار خاکے۔**
