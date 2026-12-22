@@ -73,7 +73,7 @@
 - حیثیت: source manuscript تیار؛ scholarly review اور database production باقی۔
 - **باب ۲ — پانچ اسباق:** [مکمل اردو مسودہ](./CHAPTER-02-SALE-PRICE-SUBJECT-MAALUMIYAT-LESSONS.md)۔
 - Typed lesson source: [`website/prisma/content/year03-mukhtasar-quduri-lessons-ch2.ts`](../../../../website/prisma/content/year03-mukhtasar-quduri-lessons-ch2.ts)۔
-- حیثیت: نو اقتباسات اور اردو ترجموں کی ابتدائی جانچ، searchable PDF کے مطبوعہ page markers ص ١٤٧–١٤٨، اور اہم حنفی شرحی corrections درج؛ اصل page images، مکمل edition collation، specialist review اور database production باقی۔
+- حیثیت: پانچوں اسباق کو مفصل اردو شرح، اضافی فقہی توضیحات، عملی مثالوں اور ٥٠ جواب شدہ مشقوں کے ساتھ وسعت دی گئی؛ باب کا جامع خلاصہ انگریزی میں۔ الجوهرة النيرة سے مؤجل ثمن، رائج نقد، ربوی مجازفہ، مستحکم ظرف، اختلافِ قفیز اور کمی/زیادتی کی تین الگ صورتیں واضح کی گئیں۔ searchable PDF کے مطبوعہ page markers ص ١٤٧–١٤٨ موجود ہیں مگر اصل page images، مکمل edition collation، specialist review اور database production باقی۔ [مرکزی علمی رجسٹر](./AUDIT-2026-12-22-SCHOLARLY-AND-SOURCE-REGISTER.md)۔
 
 - **باب ۱ — تین اسباق:** [مکمل اردو مسودہ](./CHAPTER-01-SALE-CONTRACT-IJAB-QABUL-LESSONS.md)۔
 - Typed lesson source: [`website/prisma/content/year03-mukhtasar-quduri-lessons-ch1.ts`](../../../../website/prisma/content/year03-mukhtasar-quduri-lessons-ch1.ts)۔
