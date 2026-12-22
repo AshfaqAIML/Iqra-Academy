@@ -6,7 +6,9 @@
  */
 import type { P12Block, P12LessonDef } from "./prompt12-lessons";
 type Passage={section:string;ar:string;ur:string};
-type Spec={code:string;orderIndex:number;chapter:number;title:string;minutes:number;objectives:string[];prerequisites:string[];topics:string[];intro:string;passages:Passage[];callout:{variant:"definition"|"note"|"warning"|"tip";title:string;text:string};glossary:{ar:string;ur:string;note:string}[];table:{caption:string;headers:string[];rows:string[][]};explanations:{sectionKey:string;title:string;text:string}[];examples:{ar:string;ur:string}[];exercises:{q:string;a:string}[];summary:string[];references:string[]};
+// Source data is authored as concise tuples (glossary/examples/exercises/
+// explanations); the builder maps them onto the P12 block object shapes.
+type Spec={code:string;orderIndex:number;chapter:number;title:string;minutes:number;objectives:string[];prerequisites:string[];topics:string[];intro:string;passages:Passage[];callout:{variant:"definition"|"note"|"warning"|"tip";title:string;text:string};glossary:[string,string,string][];table:{caption:string;headers:string[];rows:string[][]};explanations:[string,string,string][];examples:[string,string][];exercises:[string,string][];summary:string[];references:string[]};
 function build(s:Spec):P12LessonDef {
  const blocks:P12Block[]=[
  {type:"EDITOR_NOTE",sectionKey:"INTRODUCTION",data:{text:"یہ سبق اکادمی کی تصنیف کردہ تفصیلی تدریسی تحریر ہے۔ عربی اقتباسات متنِ الکافیہ کے canonical corpus سے نقل کیے گئے ہیں؛ ہر اقتباس کے فوراً بعد اردو ترجمہ موجود ہے۔ تشریح، مثالیں، جدول اور مشقیں اکادمی کی تصنیف ہیں۔ ماہرِ علمی جائزہ ابھی باقی ہے۔"}},
@@ -14,10 +16,10 @@ function build(s:Spec):P12LessonDef {
  {type:"EXPLANATION_UR",sectionKey:"PREREQUISITES",data:{title:"سابقہ معلومات",text:s.prerequisites.join("؛ ")+"۔"}}
  ];
  for(const p of s.passages){blocks.push({type:"ARABIC_PASSAGE",sectionKey:"ARABIC_TEXT",data:{textAr:p.ar,source:"متنِ الکافیہ، "+p.section+"؛ usul.ai، مکتبۃ الآداب ۲۰۱۰ء۔"}});blocks.push({type:"URDU_TRANSLATION",sectionKey:"ARABIC_TEXT",data:{textUr:p.ur,arabicBlockOrder:blocks.length}});}
- blocks.push({type:"CALLOUT",sectionKey:"TERMS",data:s.callout},{type:"GLOSSARY",sectionKey:"TERMS",data:{items:s.glossary}},{type:"TABLE",sectionKey:"ANALYSIS",data:s.table});
- for(const e of s.explanations)blocks.push({type:"EXPLANATION_UR",sectionKey:e.sectionKey,data:{title:e.title,text:e.text}});
- blocks.push({type:"EXAMPLE",sectionKey:"EXAMPLES",data:{items:s.examples}});
- for(const e of s.exercises)blocks.push({type:"EXERCISE",sectionKey:"EXERCISES",data:{question:e.q,answer:e.a,exerciseType:"APPLICATION"}});
+ blocks.push({type:"CALLOUT",sectionKey:"TERMS",data:s.callout},{type:"GLOSSARY",sectionKey:"TERMS",data:{items:s.glossary.map(g=>({ar:g[0],ur:g[1],note:g[2]}))}},{type:"TABLE",sectionKey:"ANALYSIS",data:s.table});
+ for(const e of s.explanations)blocks.push({type:"EXPLANATION_UR",sectionKey:e[0],data:{title:e[1],text:e[2]}});
+ blocks.push({type:"EXAMPLE",sectionKey:"EXAMPLES",data:{items:s.examples.map(x=>({ar:x[0],ur:x[1]}))}});
+ for(const e of s.exercises)blocks.push({type:"EXERCISE",sectionKey:"EXERCISES",data:{question:e[0],answer:e[1],exerciseType:"APPLICATION"}});
  blocks.push({type:"SUMMARY",sectionKey:"SUMMARY",data:{points:s.summary}});
  for(const citationUr of s.references)blocks.push({type:"REFERENCE",sectionKey:"REFERENCES",data:{citationUr}});
  return {code:s.code,orderIndex:s.orderIndex,titleUr:s.title,chapter:s.chapter,estimatedDurationMinutes:s.minutes,learningObjectivesUr:s.objectives,prerequisitesUr:s.prerequisites,coveredTopicsUr:s.topics,blocks};

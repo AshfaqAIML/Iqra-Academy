@@ -9,7 +9,7 @@ import type { P12Block, P12LessonDef } from "./prompt12-lessons";
 type LessonSpec = {
   code: string; orderIndex: number; chapter: number; title: string; mins: number;
   objectives: string[]; prerequisite: string[]; topics: string[]; intro: string;
-  ar: string; ur: string; source: string; concepts: [string, string][];
+  ar: string; ur: string; source: string; concepts: [string, string, string][];
   glossary: [string, string, string][];
   table: { caption: string; headers: string[]; rows: string[][] };
   examples: [string, string][]; exercises: [string, string][];
@@ -53,7 +53,7 @@ function buildLesson(s: LessonSpec): P12LessonDef {
  blocks.push({type:"CALLOUT",sectionKey:"TERMS",data:{variant:s.orderIndex===23?"warning":"note",title:"مرکزی قاعدہ",text:s.concepts[0][1]}});
  blocks.push({type:"GLOSSARY",sectionKey:"TERMS",data:{items:s.glossary.map(g=>({ar:g[0],ur:g[1],note:g[2]}))}});
  blocks.push({type:"TABLE",sectionKey:"ANALYSIS",data:{caption:s.table.caption,headers:s.table.headers,rows:s.table.rows}});
- for(let i=0;i<s.concepts.length;i++) blocks.push({type:"EXPLANATION_UR",sectionKey:i===0?"EXPLANATION":i===1?"ANALYSIS":i===2?"APPLICATIONS":"DISCUSSIONS",data:{title:s.concepts[i][0],text:s.concepts[i][1]}});
+ for(let i=0;i<s.concepts.length;i++) blocks.push({type:"EXPLANATION_UR",sectionKey:i===0?"EXPLANATION":i===1?"ANALYSIS":i===2?"APPLICATIONS":"DISCUSSIONS",data:{title:s.concepts[i][0],text:s.concepts[i][1]+(s.concepts[i][2]?" «نکتہ: "+s.concepts[i][2]+"»":"")}});
  blocks.push({type:"EXAMPLE",sectionKey:"EXAMPLES",data:{items:s.examples.map(e=>({ar:e[0],ur:e[1]}))}});
  for(let i=0;i<s.exercises.length;i++) blocks.push({type:"EXERCISE",sectionKey:"EXERCISES",data:{question:s.exercises[i][0],answer:s.exercises[i][1],exerciseType:i===s.exercises.length-1?"ANSWER_KEY":"APPLICATION"}});
  blocks.push({type:"SUMMARY",sectionKey:"SUMMARY",data:{points:s.summary}});
