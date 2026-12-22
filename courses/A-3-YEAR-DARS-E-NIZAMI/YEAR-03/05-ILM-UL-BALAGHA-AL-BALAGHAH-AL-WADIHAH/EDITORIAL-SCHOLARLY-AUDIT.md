@@ -19,7 +19,7 @@ This is a **structural and editorial audit**, not a specialist certification. It
 | Chapter | Subject | Characters | Lines | Answered questions | Solved exercises | Additional exercises |
 |---|---|---:|---:|---:|---:|---:|
 | 01 | فصاحت، بلاغت، اسلوب اور علمِ بیان کا تعارف | 34,322 | 580 | 15 | 10 | 0 |
-| 02 | تشبیہ: ارکان، اقسام اور اغراض | 39,425 | 965 | 20 | 12 | 12 |
+| 02 | تشبیہ: ارکان، اقسام اور اغراض | 40,185 | 969 | 20 | 12 | 12 |
 | 03 | حقیقت، مجاز اور استعارات | 47,200 | 1,118 | 20 | 12 | 12 |
 | 04 | مجازِ مرسل، مجازِ عقلی اور کنایہ | 51,839 | 1,397 | 25 | 23 | 15 |
 | 05 | علمِ معانی: خبر، اغراض اور مقتضائے حال | 50,681 | 1,335 | 25 | 20 | 15 |
@@ -27,7 +27,7 @@ This is a **structural and editorial audit**, not a specialist certification. It
 | 07 | قصر، فصل و وصل اور ایجاز و اطناب | 59,716 | 1,574 | 30 | 25 | 15 |
 | 08 | علمِ بدیع: محسناتِ لفظیہ | 48,201 | 1,201 | 32 | 25 | 15 |
 | 09 | علمِ بدیع: محسناتِ معنویہ اور جامع تطبیق | 59,732 | 1,442 | 34 | 25 | 25 |
-| **Total** | **Nine chapters** | **460,439** | **11,736** | **231** | **177** | **124** |
+| **Total** | **Nine chapters** | **461,199** | **11,740** | **231** | **177** | **124** |
 
 *Counts were obtained from the current GitHub read-back. Chapter 01 uses a different exercise-heading format and has ten solved applications but no separately numbered independent-practice section. The later chapters use more explicit exercise-section headings.*
 
@@ -102,6 +102,20 @@ Key findings:
 - The quoted wording and locations of Taha 20:114 and al-Baqarah 2:153 were checked, and the manuscript now cautions against drawing unsupported conclusions about the audience's state from the emphatic particle alone.
 
 The detailed review is a desk-based source comparison. It does not replace printed-edition collation or a specialist's written approval.
+
+## Chapter 02 — detailed source review (23 December 2026)
+
+A dedicated review is recorded in [CHAPTER-02-SOURCE-REVIEW.md](./CHAPTER-02-SOURCE-REVIEW.md). The manuscript's central structure was compared with the relevant pages of *البلاغة الواضحة*.
+
+Key findings:
+- The four pillars of simile and the condition that the shared feature be stronger and more apparent in the مشبه به align with the textbook's digital page 19.
+- The two classification axes — presence/omission of the particle and presence/omission of the shared feature — are correctly kept separate.
+- The main purposes of simile align with the textbook's list on digital pages 54–55; novelty/surprise is retained as supplementary teaching enrichment.
+- Quranic excerpts in al-Baqarah 2:261 and al-Jumu'ah 62:5 were checked against their cited locations and their contextual cautions retained.
+- The verse beginning `من يهن يسهل الهوان عليه` is traceable to al-Mutanabbi's Diwan; its classification as implicit simile is an interpretive teaching analysis.
+- Tamthili, implicit and reversed simile, together with sensory/intellectual and singular/compound dimensions, remain in the manuscript as supplementary classifications and require specialist scrutiny.
+
+The manuscript's bibliography now links the relevant textbook pages and Quranic verses. The detailed review does not certify a printed edition or replace specialist approval.
 
 ## Editorial findings and required follow-up
 
