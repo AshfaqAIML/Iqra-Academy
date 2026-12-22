@@ -143,6 +143,18 @@ Keep one citation style across the nine chapters. Distinguish primary textbook, 
 4. Normalize question/exercise headings and distinguish prescribed content from enrichment.
 5. Obtain a documented specialist review and then prepare the final publication edition.
 
+## Reference points used for this audit
+
+- [البلاغة الواضحة — contents and book record](https://lib.rafed.net/m/?b_id=2038&type=c_fbook). Its contents list shows the sequence of علم البيان، علم المعاني and علم البديع; the book record describes the online copy as `نسخة غير مصححة`.
+- [البلاغة الواضحة — detailed contents/page index](https://ablibrary.net/book_content/b/11445/306). Used as a second contents cross-check, not as final proof of a selected printed edition.
+- [جواهر البلاغة — باب المحسنات المعنوية and التورية](https://lib.rafed.net/view.php?b_id=37&page=231&type=c_fbook). Used to check the four names of تورية and classical examples for مجردة، مرشحة، مبينة and مهيأة.
+- [جواهر البلاغة — تأكيد المدح بما يشبه الذم](https://lib.rafed.net/view.php?b_id=37&page=248&type=c_fbook) and [تأكيد الذم بما يشبه المدح](https://lib.rafed.net/view.php?b_id=37&page=249&type=c_fbook). Used as comparative references for the two rhetorical patterns.
+- [جواهر البلاغة — contents index](https://lib.rafed.net/view.php?b_id=37&page=287&type=c_fbook). Used to confirm the broader supplementary inventory of معنوی and لفظی embellishments.
+
+These online materials support topic-sequence and terminology checks. They do not replace comparison with the user's selected print edition or approval by a qualified reviewer.
+
+**Execution note:** No code, application, TypeScript or test suite was run as part of this content audit. The checks here are GitHub file retrieval, metadata, structural scans, section presence and content-count verification.
+
 ## Audit conclusion
 
 **Repository completeness: PASS.** All nine chapter drafts are present and linked from the subject README.
