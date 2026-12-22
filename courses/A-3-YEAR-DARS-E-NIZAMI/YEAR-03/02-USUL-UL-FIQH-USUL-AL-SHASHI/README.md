@@ -8,7 +8,7 @@
 | مقررہ متن / بنیاد | اصول الشاشی — مکمل کتاب |
 | سالانہ وقت | 90 گھنٹے |
 | نوعیت | مقررہ متن پر مبنی تدریسی مضمون |
-| حالت | اصول الشاشی کے 10 تدریسی ابواب مرتب؛ باب 01 تا 04 کے بیس اردو اسباق، 200 جواب شدہ مشقیں اور انگریزی خلاصے تیار؛ مطبوعہ صفحات کا image-level مقابلہ، اہلِ تخصص کی نظرِ ثانی اور platform publication باقی |
+| حالت | اصول الشاشی کے 10 تدریسی ابواب مرتب؛ باب 01 تا 05 کے پچیس اردو اسباق، 250 جواب شدہ مشقیں اور انگریزی خلاصے تیار؛ مطبوعہ صفحات کا image-level مقابلہ، اہلِ تخصص کی نظرِ ثانی اور platform publication باقی |
 
 ## تعارف اور مقصد
 
@@ -34,7 +34,7 @@
 | 02 | کتاب اللہ: عام، خاص، مطلق اور مقید | [مکمل اردو درسی مسودہ](./CHAPTER-02-QURAN-GENERAL-SPECIFIC-UNQUALIFIED-LESSONS.md) · [باب کا خاکہ](./CHAPTER-02-QURAN-GENERAL-SPECIFIC-UNQUALIFIED.md) · Typed source: `website/prisma/content/year03-usul-al-shashi-lessons-ch2.ts` |
 | 03 | مشترک، مؤول، حقیقت اور مجاز | [پانچ اردو اسباق](./CHAPTER-03-MUSHTARAK-MUAWAL-HAQIQAH-MAJAZ-LESSONS.md) · [باب کا خاکہ](./CHAPTER-03-MUSHTARAK-MUAWAL-HAQIQAH-MAJAZ.md) · Typed source: `website/prisma/content/year03-usul-al-shashi-lessons-ch3.ts` |
 | 04 | مراتبِ الفاظ: ظاہر، نص، مفسر، محکم اور خفی وغیرہ | [پانچ اردو اسباق](./CHAPTER-04-TEXTUAL-RANKS-ZAHIR-NASS-MUFASSAR-LESSONS.md) · [باب کا خاکہ](./CHAPTER-04-TEXTUAL-RANKS-ZAHIR-NASS-MUFASSAR.md) · Typed source: `website/prisma/content/year03-usul-al-shashi-lessons-ch4.ts` |
-| 05 | دلالاتِ نصوص، اقتضاء اور امر و نہی | [باب کا خاکہ](./CHAPTER-05-DALALAT-NUSUS-IQTIDA-AMR-NAHY.md) |
+| 05 | دلالاتِ نصوص، اقتضاء اور امر و نہی | [پانچ اردو اسباق](./CHAPTER-05-DALALAT-NUSUS-IQTIDA-AMR-NAHY-LESSONS.md) · [باب کا خاکہ](./CHAPTER-05-DALALAT-NUSUS-IQTIDA-AMR-NAHY.md) · Typed source: `website/prisma/content/year03-usul-al-shashi-lessons-ch5.ts` |
 | 06 | واجب، اداء، قضاء اور بیانِ حکم | [باب کا خاکہ](./CHAPTER-06-WAJIB-ADA-QADA-BAYAN.md) |
 | 07 | سنت، خبر اور روایت کی حجیت | [باب کا خاکہ](./CHAPTER-07-SUNNAH-KHABAR-HUJJAH.md) |
 | 08 | اجماع اور مجتہد کا عمل | [باب کا خاکہ](./CHAPTER-08-IJMA-AND-MUJTAHID.md) |
@@ -46,13 +46,14 @@
 - **باب 01 — اصولِ فقہ کا تعارف اور مصادرِ اربعہ:** [مکمل اردو درسی مسودہ](./CHAPTER-01-INTRODUCTION-FOUR-SOURCES-LESSONS.md) · [باب کا خاکہ](./CHAPTER-01-INTRODUCTION-FOUR-SOURCES.md) · Typed lesson source: `website/prisma/content/year03-usul-al-shashi-lessons-ch1.ts`۔
 - حیثیت: پانچ اسباق، ٥٠ جواب شدہ مشقیں، سات عربی/اردو جوڑیاں اور انگریزی جامع خلاصہ؛ اصل متن، حاشیے اور محقق کے مقدمے کی نسبت الگ۔ مطبوعہ صفحات ٩–١٠ کے text-layer markers درج؛ image-level collation، scholarly review اور database publication باقی۔
 
-## تحریری پیش رفت — ابواب 01–04
+## تحریری پیش رفت — ابواب 01–05
 
 - **باب 01 — اصولِ فقہ کا تعارف اور مصادرِ اربعہ:** [پانچ اردو اسباق](./CHAPTER-01-INTRODUCTION-FOUR-SOURCES-LESSONS.md)؛ ٥٠ مشقیں؛ typed source `website/prisma/content/year03-usul-al-shashi-lessons-ch1.ts`۔
 - **باب 02 — کتاب اللہ: عام، خاص، مطلق اور مقید:** [پانچ اردو اسباق](./CHAPTER-02-QURAN-GENERAL-SPECIFIC-UNQUALIFIED-LESSONS.md)؛ ٥٠ مشقیں؛ typed source `website/prisma/content/year03-usul-al-shashi-lessons-ch2.ts`۔
 - **باب 03 — مشترک، مؤول، حقیقت اور مجاز:** [پانچ اردو اسباق](./CHAPTER-03-MUSHTARAK-MUAWAL-HAQIQAH-MAJAZ-LESSONS.md)؛ ٥٠ جواب شدہ مشقیں؛ typed source `website/prisma/content/year03-usul-al-shashi-lessons-ch3.ts`۔
 - **باب 04 — مراتبِ الفاظ:** [پانچ اردو اسباق](./CHAPTER-04-TEXTUAL-RANKS-ZAHIR-NASS-MUFASSAR-LESSONS.md)؛ ٥٠ جواب شدہ مشقیں؛ typed source `website/prisma/content/year03-usul-al-shashi-lessons-ch4.ts`۔
-- ابواب 01 تا 04 کے انگریزی جامع خلاصے شامل ہیں۔ مطبوعہ صفحات کی image-level collation، ماہرین کی نظرِ ثانی اور platform/database publication زیرِ تکمیل ہیں۔
+- **باب 05 — دلالاتِ نصوص، اقتضاء اور امر و نہی:** [پانچ اردو اسباق](./CHAPTER-05-DALALAT-NUSUS-IQTIDA-AMR-NAHY-LESSONS.md)؛ ٥٠ جواب شدہ مشقیں؛ typed source `website/prisma/content/year03-usul-al-shashi-lessons-ch5.ts`۔
+- ابواب 01 تا 05 کے انگریزی جامع خلاصے شامل ہیں۔ مطبوعہ صفحات کی image-level collation، ماہرین کی نظرِ ثانی اور platform/database publication زیرِ تکمیل ہیں۔
 ## تدریسی و امتحانی طریقہ
 
 - ہر باب میں اصل متن/منظور شدہ مواد، اردو وضاحت، اصطلاحات، مثالیں، مشق اور اعادہ شامل ہوگا۔
