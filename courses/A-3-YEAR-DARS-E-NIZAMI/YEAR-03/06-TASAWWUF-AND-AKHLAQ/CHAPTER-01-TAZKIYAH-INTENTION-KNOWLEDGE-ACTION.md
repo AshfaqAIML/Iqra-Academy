@@ -605,7 +605,6 @@
 - قرآن، سورۃ الشمس 91:7–10: https://quran.com/ash-shams/7-10
 - قرآن، سورۃ الجمعہ 62:2: https://quran.com/al-jumuah/2
 - قرآن، سورۃ الکہف 18:110: https://quran.com/al-kahf/110
-- قرآن، سورۃ البینہ 98:5: https://quran.com/al-bayyinah/5
 - صحیح البخاری، حدیث 1: https://sunnah.com/urn/10
 - صحیح مسلم، حدیث 1907a: https://sunnah.com/muslim/33/222
 
