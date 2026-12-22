@@ -86,7 +86,7 @@ export const USUL_AL_SHASHI_CH02_LESSONS: P12LessonDef[] = [
         "sectionKey": "ARABIC_TEXT",
         "data": {
           "textUr": "خاص وہ لفظ ہے جو کسی معلوم معنی یا متعین مسمّٰی کے لیے وضع کیا گیا ہو۔",
-          "arabicBlockOrder": 4
+          "arabicBlockOrder": 5
         }
       },
       {
@@ -422,7 +422,7 @@ export const USUL_AL_SHASHI_CH02_LESSONS: P12LessonDef[] = [
         "sectionKey": "ARABIC_TEXT",
         "data": {
           "textUr": "عام ہر وہ لفظ ہے جو افراد کے ایک مجموعے کو اپنے دائرے میں شامل کرے۔",
-          "arabicBlockOrder": 4
+          "arabicBlockOrder": 5
         }
       },
       {
@@ -739,7 +739,7 @@ export const USUL_AL_SHASHI_CH02_LESSONS: P12LessonDef[] = [
         "sectionKey": "ARABIC_TEXT",
         "data": {
           "textUr": "لفظ «ما» عام ہے؛ یعنی اپنے متعلقہ سیاق میں ایک وسیع دائرے کو شامل کرتا ہے۔",
-          "arabicBlockOrder": 4
+          "arabicBlockOrder": 5
         }
       },
       {
@@ -1063,7 +1063,7 @@ export const USUL_AL_SHASHI_CH02_LESSONS: P12LessonDef[] = [
         "sectionKey": "ARABIC_TEXT",
         "data": {
           "textUr": "ایسا عام جس کے بعض افراد کو اس کے حکم سے خارج کر دیا گیا ہو۔",
-          "arabicBlockOrder": 4
+          "arabicBlockOrder": 5
         }
       },
       {
@@ -1402,7 +1402,7 @@ export const USUL_AL_SHASHI_CH02_LESSONS: P12LessonDef[] = [
         "sectionKey": "ARABIC_TEXT",
         "data": {
           "textUr": "جب اس مطلق لفظ پر اس کے اپنے اطلاق کے ساتھ عمل کرنا ممکن ہو۔",
-          "arabicBlockOrder": 4
+          "arabicBlockOrder": 5
         }
       },
       {

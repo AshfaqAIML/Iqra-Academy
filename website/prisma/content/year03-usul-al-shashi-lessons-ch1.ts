@@ -86,7 +86,7 @@ export const USUL_AL_SHASHI_CH01_LESSONS: P12LessonDef[] = [
         "sectionKey": "ARABIC_TEXT",
         "data": {
           "textUr": "«اصول»، «اصل» کی جمع ہے۔ لغت میں اصل اس بنیاد کو کہتے ہیں جس پر کوئی دوسری چیز قائم کی جائے یا بنائی جائے۔",
-          "arabicBlockOrder": 4
+          "arabicBlockOrder": 5
         }
       },
       {
@@ -412,7 +412,7 @@ export const USUL_AL_SHASHI_CH01_LESSONS: P12LessonDef[] = [
         "sectionKey": "ARABIC_TEXT",
         "data": {
           "textUr": "پس اصولِ فقہ چار ہیں: اللہ تعالیٰ کی کتاب، اس کے رسول کی سنت، امت کا اجماع اور قیاس۔ لہٰذا ان میں سے ہر ایک قسم میں بحث ضروری ہے، تاکہ اس کے ذریعے احکام کے استنباط اور تخریج کا طریقہ معلوم ہو۔",
-          "arabicBlockOrder": 4
+          "arabicBlockOrder": 5
         }
       },
       {
@@ -738,7 +738,7 @@ export const USUL_AL_SHASHI_CH01_LESSONS: P12LessonDef[] = [
         "sectionKey": "ARABIC_TEXT",
         "data": {
           "textUr": "«کتاب اللہ» سے مراد قرآنِ کریم ہے: وہ اللہ تعالیٰ کا کلام ہے جو ہمارے نبی محمد ﷺ پر نازل کیا گیا، مصحف میں لکھا گیا، اور ہم تک تواتر کے ساتھ منتقل ہوا۔",
-          "arabicBlockOrder": 4
+          "arabicBlockOrder": 5
         }
       },
       {
@@ -754,7 +754,7 @@ export const USUL_AL_SHASHI_CH01_LESSONS: P12LessonDef[] = [
         "sectionKey": "ARABIC_TEXT",
         "data": {
           "textUr": "اے ایمان والو! اللہ کی اطاعت کرو، رسول کی اطاعت کرو اور اپنے میں سے صاحبانِ امر کی بھی۔ پھر اگر کسی معاملے میں تمہارے درمیان اختلاف ہو جائے تو اسے اللہ اور رسول کی طرف لوٹاؤ، اگر تم اللہ اور آخرت کے دن پر ایمان رکھتے ہو۔ یہی بہتر ہے اور انجام کے اعتبار سے زیادہ اچھا ہے۔",
-          "arabicBlockOrder": 6
+          "arabicBlockOrder": 7
         }
       },
       {
@@ -1075,7 +1075,7 @@ export const USUL_AL_SHASHI_CH01_LESSONS: P12LessonDef[] = [
         "sectionKey": "ARABIC_TEXT",
         "data": {
           "textUr": "رسول کی سنت سے مراد وہ سب کچھ ہے جو نبی کریم ﷺ سے قول، فعل یا تقریر کی صورت میں صادر ہوا ہو۔",
-          "arabicBlockOrder": 4
+          "arabicBlockOrder": 5
         }
       },
       {
@@ -1091,7 +1091,7 @@ export const USUL_AL_SHASHI_CH01_LESSONS: P12LessonDef[] = [
         "sectionKey": "ARABIC_TEXT",
         "data": {
           "textUr": "امت کا اجماع یہ ہے کہ سیدنا محمد ﷺ کی امت کے مجتہدین کسی ایک زمانے میں کسی شرعی حکم پر متفق ہو جائیں۔",
-          "arabicBlockOrder": 6
+          "arabicBlockOrder": 7
         }
       },
       {
@@ -1435,7 +1435,7 @@ export const USUL_AL_SHASHI_CH01_LESSONS: P12LessonDef[] = [
         "sectionKey": "ARABIC_TEXT",
         "data": {
           "textUr": "قیاس لغت میں اندازہ کرنے یا ناپنے کو کہتے ہیں، اور شرع میں فرع کو حکم اور علت کے اعتبار سے اصل کے ساتھ ملحق کرنے کو کہتے ہیں۔",
-          "arabicBlockOrder": 4
+          "arabicBlockOrder": 5
         }
       },
       {
