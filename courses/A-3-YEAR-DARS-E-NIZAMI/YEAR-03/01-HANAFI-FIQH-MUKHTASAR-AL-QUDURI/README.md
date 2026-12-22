@@ -34,8 +34,8 @@
 
 ## تیار شدہ درسی مسودے
 - **باب ۱۰ — پانچ اسباق:** [مکمل اردو مسودہ](./CHAPTER-10-NIKAH-SELECTED-ISSUES-REVISION-LESSONS.md)۔
-- Typed lesson source: [`website/prisma/content/year03-mukhtasar-quduri-lessons-ch10.ts`](../../../../website/prisma/content/year03-mukhtasar-quduri-lessons-ch10.ts)۔
-- حیثیت: source manuscript تیار؛ scholarly review اور database publication باقی۔
+- [باب کا خاکہ](./CHAPTER-10-NIKAH-SELECTED-ISSUES-REVISION.md) · Typed lesson source: [`website/prisma/content/year03-mukhtasar-quduri-lessons-ch10.ts`](../../../../website/prisma/content/year03-mukhtasar-quduri-lessons-ch10.ts)۔
+- حیثیت: پانچ typed lessons، ١٥ مقاصدِ تعلیم، ٤٠ مشقیں، ٢٩ عربی/اردو جوڑیاں، ١٦ حوالہ جاتی بلاکس؛ ساختی و schema verification مکمل۔ مطبوعہ متن کی مکمل حرف بہ حرف collation، فقہی review، TypeScript build اور database publication باقی۔ [مرکزی علمی آڈٹ رجسٹر](./AUDIT-2026-12-22-SCHOLARLY-AND-SOURCE-REGISTER.md)۔
 - **باب ۹ — پانچ اسباق:** [مکمل اردو مسودہ](./CHAPTER-09-MAHR-MAHR-MITHL-AND-CONDITIONS-LESSONS.md)۔
 - [باب کا خاکہ](./CHAPTER-09-MAHR-MAHR-MITHL-AND-CONDITIONS.md) · Typed lesson source: [`website/prisma/content/year03-mukhtasar-quduri-lessons-ch9.ts`](../../../../website/prisma/content/year03-mukhtasar-quduri-lessons-ch9.ts)۔
 - حیثیت: ٥ typed lessons، ١٥ learning objectives، ٤٠ مشقیں، ٢٧ عربی/اردو جوڑیاں، ١٤ حوالہ جاتی بلاکس؛ ساختی و schema verification مکمل۔ حدیثی تخریج، مطبوعہ متن کی آزادانہ collation، اہلِ تخصص کی نظرِ ثانی اور database publication باقی۔ [مرکزی علمی آڈٹ رجسٹر](./AUDIT-2026-12-22-SCHOLARLY-AND-SOURCE-REGISTER.md)۔
