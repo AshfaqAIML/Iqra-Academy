@@ -50,6 +50,8 @@
 - [Ahlulbayt Digital Library — کتابیاتی تفصیل اور فہرست](https://ablibrary.net/book_content/b/11445/306)
 - [Rafed — ڈیجیٹل کتاب کا record اور فہرست](https://lib.rafed.net/m/?b_id=2038&type=c_fbook)
 
+**کتابیاتی تنبیہ:** Rafed کے کھلے ہوئے digital record میں مصنف کے خانے میں «علي الحازم» درج نظر آتا ہے، جبکہ Bibliothèque Nationale de Tunisie اور UniSZA کے catalog records «علي الجارم» اور «مصطفى أمين» درج کرتے ہیں۔ اسے غیر مصحح digital record کی metadata discrepancy سمجھ کر نشان زد کیا گیا ہے؛ مصنفین کی شناخت کے لیے قومی/جامعاتی library catalogues کو ترجیح دی گئی ہے، اور Rafed record کو اس مقصد کے لیے واحد authority نہیں مانا گیا۔ اسی طرح 306، 308 اور 464 صفحات کی مختلف pagination الگ الگ records/نسخوں سے متعلق ہے، ایک ہی نسخے کے صفحات نہیں۔
+
 **فیصلہ:** مطبوعہ base edition ابھی غیر منتخب ہے۔ ناشر، مقامِ اشاعت، ایڈیشن/طباعت، سنِ اشاعت، محقق (اگر ہو)، ISBN اور متعلقہ صفحات تبھی درج کیے جائیں جب اصل مطبوعہ نسخے کے title/copyright pages دیکھ لیے جائیں۔ مختلف ڈیجیٹل نقول کی pagination کو باہم خلط نہ کیا جائے۔
 
 ## اصل کتاب کی فہرست اور نصابی مطابقت
