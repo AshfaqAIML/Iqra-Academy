@@ -8,7 +8,7 @@
 | مقررہ متن / بنیاد | مختصر القدوری — منتخب ابوابِ بیوع و نکاح |
 | سالانہ وقت | 110 گھنٹے |
 | نوعیت | مقررہ متن پر مبنی تدریسی مضمون |
-| حالت | ۴۷ تفصیلی اسباق کے مسودے تیار؛ ساختی و schema audit مکمل؛ علمی نظرِ ثانی اور database publication باقی |
+| حالت | ۴۷ اسباق کے مسودے اور ساختی/schema audit مکمل؛ باب ۱ کا ابتدائی ماخذی و شرحی correction درج؛ مکمل تخصصی نظرِ ثانی اور database publication باقی |
 
 ## تعارف اور مقصد
 
@@ -31,6 +31,10 @@
 [مکمل audit report](./AUDIT-2026-12-21-STRUCTURAL-REPORT.md)
 
 دسوں typed lesson modules اور ان کے دس اردو manuscripts کا خودکار ساختی مقابلہ کیا گیا: ۴۷/۴۷ اسباق، ترتیب ۱ تا ۴۷، manuscript headings کے عنوانات، ۳۷۶ مشقیں، ۱۵۱ متصل عربی/اردو جوڑیاں، اور ۱۳۰ reference blocks شمار و جانچے گئے۔ باب ۹ کے تین غیر منظور شدہ exercise types کو مشترک schema کے مطابق درست کیا گیا۔ یہ ساختی جانچ ہے، فقہی صحت یا اہلِ تخصص کے علمی جائزے کا بدل نہیں۔
+
+## ابتدائی علمی و ماخذی audit — باب ۱ (۲۲ دسمبر ۲۰۲۶)
+
+باب ۱ کے تین بنیادی عربی اقتباسات اسلام آرکائیو کی مطبوعہ موافق ترقیم والی ڈیجیٹل نقل، ص ٧٨، اور Rosetta Library کے متن سے مقابل کیے گئے۔ فتح القدير (٦:٢٤٩–٢٥٢) اور بدائع الصنائع (٥:١٣٣) کی روشنی میں «بلفظ الماضي» کو واحد جائز صیغہ قرار دینے اور قبول/تعاطی کو خلط کرنے والی تعبیرات درست کی گئیں۔ خیارِ عیب اور خیارِ رؤیت کے ذکر کو تمام خیارات کی جامع فہرست نہیں کہا گیا؛ خیارِ شرط کا مستقل باب بھی درج کیا گیا۔ یہ جزوی ماخذی audit ہے، مکمل تخصصی حنفی توثیق نہیں؛ تفصیل [مرکزی علمی و حوالہ جاتی رجسٹر](./AUDIT-2026-12-22-SCHOLARLY-AND-SOURCE-REGISTER.md) میں ہے۔
 
 ## تیار شدہ درسی مسودے
 - **باب ۱۰ — پانچ اسباق:** [مکمل اردو مسودہ](./CHAPTER-10-NIKAH-SELECTED-ISSUES-REVISION-LESSONS.md)۔
@@ -65,7 +69,7 @@
 
 - **باب ۱ — تین اسباق:** [مکمل اردو مسودہ](./CHAPTER-01-SALE-CONTRACT-IJAB-QABUL-LESSONS.md)۔
 - Typed lesson source: [`website/prisma/content/year03-mukhtasar-quduri-lessons-ch1.ts`](../../../../website/prisma/content/year03-mukhtasar-quduri-lessons-ch1.ts)۔
-- حیثیت: source manuscript تیار؛ scholarly review، printed-edition verification اور database publication باقی۔
+- حیثیت: تین اقتباسات کی مطبوعہ موافق ترقیم والی ڈیجیٹل نقل سے جانچ اور شرحی correction مکمل؛ اصل صفحہ image کا بصری معائنہ، مکمل فقہی source audit، اہلِ تخصص کی نظرِ ثانی اور database publication باقی۔ [باب ۱ کا علمی رجسٹر](./AUDIT-2026-12-22-SCHOLARLY-AND-SOURCE-REGISTER.md)۔
 
 ## باب وار فہرست
 
