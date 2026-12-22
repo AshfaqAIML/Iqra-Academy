@@ -40,6 +40,8 @@
 - Typed lesson source: [`website/prisma/content/year03-mukhtasar-quduri-lessons-ch9.ts`](../../../../website/prisma/content/year03-mukhtasar-quduri-lessons-ch9.ts)۔
 - حیثیت: source manuscript تیار؛ scholarly review اور database publication باقی۔
 - **باب ۸ — پانچ اسباق:** [مکمل اردو مسودہ](./CHAPTER-08-WILAYAH-CONSENT-KAFAAHA-LESSONS.md)۔
+- Typed lesson source: [`website/prisma/content/year03-mukhtasar-quduri-lessons-ch8.ts`](../../../../website/prisma/content/year03-mukhtasar-quduri-lessons-ch8.ts)۔
+- حیثیت: پانچ typed lessons، ۱۵ مقاصدِ تعلیم، ۴۰ مشقیں، ۲۱ عربی/اردو جوڑیاں، ۱۶ حوالہ جاتی بلاکس؛ ساختی تصدیق مکمل۔ مطبوعہ متن کی آزادانہ حرف بہ حرف تحقیق، فقہی نظرِ ثانی اور database publication باقی۔
 - Typed lesson source: [`website/prisma/content/year03-mukhtasar-quduri-lessons-ch8.ts`](../../../../website/prisma/content/year03-mukhtasar-quduri-lessons-ch8.ts)。
 - حیثیت: source manuscript تیار؛ نسخہ جاتی مقابلہ، scholarly review اور database publication باقی۔
 - **باب ۷ — پانچ اسباق:** [مکمل اردو مسودہ](./CHAPTER-07-PROHIBITED-DEGREES-AND-COMBINATION-LESSONS.md)۔
