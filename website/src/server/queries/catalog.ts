@@ -13,6 +13,33 @@ import { prisma } from "@/server/db";
  * ONLY data access for public pages lives in this file.
  */
 
+/**
+ * Transient-connection retry for hosted-Postgres cold starts. A paused
+ * Neon compute (or a congested pooler moment) fails the FIRST query of a
+ * cold server with ETIMEDOUT and — because every function here is
+ * "use cache" — the failure itself would otherwise be cached for hours
+ * and 500-poison the route. Retrying a couple of times after a short
+ * backoff turns those into a few hundred ms of latency instead.
+ */
+const isTransientConnectionError = (e: unknown): boolean => {
+  const code = (e as { code?: string } | null)?.code;
+  return code === "ETIMEDOUT" || code === "ECONNRESET" || code === "ECONNREFUSED" || code === "P1001" || code === "P1008";
+};
+
+export async function withDbRetry<T>(fn: () => Promise<T>, attempts = 3, waitMs = 800): Promise<T> {
+  let lastError: unknown;
+  for (let i = 0; i < attempts; i++) {
+    try {
+      return await fn();
+    } catch (e) {
+      if (!isTransientConnectionError(e)) throw e;
+      lastError = e;
+      if (i < attempts - 1) await new Promise((r) => setTimeout(r, waitMs * (i + 1)));
+    }
+  }
+  throw lastError;
+}
+
 /** Programme URL slugs are derived from family+variant (routing, not data). */
 const PROGRAMME_SLUGS: Record<string, string> = {
   "A|STANDARD": "three-year",
@@ -200,7 +227,7 @@ export async function listPublishedLessons(take = 12) {
 export async function getPublishedLesson(code: string) {
   "use cache";
   cacheLife("hours");
-  return prisma.lesson.findFirst({
+  return withDbRetry(() => prisma.lesson.findFirst({
     where: {
       AND: [{ OR: [{ uniqueLessonCode: code.toUpperCase() }, { uniqueLessonCode: code }] }],
       publicationStatus: "PUBLISHED",
@@ -220,7 +247,7 @@ export async function getPublishedLesson(code: string) {
       references: true,
       videos: true,
     },
-  });
+  }));
 }
 
 /**
@@ -350,18 +377,20 @@ export async function lessonNeighbours(bookId: string, orderIndex: number) {
 export async function staticParams() {
   "use cache";
   cacheLife("hours");
-  const [programs, subjects, books, lessons] = await Promise.all([
-    prisma.curriculumProgram.findMany({
-      where: { deletedAt: null },
-      select: { familyKey: true, variantKey: true, years: { select: { yearNumber: true } } },
-    }),
-    prisma.subject.findMany({ where: { deletedAt: null }, select: { slug: true } }),
-    prisma.book.findMany({ where: { deletedAt: null }, select: { slug: true } }),
-    prisma.lesson.findMany({
-      where: { deletedAt: null, publicationStatus: "PUBLISHED" },
-      select: { uniqueLessonCode: true },
-    }),
-  ]);
+  const [programs, subjects, books, lessons] = await withDbRetry(() =>
+    Promise.all([
+      prisma.curriculumProgram.findMany({
+        where: { deletedAt: null },
+        select: { familyKey: true, variantKey: true, years: { select: { yearNumber: true } } },
+      }),
+      prisma.subject.findMany({ where: { deletedAt: null }, select: { slug: true } }),
+      prisma.book.findMany({ where: { deletedAt: null }, select: { slug: true } }),
+      prisma.lesson.findMany({
+        where: { deletedAt: null, publicationStatus: "PUBLISHED" },
+        select: { uniqueLessonCode: true },
+      }),
+    ]),
+  );
   return {
     programmeSlugs: programs.map((p) => programmeSlug(p.familyKey, p.variantKey)),
     programmeYearParams: programs.flatMap((p) => {
