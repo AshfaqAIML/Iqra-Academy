@@ -18,7 +18,7 @@ This is a **structural and editorial audit**, not a specialist certification. It
 
 | Chapter | Subject | Characters | Lines | Answered questions | Solved exercises | Additional exercises |
 |---|---|---:|---:|---:|---:|---:|
-| 01 | فصاحت، بلاغت، اسلوب اور علمِ بیان کا تعارف | 28,581 | 545 | 15 | 10 | 0 |
+| 01 | فصاحت، بلاغت، اسلوب اور علمِ بیان کا تعارف | 34,322 | 580 | 15 | 10 | 0 |
 | 02 | تشبیہ: ارکان، اقسام اور اغراض | 39,425 | 965 | 20 | 12 | 12 |
 | 03 | حقیقت، مجاز اور استعارات | 47,200 | 1,118 | 20 | 12 | 12 |
 | 04 | مجازِ مرسل، مجازِ عقلی اور کنایہ | 51,839 | 1,397 | 25 | 23 | 15 |
@@ -27,7 +27,7 @@ This is a **structural and editorial audit**, not a specialist certification. It
 | 07 | قصر، فصل و وصل اور ایجاز و اطناب | 59,716 | 1,574 | 30 | 25 | 15 |
 | 08 | علمِ بدیع: محسناتِ لفظیہ | 48,201 | 1,201 | 32 | 25 | 15 |
 | 09 | علمِ بدیع: محسناتِ معنویہ اور جامع تطبیق | 59,732 | 1,442 | 34 | 25 | 25 |
-| **Total** | **Nine chapters** | **454,698** | **11,701** | **231** | **177** | **124** |
+| **Total** | **Nine chapters** | **460,439** | **11,736** | **231** | **177** | **124** |
 
 *Counts were obtained from the current GitHub read-back. Chapter 01 uses a different exercise-heading format and has ten solved applications but no separately numbered independent-practice section. The later chapters use more explicit exercise-section headings.*
 
@@ -88,6 +88,20 @@ The chapter's Qur'anic citation for the joined injunction about الدعوة and
 ### Chapter 08 — محسناتِ لفظیہ
 
 The earlier approximate illustration of سجعِ مرصّع was replaced with a classical example attributed in *جواهر البلاغة* to الحريري, allowing the learner to see matching inner word-pairs rather than only matching final words.
+
+## Chapter 01 — detailed source review (23 December 2026)
+
+A dedicated source and scholarly review has been completed and recorded in [CHAPTER-01-SOURCE-REVIEW.md](./CHAPTER-01-SOURCE-REVIEW.md). The manuscript was updated to align its introductory material more closely with *البلاغة الواضحة*.
+
+Key findings:
+- The prescribed textbook's explanatory definition of eloquence and al-Qazwini's concise technical formula are now attributed separately.
+- The three defects of فصاحة الكلمة are identified as al-Qazwini's classification; the alternative count in al-Hashimi is noted.
+- The textbook's four-part explanation of sentence-level defects is distinguished from al-Qazwini's three broader headings.
+- The textbook's three style categories — scientific, literary and oratorical — have been added.
+- خبر، إنشاء، تاکید، اجمال and تفصیل are now identified as modes of expression, not substitutes for those three style categories.
+- The quoted wording and locations of Taha 20:114 and al-Baqarah 2:153 were checked, and the manuscript now cautions against drawing unsupported conclusions about the audience's state from the emphatic particle alone.
+
+The detailed review is a desk-based source comparison. It does not replace printed-edition collation or a specialist's written approval.
 
 ## Editorial findings and required follow-up
 
