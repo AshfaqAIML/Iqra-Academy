@@ -230,6 +230,39 @@
 **Fiqh status:** NEEDS-SCHOLAR.  
 **Publication status:** draft only; database publication remains pending.
 
+### Chapter 09 — مہر، مہرِ مثل اور عقد کی مالی شرائط
+
+- **دائرۂ متن:** مختصر القدوری، کتاب النکاح، مہر کے منتخب مباحث؛ مطبوعہ دار الكتب العلمية، تحقیق و تعلیق کامل محمد محمد عویضہ، پہلی طباعت ١٤١٨ھ/١٩٩٧ء، بنیادی صفحات ١٤٧–١٤٨؛ مہرِ مثل کے تقابلی معیار کے لیے ضمنی عبارت ص ١٤٩۔
+- **منصوبہ شدہ ترتیب:** پانچ اسباق، ٤٥ منٹ فی سبق؛ lesson codes FIQH-QD-CH09-L01 تا L05؛ مسلسل order indexes ٣٨–٤٢۔
+- **ساختی تصدیق:** typed source کے lesson data کو JSON-compatible object کے طور پر parse کیا گیا؛ پانچ unique lesson codes، پانچ matching titles، ١٥ learning objectives، ٢٧ ARABIC_PASSAGE blocks، ان کے فوراً بعد ٢٧ URDU_TRANSLATION blocks، ٤٠ exercises (ہر سبق میں ٨)، ١٤ reference blocks، کل ١٩١ content blocks؛ arabicBlockOrder کی تمام قدریں درست۔
+- **Schema:** تمام exercise types مشترک P12Block union میں موجود؛ کوئی unsupported type، خالی passage/translation یا placeholder marker نہیں ملا۔
+- **Manuscript comparison:** پانچوں lesson headings، ٤٠ numbered questions، اور ٢٧ عربی/اردو جوڑیاں manuscript میں بھی موجود؛ titles typed source سے مطابقت رکھتے ہیں۔
+- **مکمل کی گئی textual-reference correction:** صحیح مسلم ١٤١٥ کے لیے مختصر لفظ «لا شغار في الإسلام» درج کیا گیا؛ صحیح بخاری ٥١١٢ کی نہی اور شغار کی تعریف کو الگ حوالہ دیا گیا۔ manuscript، typed source، exercise answer، outline اور reference entry ہم آہنگ کیے گئے۔
+- [x] lesson order، unique codes، objectives، blocks اور schema checks۔
+- [x] عربی/اردو جوڑیاں اور question/answer count۔
+- [x] مسلم ١٤١٥ اور بخاری ٥١١٢ کی حدیثی نسبت کی درست تفریق۔
+- [ ] مطبوعہ ص ١٤٧–١٤٨ کے تمام ٢٥ بنیادی اقتباسات کی آزادانہ، حرف بہ حرف page collation؛ ص ١٤٩ کے دو ضمنی اقتباسات الگ collate کیے جائیں۔
+- [ ] مہر میں اضافے والی عبارت کے نسخہ/ڈیجیٹل نقل کے فرق کا فیصلہ: ایک ڈیجیٹل نقل میں «لزمته الزيادة وتسقط بالطلاق قبل الدخول» ہے، دوسری میں «لزمته الزيادة إن دخل بها أو مات عنها وتسقط الزيادة بالطلاق قبل الدخول»؛ زیرِ مطالعہ مطبوعہ نسخے سے براہِ راست دوبارہ تصدیق لازم ہے۔
+- [ ] کم از کم دس درہم کے استدلال میں الہدایہ کی مرفوع روایت «ولا مهر أقل من عشرة» کی تخریج اور درجۂ حدیث کی تخصصی جانچ۔ بعض طرق کو ضعیف کہا گیا ہے اور بعض اہلِ علم نے مجموعِ طرق سے حسن لغیرہ کا حکم نقل کیا ہے؛ اسے بلا قید صحیح حدیث نہ کہا جائے۔
+- [ ] شغار کے بارے میں قدوری کی صورت (جس میں مہرِ مثل مذکور ہے) اور بخاری ٥١١٢ کی تعریف (جس میں دونوں نکاحوں کے درمیان صداق نہ ہونے کا ذکر ہے) کی حنفی شرحی تطبیق۔
+- [ ] «أجر مثلها» کی نسبت، مجبوب کی خلوت، خلوۂ صحیحہ کے موانع، متعہ اور بعد از عقد اضافے کے تمام اختلافی اقوال کی شرحی تصدیق۔
+- [ ] print verification، فقہی correction log، اہلِ تخصص حنفی عالم کا review، اور database publication۔
+- [ ] TypeScript compiler، application build اور runtime/database integration tests؛ اس turn میں GitHub source data کا parse اور schema-shape check ہوا، مکمل TypeScript build نہیں۔
+
+**Structural status:** VERIFIED-STRUCTURE.  
+**Textual status:** PARTIAL; digital textual comparison started; print-level collation remains open.  
+**Fiqh status:** NEEDS-SCHOLAR.  
+**Hadith status:** source wording corrected; grading and takhrij of the ten-dirham evidence still require specialist review.  
+**Publication status:** draft only; database publication remains pending.
+
+**Digital comparison sources:**
+- مختصر القدوری، کتاب النکاح، ص ١٤٧: https://books.islam-db.com/book/%D9%85%D8%AE%D8%AA%D8%B5%D8%B1_%D8%A7%D9%84%D9%82%D8%AF%D9%88%D8%B1%D9%8A/147
+- Alternate full-text witness for the post-contract increase wording: https://scribetools.com/ar/library/fiqh/%D8%A7%D9%84%D9%82%D8%AF%D9%88%D8%B1%D9%8A-%D8%A8%D9%83%D8%AF%D8%A7%D8%B4/%D8%A7%D9%84%D9%82%D8%AF%D9%88%D8%B1%D9%8A-%D8%A8%D9%83%D8%AF%D8%A7%D8%B4-41c0427c/text/0012
+- الہدایہ، باب المہر: https://rosettalibrary.com/ar/read/al-hidayah/ar/7
+- حدیث «لا مهر أقل من عشرة» کے طرق کے مختلف احکام: https://dorar.net/h/EDJipLAw/osoul · https://dorar.net/h/HKjh6V5s/osoul · https://dorar.net/h/KE5deGGi/osoul
+- شغار: صحیح مسلم ١٤١٥ اور صحیح بخاری ٥١١٢ کا تقابل: https://dorar.net/hadith/sharh/5074
+- خلوۂ صحیحہ اور مجبوب کے اختلاف کی شرح: https://taqrib.ir/ar/library/print/2213/481
+
 ## مکمل ہونے کا معیار
 
 کسی باب کو **علمی audit مکمل** تب تک نہیں کہا جائے گا جب تک:
