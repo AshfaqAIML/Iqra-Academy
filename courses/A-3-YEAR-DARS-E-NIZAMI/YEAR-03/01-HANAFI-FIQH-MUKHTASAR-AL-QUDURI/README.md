@@ -8,7 +8,7 @@
 | مقررہ متن / بنیاد | مختصر القدوری — منتخب ابوابِ بیوع و نکاح |
 | سالانہ وقت | 110 گھنٹے |
 | نوعیت | مقررہ متن پر مبنی تدریسی مضمون |
-| حالت | ۴۷ اسباق کے مسودے اور ساختی/schema audit مکمل؛ باب ۱ اور باب ۲ کے ابتدائی ماخذی و شرحی audits درج؛ باب ۳ کا ابتدائی scan-based ماخذی و شرحی audit بھی درج؛ ابواب ۴–۱۰ کی تحقیق، تخصصی نظرِ ثانی اور database publication باقی |
+| حالت | ۴۷ typed اسباق کی ساختی بنیاد؛ باب ۱–۳ کے ماخذی audits درج؛ باب ۱ اور ۲ کے پانچ/تین اردو درسی اسباق اور باب ۳ کے پانچ اردو درسی اسباق کو مفصل تطبیق اور جواب شدہ مشقوں کے ساتھ وسعت دی گئی؛ باب ۳ میں ۵۰ مشقیں اور انگریزی جامع خلاصہ شامل؛ ابواب ۴–۱۰ کی actual-content expansion، تخصصی نظرِ ثانی اور database publication باقی |
 
 ## تعارف اور مقصد
 
@@ -70,7 +70,7 @@
 - حیثیت: source manuscript تیار؛ اختلافِ نسخ پر اہلِ تخصص کی تحقیق اور database publication باقی۔
 - **باب ۳ — پانچ اسباق:** [مکمل اردو مسودہ](./CHAPTER-03-SALE-APPURTENANCES-FRUIT-AND-DELIVERY-LESSONS.md)۔
 - Typed lesson source: [`website/prisma/content/year03-mukhtasar-quduri-lessons-ch3.ts`](../../../../website/prisma/content/year03-mukhtasar-quduri-lessons-ch3.ts)۔
-- حیثیت: source manuscript تیار؛ scholarly review اور database production باقی۔
+- حیثیت: پانچوں اسباق میں مزید فقہی تطبیق اور حل شدہ صورتیں شامل؛ ٥٠ جواب شدہ مشقیں typed source سے ہم آہنگ؛ باب کا جامع خلاصہ انگریزی میں۔ scan-based print verification برقرار؛ مکمل تخصصی review، حدیثی تخریج، دوسری edition سے collation اور database publication باقی۔ [مرکزی علمی رجسٹر](./AUDIT-2026-12-22-SCHOLARLY-AND-SOURCE-REGISTER.md)۔
 - **باب ۲ — پانچ اسباق:** [مکمل اردو مسودہ](./CHAPTER-02-SALE-PRICE-SUBJECT-MAALUMIYAT-LESSONS.md)۔
 - Typed lesson source: [`website/prisma/content/year03-mukhtasar-quduri-lessons-ch2.ts`](../../../../website/prisma/content/year03-mukhtasar-quduri-lessons-ch2.ts)۔
 - حیثیت: پانچوں اسباق کو مفصل اردو شرح، اضافی فقہی توضیحات، عملی مثالوں اور ٥٠ جواب شدہ مشقوں کے ساتھ وسعت دی گئی؛ باب کا جامع خلاصہ انگریزی میں۔ الجوهرة النيرة سے مؤجل ثمن، رائج نقد، ربوی مجازفہ، مستحکم ظرف، اختلافِ قفیز اور کمی/زیادتی کی تین الگ صورتیں واضح کی گئیں۔ searchable PDF کے مطبوعہ page markers ص ١٤٧–١٤٨ موجود ہیں مگر اصل page images، مکمل edition collation، specialist review اور database production باقی۔ [مرکزی علمی رجسٹر](./AUDIT-2026-12-22-SCHOLARLY-AND-SOURCE-REGISTER.md)۔
