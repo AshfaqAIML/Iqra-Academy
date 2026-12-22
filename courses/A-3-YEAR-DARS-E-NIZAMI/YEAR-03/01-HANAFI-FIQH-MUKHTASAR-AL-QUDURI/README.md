@@ -8,7 +8,7 @@
 | مقررہ متن / بنیاد | مختصر القدوری — منتخب ابوابِ بیوع و نکاح |
 | سالانہ وقت | 110 گھنٹے |
 | نوعیت | مقررہ متن پر مبنی تدریسی مضمون |
-| حالت | ۴۷ اسباق کے مسودے اور ساختی/schema audit مکمل؛ باب ۱ کا ابتدائی ماخذی و شرحی correction درج؛ مکمل تخصصی نظرِ ثانی اور database publication باقی |
+| حالت | ۴۷ اسباق کے مسودے اور ساختی/schema audit مکمل؛ باب ۱ اور باب ۲ کے ابتدائی ماخذی و شرحی audits درج؛ ابواب ۳–۱۰ کی تحقیق، تخصصی نظرِ ثانی اور database publication باقی |
 
 ## تعارف اور مقصد
 
@@ -35,6 +35,10 @@
 ## ابتدائی علمی و ماخذی audit — باب ۱ (۲۲ دسمبر ۲۰۲۶)
 
 باب ۱ کے تین بنیادی عربی اقتباسات اسلام آرکائیو کی مطبوعہ موافق ترقیم والی ڈیجیٹل نقل، ص ٧٨، اور Rosetta Library کے متن سے مقابل کیے گئے۔ فتح القدير (٦:٢٤٩–٢٥٢) اور بدائع الصنائع (٥:١٣٣) کی روشنی میں «بلفظ الماضي» کو واحد جائز صیغہ قرار دینے اور قبول/تعاطی کو خلط کرنے والی تعبیرات درست کی گئیں۔ خیارِ عیب اور خیارِ رؤیت کے ذکر کو تمام خیارات کی جامع فہرست نہیں کہا گیا؛ خیارِ شرط کا مستقل باب بھی درج کیا گیا۔ یہ جزوی ماخذی audit ہے، مکمل تخصصی حنفی توثیق نہیں؛ تفصیل [مرکزی علمی و حوالہ جاتی رجسٹر](./AUDIT-2026-12-22-SCHOLARLY-AND-SOURCE-REGISTER.md) میں ہے۔
+
+## ابتدائی علمی و ماخذی audit — باب ۲ (۲۲ دسمبر ۲۰۲۶)
+
+باب ۲ کے نو بنیادی عربی اقتباسات IslamBook/Rosetta اور ایک searchable PDF edition سے مقابل کیے گئے؛ PDF extracted text میں مطبوعہ ص ١٤٧–١٤٨ کے markers موجود ہیں۔ الجوهرة النيرة سے مطلق ثمن اور ثمن کے اطلاق، مؤجل ثمن، مجازفہ کی ربوی قید، مستحکم برتن/پتھر اور اختلافِ قفیز کی وضاحت شامل کی گئی۔ التصحيح والترجيح کے حاشیے کی ترجیح اور نسخہ جاتی نقلِ فتویٰ دونوں درج کی گئیں۔ اصل page images کا بصری معائنہ اور specialist review باقی ہے؛ تفصیل [مرکزی علمی و حوالہ جاتی رجسٹر](./AUDIT-2026-12-22-SCHOLARLY-AND-SOURCE-REGISTER.md) میں ہے۔
 
 ## تیار شدہ درسی مسودے
 - **باب ۱۰ — پانچ اسباق:** [مکمل اردو مسودہ](./CHAPTER-10-NIKAH-SELECTED-ISSUES-REVISION-LESSONS.md)۔
@@ -65,7 +69,7 @@
 - حیثیت: source manuscript تیار؛ scholarly review اور database production باقی۔
 - **باب ۲ — پانچ اسباق:** [مکمل اردو مسودہ](./CHAPTER-02-SALE-PRICE-SUBJECT-MAALUMIYAT-LESSONS.md)۔
 - Typed lesson source: [`website/prisma/content/year03-mukhtasar-quduri-lessons-ch2.ts`](../../../../website/prisma/content/year03-mukhtasar-quduri-lessons-ch2.ts)۔
-- حیثیت: source manuscript تیار؛ scholarly review، printed-edition verification اور database production باقی۔
+- حیثیت: نو اقتباسات اور اردو ترجموں کی ابتدائی جانچ، searchable PDF کے مطبوعہ page markers ص ١٤٧–١٤٨، اور اہم حنفی شرحی corrections درج؛ اصل page images، مکمل edition collation، specialist review اور database production باقی۔
 
 - **باب ۱ — تین اسباق:** [مکمل اردو مسودہ](./CHAPTER-01-SALE-CONTRACT-IJAB-QABUL-LESSONS.md)۔
 - Typed lesson source: [`website/prisma/content/year03-mukhtasar-quduri-lessons-ch1.ts`](../../../../website/prisma/content/year03-mukhtasar-quduri-lessons-ch1.ts)۔
