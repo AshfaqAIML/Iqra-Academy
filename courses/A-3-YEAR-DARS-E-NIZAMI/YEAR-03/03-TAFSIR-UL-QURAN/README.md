@@ -8,7 +8,7 @@
 | مقررہ متن / بنیاد | تفسیر جلالین — منتخب سورتیں؛ کنز الایمان — ترجمۂ قرآن |
 | سالانہ وقت | 80 گھنٹے |
 | نوعیت | مقررہ متن پر مبنی تدریسی مضمون |
-| حالت | باب 01–04 کے بیس اردو اسباق، 200 جواب شدہ مشقیں اور English summaries تیار؛ باب 03 اور 04 کے سورت مجموعے عارضی ہیں اور ان کی نصابی منظوری، مطبوعہ نسخے، scholarly review اور platform integration باقی |
+| حالت | باب 01–05 کے پچیس اردو اسباق، 250 جواب شدہ مشقیں اور English summaries تیار؛ باب 03–05 کے سورت مجموعے عارضی ہیں اور ان کی نصابی منظوری، مطبوعہ نسخے، scholarly review اور platform integration باقی |
 
 ## تعارف اور مقصد
 
@@ -34,7 +34,7 @@
 | 02 | سورۂ فاتحہ: مرکزی مضامین اور تفسیری مطالعہ | [پانچ اردو اسباق](./CHAPTER-02-SURAH-AL-FATIHA-LESSONS.md) · [باب کا خاکہ](./CHAPTER-02-SURAH-AL-FATIHA.md) · [English summary](./CHAPTER-02-ENGLISH-SUMMARY.md) · Typed source: `website/prisma/content/year03-tafsir-lessons-ch2.ts` |
 | 03 | منتخب سورتوں کا مجموعہ اوّل — پانچ مختصر سورتیں (عارضی انتخاب) | [پانچ اردو اسباق](./CHAPTER-03-SELECTED-SURAHS-SET-ONE-LESSONS.md) · [باب کا خاکہ](./CHAPTER-03-SELECTED-SURAHS-SET-ONE.md) · [English summary](./CHAPTER-03-ENGLISH-SUMMARY.md) · Typed source: `website/prisma/content/year03-tafsir-lessons-ch3.ts` |
 | 04 | منتخب سورتوں کا مجموعہ دوم — اخلاق اور آخرت کا محاسبہ (عارضی انتخاب) | [پانچ اردو اسباق](./CHAPTER-04-SELECTED-SURAHS-SET-TWO-LESSONS.md) · [باب کا خاکہ](./CHAPTER-04-SELECTED-SURAHS-SET-TWO.md) · [English summary](./CHAPTER-04-ENGLISH-SUMMARY.md) · Typed source: `website/prisma/content/year03-tafsir-lessons-ch4.ts` |
-| 05 | منتخب سورتوں کا مجموعہ سوم — سورتوں کی منظوری کے بعد | [باب کا خاکہ](./CHAPTER-05-SELECTED-SURAHS-SET-THREE.md) |
+| 05 | منتخب سورتوں کا مجموعہ سوم — نعمت، عبادت اور معاشرت (عارضی انتخاب) | [پانچ اردو اسباق](./CHAPTER-05-SELECTED-SURAHS-SET-THREE-LESSONS.md) · [باب کا خاکہ](./CHAPTER-05-SELECTED-SURAHS-SET-THREE.md) · [English summary](./CHAPTER-05-ENGLISH-SUMMARY.md) · Typed source: `website/prisma/content/year03-tafsir-lessons-ch5.ts` |
 | 06 | قرآنی الفاظ، سیاق اور موضوعاتی مطالعہ | [باب کا خاکہ](./CHAPTER-06-QURANIC-VOCABULARY-CONTEXT-THEMES.md) |
 | 07 | تفسیر جلالین اور کنز الایمان کا تقابلی مطالعہ | [باب کا خاکہ](./CHAPTER-07-JALALAYN-KANZUL-IMAN-COMPARATIVE-STUDY.md) |
 | 08 | منتخب سورتوں کا جامع مراجعہ اور تفسیری مطالعہ | [باب کا خاکہ](./CHAPTER-08-SELECTED-SURAHS-COMPREHENSIVE-REVISION.md) |
@@ -60,6 +60,12 @@
 - **باب 04 — منتخب سورتوں کا مجموعہ دوم:** [پانچ اردو اسباق](./CHAPTER-04-SELECTED-SURAHS-SET-TWO-LESSONS.md)؛ سورۃ الہمزہ، التکاثر، العادیات، القارعہ اور الزلزال؛ 47 آیات کے حوالہ وار passages؛ 50 جواب شدہ مشقیں؛ [English summary](./CHAPTER-04-ENGLISH-SUMMARY.md)؛ typed source `website/prisma/content/year03-tafsir-lessons-ch4.ts`۔
 - یہ پانچ سورتیں ابھی **عارضی تدریسی انتخاب** ہیں؛ استاد/علمی مجلس کی منظوری باقی ہے۔
 - منتخب مصحف سے عربی متن کی collation، کنز الایمان اور جلالین کے مطبوعہ editions کی تعیین، متعلقہ روایات کی تخریج، scholarly review اور platform/database integration باقی ہیں۔
+
+## تحریری پیش رفت — باب 05
+
+- **باب 05 — منتخب سورتوں کا مجموعہ سوم:** [پانچ اردو اسباق](./CHAPTER-05-SELECTED-SURAHS-SET-THREE-LESSONS.md)؛ سورۃ الفیل، قریش، الماعون، الکافرون اور المسد؛ 27 آیات کے حوالہ وار passages؛ 50 جواب شدہ مشقیں؛ [English summary](./CHAPTER-05-ENGLISH-SUMMARY.md)؛ typed source `website/prisma/content/year03-tafsir-lessons-ch5.ts`۔
+- یہ پانچ سورتیں **عارضی تدریسی انتخاب** ہیں؛ استاد/علمی مجلس کی منظوری باقی ہے۔
+- منتخب مصحف سے حرف بہ حرف collation، کنز الایمان اور جلالین کے مطبوعہ editions، متعلقہ تاریخی/حدیثی روایات کی تخریج، scholarly review اور platform integration باقی ہیں۔
 
 ## تدریسی و امتحانی طریقہ
 
