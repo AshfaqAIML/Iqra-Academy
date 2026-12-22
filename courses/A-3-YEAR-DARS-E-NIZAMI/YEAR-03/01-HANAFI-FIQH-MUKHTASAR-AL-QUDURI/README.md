@@ -8,7 +8,7 @@
 | مقررہ متن / بنیاد | مختصر القدوری — منتخب ابوابِ بیوع و نکاح |
 | سالانہ وقت | 110 گھنٹے |
 | نوعیت | مقررہ متن پر مبنی تدریسی مضمون |
-| حالت | ۴۷ typed اسباق کی ساختی بنیاد؛ باب ۱–۳ کے ماخذی audits درج؛ باب ۱ اور ۲ کے پانچ/تین اردو درسی اسباق اور باب ۳ کے پانچ اردو درسی اسباق کو مفصل تطبیق اور جواب شدہ مشقوں کے ساتھ وسعت دی گئی؛ باب ۳ میں ۵۰ مشقیں اور انگریزی جامع خلاصہ شامل؛ ابواب ۴–۱۰ کی actual-content expansion، تخصصی نظرِ ثانی اور database publication باقی |
+| حالت | ۴۷ typed اسباق کی ساختی بنیاد؛ باب ۱–۳ کے ماخذی audits درج؛ باب ۱–۴ کے اردو درسی مواد کو تدریسی توسیع دی گئی؛ باب ۳ اور باب ۴ میں ٥٠، ٥٠ جواب شدہ مشقیں اور انگریزی جامع خلاصے شامل؛ باب ۴ کے مطبوعہ صفحات ٨٠–٨٢ کے scans دیکھے گئے اور ص ٨٢ کا اختلافِ قرأت درج؛ اختلافِ نسخ کی حتمی ترجیح، تخصصی نظرِ ثانی اور database publication باقی |
 
 ## تعارف اور مقصد
 
@@ -65,9 +65,9 @@
 - **باب ۵ — پانچ اسباق:** [مکمل اردو مسودہ](./CHAPTER-05-FASID-BATIL-AND-PROHIBITED-SALES-LESSONS.md)۔
 - Typed lesson source: [`website/prisma/content/year03-mukhtasar-quduri-lessons-ch5.ts`](../../../../website/prisma/content/year03-mukhtasar-quduri-lessons-ch5.ts)۔
 - حیثیت: source manuscript تیار؛ scholarly review اور database publication باقی۔
-- **باب ۴ — پانچ اسباق:** [مکمل اردو مسودہ](./CHAPTER-04-KHIYAR-DEFECT-RESCISSION-LESSONS.md)۔
+- **باب ۴ — پانچ اسباق، ٥٠ جواب شدہ مشقیں:** [مفصل اردو درسی مواد](./CHAPTER-04-KHIYAR-DEFECT-RESCISSION-LESSONS.md) · [باب کا خاکہ](./CHAPTER-04-KHIYAR-DEFECT-RESCISSION.md)۔
 - Typed lesson source: [`website/prisma/content/year03-mukhtasar-quduri-lessons-ch4.ts`](../../../../website/prisma/content/year03-mukhtasar-quduri-lessons-ch4.ts)۔
-- حیثیت: source manuscript تیار؛ اختلافِ نسخ پر اہلِ تخصص کی تحقیق اور database publication باقی۔
+- حیثیت: ہر سبق میں فقہی تطبیق، حل شدہ صورتیں اور ١٠ مشقیں؛ باب کا جامع خلاصہ انگریزی میں۔ مطبوعہ ص ٨٠–٨٢ کے scans کا معائنہ؛ ص ٨٢ میں «فله/فليس له» اختلاف برقرار اور حتمی ترجیح pending۔ [مرکزی علمی رجسٹر](./AUDIT-2026-12-22-SCHOLARLY-AND-SOURCE-REGISTER.md)۔
 - **باب ۳ — پانچ اسباق:** [مکمل اردو مسودہ](./CHAPTER-03-SALE-APPURTENANCES-FRUIT-AND-DELIVERY-LESSONS.md)۔
 - Typed lesson source: [`website/prisma/content/year03-mukhtasar-quduri-lessons-ch3.ts`](../../../../website/prisma/content/year03-mukhtasar-quduri-lessons-ch3.ts)۔
 - حیثیت: پانچوں اسباق میں مزید فقہی تطبیق اور حل شدہ صورتیں شامل؛ ٥٠ جواب شدہ مشقیں typed source سے ہم آہنگ؛ باب کا جامع خلاصہ انگریزی میں۔ scan-based print verification برقرار؛ مکمل تخصصی review، حدیثی تخریج، دوسری edition سے collation اور database publication باقی۔ [مرکزی علمی رجسٹر](./AUDIT-2026-12-22-SCHOLARLY-AND-SOURCE-REGISTER.md)۔
