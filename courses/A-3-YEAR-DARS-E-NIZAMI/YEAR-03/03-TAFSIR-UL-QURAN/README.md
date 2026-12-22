@@ -8,7 +8,7 @@
 | مقررہ متن / بنیاد | تفسیر جلالین — منتخب سورتیں؛ کنز الایمان — ترجمۂ قرآن |
 | سالانہ وقت | 80 گھنٹے |
 | نوعیت | مقررہ متن پر مبنی تدریسی مضمون |
-| حالت | باب 01 کے پانچ اردو اسباق، 50 جواب شدہ مشقیں اور English summary تیار؛ ابواب 02–08 کے خاکے موجود؛ منتخب سورتوں کی حتمی فہرست، مطبوعہ نسخے، scholarly review اور platform integration باقی |
+| حالت | باب 01–02 کے دس اردو اسباق، 100 جواب شدہ مشقیں اور English summaries تیار؛ ابواب 03–08 کے خاکے موجود؛ منتخب سورتوں کی حتمی فہرست، مطبوعہ نسخے، scholarly review اور platform integration باقی |
 
 ## تعارف اور مقصد
 
@@ -31,7 +31,7 @@
 | باب | عنوان | خاکہ |
 |---|---|---|
 | 01 | مطالعۂ تفسیر کا تعارف اور نصوص کی امانت | [پانچ اردو اسباق](./CHAPTER-01-TAFSIR-METHODOLOGY-SOURCE-INTEGRITY-LESSONS.md) · [باب کا خاکہ](./CHAPTER-01-TAFSIR-METHODOLOGY-SOURCE-INTEGRITY.md) · [English summary](./CHAPTER-01-ENGLISH-SUMMARY.md) · Typed source: `website/prisma/content/year03-tafsir-lessons-ch1.ts` |
-| 02 | سورۂ فاتحہ: مرکزی مضامین اور تفسیری مطالعہ | [باب کا خاکہ](./CHAPTER-02-SURAH-AL-FATIHA.md) |
+| 02 | سورۂ فاتحہ: مرکزی مضامین اور تفسیری مطالعہ | [پانچ اردو اسباق](./CHAPTER-02-SURAH-AL-FATIHA-LESSONS.md) · [باب کا خاکہ](./CHAPTER-02-SURAH-AL-FATIHA.md) · [English summary](./CHAPTER-02-ENGLISH-SUMMARY.md) · Typed source: `website/prisma/content/year03-tafsir-lessons-ch2.ts` |
 | 03 | منتخب سورتوں کا مجموعہ اوّل — سورتوں کی منظوری کے بعد | [باب کا خاکہ](./CHAPTER-03-SELECTED-SURAHS-SET-ONE.md) |
 | 04 | منتخب سورتوں کا مجموعہ دوم — سورتوں کی منظوری کے بعد | [باب کا خاکہ](./CHAPTER-04-SELECTED-SURAHS-SET-TWO.md) |
 | 05 | منتخب سورتوں کا مجموعہ سوم — سورتوں کی منظوری کے بعد | [باب کا خاکہ](./CHAPTER-05-SELECTED-SURAHS-SET-THREE.md) |
@@ -39,10 +39,15 @@
 | 07 | تفسیر جلالین اور کنز الایمان کا تقابلی مطالعہ | [باب کا خاکہ](./CHAPTER-07-JALALAYN-KANZUL-IMAN-COMPARATIVE-STUDY.md) |
 | 08 | منتخب سورتوں کا جامع مراجعہ اور تفسیری مطالعہ | [باب کا خاکہ](./CHAPTER-08-SELECTED-SURAHS-COMPREHENSIVE-REVISION.md) |
 
-## تحریری پیش رفت — باب 01
+## تحریری پیش رفت — ابواب 01–02
 
 - **باب 01 — مطالعۂ تفسیر کا تعارف اور نصوص کی امانت:** [پانچ اردو اسباق](./CHAPTER-01-TAFSIR-METHODOLOGY-SOURCE-INTEGRITY-LESSONS.md)؛ 50 جواب شدہ مشقیں؛ [English summary](./CHAPTER-01-ENGLISH-SUMMARY.md)؛ typed source `website/prisma/content/year03-tafsir-lessons-ch1.ts`۔
 - باب 01 کے قرآنی اقتباسات سورت/آیت حوالوں کے ساتھ ہیں؛ مطبوعہ مصحف سے حرف بہ حرف collation، منتخب مطبوعہ تفسیر و ترجمہ کے ایڈیشن کی منظوری، scholarly review اور platform/database publication باقی ہیں۔
+
+## تحریری پیش رفت — باب 02
+
+- **باب 02 — سورۂ فاتحہ: مرکزی مضامین اور تفسیری مطالعہ:** [پانچ اردو اسباق](./CHAPTER-02-SURAH-AL-FATIHA-LESSONS.md)؛ 50 جواب شدہ مشقیں؛ [English summary](./CHAPTER-02-ENGLISH-SUMMARY.md)؛ typed source `website/prisma/content/year03-tafsir-lessons-ch2.ts`۔
+- ساتوں آیات کے مطبوعہ مصحف سے حرف بہ حرف collation، کنز الایمان اور الجلالین کے منتخب editions کی تعیین، حدیثی تخریج، scholarly review اور platform/database publication باقی ہیں۔
 
 ## تدریسی و امتحانی طریقہ
 
