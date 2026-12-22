@@ -8,7 +8,7 @@
 | مقررہ متن / بنیاد | تفسیر جلالین — منتخب سورتیں؛ کنز الایمان — ترجمۂ قرآن |
 | سالانہ وقت | 80 گھنٹے |
 | نوعیت | مقررہ متن پر مبنی تدریسی مضمون |
-| حالت | باب 01–06 کے تیس اردو اسباق، 300 جواب شدہ مشقیں اور English summaries تیار؛ باب 03–05 کے سورت مجموعے عارضی ہیں؛ مطبوعہ نسخے، scholarly review اور platform integration باقی |
+| حالت | باب 01–07 کے پینتیس اردو اسباق، 350 جواب شدہ مشقیں اور سات English summaries تیار؛ باب 03–05 کے سورت مجموعے عارضی ہیں؛ مطبوعہ نسخے، scholarly review اور platform integration باقی |
 
 ## تعارف اور مقصد
 
@@ -36,7 +36,7 @@
 | 04 | منتخب سورتوں کا مجموعہ دوم — اخلاق اور آخرت کا محاسبہ (عارضی انتخاب) | [پانچ اردو اسباق](./CHAPTER-04-SELECTED-SURAHS-SET-TWO-LESSONS.md) · [باب کا خاکہ](./CHAPTER-04-SELECTED-SURAHS-SET-TWO.md) · [English summary](./CHAPTER-04-ENGLISH-SUMMARY.md) · Typed source: `website/prisma/content/year03-tafsir-lessons-ch4.ts` |
 | 05 | منتخب سورتوں کا مجموعہ سوم — نعمت، عبادت اور معاشرت (عارضی انتخاب) | [پانچ اردو اسباق](./CHAPTER-05-SELECTED-SURAHS-SET-THREE-LESSONS.md) · [باب کا خاکہ](./CHAPTER-05-SELECTED-SURAHS-SET-THREE.md) · [English summary](./CHAPTER-05-ENGLISH-SUMMARY.md) · Typed source: `website/prisma/content/year03-tafsir-lessons-ch5.ts` |
 | 06 | قرآنی مفردات، سیاق اور موضوعاتی مطالعہ | [پانچ اردو اسباق](./CHAPTER-06-QURANIC-VOCABULARY-CONTEXT-THEMES-LESSONS.md) · [باب کا خاکہ](./CHAPTER-06-QURANIC-VOCABULARY-CONTEXT-THEMES.md) · [English summary](./CHAPTER-06-ENGLISH-SUMMARY.md) · Typed source: `website/prisma/content/year03-tafsir-lessons-ch6.ts` |
-| 07 | تفسیر جلالین اور کنز الایمان کا تقابلی مطالعہ | [باب کا خاکہ](./CHAPTER-07-JALALAYN-KANZUL-IMAN-COMPARATIVE-STUDY.md) |
+| 07 | تفسیر جلالین اور کنز الایمان کا تقابلی مطالعہ | [پانچ اردو اسباق](./CHAPTER-07-JALALAYN-KANZUL-IMAN-COMPARATIVE-STUDY-LESSONS.md) · [باب کا خاکہ](./CHAPTER-07-JALALAYN-KANZUL-IMAN-COMPARATIVE-STUDY.md) · [English summary](./CHAPTER-07-ENGLISH-SUMMARY.md) · Typed source: `website/prisma/content/year03-tafsir-lessons-ch7.ts` |
 | 08 | منتخب سورتوں کا جامع مراجعہ اور تفسیری مطالعہ | [باب کا خاکہ](./CHAPTER-08-SELECTED-SURAHS-COMPREHENSIVE-REVISION.md) |
 
 ## تحریری پیش رفت — ابواب 01–02
@@ -71,6 +71,13 @@
 
 - **باب 06 — قرآنی مفردات، سیاق اور موضوعاتی مطالعہ:** [پانچ اردو اسباق](./CHAPTER-06-QURANIC-VOCABULARY-CONTEXT-THEMES-LESSONS.md)؛ قرآنی مادہ و صرف، سباق و لحاق، مناسبتِ آیات، مکی/مدنی و اسبابِ نزول، اور ترجمہ و تفسیر کی نسبت؛ 50 جواب شدہ مشقیں؛ [English summary](./CHAPTER-06-ENGLISH-SUMMARY.md)؛ typed source `website/prisma/content/year03-tafsir-lessons-ch6.ts`۔
 - قرآنی متن کی منتخب مصحف سے collation، لغات و تفاسیر کے مطبوعہ editions، مکی/مدنی و اسبابِ نزول کی ماخذی جانچ، scholarly review اور platform integration باقی ہیں۔
+
+
+## تحریری پیش رفت — باب 07
+
+- **باب 07 — تفسیر جلالین اور کنز الایمان کا تقابلی مطالعہ:** [پانچ اردو اسباق](./CHAPTER-07-JALALAYN-KANZUL-IMAN-COMPARATIVE-STUDY-LESSONS.md)؛ 50 جواب شدہ مشقیں؛ [English summary](./CHAPTER-07-ENGLISH-SUMMARY.md)؛ typed source `website/prisma/content/year03-tafsir-lessons-ch7.ts`۔
+- اس باب میں جلالین کے دونوں مصنفین، کنز الایمان کے مترجم، خزائن العرفان کے الگ شارح، مختصر تفسیر کے منہج، ترجمے کے اسلوب، تقابلی worksheet اور اختلاف کی حدود کا مطالعہ شامل ہے۔
+- جلالین و کنز الایمان کی متعین مطبوعہ editions، لفظی اقتباسات کی page-level collation، قرآنی متن کی مصحف سے تصدیق، scholarly review اور platform integration باقی ہیں۔
 
 ## تدریسی و امتحانی طریقہ
 
