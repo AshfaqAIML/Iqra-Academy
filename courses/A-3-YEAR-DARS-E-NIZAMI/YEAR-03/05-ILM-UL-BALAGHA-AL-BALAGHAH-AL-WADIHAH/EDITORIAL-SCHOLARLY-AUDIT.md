@@ -1,0 +1,154 @@
+# Year 03 Ilm al-Balagha — Editorial and Scholarly Audit
+
+> Repository: \`AshfaqAIML/Iqra-Academy\`  
+> Branch: \`main\`  
+> Subject: \`05-ILM-UL-BALAGHA-AL-BALAGHAH-AL-WADIHAH\`  
+> Audit type: repository, syllabus-alignment, editorial-structure and source-traceability review  
+> Status: **All nine chapter drafts structurally present; scholarly publication approval remains pending.**
+
+## Executive finding
+
+The nine-chapter draft set is present in the repository, the subject README links to all nine manuscripts, and the core chapter sequence corresponds to the selected-topic sequence in *البلاغة الواضحة*: introduction to eloquence; البيان; المعاني; then the verbal and معنوی embellishments of البديع.
+
+The audit found no remaining template placeholders of the forms checked (\`${x}\`, \`[TODO]\`, \`TODO\`, \`PLACEHOLDER\`) in the nine chapter files. Every chapter has a source/reference section. The current manuscripts provide substantial learner-facing material, including **231 answered review questions, 177 solved applications and 124 additional independent exercises** across the nine chapters.
+
+This is a **structural and editorial audit**, not a specialist certification. It does not establish that every Arabic example, diacritic, Qur'anic interpretation, Hadith wording or classification has been checked against one approved printed edition. The selected printed edition has not yet been recorded. The available online *البلاغة الواضحة* catalogue explicitly labels its digital copy as uncorrected; it is useful for confirming the contents sequence, but not sufficient as the final copy-text for line-by-line scholarly approval.
+
+## Chapter inventory and learning-material counts
+
+| Chapter | Subject | Characters | Lines | Answered questions | Solved exercises | Additional exercises |
+|---|---|---:|---:|---:|---:|---:|
+| 01 | فصاحت، بلاغت، اسلوب اور علمِ بیان کا تعارف | 28,581 | 545 | 15 | 10 | 0 |
+| 02 | تشبیہ: ارکان، اقسام اور اغراض | 39,425 | 965 | 20 | 12 | 12 |
+| 03 | حقیقت، مجاز اور استعارات | 47,200 | 1,118 | 20 | 12 | 12 |
+| 04 | مجازِ مرسل، مجازِ عقلی اور کنایہ | 51,839 | 1,397 | 25 | 23 | 15 |
+| 05 | علمِ معانی: خبر، اغراض اور مقتضائے حال | 50,681 | 1,335 | 25 | 20 | 15 |
+| 06 | انشاء طلبی: امر، نہی، استفہام، تمنی اور ندا | 69,323 | 2,124 | 30 | 25 | 15 |
+| 07 | قصر، فصل و وصل اور ایجاز و اطناب | 59,716 | 1,574 | 30 | 25 | 15 |
+| 08 | علمِ بدیع: محسناتِ لفظیہ | 48,201 | 1,201 | 32 | 25 | 15 |
+| 09 | علمِ بدیع: محسناتِ معنویہ اور جامع تطبیق | 59,732 | 1,442 | 34 | 25 | 25 |
+| **Total** | **Nine chapters** | **454,698** | **11,701** | **231** | **177** | **124** |
+
+*Counts were obtained from the current GitHub read-back. Chapter 01 uses a different exercise-heading format and has ten solved applications but no separately numbered independent-practice section. The later chapters use more explicit exercise-section headings.*
+
+## Syllabus-alignment review
+
+The visible contents list of *البلاغة الواضحة* places the relevant core topics in this order:
+
+- **Foundations and علم البيان:** الفصاحة، البلاغة، الأسلوب; التشبيه; الحقيقة والمجاز; الاستعارة; المجاز المرسل والعقلي; الكناية.
+- **علم المعاني:** الخبر والإنشاء; الأمر، النهي، الاستفهام، التمني، النداء; القصر; الفصل والوصل; الإيجاز والإطناب والمساواة.
+- **علم البديع:** المحسنات اللفظية — الجناس، الاقتباس، السجع — followed by المحسنات المعنوية — التورية، الطباق، المقابلة، حسن التعليل، تأكيد المدح بما يشبه الذم وعكسه، أسلوب الحكيم.
+
+The repository's nine chapters cover that sequence. Some chapters combine adjacent textbook topics into one teaching unit, which is consistent with the subject's selected-topics design.
+
+### Core topics and supplementary enrichment
+
+The following should remain clearly labelled as supplementary enrichment rather than being described as a verbatim inventory of the selected *البلاغة الواضحة* contents:
+
+- Chapter 07: selected additional forms and explanatory classifications used to teach قصر، فصل و وصل and إيجاز، إطناب، مساواة.
+- Chapter 08: ازدواج، تصريع، ردّ العجز على الصدر and حسنِ تقسیم.
+- Chapter 09: مراعاۃ النظیر، لف و نشر، جمع، تفریق، تقسیم and تجاهل العارف.
+
+These additions are useful at this level, but the final lesson layout should distinguish the prescribed core material from comparative or extended material.
+
+## Audit checks completed
+
+| Check | Result | Detail |
+|---|---|---|
+| Nine chapter paths | Pass | All nine expected files fetched from \`main\`. |
+| Subject README | Pass | All nine chapter links present; Chapter 09 is marked as a completed draft. |
+| Placeholder scan | Pass | No checked placeholder tokens found in any chapter. |
+| Source sections | Pass | A bibliography/source section is present in every chapter. |
+| Learner questions | Pass | Counts recorded in the inventory above. |
+| Solved applications | Pass | Counts recorded in the inventory above. |
+| Independent practice | Pass with variance | Chapters 02–09 have numbered additional practice; Chapter 01 does not have a separate numbered independent section. |
+| Topic sequence | Pass | Core order matches the selected-topic sequence visible in the reference-book contents list. |
+| Arabic text and diacritics | Pending | No full specialist linguistic proofread was performed. |
+| Qur'anic and Hadith verification | Pending | Needs verse-by-verse and narration-by-narration approval against chosen reliable editions and tafsir/hadith references. |
+| Printed-edition page mapping | Pending | No definitive edition, publisher, year, ISBN or page mapping has been selected. |
+| Teaching-level moderation | Pending | A specialist should review scope, sequencing, terminology and assessment difficulty. |
+
+## Corrections and improvements made during the audit stage
+
+### Chapter 09 — توریہ
+
+The first draft explained four subtypes but several example passages were only schematic or lacked a complete, demonstrable classification. The manuscript has now been revised to give concrete examples for all four:
+
+- **مجردہ:** the Qur'anic phrase \`وَيَعْلَمُ مَا جَرَحْتُمْ بِالنَّهَارِ\` (الأنعام: 60), with the two senses of \`جَرَحْتُمْ\` explained.
+- **مرشّحہ:** \`عَنْ يَدٍ\` in التوبہ: 29, presented as a classical rhetorical analysis, with an explicit note that the brief balاغی treatment does not settle tafsir or fiqh.
+- **مبیّنہ:** the classical \`الْمُطَوَّق\` example, where the later phrase about cooing on branches clarifies the distant intended sense.
+- **مهيّأہ:** the classical double-use of \`سَاقِيَة\`, where the neighbouring expression \`بِنَهْرٍ\` prepares the water-channel sense.
+
+The text now distinguishes a classical rhetorical reading from a definitive exegetical ruling.
+
+### Chapter 07 — قصر، فصل و وصل اور ایجاز و اطناب
+
+The chapter's Qur'anic citation for the joined injunction about الدعوة and الاستقامة was corrected to the wording and reference in الشورى: 15. Several Arabic teaching examples were also made more idiomatic.
+
+### Chapter 08 — محسناتِ لفظیہ
+
+The earlier approximate illustration of سجعِ مرصّع was replaced with a classical example attributed in *جواهر البلاغة* to الحريري, allowing the learner to see matching inner word-pairs rather than only matching final words.
+
+## Editorial findings and required follow-up
+
+### Priority 1 — Printed base edition and scholarly sign-off
+
+The exact base edition is still unresolved. Before describing these files as approved course text:
+
+1. Record the chosen edition's title page, author names, editor (if any), publisher, place, edition number, publication year and ISBN (where available).
+2. Compare each prescribed definition and each quoted Arabic passage with that edition.
+3. Record exact page references only after that comparison.
+4. Ask a qualified Arabic rhetoric teacher to review disputed taxonomies, Arabic parsing, vowel marks and the use of Qur'anic examples.
+5. Have Qur'anic interpretations checked against tafsir and Hadith quotations checked against the exact source wording and numbering.
+
+The digital catalogue copy of *البلاغة الواضحة* is marked **نسخة غير مصححة**. Do not use it as the final copy-text for proofing or silently treat its pagination as the pagination of the approved print edition.
+
+### Priority 2 — Normalize the teaching-manuscript format
+
+The content is usable, but the markup conventions vary:
+
+- Chapters 01–06 mostly use numbered question headings (\`### سوال 1\`) and a mixture of exercise headings.
+- Chapters 07–09 use bold question labels inside a consolidated Q&A section.
+- Chapter 01 has ten solved applications but no separately numbered independent-practice block.
+- Glossary and source-register headings vary slightly.
+
+A later normalization pass should standardize the chapter template without changing the substance: chapter objectives, lesson sections, original Arabic examples with Urdu translation, solved applications, answered review questions, independent practice, glossary, teacher notes and source register.
+
+### Priority 2 — Separate core syllabus from extended enrichment
+
+Keep the textbook's selected core topics visibly distinct from additional terms introduced for comparative understanding. This will make annual teaching time, examination scope and textbook mapping easier to control.
+
+### Priority 2 — Audit every attributed example
+
+Before publication, create a verse-and-example register with these fields:
+
+- Exact Arabic wording.
+- Surah and verse, Hadith collection and numbering, or literary author/work.
+- Whether the example is a direct quotation, a shortened excerpt or an Academy-created example.
+- The precise rhetorical feature claimed.
+- The surrounding context and any interpretive qualifications.
+- Verification status and reviewer.
+
+This is especially important when a single verse is used for more than one possible rhetorical analysis, or when a classical source's rhetorical interpretation is not itself a full tafsir.
+
+### Priority 3 — Bibliography and reference-link maintenance
+
+Keep one citation style across the nine chapters. Distinguish primary textbook, classical supplementary reference, modern teaching/reference material and scripture/hadith sources. Every web link should be checked at the time of final publication; the presence of a URL in a chapter does not by itself establish that the cited page supports every claim made there.
+
+## Recommended next workflow
+
+1. Obtain and record the selected printed *البلاغة الواضحة* edition.
+2. Build the common Arabic quotation and Qur'anic evidence register.
+3. Proofread chapters in syllabus order, correcting the text only where the source or specialist review supports a correction.
+4. Normalize question/exercise headings and distinguish prescribed content from enrichment.
+5. Obtain a documented specialist review and then prepare the final publication edition.
+
+## Audit conclusion
+
+**Repository completeness: PASS.** All nine chapter drafts are present and linked from the subject README.
+
+**Editorial readiness: PROVISIONAL.** The drafts contain substantial structured teaching material, but formatting should be normalized and sources should be registered consistently.
+
+**Scholarly publication approval: PENDING.** The selected printed edition, exact source mapping, complete Arabic proofreading, Qur'anic/Hadith review and specialist sign-off remain outstanding.
+
+Do not label the course as fully verified, academically approved or final-published until those outstanding checks have been completed and documented.
