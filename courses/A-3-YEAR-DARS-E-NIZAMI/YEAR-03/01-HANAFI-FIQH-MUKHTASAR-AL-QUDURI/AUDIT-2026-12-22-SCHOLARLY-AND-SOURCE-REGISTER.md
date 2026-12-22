@@ -176,17 +176,28 @@
 
 ### B10 — نکاح کے متفرق مسائل
 
-- **دائرۂ متن:** کتاب النکاح، مطبوعہ ص ١٤٧–١٥١
-- **ابتدائی ماخذی حالت:** مطبوعہ صفحات کے بصری معائنے کا دعویٰ درج
-- **ترجیح:** انتہائی بلند
-- **ابتدائی تحقیقی سوال:** عیوبِ نکاح میں اقوالِ ائمہ، فسخ و قضاء کے نتائج، اور تاریخی غلامی/ارتداد/دارالحرب کے مباحث کو غیر قابلِ اطلاق تاریخی سیاق میں واضح رکھنا۔
-- [ ] عربی اقتباسات کی مطبوعہ صفحہ وار collating
-- [ ] اکیڈمی ترجمے کی لفظ بہ لفظ جانچ
-- [ ] تمام فقہی دعووں کی source attribution
-- [ ] اختلافی اقوال اور مفتیٰ بہ نسبت کی تحقیق
-- [ ] قرآن/حدیث کے حوالوں کی تصدیق
-- [ ] scholar review اور correction log
-- [ ] typed source اور manuscript میں یکساں تصحیح
+- **دائرۂ متن:** کتاب النکاح، مطبوعہ دار الكتب العلمية، تحقیق و تعلیق کامل محمد محمد عویضہ، پہلی طباعت ١٤١٨ھ/١٩٩٧ء، ص ١٤٧–١٥١۔
+- **موجودہ پیکیج:** پانچ اسباق؛ typed lesson codes FIQH-QD-CH10-L01 تا L05؛ مسلسل order indexes ٤٣–٤٧۔
+- **مطبوعہ متن کا بصری جائزہ:** زیرِ حوالہ PDF کے مطبوعہ صفحات ١٤٧، ١٤٨، ١٤٩، ١٥٠ اور ١٥١ کے صفحات کے screenshots کا معائنہ کیا گیا؛ کتاب النکاح ص ١٥١ پر ختم ہوتی ہے اور اگلی مستقل کتاب کتاب الرضاع شروع ہوتی ہے۔
+- **ساختی تصدیق:** پانچ unique lessons، ١٥ learning objectives، ٤٠ مشقیں (ہر سبق میں ٨)، ٢٩ Arabic passage blocks اور ٢٩ فوراً متصل Urdu translations، ١٦ reference blocks؛ exercise types مشترک P12Block schema کے اندر ہیں؛ lesson order ٤٣–٤٧ درست ہے۔
+- **اہم نسخہ جاتی فرق:** مطبوعہ ص ١٥١ میں حقِ قسم کی عبارت «وإن كان لرجل امرأتان حرتان» ہے؛ ایک Unicode ڈیجیٹل نقل میں «وإذا كان للرجل امرأتان حرتان» ملتا ہے۔ manuscript اور typed source میں مطبوعہ قرأت اختیار کر کے دوسری قرأت کو variant کے طور پر درج کیا گیا۔
+- **حدیثی نسبت:** صحیح مسلم ١٤٠٦h کا مختصر متن «أن النبي صلى الله عليه وسلم نهى عن نكاح المتعة» ہے؛ ١٤٠٦d اسی باب کی ایک الگ، مفصل روایت ہے۔ دونوں کا حوالہ اب الگ کیا گیا۔ سنن ابی داؤد ٢١٣٣ زوجات کے درمیان حقِ قسم میں میلان کے بارے میں ہے اور سبق اوّل میں اسی نسبت سے استعمال ہوا۔
+- [x] پانچوں lesson codes، order indexes، title match اور ١٥ learning objectives۔
+- [x] ٤٠ question/answer entries، ٢٩ Arabic/Urdu adjacent pairs اور ١٦ references کی ساختی جانچ۔
+- [x] exercise schema؛ کوئی unsupported type، خالی passage/translation یا placeholder marker نہیں ملا۔
+- [x] مطبوعہ ص ١٥١ کے حقِ قسم اقتباس کو مطبوعہ قرأت کے مطابق manuscript اور typed source دونوں میں درست کیا؛ Unicode variant کو نوٹ کیا۔
+- [x] صحیح مسلم ١٤٠٦h اور ١٤٠٦d کو الگ حوالہ دیا؛ ١٤٠٦h کے عربی اقتباس کو Sunnah.com کے الفاظ سے ہم آہنگ کیا؛ ابو داؤد ٢١٣٣ کا عنوان/مضمون بھی جانچا۔
+- [ ] مطبوعہ صفحات کے تمام فقہی اقتباسات کی مکمل حرف بہ حرف collating اور ہر شرحی نسبت کا الگ evidence log۔
+- [ ] عیوبِ نکاح، عنین کی ایک سالہ مہلت، مجنون/خصی، نکاحِ فاسد کے آثار، مذہبی حیثیت، ہجرت/دارالحرب اور ردت سے متعلق تمام اختلافی مسائل کی مستند حنفی شروح سے تخصصی تحقیق۔
+- [ ] قرآن/حدیث کے باقی تمام حوالوں کی اصل کتاب، باب، الفاظ اور درجے کی حتمی جانچ۔
+- [ ] اہلِ تخصص حنفی عالم کا review اور correction log۔
+- [ ] TypeScript compiler، application build اور runtime/database integration tests؛ اس مرحلے میں data parsing اور schema-shape audit ہوا ہے، مکمل application build نہیں۔
+
+**Structural status:** VERIFIED-STRUCTURE.  
+**Printed-text status:** PARTIAL-VERIFIED; pages 147–151 visually inspected; one variant on printed p.151 recorded and print reading adopted. Full line-by-line collation remains open.  
+**Hadith status:** two Sahih Muslim 1406 reports are now distinctly identified; Sunan Abi Dawud 2133 verified for the qasm topic.  
+**Fiqh status:** NEEDS-SCHOLAR.  
+**Publication status:** draft only; database publication remains pending.
 
 
 
