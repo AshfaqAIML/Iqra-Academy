@@ -2173,7 +2173,7 @@ export const MUKHTASAR_QUDURI_CH09_LESSONS: P12LessonDef[] = [
         "type": "REFERENCE",
         "sectionKey": "REFERENCES",
         "data": {
-          "citationUr": "صحیح مسلم، کتاب النکاح، حدیث ١٤١٥: https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?bookId=2&mainId=15656"
+          "citationUr": "صحیح مسلم، کتاب النکاح، حدیث ١٤١٥ («لا شغار في الإسلام»)؛ صحیح البخاری، کتاب النکاح، حدیث ٥١١٢ (نہی اور تعریفِ شغار)؛ https://dorar.net/hadith/sharh/5074"
         }
       },
       {
