@@ -8,7 +8,7 @@
 | مقررہ متن / بنیاد | تفسیر جلالین — منتخب سورتیں؛ کنز الایمان — ترجمۂ قرآن |
 | سالانہ وقت | 80 گھنٹے |
 | نوعیت | مقررہ متن پر مبنی تدریسی مضمون |
-| حالت | باب 01–02 کے دس اردو اسباق، 100 جواب شدہ مشقیں اور English summaries تیار؛ ابواب 03–08 کے خاکے موجود؛ منتخب سورتوں کی حتمی فہرست، مطبوعہ نسخے، scholarly review اور platform integration باقی |
+| حالت | باب 01–03 کے پندرہ اردو اسباق، 150 جواب شدہ مشقیں اور English summaries تیار؛ باب 03 کا پانچ سورتوں پر مشتمل انتخاب عارضی ہے اور اس کی نصابی منظوری، مطبوعہ نسخے، scholarly review اور platform integration باقی |
 
 ## تعارف اور مقصد
 
@@ -32,7 +32,7 @@
 |---|---|---|
 | 01 | مطالعۂ تفسیر کا تعارف اور نصوص کی امانت | [پانچ اردو اسباق](./CHAPTER-01-TAFSIR-METHODOLOGY-SOURCE-INTEGRITY-LESSONS.md) · [باب کا خاکہ](./CHAPTER-01-TAFSIR-METHODOLOGY-SOURCE-INTEGRITY.md) · [English summary](./CHAPTER-01-ENGLISH-SUMMARY.md) · Typed source: `website/prisma/content/year03-tafsir-lessons-ch1.ts` |
 | 02 | سورۂ فاتحہ: مرکزی مضامین اور تفسیری مطالعہ | [پانچ اردو اسباق](./CHAPTER-02-SURAH-AL-FATIHA-LESSONS.md) · [باب کا خاکہ](./CHAPTER-02-SURAH-AL-FATIHA.md) · [English summary](./CHAPTER-02-ENGLISH-SUMMARY.md) · Typed source: `website/prisma/content/year03-tafsir-lessons-ch2.ts` |
-| 03 | منتخب سورتوں کا مجموعہ اوّل — سورتوں کی منظوری کے بعد | [باب کا خاکہ](./CHAPTER-03-SELECTED-SURAHS-SET-ONE.md) |
+| 03 | منتخب سورتوں کا مجموعہ اوّل — پانچ مختصر سورتیں (عارضی انتخاب) | [پانچ اردو اسباق](./CHAPTER-03-SELECTED-SURAHS-SET-ONE-LESSONS.md) · [باب کا خاکہ](./CHAPTER-03-SELECTED-SURAHS-SET-ONE.md) · [English summary](./CHAPTER-03-ENGLISH-SUMMARY.md) · Typed source: `website/prisma/content/year03-tafsir-lessons-ch3.ts` |
 | 04 | منتخب سورتوں کا مجموعہ دوم — سورتوں کی منظوری کے بعد | [باب کا خاکہ](./CHAPTER-04-SELECTED-SURAHS-SET-TWO.md) |
 | 05 | منتخب سورتوں کا مجموعہ سوم — سورتوں کی منظوری کے بعد | [باب کا خاکہ](./CHAPTER-05-SELECTED-SURAHS-SET-THREE.md) |
 | 06 | قرآنی الفاظ، سیاق اور موضوعاتی مطالعہ | [باب کا خاکہ](./CHAPTER-06-QURANIC-VOCABULARY-CONTEXT-THEMES.md) |
@@ -48,6 +48,12 @@
 
 - **باب 02 — سورۂ فاتحہ: مرکزی مضامین اور تفسیری مطالعہ:** [پانچ اردو اسباق](./CHAPTER-02-SURAH-AL-FATIHA-LESSONS.md)؛ 50 جواب شدہ مشقیں؛ [English summary](./CHAPTER-02-ENGLISH-SUMMARY.md)؛ typed source `website/prisma/content/year03-tafsir-lessons-ch2.ts`۔
 - ساتوں آیات کے مطبوعہ مصحف سے حرف بہ حرف collation، کنز الایمان اور الجلالین کے منتخب editions کی تعیین، حدیثی تخریج، scholarly review اور platform/database publication باقی ہیں۔
+
+## تحریری پیش رفت — باب 03
+
+- **باب 03 — منتخب سورتوں کا مجموعہ اوّل:** [پانچ اردو اسباق](./CHAPTER-03-SELECTED-SURAHS-SET-ONE-LESSONS.md)؛ سورۃ الإخلاص، الفلق، الناس، العصر اور الکوثر؛ 50 جواب شدہ مشقیں؛ [English summary](./CHAPTER-03-ENGLISH-SUMMARY.md)؛ typed source `website/prisma/content/year03-tafsir-lessons-ch3.ts`۔
+- یہ پانچ سورتیں ابھی **عارضی تدریسی انتخاب** ہیں؛ انہیں منظور شدہ نصابی فہرست نہیں کہا جائے گا جب تک استاد/علمی مجلس منظوری نہ دے۔
+- عربی متن کی منتخب مصحف سے collation، کنز الایمان اور جلالین کے مطبوعہ editions کی تعیین، متعلقہ روایات کی تخریج، scholarly review اور platform/database integration باقی ہیں۔
 
 ## تدریسی و امتحانی طریقہ
 
