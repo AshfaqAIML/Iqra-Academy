@@ -611,7 +611,7 @@ export const USUL_AL_SHASHI_CH08_LESSONS: P12LessonDef[] = [
         "sectionKey": "EXERCISES",
         "data": {
           "question": "اصول الشاشی اجماع کی کتنی صورتیں بیان کرتا ہے؟",
-          "answer": "چار۔",
+          "answer": "اصول الشاشی چار بنیادی صورتیں بیان کرتا ہے: صحابہ کا صریح اتفاق، بعض کا قول اور باقی کا سکوت، بعد کے اہلِ اجتہاد کا نئے مسئلے پر اتفاق، اور سلف کے ایک قول پر متأخرین کا اتفاق۔",
           "exerciseType": "BASIC_UNDERSTANDING"
         }
       },
@@ -982,7 +982,7 @@ export const USUL_AL_SHASHI_CH08_LESSONS: P12LessonDef[] = [
         "sectionKey": "EXERCISES",
         "data": {
           "question": "مصنف عدمِ قائل بالفصل کی کتنی صورتیں بیان کرتا ہے؟",
-          "answer": "دو۔",
+          "answer": "مصنف اس کی دو صورتیں بیان کرتا ہے: پہلی میں دونوں مسئلوں کا منشأ ایک ہوتا ہے اور یہ حجت ہے؛ دوسری میں منشأ مختلف ہوتا ہے اور یہ حجت نہیں۔",
           "exerciseType": "BASIC_UNDERSTANDING"
         }
       },
