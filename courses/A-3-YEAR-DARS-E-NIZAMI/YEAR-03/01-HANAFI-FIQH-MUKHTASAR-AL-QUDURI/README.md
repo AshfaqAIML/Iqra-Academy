@@ -37,8 +37,8 @@
 - Typed lesson source: [`website/prisma/content/year03-mukhtasar-quduri-lessons-ch10.ts`](../../../../website/prisma/content/year03-mukhtasar-quduri-lessons-ch10.ts)۔
 - حیثیت: source manuscript تیار؛ scholarly review اور database publication باقی۔
 - **باب ۹ — پانچ اسباق:** [مکمل اردو مسودہ](./CHAPTER-09-MAHR-MAHR-MITHL-AND-CONDITIONS-LESSONS.md)۔
-- Typed lesson source: [`website/prisma/content/year03-mukhtasar-quduri-lessons-ch9.ts`](../../../../website/prisma/content/year03-mukhtasar-quduri-lessons-ch9.ts)۔
-- حیثیت: source manuscript تیار؛ scholarly review اور database publication باقی۔
+- [باب کا خاکہ](./CHAPTER-09-MAHR-MAHR-MITHL-AND-CONDITIONS.md) · Typed lesson source: [`website/prisma/content/year03-mukhtasar-quduri-lessons-ch9.ts`](../../../../website/prisma/content/year03-mukhtasar-quduri-lessons-ch9.ts)۔
+- حیثیت: ٥ typed lessons، ١٥ learning objectives، ٤٠ مشقیں، ٢٧ عربی/اردو جوڑیاں، ١٤ حوالہ جاتی بلاکس؛ ساختی و schema verification مکمل۔ حدیثی تخریج، مطبوعہ متن کی آزادانہ collation، اہلِ تخصص کی نظرِ ثانی اور database publication باقی۔ [مرکزی علمی آڈٹ رجسٹر](./AUDIT-2026-12-22-SCHOLARLY-AND-SOURCE-REGISTER.md)۔
 - **باب ۸ — پانچ اسباق:** [مکمل اردو مسودہ](./CHAPTER-08-WILAYAH-CONSENT-KAFAAHA-LESSONS.md)۔
 - Typed lesson source: [`website/prisma/content/year03-mukhtasar-quduri-lessons-ch8.ts`](../../../../website/prisma/content/year03-mukhtasar-quduri-lessons-ch8.ts)۔
 - حیثیت: پانچ typed lessons، ۱۵ مقاصدِ تعلیم، ۴۰ مشقیں، ۲۱ عربی/اردو جوڑیاں، ۱۶ حوالہ جاتی بلاکس؛ ساختی تصدیق مکمل۔ مطبوعہ متن کی آزادانہ حرف بہ حرف تحقیق، فقہی نظرِ ثانی اور database publication باقی۔
