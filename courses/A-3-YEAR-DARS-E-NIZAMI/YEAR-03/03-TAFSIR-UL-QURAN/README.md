@@ -8,7 +8,7 @@
 | مقررہ متن / بنیاد | تفسیر جلالین — منتخب سورتیں؛ کنز الایمان — ترجمۂ قرآن |
 | سالانہ وقت | 80 گھنٹے |
 | نوعیت | مقررہ متن پر مبنی تدریسی مضمون |
-| حالت | باب 01–07 کے پینتیس اردو اسباق، 350 جواب شدہ مشقیں اور سات English summaries تیار؛ باب 03–05 کے سورت مجموعے عارضی ہیں؛ مطبوعہ نسخے، scholarly review اور platform integration باقی |
+| حالت | باب 01–08 کے چالیس اردو اسباق، 400 جواب شدہ مشقیں اور آٹھ English summaries تیار؛ باب 03–05 کے سورت مجموعے عارضی ہیں؛ مطبوعہ نسخے، scholarly review اور platform integration باقی |
 
 ## تعارف اور مقصد
 
@@ -37,7 +37,7 @@
 | 05 | منتخب سورتوں کا مجموعہ سوم — نعمت، عبادت اور معاشرت (عارضی انتخاب) | [پانچ اردو اسباق](./CHAPTER-05-SELECTED-SURAHS-SET-THREE-LESSONS.md) · [باب کا خاکہ](./CHAPTER-05-SELECTED-SURAHS-SET-THREE.md) · [English summary](./CHAPTER-05-ENGLISH-SUMMARY.md) · Typed source: `website/prisma/content/year03-tafsir-lessons-ch5.ts` |
 | 06 | قرآنی مفردات، سیاق اور موضوعاتی مطالعہ | [پانچ اردو اسباق](./CHAPTER-06-QURANIC-VOCABULARY-CONTEXT-THEMES-LESSONS.md) · [باب کا خاکہ](./CHAPTER-06-QURANIC-VOCABULARY-CONTEXT-THEMES.md) · [English summary](./CHAPTER-06-ENGLISH-SUMMARY.md) · Typed source: `website/prisma/content/year03-tafsir-lessons-ch6.ts` |
 | 07 | تفسیر جلالین اور کنز الایمان کا تقابلی مطالعہ | [پانچ اردو اسباق](./CHAPTER-07-JALALAYN-KANZUL-IMAN-COMPARATIVE-STUDY-LESSONS.md) · [باب کا خاکہ](./CHAPTER-07-JALALAYN-KANZUL-IMAN-COMPARATIVE-STUDY.md) · [English summary](./CHAPTER-07-ENGLISH-SUMMARY.md) · Typed source: `website/prisma/content/year03-tafsir-lessons-ch7.ts` |
-| 08 | منتخب سورتوں کا جامع مراجعہ اور تفسیری مطالعہ | [باب کا خاکہ](./CHAPTER-08-SELECTED-SURAHS-COMPREHENSIVE-REVISION.md) |
+| 08 | منتخب سورتوں کا جامع مراجعہ اور تفسیری مطالعہ | [پانچ اردو اسباق](./CHAPTER-08-SELECTED-SURAHS-COMPREHENSIVE-REVISION-LESSONS.md) · [باب کا خاکہ](./CHAPTER-08-SELECTED-SURAHS-COMPREHENSIVE-REVISION.md) · [English summary](./CHAPTER-08-ENGLISH-SUMMARY.md) · Typed source: `website/prisma/content/year03-tafsir-lessons-ch8.ts` |
 
 ## تحریری پیش رفت — ابواب 01–02
 
@@ -78,6 +78,13 @@
 - **باب 07 — تفسیر جلالین اور کنز الایمان کا تقابلی مطالعہ:** [پانچ اردو اسباق](./CHAPTER-07-JALALAYN-KANZUL-IMAN-COMPARATIVE-STUDY-LESSONS.md)؛ 50 جواب شدہ مشقیں؛ [English summary](./CHAPTER-07-ENGLISH-SUMMARY.md)؛ typed source `website/prisma/content/year03-tafsir-lessons-ch7.ts`۔
 - اس باب میں جلالین کے دونوں مصنفین، کنز الایمان کے مترجم، خزائن العرفان کے الگ شارح، مختصر تفسیر کے منہج، ترجمے کے اسلوب، تقابلی worksheet اور اختلاف کی حدود کا مطالعہ شامل ہے۔
 - جلالین و کنز الایمان کی متعین مطبوعہ editions، لفظی اقتباسات کی page-level collation، قرآنی متن کی مصحف سے تصدیق، scholarly review اور platform integration باقی ہیں۔
+
+
+## تحریری پیش رفت — باب 08
+
+- **باب 08 — منتخب سورتوں کا جامع مراجعہ اور تفسیری مطالعہ:** [پانچ اردو اسباق](./CHAPTER-08-SELECTED-SURAHS-COMPREHENSIVE-REVISION-LESSONS.md)؛ 50 جواب شدہ مشقیں؛ [English summary](./CHAPTER-08-ENGLISH-SUMMARY.md)؛ typed source `website/prisma/content/year03-tafsir-lessons-ch8.ts`۔
+- موجودہ Academy مواد کے مطابق سورۃ الفاتحہ اور باب 03–05 کے پندرہ عارضی منتخب سورتوں سمیت 16 سورتوں/102 آیات کا جامع نقشہ، توحید و عبادت، اخلاق و معاشرت، آخرت، اور جامع تفسیری/امتحانی طریقہ شامل ہے۔
+- باب 03–05 کی حتمی نصابی منظوری، منتخب مصحف سے عربی متن کی collation، مطبوعہ تفاسیر و ترجمے کے editions، روایات کی تحقیق، scholarly review اور platform integration باقی ہیں۔
 
 ## تدریسی و امتحانی طریقہ
 
