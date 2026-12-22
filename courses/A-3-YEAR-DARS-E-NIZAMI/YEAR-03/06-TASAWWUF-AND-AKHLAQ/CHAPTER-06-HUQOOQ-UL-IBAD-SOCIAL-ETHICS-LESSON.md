@@ -927,7 +927,7 @@
 ## آن لائن مراجع
 
 - قرآن 4:36: https://quran.com/an-nisa/36
-- قرآن 17:23–24: https://quran.com/17:23-17:24
+- قرآن 17:23–24: https://quran.com/al-isra/23-24
 - قرآن 16:90: https://quran.com/an-nahl/90
 - قرآن 49:6: https://quran.com/al-hujurat/6
 - قرآن 49:10: https://quran.com/al-hujurat/10
@@ -939,6 +939,7 @@
 - صحیح البخاری 2442: https://sunnah.com/bukhari:2442
 - صحیح البخاری 2449: https://sunnah.com/bukhari:2449
 - صحیح البخاری 6018: https://sunnah.com/bukhari:6018
+- صحیح البخاری 6136 (اسی مضمون کی متوازی روایت): https://sunnah.com/bukhari/78/163
 - صحیح البخاری 6094: https://sunnah.com/bukhari:6094
 - صحیح مسلم 2581: https://sunnah.com/muslim:2581
 
