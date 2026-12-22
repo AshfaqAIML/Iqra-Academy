@@ -771,7 +771,7 @@
 
 **حدیث**
 
-- صحیح مسلم 2675i: https://sunnah.com/muslim:2675i
+- صحیح مسلم 2675i: https://sunnah.com/muslim/50/2
 - صحیح البخاری 6464: https://sunnah.com/bukhari:6464
 - صحیح البخاری 5063: https://sunnah.com/bukhari:5063
 
