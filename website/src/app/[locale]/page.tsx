@@ -43,7 +43,8 @@ function SectionHeading({ title, href, viewAll }: { title: string; href?: string
 
 /** Programme card for the homepage four-programme section (Prompt 4 §2).
  *  Interface labels from the dictionaries; the row's own fields follow the
- *  recorded English values with Urdu fallback (§4 — recorded, never fabricated). */
+ *  recorded English values with Urdu fallback (§4 — recorded, never fabricated).
+ *  Premium layer: emblem monogram + gilded hover border + lift. */
 function HomepageProgrammeCard({
   title,
   titleSecondary,
@@ -76,14 +77,19 @@ function HomepageProgrammeCard({
   viewProgrammeLabel: string;
 }) {
   return (
-    <article className="flex h-full flex-col rounded-lg border border-line bg-surface-raised p-6 shadow-card transition-shadow hover:shadow-raised">
-      <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-        <span className="rounded-full bg-primary/10 px-3 py-1 text-sm font-bold text-primary">
-          {durationLabel}
+    <article className="gilded lift reveal flex h-full flex-col rounded-lg border border-line bg-surface-raised p-6 shadow-card" data-reveal>
+      <div className="mb-4 flex items-start justify-between gap-3">
+        <span className="emblem grid size-14 shrink-0 place-items-center rounded-lg text-xl font-bold text-header-ink font-latin" aria-hidden>
+          {durationLabel.replace(/[^0-9]+.*$/, "") || "٭"}
         </span>
-        <span className="rounded-full border border-accent/50 px-3 py-1 text-xs text-accent">
-          {classification}
-        </span>
+        <div className="flex flex-col items-end gap-1.5">
+          <span className="rounded-full bg-primary/10 px-3 py-1 text-sm font-bold text-primary">
+            {durationLabel}
+          </span>
+          <span className="rounded-full border border-accent/50 px-3 py-0.5 text-xs text-accent">
+            {classification}
+          </span>
+        </div>
       </div>
       <h3 className="text-xl font-bold leading-9 text-primary">{title}</h3>
       {titleSecondary && (
@@ -184,31 +190,57 @@ export default async function HomePage({ params }: PageProps) {
 
   return (
     <div>
-      {/* ===== Hero ===== */}
-      <section className="ornament-band bg-primary-deep text-header-ink">
-        <div className="mx-auto max-w-6xl px-4 py-16 text-center md:py-24">
-          <p dir="rtl" lang="ar" className="font-arabic text-2xl leading-10 text-accent-strong">
+      {/* ===== Hero — premium atmospheric composition ===== */}
+      <section className="ornament-band atmosphere spotlight relative overflow-hidden text-header-ink">
+        {/* layered geometric artwork — arch + mihrab lines, gold, very quiet */}
+        <svg
+          aria-hidden
+          className="pointer-events-none absolute inset-0 h-full w-full opacity-[0.14]"
+          viewBox="0 0 1440 640"
+          preserveAspectRatio="xMidYMax slice"
+        >
+          <g fill="none" stroke="currentColor" strokeWidth="1.1" className="text-accent-strong">
+            {/* pointed-arch gallery */}
+            <path d="M120 640V330c0-72 58-130 130-130s130 58 130 130v310" />
+            <path d="M155 640V350c0-53 42-95 95-95s95 42 95 95v290" />
+            <path d="M1060 640V330c0-72 58-130 130-130s130 58 130 130v310" />
+            <path d="M1095 640V350c0-53 42-95 95-95s95 42 95 95v290" />
+            {/* central mihrab */}
+            <path d="M620 640V260c0-66 45-120 100-120s100 54 100 120v380" />
+            <path d="M650 640V300c0-50 35-90 70-90s70 40 70 90v340" />
+            {/* star rosettes */}
+            <g transform="translate(720 560)">
+              <path d="M0-34 10-10 34 0 10 10 0 34-10 10-34 0-10-10Z" />
+              <circle r="9" />
+            </g>
+            <g transform="translate(330 220)"><path d="M0-16 5-5 16 0 5 5 0 16-5 5-16 0-5-5Z" /></g>
+            <g transform="translate(1110 220)"><path d="M0-16 5-5 16 0 5 5 0 16-5 5-16 0-5-5Z" /></g>
+          </g>
+        </svg>
+        <div className="relative mx-auto max-w-6xl px-4 py-20 text-center md:py-28">
+          <p dir="rtl" lang="ar" className="rise-in font-arabic text-2xl leading-10 text-accent-strong">
             بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
           </p>
-          <h1 className="mt-4 text-4xl font-bold leading-[1.9] md:text-5xl md:leading-[1.8]">
+          <h1 className="rise-in rise-in-delay-1 mt-5 text-4xl font-bold leading-[1.9] md:text-5xl md:leading-[1.8]">
             {tMeta("title")}
           </h1>
-          <p className="mt-1 text-sm tracking-wide text-header-ink/70 font-latin">
+          <p className="rise-in rise-in-delay-1 mt-2 text-sm tracking-[0.22em] text-header-ink/70 font-latin uppercase">
             {tMeta("titleAlt")}
           </p>
-          <p className="mx-auto mt-6 max-w-2xl text-lg leading-9 text-header-ink/90">
+          <hr className="gold-flow rise-in rise-in-delay-2 mx-auto mt-8 w-56" />
+          <p className="rise-in rise-in-delay-2 mx-auto mt-8 max-w-2xl text-lg leading-9 text-header-ink/90">
             {tHome("heroLead")}
           </p>
-          <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
+          <div className="rise-in rise-in-delay-3 mt-9 flex flex-wrap items-center justify-center gap-3">
             <Link
               href="/curricula"
-              className="rounded-md bg-accent px-7 py-3 text-lg font-bold text-white transition-colors hover:bg-accent-strong"
+              className="rounded-md bg-accent px-8 py-3.5 text-lg font-bold text-white shadow-[0_10px_28px_-8px_color-mix(in_srgb,var(--pk-accent)_75%,transparent)] transition-all hover:translate-y-[-2px] hover:bg-accent-strong"
             >
               {tHome("ctaCurricula")}
             </Link>
             <Link
               href="/register"
-              className="rounded-md border border-accent/60 px-7 py-3 text-lg transition-colors hover:bg-white/10"
+              className="rounded-md border border-accent/60 bg-white/[0.06] px-8 py-3.5 text-lg backdrop-blur-sm transition-all hover:translate-y-[-2px] hover:bg-white/[0.12]"
             >
               {tHome("ctaStart")}
             </Link>
@@ -263,7 +295,7 @@ export default async function HomePage({ params }: PageProps) {
       </section>
 
       {/* ===== Subject directory ===== */}
-      <section className="bg-surface-alt/50 py-14">
+      <section className="aurora-band py-14">
         <div className="mx-auto max-w-6xl px-4">
           <SectionHeading title={tHome("sections.subjects")} href="/subjects" viewAll={t("viewAll")} />
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -311,13 +343,13 @@ export default async function HomePage({ params }: PageProps) {
       </section>
 
       {/* ===== How learning works (six steps) ===== */}
-      <section className="bg-surface-alt/50 py-14">
+      <section className="aurora-band py-14">
         <div className="mx-auto max-w-6xl px-4">
           <SectionHeading title={tHome("sections.howLearning")} />
           <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {(tHome.raw("howItWorks") as { title: string; body: string }[]).map((step, i) => (
-              <li key={step.title} className="rounded-lg border border-line bg-surface-raised p-5 shadow-card">
-                <span className="grid size-10 place-items-center rounded-full bg-primary text-lg font-bold text-on-primary font-latin">
+              <li key={step.title} className="reveal gilded rounded-lg border border-line bg-surface-raised p-5 shadow-card" data-reveal>
+                <span className="step-marker grid size-10 place-items-center rounded-full text-lg font-bold text-on-primary font-latin">
                   {i + 1}
                 </span>
                 <h3 className="mt-3 text-lg font-bold text-primary">{step.title}</h3>
@@ -329,8 +361,8 @@ export default async function HomePage({ params }: PageProps) {
       </section>
 
       {/* ===== Academic philosophy ===== */}
-      <section className="ornament-band bg-primary-deep py-14 text-header-ink">
-        <div className="mx-auto max-w-4xl px-4">
+      <section className="ornament-band atmosphere py-14 text-header-ink">
+        <div className="relative mx-auto max-w-4xl px-4">
           <h2 className="flex items-center gap-3 text-2xl font-bold text-accent-strong">
             <span aria-hidden className="gold-rule inline-block w-10" />
             {tAbout("philosophyTitle")}
@@ -354,7 +386,7 @@ export default async function HomePage({ params }: PageProps) {
               <Link
                 key={l.id}
                 href={`/read/${l.uniqueLessonCode}`}
-                className="rounded-lg border border-accent/40 bg-surface-raised p-6 shadow-card transition-shadow hover:shadow-raised"
+                className="lift reveal rounded-lg border border-accent/40 bg-surface-raised p-6 shadow-card" data-reveal
               >
                 <span className="rounded-full bg-primary/10 px-3 py-1 text-xs font-bold text-primary">
                   {pickName(locale, l.subject)}
@@ -379,7 +411,7 @@ export default async function HomePage({ params }: PageProps) {
       </section>
 
       {/* ===== Popular subjects ===== */}
-      <section className="bg-surface-alt/50 py-14">
+      <section className="aurora-band py-14">
         <div className="mx-auto max-w-6xl px-4">
           <SectionHeading title={tHome("sections.popularSubjects")} href="/subjects" viewAll={t("viewAll")} />
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -401,7 +433,7 @@ export default async function HomePage({ params }: PageProps) {
         {videos.length > 0 ? (
           <ul className="grid gap-4 md:grid-cols-3">
             {videos.map((v) => (
-              <li key={v.id} className="rounded-lg border border-line bg-surface-raised p-5 shadow-card">
+              <li key={v.id} className="lift reveal rounded-lg border border-line bg-surface-raised p-5 shadow-card" data-reveal>
                 <h3 className="font-urdu text-base font-bold text-primary" dir="rtl" lang="ur">{v.titleUr}</h3>
                 <p className="mt-1 text-sm text-ink-muted font-latin">{v.channelName}</p>
               </li>
@@ -418,7 +450,7 @@ export default async function HomePage({ params }: PageProps) {
       </section>
 
       {/* ===== FAQ ===== */}
-      <section className="bg-surface-alt/50 py-14">
+      <section className="aurora-band py-14">
         <div className="mx-auto max-w-4xl px-4">
           <h2 className="mb-6 flex items-center gap-3 text-2xl font-bold text-primary">
             <span aria-hidden className="gold-rule inline-block w-10" />
@@ -428,7 +460,7 @@ export default async function HomePage({ params }: PageProps) {
             {(tFaq.raw("items") as { q: string; a: string }[]).map((faq) => (
               <details
                 key={faq.q}
-                className="rounded-lg border border-line bg-surface-raised px-5 py-4 shadow-card"
+                className="lift rounded-lg border border-line bg-surface-raised px-5 py-4 shadow-card"
               >
                 <summary className="cursor-pointer text-base font-bold text-primary">{faq.q}</summary>
                 <p className="mt-2 text-base leading-8 text-ink-muted">{faq.a}</p>
@@ -442,6 +474,33 @@ export default async function HomePage({ params }: PageProps) {
               <span aria-hidden className="ltr:hidden">←</span>
             </Link>
           </p>
+        </div>
+      </section>
+
+      {/* ===== Final call to action ===== */}
+      <section className="ornament-band atmosphere spotlight relative overflow-hidden py-16 text-header-ink md:py-20">
+        <div className="relative mx-auto max-w-3xl px-4 text-center">
+          <h2 className="text-3xl font-bold leading-[1.85] md:text-4xl md:leading-[1.8]">
+            {tHome("finalCtaTitle")}
+          </h2>
+          <hr className="gold-flow mx-auto mt-7 w-56" />
+          <p className="mx-auto mt-7 max-w-xl text-lg leading-9 text-header-ink/90">
+            {tHome("finalCtaLead")}
+          </p>
+          <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
+            <Link
+              href="/register"
+              className="rounded-md bg-accent px-8 py-3.5 text-lg font-bold text-white shadow-[0_10px_28px_-8px_color-mix(in_srgb,var(--pk-accent)_75%,transparent)] transition-all hover:translate-y-[-2px] hover:bg-accent-strong"
+            >
+              {tHome("ctaStart")}
+            </Link>
+            <Link
+              href="/curricula"
+              className="rounded-md border border-accent/60 bg-white/[0.06] px-8 py-3.5 text-lg backdrop-blur-sm transition-all hover:translate-y-[-2px] hover:bg-white/[0.12]"
+            >
+              {tHome("ctaCurricula")}
+            </Link>
+          </div>
         </div>
       </section>
     </div>

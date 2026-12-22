@@ -89,7 +89,7 @@ export function ReaderShell({
   return (
     <div>
       {/* Reader control bar */}
-      <div className="no-print sticky top-16 z-30 mb-6 border-y border-line/60 bg-surface/95 py-2 backdrop-blur">
+      <div className="no-print glass-light sticky top-16 z-30 mb-6 border-y border-line/60 py-2">
         <div className="reader-shell mx-auto flex max-w-3xl flex-wrap items-center gap-2 px-4">
           <div className="flex items-center gap-1 rounded-md border border-line bg-surface-raised p-1">
             <button

@@ -49,11 +49,19 @@
   --pk-success: #1e7a46;
   --pk-warning: #946200;
   --pk-danger: #b3261e;
-  --pk-ornament-opacity: 0;     /* clean academic interface */
-  --pk-ornament: none;
+  --pk-ornament-opacity: 0.05;    /* quiet scholarly lattice */
+  --pk-ornament: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cg fill='none' stroke='%23147d74' stroke-width='1'%3E%3Cpath d='M36 0l36 36-36 36L0 36z'/%3E%3Cpath d='M36 14l22 22-22 22-22-22z'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 [data-theme="parchment"] {
+  /* manuscript fibre wash over the parchment surfaces — a faint horizontal
+     laid-paper rhythm, so light sections feel like a bound book */
+  --pk-surface-wash:
+    repeating-linear-gradient(
+      0deg,
+      transparent 0 3px,
+      color-mix(in srgb, #8a6d3b 4%, transparent) 3px 4px
+    );
   --pk-primary: #5c3a1e;        /* heritage brown */
   --pk-primary-soft: #744a27;
   --pk-primary-deep: #301000;   /* reference dark brown */
@@ -138,10 +146,18 @@
 
 html {
   overflow-x: clip;
+  /* fluid root type — clamps between a comfortable mobile base and the
+     desktop base, so the interface scales without media-query jumps */
+  font-size: clamp(15px, 0.4vw + 14.2px, 17px);
+  scroll-behavior: smooth;
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
 }
 
 body {
   background: var(--pk-surface);
+  background-image: var(--pk-surface-wash, none);
   color: var(--pk-ink);
   /* Urdu is the interface language — Nastaliq is the default platform font */
   font-family: var(--font-nastaliq), "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", serif;
@@ -286,6 +302,228 @@ bdi,
   .reader .urdu-passage {
     font-size: 11pt;
   }
+}
+
+/* ---------- premium design layer (Master UI/UX transformation) ----------
+   Built ON the existing tokens — no token values are replaced. Adds
+   atmospheric gradients, glass surfaces, layered elevation, gold detail
+   work and restrained motion. Every effect is reduced-motion and
+   print-safe, and degrades gracefully (no backdrop-filter => solid
+   fallback; no @property => static gradient). */
+
+@property --gold-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 25deg;
+}
+
+/* Atmospheric hero — layered radial lighting over the deep primary.
+   Works in all three themes because it derives from the active tokens. */
+.atmosphere {
+  background:
+    radial-gradient(52% 60% at 78% 18%, color-mix(in srgb, var(--pk-accent) 26%, transparent), transparent 70%),
+    radial-gradient(60% 70% at 12% 82%, color-mix(in srgb, var(--pk-primary-soft) 55%, transparent), transparent 72%),
+    linear-gradient(160deg, var(--pk-primary-deep), color-mix(in srgb, var(--pk-primary) 82%, #000 18%) 58%, var(--pk-primary-deep));
+}
+
+/* Soft aurora for light section bands — barely-there tinting derived from
+   the theme's own surface + accent. */
+.aurora-band {
+  background:
+    radial-gradient(45% 45% at 85% 10%, color-mix(in srgb, var(--pk-accent) 10%, transparent), transparent 70%),
+    radial-gradient(55% 55% at 8% 90%, color-mix(in srgb, var(--pk-primary) 9%, transparent), transparent 72%),
+    var(--pk-surface-alt);
+}
+
+/* Glass surfaces — used sparingly (reader control bar, floating panels).
+   Solid fallback first for browsers without backdrop-filter. */
+.glass {
+  background: color-mix(in srgb, var(--pk-primary-deep) 88%, transparent);
+  -webkit-backdrop-filter: blur(14px) saturate(1.25);
+  backdrop-filter: blur(14px) saturate(1.25);
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .glass { background: var(--pk-primary-deep); }
+}
+.glass-light {
+  background: color-mix(in srgb, var(--pk-surface-raised) 82%, transparent);
+  -webkit-backdrop-filter: blur(12px) saturate(1.15);
+  backdrop-filter: blur(12px) saturate(1.15);
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .glass-light { background: var(--pk-surface-raised); }
+}
+
+/* Elevated card — hover lifts with a theme-tuned shadow ring. */
+.lift {
+  transition: transform 0.35s cubic-bezier(0.22, 0.61, 0.36, 1), box-shadow 0.35s;
+  will-change: transform;
+}
+.lift:hover,
+.lift:focus-visible {
+  transform: translateY(-3px);
+  box-shadow:
+    0 12px 32px -8px color-mix(in srgb, var(--pk-primary) 28%, transparent),
+    0 2px 8px color-mix(in srgb, var(--pk-ink) 12%, transparent);
+}
+
+/* Animated gold gradient hairline — a premium divider. */
+.gold-flow {
+  border: 0;
+  height: 1px;
+  background: linear-gradient(
+    to left,
+    transparent,
+    color-mix(in srgb, var(--pk-accent) 75%, transparent),
+    var(--pk-accent-strong),
+    color-mix(in srgb, var(--pk-accent) 75%, transparent),
+    transparent
+  );
+  background-size: 220% 100%;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .gold-flow {
+    animation: gold-drift 7s ease-in-out infinite alternate;
+  }
+}
+@keyframes gold-drift {
+  from { background-position: 0% 0; }
+  to { background-position: 100% 0; }
+}
+
+/* Animated gradient border for feature cards (conic sweep on hover). */
+.gilded {
+  position: relative;
+  isolation: isolate;
+}
+.gilded::after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: conic-gradient(
+    from var(--gold-angle),
+    transparent 0%,
+    color-mix(in srgb, var(--pk-accent-strong) 70%, transparent) 12%,
+    transparent 26%
+  );
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.4s;
+  pointer-events: none;
+  z-index: 2;
+}
+.gilded:hover::after,
+.gilded:focus-visible::after,
+.gilded:focus-within::after {
+  opacity: 1;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .gilded:hover::after,
+  .gilded:focus-visible::after,
+  .gilded:focus-within::after {
+    animation: gold-rotate 4.5s linear infinite;
+  }
+}
+@keyframes gold-rotate {
+  to { --gold-angle: 385deg; }
+}
+
+/* Scroll reveal — progressive enhancement: with JS the element starts
+   hidden and reveals; without JS everything stays visible. */
+.js .reveal[data-reveal] {
+  opacity: 0;
+  translate: 0 18px;
+}
+.js .reveal[data-reveal].is-revealed {
+  opacity: 1;
+  translate: 0 0;
+  transition: opacity 0.7s ease, translate 0.7s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+/* Entrance animation for hero content — restrained (opacity + small rise). */
+@keyframes rise-in {
+  from { opacity: 0; translate: 0 14px; }
+  to { opacity: 1; translate: 0 0; }
+}
+.rise-in {
+  animation: rise-in 0.9s cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+.rise-in-delay-1 { animation-delay: 0.12s; }
+.rise-in-delay-2 { animation-delay: 0.24s; }
+.rise-in-delay-3 { animation-delay: 0.36s; }
+
+/* Spotlight — soft radial highlight following the pointer (JS sets
+   --spot-x/--spot-y). One radial gradient — cheap to composite. */
+.spotlight {
+  --spot-x: 50%;
+  --spot-y: 32%;
+  background-image: radial-gradient(
+    28rem 28rem at var(--spot-x) var(--spot-y),
+    color-mix(in srgb, var(--pk-accent) 16%, transparent),
+    transparent 70%
+  );
+}
+
+/* Section divider — geometric line with the ornament gap. */
+.divider-ornament {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.divider-ornament::before,
+.divider-ornament::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to left, transparent, color-mix(in srgb, var(--pk-accent) 55%, transparent), transparent);
+}
+
+/* Programme emblem — distinctive monogram tile per pathway. */
+.emblem {
+  background:
+    linear-gradient(135deg, color-mix(in srgb, var(--pk-accent) 30%, transparent), transparent 60%),
+    linear-gradient(315deg, color-mix(in srgb, var(--pk-primary-soft) 70%, transparent), transparent 55%);
+  border: 1px solid color-mix(in srgb, var(--pk-accent) 45%, transparent);
+}
+
+/* Animated progress strand (reading + course progress fills). */
+.progress-strand {
+  background: linear-gradient(to left, var(--pk-accent), var(--pk-accent-strong), var(--pk-accent));
+  background-size: 220% 100%;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .progress-strand {
+    animation: progress-shimmer 2.6s ease-in-out infinite alternate;
+  }
+}
+@keyframes progress-shimmer {
+  from { background-position: 0% 0; }
+  to { background-position: 100% 0; }
+}
+
+/* Numbered step marker for methodology lists. */
+.step-marker {
+  background: linear-gradient(160deg, var(--pk-accent-strong), var(--pk-accent));
+  box-shadow: 0 3px 10px -2px color-mix(in srgb, var(--pk-accent) 60%, transparent);
+}
+
+/* premium layer: print + night adaptations */
+@media print {
+  .atmosphere, .aurora-band, .spotlight, .gold-flow {
+    background: none !important;
+  }
+  .lift { transition: none !important; transform: none !important; }
+}
+[data-reading="night"] .aurora-band {
+  background:
+    radial-gradient(45% 45% at 85% 10%, color-mix(in srgb, var(--pk-accent) 7%, transparent), transparent 70%),
+    radial-gradient(55% 55% at 8% 90%, color-mix(in srgb, var(--pk-primary-soft) 8%, transparent), transparent 72%),
+    var(--pk-surface-alt);
 }
 
 /* ---------- reduced motion ---------- */

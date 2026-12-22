@@ -158,7 +158,20 @@ export function LessonReader(props: LessonReaderProps) {
 
   const lastVisibleRef = useRef(1);
 
-  // --- §9 lazy chunks: order preserved, more appended as you scroll ---
+  // --- scroll progress strand (visual, 0-100% of document) ---
+  const [scrollPct, setScrollPct] = useState(0);
+  useEffect(() => {
+    const onScroll = () => {
+      const doc = document.documentElement;
+      const max = doc.scrollHeight - doc.clientHeight;
+      setScrollPct(max > 0 ? Math.min(100, Math.round((doc.scrollTop / max) * 100)) : 0);
+    };
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  // --- §9 lazy chunks: order ordered, more appended as you scroll ---
   useEffect(() => {
     const el = sentinelRef.current;
     if (!el) return;
@@ -320,8 +333,16 @@ export function LessonReader(props: LessonReaderProps) {
       style={{ fontSize: `${size}rem` }}
       className="mx-auto max-w-6xl px-4 pb-16"
     >
+      {/* ---- reading progress strand (fixed, 2px gold fill) ---- */}
+      <div aria-hidden className="fixed inset-x-0 top-0 z-[60] h-1 bg-transparent print:hidden">
+        <div
+          className="progress-strand h-full transition-[width] duration-300"
+          style={{ width: `${scrollPct}%` }}
+        />
+      </div>
+
       {/* ---- reading controls (§7) ---- */}
-      <div className="sticky top-0 z-20 -mx-4 mb-6 flex flex-wrap items-center gap-2 border-b border-line bg-surface/95 px-4 py-2 backdrop-blur print:hidden">
+      <div className="glass-light sticky top-0 z-20 -mx-4 mb-6 flex flex-wrap items-center gap-2 border-b border-line px-4 py-2 print:hidden">
         <label className="flex items-center gap-1 text-xs text-ink-muted">
           {t("textSize")}
           <button
@@ -510,14 +531,17 @@ export function LessonReader(props: LessonReaderProps) {
                     >
                       {isArabic ? (
                         <div className="space-y-1.5">
-                          <div className="flex items-start gap-3">
-                            <span className="mt-1 shrink-0 rounded-full bg-surface-alt px-2 py-0.5 text-xs font-bold tabular-nums text-ink-muted">
-                              {para !== undefined ? t("paragraph", { number: para }) : ""}
-                            </span>
-                            <div className="min-w-0 flex-1">
-                              <p dir="rtl" lang="ar" className="font-arabic arabic-passage text-ink">
-                                {d.textAr}
-                              </p>
+                          <div className="gilded rounded-xl border border-accent/25 bg-gradient-to-b from-accent/[0.07] to-transparent px-4 py-3 sm:px-5">
+                            <div className="flex items-start gap-3">
+                              <span aria-hidden className="mt-2 hidden shrink-0 font-latin text-lg text-accent sm:inline">۞</span>
+                              <span className="mt-1 shrink-0 rounded-full bg-surface-alt px-2 py-0.5 text-xs font-bold tabular-nums text-ink-muted">
+                                {para !== undefined ? t("paragraph", { number: para }) : ""}
+                              </span>
+                              <div className="min-w-0 flex-1">
+                                <p dir="rtl" lang="ar" className="font-arabic arabic-passage text-ink">
+                                  {d.textAr}
+                                </p>
+                              </div>
                             </div>
                           </div>
                           {/* provenance card (§8) */}
@@ -554,7 +578,7 @@ export function LessonReader(props: LessonReaderProps) {
                         </div>
                       ) : isTranslation ? (
                         // §3 — visually distinct translation, immediately beneath its Arabic
-                        <div dir="rtl" lang="ur" className="rounded-lg border-s-4 border-accent/60 bg-accent/5 px-4 py-3">
+                        <div dir="rtl" lang="ur" className="rounded-lg border-s-4 border-accent/70 bg-accent/[0.08] px-4 py-3">
                           <p className="font-urdu text-base leading-loose text-ink">{d.textUr}</p>
                           <p className="mt-1 text-xs font-bold text-ink-muted" dir={locale === "en" ? "ltr" : "rtl"}>
                             {t("urduTranslation")}
