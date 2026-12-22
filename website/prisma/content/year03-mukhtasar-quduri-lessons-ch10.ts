@@ -5,6 +5,7 @@
  * historical legal contexts, and comprehensive revision.
  *
  * Quduri primary text: Dar al-Kutub al-Ilmiyyah, printed pp. 147–151.
+ * Page 151's qasm passage follows the printed reading; a digital witness has a wording variant.
  * Quran, hadith and al-Binayah commentary are separately attributed.
  * Historical slavery/war/apostasy material is contextualised, not modern advice.
  * No database publication is performed by this source module.
@@ -122,7 +123,7 @@ export const MUKHTASAR_QUDURI_CH10_LESSONS: P12LessonDef[] = [
         "type": "ARABIC_PASSAGE",
         "sectionKey": "ARABIC_TEXT",
         "data": {
-          "textAr": "وإذا كان للرجل امرأتان حرتان فعليه أن يعدل بينهما في القسم بكرين كانتا أو ثيبتين أو إحداهما بكرا والأخرى ثيبا",
+          "textAr": "وإن كان لرجل امرأتان حرتان فعليه أن يعدل بينهما في القسم بكرين كانتا أو ثيبتين أو إحداهما بكرا والأخرى ثيبا",
           "source": "مختصر القدوری، کتاب النکاح، مطبوعہ ص ١٥١۔"
         }
       },
@@ -1050,7 +1051,7 @@ export const MUKHTASAR_QUDURI_CH10_LESSONS: P12LessonDef[] = [
         "type": "ARABIC_PASSAGE",
         "sectionKey": "ARABIC_TEXT",
         "data": {
-          "textAr": "نهى رسول الله صلى الله عليه وسلم عن نكاح المتعة",
+          "textAr": "أن النبي صلى الله عليه وسلم نهى عن نكاح المتعة",
           "source": "صحیح مسلم، کتاب النکاح، حدیث ١٤٠٦h؛ اصل حدیثی عبارت کا مختصر حصہ۔"
         }
       },
@@ -1058,7 +1059,7 @@ export const MUKHTASAR_QUDURI_CH10_LESSONS: P12LessonDef[] = [
         "type": "URDU_TRANSLATION",
         "sectionKey": "ARABIC_TEXT",
         "data": {
-          "textUr": "رسول اللہ ﷺ نے نکاحِ متعہ سے منع فرمایا۔",
+          "textUr": "نبی کریم ﷺ نے نکاحِ متعہ سے منع فرمایا۔",
           "arabicBlockOrder": 17
         }
       },
@@ -1358,7 +1359,7 @@ export const MUKHTASAR_QUDURI_CH10_LESSONS: P12LessonDef[] = [
         "type": "REFERENCE",
         "sectionKey": "REFERENCES",
         "data": {
-          "citationUr": "صحیح مسلم، کتاب النکاح، حدیث ١٤٠٦h / ١٤٠٦d: https://sunnah.com/muslim/16/29"
+          "citationUr": "صحیح مسلم، کتاب النکاح، حدیث ١٤٠٦h («أن النبي صلى الله عليه وسلم نهى عن نكاح المتعة»): https://sunnah.com/muslim/16/29؛ اس باب کی مفصل متوازی روایت ١٤٠٦d: https://sunnah.com/muslim:1406d"
         }
       },
       {
@@ -2360,7 +2361,7 @@ export const MUKHTASAR_QUDURI_CH10_LESSONS: P12LessonDef[] = [
         "type": "REFERENCE",
         "sectionKey": "REFERENCES",
         "data": {
-          "citationUr": "سنن ابی داؤد، حدیث ٢١٣٣؛ صحیح مسلم، حدیث ١٤٠٦۔"
+          "citationUr": "سنن ابی داؤد، حدیث ٢١٣٣ (عدلِ قسم)؛ صحیح مسلم، حدیث ١٤٠٦h (نکاحِ متعہ کی ممانعت)؛ مفصل متوازی روایت: ١٤٠٦d۔"
         }
       }
     ]
