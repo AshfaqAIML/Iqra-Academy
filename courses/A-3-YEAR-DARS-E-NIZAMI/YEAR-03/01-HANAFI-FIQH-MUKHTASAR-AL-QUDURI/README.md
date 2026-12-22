@@ -77,7 +77,7 @@
 
 - **باب ۱ — تین اسباق:** [مکمل اردو مسودہ](./CHAPTER-01-SALE-CONTRACT-IJAB-QABUL-LESSONS.md)۔
 - Typed lesson source: [`website/prisma/content/year03-mukhtasar-quduri-lessons-ch1.ts`](../../../../website/prisma/content/year03-mukhtasar-quduri-lessons-ch1.ts)۔
-- حیثیت: تین اقتباسات کی مطبوعہ موافق ترقیم والی ڈیجیٹل نقل سے جانچ اور شرحی correction مکمل؛ اصل صفحہ image کا بصری معائنہ، مکمل فقہی source audit، اہلِ تخصص کی نظرِ ثانی اور database publication باقی۔ [باب ۱ کا علمی رجسٹر](./AUDIT-2026-12-22-SCHOLARLY-AND-SOURCE-REGISTER.md)۔
+- حیثیت: تینوں اردو اسباق میں اضافی فقہی تشریح، عملی مثالیں اور نئی مشقیں شامل؛ باب کا جامع خلاصہ انگریزی میں۔ فتح القدير (٦:٢٤٩–٢٥٦) اور بدائع الصنائع (٥:١٣٣–١٣٤) سے خيار القبول، تعاطی، صیغوں اور لزوم کی توضیح درج؛ اصل صفحہ image کا بصری معائنہ، مکمل فقہی source audit، اہلِ تخصص کی نظرِ ثانی اور database publication باقی۔ [باب ۱ کا علمی رجسٹر](./AUDIT-2026-12-22-SCHOLARLY-AND-SOURCE-REGISTER.md)۔
 
 ## باب وار فہرست
 
