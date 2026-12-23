@@ -10,7 +10,7 @@ This register covers subject indexes, year-specific chapter/teaching-unit outlin
 ## Programme totals
 
 - 15 year pages and the Ashrafia structural crosswalk: Nursery (Year 1), Primary (Years 2–6), Secondary (Years 7–11), Alimiyat (Years 12–13), Fazilat (Years 14–15).
-- **6,230 provisional learning hours**, **90 year-specific subject placements** and **287 active variably scoped D-15 learning-unit outline files** (Year 1 has 21, Year 2 has 44, Years 3–5 each have 36, Year 2 has 44, Year 1 has 21, and the remaining 36 placements currently have three each). The file count measures structural coverage; quality review is tracked separately.
+- **6,230 provisional learning hours**, **90 year-specific subject placements** and **287 active variably scoped D-15 learning-unit outline files** (Year 1 has 21, Year 2 has 44, Years 3–5 each have 36, and the remaining 38 placements currently have three each). The file count measures structural coverage; quality review is tracked separately.
 - 32 subject areas. Shared A-3/B-5/C-7/C-8 materials are linked, not copied.
 
 | Year | Stage | Hours | Subject indexes | New D-15 outlines |
