@@ -52,3 +52,15 @@
 - **پیشگی مضامین:** تصوف و اخلاق
 
 > باقی کتب کے باب فائلیں جیسے جیسے ان کا درسی مواد سلسلۂ ریلیز میں تیار ہوگا شامل کیا جائے گا — نا مکمل مواد کبھی مکمل کہلا کر پیش نہیں کیا جاتا۔
+
+
+## چاروں مضامین کے C-8 subject indexes
+
+| مضمون | C-8 subject index | Outline count |
+|---|---|---:|
+| دورۂ حدیث | [صحاح و سنن](./01-DAURAH-HADITH-SIHAH-SITTah/README.md) | 8 |
+| اعلیٰ اصولِ حدیث | [شرح معانی الآثار](./02-ADVANCED-USUL-UL-HADITH-SHARH-MAANI-AL-ATHAR/README.md) | 5 |
+| تحقیقی منہج | [Research Methodology Capstone](./03-RESEARCH-METHODOLOGY-CAPSTONE/README.md) | 6 |
+| تصوف و اخلاق | [Advanced Tasawwuf](./04-TASAWWUF-AND-AKHLAQ-ADVANCED/README.md) | 6 |
+
+C-8 Year 08 is the final Daurah and capstone stage. C-8 Year 07 remains the first Hadith year and research-foundation year.
