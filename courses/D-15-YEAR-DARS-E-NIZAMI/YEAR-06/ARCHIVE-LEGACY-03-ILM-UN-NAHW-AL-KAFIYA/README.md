@@ -1,6 +1,6 @@
 # سال 06 — علمِ نحو — Ilm-un-Nahw
 
-> [سال کے مضامین ←](../README.md) · [پندرہ سالہ پروگرام](../../README.md)
+> [سال کے مضامین ←](../ARCHIVE-LEGACY-PREVIOUS-YEAR-06-INDEX.md) · [پندرہ سالہ پروگرام](../../README.md)
 
 | تفصیل | دائرہ |
 |---|---|
@@ -40,7 +40,7 @@
 
 ## مشترک canonical مواد اور تقابلی روابط
 
-- [D-15 سالِ پنجم — نحوِ میر کی تکمیل](../../YEAR-05/02-ILM-UN-NAHW-NAHW-MIR/README.md) — previous year: Nahw-e-Mir Chapters 5–8
+- [D-15 سالِ پنجم — نحوِ میر کی تکمیل](../../YEAR-05/ARCHIVE-LEGACY-02-ILM-UN-NAHW-NAHW-MIR/README.md) — previous year: Nahw-e-Mir Chapters 5–8
 - [الکافیہ — canonical کتاب اور 12 ابواب](../../../../courses/A-3-YEAR-DARS-E-NIZAMI/YEAR-02/AL-KAFIYA/README.md) — canonical text, chapter and lesson index
 - [C-8 سالِ چہارم — الکافیہ کا ابتدائی تدریسی خاکہ](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-04/01-ILM-UN-NAHW-AL-KAFIYA-INTRODUCTION/README.md) — comparative grouping for the opening chapters
 

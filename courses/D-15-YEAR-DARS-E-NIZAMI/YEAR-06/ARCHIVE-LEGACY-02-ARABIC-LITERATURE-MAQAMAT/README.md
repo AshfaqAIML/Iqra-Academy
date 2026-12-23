@@ -1,6 +1,6 @@
 # سال 06 — ادبِ عربی — Arabic Literature
 
-> [سال کے مضامین ←](../README.md) · [پندرہ سالہ پروگرام](../../README.md)
+> [سال کے مضامین ←](../ARCHIVE-LEGACY-PREVIOUS-YEAR-06-INDEX.md) · [پندرہ سالہ پروگرام](../../README.md)
 
 | تفصیل | دائرہ |
 |---|---|
@@ -40,7 +40,7 @@
 
 ## مشترک canonical مواد اور تقابلی روابط
 
-- [D-15 سالِ پنجم — ادبِ عربی کی تیاری](../../YEAR-05/04-ARABIC-LITERATURE/README.md) — previous year reading foundation
+- [D-15 سالِ پنجم — ادبِ عربی کی تیاری](../../YEAR-05/ARCHIVE-LEGACY-04-ARABIC-LITERATURE/README.md) — previous year reading foundation
 - [C-8 سالِ سوم — مقاماتِ حریری کا آغاز](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-03/03-ARABIC-LITERATURE-MAQAMAT-FOUNDATION/README.md) — comparative reading-unit design only
 - [C-8 سالِ چہارم — مقاماتِ حریری کا تسلسل](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-04/04-ARABIC-LITERATURE-MAQAMAT-CONTINUATION/README.md) — continuation-unit themes only; no automatic maqamat-number mapping
 

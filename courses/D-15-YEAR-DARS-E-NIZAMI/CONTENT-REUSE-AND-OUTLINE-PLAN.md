@@ -10,7 +10,7 @@ This register covers subject indexes, year-specific chapter/teaching-unit outlin
 ## Programme totals
 
 - 15 year pages and the Ashrafia structural crosswalk: Nursery (Year 1), Primary (Years 2–6), Secondary (Years 7–11), Alimiyat (Years 12–13), Fazilat (Years 14–15).
-- **6,230 provisional learning hours**, **90 year-specific subject placements** and **287 active variably scoped D-15 learning-unit outline files** (Year 1 has 21, Year 2 has 44, Years 3–5 each have 36, and the remaining 38 placements currently have three each). The file count measures structural coverage; quality review is tracked separately.
+- **6,230 provisional learning hours**, **98 year-specific subject placements** and **311 active variably scoped D-15 learning-unit outline files** (Year 1 has 21, Year 2 has 44, Years 3–6 each have 36, and the remaining 34 placements currently have three each). The file count measures structural coverage; quality review is tracked separately.
 - 32 subject areas. Shared A-3/B-5/C-7/C-8 materials are linked, not copied.
 
 | Year | Stage | Hours | Subject indexes | New D-15 outlines |
@@ -20,7 +20,7 @@ This register covers subject indexes, year-specific chapter/teaching-unit outlin
 | 3 | ابتدائی / Primary II | 400* | 12 | 36 |
 | 4 | ابتدائی / Primary III | 400* | 12 | 36 |
 | 5 | ابتدائی / Primary IV | 420* | 12 | 36 |
-| 6 | ابتدائی / Primary | 380 | 4 | 12 |
+| 6 | ابتدائی / Primary V | 380* | 12 | 36 |
 | 7 | ثانوی / Secondary | 420 | 4 | 12 |
 | 8 | ثانوی / Secondary | 410 | 4 | 12 |
 | 9 | ثانوی / Secondary | 450 | 5 | 15 |
@@ -30,14 +30,14 @@ This register covers subject indexes, year-specific chapter/teaching-unit outlin
 | 13 | عالمیت / Alimiyat | 400 | 3 | 9 |
 | 14 | فضیلت / Fazilat | 430 | 3 | 9 |
 | 15 | فضیلت / Fazilat | 480 | 3 | 9 |
-| **Total** | **5 stages** | **6230** | **90** | **287** |
+| **Total** | **5 stages** | **6230** | **98** | **311** |
 
 ## Canonical reuse policy
 
 1. The year-by-year subject allocation, books, hours and objectives are retained from `website/prisma/curriculum/fifteen-year.ts` and the D-15 year README pages.
 2. Arabic Foundations, Mizan al-Sarf, Nahw-e-Mir and al-Kafiya remain linked to their existing A-3 canonical folders.
 3. Other reusable book outlines are linked from A-3/B-5/C-7/C-8. A source link does not mean the D-15 sequence is identical to the source programme.
-4. Every D-15 subject placement has a year-specific README and a variable number of local learning-unit outlines. The count follows the actual scope of the subject and source text; there is no artificial three-outline quota. Year 1 has 21 Nursery learning units across four foundational subjects. Year 2 now has 44 introductory Primary learning units across all 12 subject areas named in Ashrafia's published Primary list. Years 3 and 4 now each have all 12 Primary subject domains and 36 outlines; their former subject maps are preserved under year-specific ARCHIVE-LEGACY folders. Year 5 now has 12 Primary IV placements and 36 outlines; Year 6 retains its four-subject legacy draft (12 outlines) until its Primary V rebuild.
+4. Every D-15 subject placement has a year-specific README and a variable number of local learning-unit outlines. The count follows the actual scope of the subject and source text; there is no artificial three-outline quota. Year 1 has 21 Nursery learning units across four foundational subjects. Year 2 now has 44 introductory Primary learning units across all 12 subject areas named in Ashrafia's published Primary list. Years 3 and 4 now each have all 12 Primary subject domains and 36 outlines; their former subject maps are preserved under year-specific ARCHIVE-LEGACY folders. Year 5 now has 12 Primary IV placements and 36 outlines; Year 6 now has 12 Primary V placements and 36 outlines; its former four-subject Fiqh/Arabic literature/Nahw/Persian draft is preserved in ARCHIVE-LEGACY folders.
 5. No page ranges, hadith numbers, surah/ayah ranges or maqamah numbers are invented. Edition-specific mapping remains pending where the year page says "selected" or does not name a text.
 
 ## Academic review items — preserve pending decisions
@@ -60,7 +60,7 @@ The four subject hours (120 + 80 + 70 + 100) total 370 and are Academy planning 
 
 The structural stage map is 1 + 5 + 5 + 2 + 2 years. Year 2 is the Academy-designed Primary I introduction to the twelve Primary subject domains named in Ashrafia's public summary. Year 3 is now Primary II: the same twelve domains are deepened through reading fluency, comprehension, communication, applied numeracy, scientific observation, geography and social responsibility. This is an Academy progression proposal, not an official Ashrafia yearwise timetable.
 
-Year 5 has now been rebuilt as Primary IV with all 12 subject domains and 36 outlines; its former standalone Sarf/Nahw/Arabic composition/Arabic literature/Fiqh placements are preserved in ARCHIVE-LEGACY folders. Year 6 remains an earlier four-subject legacy draft pending Primary V reallocation and later Secondary-stage book crosswalk. The former Year 3 Arabic, Seerah, Quran/Tajweed and Mizan al-Sarf files are preserved under `YEAR-03/ARCHIVE-LEGACY-*`; the former Year 4 Mizan al-Sarf, Nahw-e-Mir, Persian and Arabic Literature files are preserved under `YEAR-04/ARCHIVE-LEGACY-*`. Archived files are excluded from active year maps. The dated 1437–1438 AH chart is a useful source record but does not explicitly crosswalk its first category اعدادیہ to the current published Nursery/Primary stages; its book rows must not be assigned to a specific year without institutional evidence.
+Year 5 has now been rebuilt as Primary IV with all 12 subject domains and 36 outlines; its former standalone Sarf/Nahw/Arabic composition/Arabic literature/Fiqh placements are preserved in ARCHIVE-LEGACY folders. Year 6 is rebuilt as Primary V with 12 subjects and 36 outlines; its former four-subject draft is preserved in its legacy archive. The former Year 3 Arabic, Seerah, Quran/Tajweed and Mizan al-Sarf files are preserved under `YEAR-03/ARCHIVE-LEGACY-*`; the former Year 4 Mizan al-Sarf, Nahw-e-Mir, Persian and Arabic Literature files are preserved under `YEAR-04/ARCHIVE-LEGACY-*`. Archived files are excluded from active year maps. The dated 1437–1438 AH chart is a useful source record but does not explicitly crosswalk its first category اعدادیہ to the current published Nursery/Primary stages; its book rows must not be assigned to a specific year without institutional evidence.
 
 ### Academy-designed Primary progression (Years 2–6)
 
@@ -69,8 +69,8 @@ Year 5 has now been rebuilt as Primary IV with all 12 subject domains and 36 out
 | 2 — Primary I | Introduce all twelve domains: Quran, Diniyat, Ethics, Sociology, Urdu, Hindi, Science, Mathematics, Geography, Urdu Grammar, Basic English and General Knowledge. | Rebuilt; subject-level alignment only. |
 | 3 — Primary II | Deepen the same twelve domains through fluency, comprehension, structured expression, multi-step numeracy, observation and map literacy. | Rebuilt; 12 subjects and 36 outlines. |
 | 4 — Primary III | Extend independent reading/writing, multi-step mathematics, guided investigation, geography and community understanding. | Rebuilt; 12 subjects and 36 outlines. |
-| 5 — Primary IV | Integrate subject knowledge in longer projects, explanations, written work, quantitative reasoning and evidence-based observation. | Pending rebuild; current files remain legacy draft. |
-| 6 — Primary V | Consolidate Primary competencies and prepare a measured bridge into the published Secondary subject domains. | Pending rebuild; current files remain legacy draft. |
+| 5 — Primary IV | Integrate subject knowledge in longer projects, explanations, written work, quantitative reasoning and evidence-based observation. | Rebuilt; 12 subjects and 36 outlines. |
+| 6 — Primary V | Consolidate Primary competencies and prepare a measured bridge into the published Secondary subject domains. | Rebuilt; 12 subjects and 36 outlines; previous four-subject draft archived. |
 
 This progression is designed by the Academy. The public Ashrafia summary names the Primary domains and stage duration but does not allocate them year by year, prescribe the same hours, or publish this D-15 sequence.
 
@@ -108,6 +108,6 @@ Early Tajweed/Qiraat, history, Seerah, Tasawwuf, Persian, Arabic literature/comp
 
 ## Delivery status
 
-**Structural coverage:** 90 year-specific subject placements and 287 active variable-scope outline files are present in Git. Years 1–5 now have Academy-designed Nursery, Primary I, Primary II, Primary III and Primary IV maps. **Previous internal-refinement baseline:** 59 subject placements and 177 outlines predate the Year 2 expansion; that historical count is not approval of the current 90/287 corpus. The expanded Year 2 map (12/44) and rebuilt Years 3–5 maps (12/36 each) require fresh specialist review. Year 6 retains four legacy subject placements and 12 outlines pending Primary V reallocation. This is an editorial/planning milestone, not institutional accreditation or specialist approval. Full learner lessons, instructor answer keys, exact edition crosswalks, selected-text registers and qualified specialist sign-offs remain separate later gates.
+**Structural coverage:** 98 year-specific subject placements and 311 active variable-scope outline files are present in Git. Years 1–6 now have Academy-designed Nursery, Primary I, Primary II, Primary III, Primary IV and Primary V maps. **Previous internal-refinement baseline:** 59 subject placements and 177 outlines predate the Year 2 expansion; that historical count is not approval of the current 90/287 corpus. The expanded Year 2 map (12/44) and rebuilt Years 3–6 maps (12/36 each) require fresh specialist review. Year 6’s former four-subject allocation and 12 outlines are archived and excluded from active counts. This is an editorial/planning milestone, not institutional accreditation or specialist approval. Full learner lessons, instructor answer keys, exact edition crosswalks, selected-text registers and qualified specialist sign-offs remain separate later gates.
 
-Year 1 is a Nursery proposal (21 learning units). Year 2 is Primary I (12 subject areas, 44 learning units). Year 3 is Primary II (12 subject areas, 36 learning units). Year 4 is Primary III (12 subject areas, 36 learning units); its former Sarf/Nahw/Persian/Arabic-literature draft is retained in ARCHIVE-LEGACY folders. Year 5 is Primary IV (12 subject areas, 36 learning units); its former Sarf/Nahw/Arabic composition/Arabic literature/Hanafi fiqh drafts are preserved in ARCHIVE-LEGACY folders. Year 6 must be rebuilt against the Primary V progression before its old subject placements are treated as final.
+Year 1 is a Nursery proposal (21 learning units). Year 2 is Primary I (12 subject areas, 44 learning units). Year 3 is Primary II (12 subject areas, 36 learning units). Year 4 is Primary III (12 subject areas, 36 learning units); its former Sarf/Nahw/Persian/Arabic-literature draft is retained in ARCHIVE-LEGACY folders. Year 5 is Primary IV (12 subject areas, 36 learning units); its former Sarf/Nahw/Arabic composition/Arabic literature/Hanafi fiqh drafts are preserved in ARCHIVE-LEGACY folders. Year 6 is Primary V (12 subject areas, 36 learning units); its former Hanafi Fiqh/Arabic literature/al-Kafiya/Persian draft is preserved under Year 6 ARCHIVE-LEGACY folders.

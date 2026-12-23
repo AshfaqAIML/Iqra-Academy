@@ -1,6 +1,6 @@
 # سال 06 — زبانِ فارسی — Persian Language
 
-> [سال کے مضامین ←](../README.md) · [پندرہ سالہ پروگرام](../../README.md)
+> [سال کے مضامین ←](../ARCHIVE-LEGACY-PREVIOUS-YEAR-06-INDEX.md) · [پندرہ سالہ پروگرام](../../README.md)
 
 | تفصیل | دائرہ |
 |---|---|
@@ -40,7 +40,7 @@
 
 ## مشترک canonical مواد اور تقابلی روابط
 
-- [D-15 سالِ چہارم — فارسی کی بنیاد](../../YEAR-04/03-PERSIAN-LANGUAGE/README.md) — previous D-15 foundation
+- [D-15 سالِ چہارم — فارسی کی بنیاد](../../YEAR-04/ARCHIVE-LEGACY-03-PERSIAN-LANGUAGE/README.md) — previous D-15 foundation
 - [C-8 سالِ دوم — فارسی کی ابتدائی 100-hour بنیاد](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-02/01-PERSIAN-LANGUAGE/README.md) — comparative skill reference, not D-15 prescribed book
 
 ## تدریس، مراجعہ اور جانچ

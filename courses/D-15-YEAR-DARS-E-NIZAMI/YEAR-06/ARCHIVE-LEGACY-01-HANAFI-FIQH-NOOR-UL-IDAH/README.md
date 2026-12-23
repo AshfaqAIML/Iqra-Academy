@@ -1,6 +1,6 @@
 # سال 06 — فقہِ حنفی — Hanafi Fiqh
 
-> [سال کے مضامین ←](../README.md) · [پندرہ سالہ پروگرام](../../README.md)
+> [سال کے مضامین ←](../ARCHIVE-LEGACY-PREVIOUS-YEAR-06-INDEX.md) · [پندرہ سالہ پروگرام](../../README.md)
 
 | تفصیل | دائرہ |
 |---|---|
@@ -40,7 +40,7 @@
 
 ## مشترک canonical مواد اور تقابلی روابط
 
-- [D-15 سالِ پنجم — فقہِ حنفی / قانونِ شریعت](../../YEAR-05/05-HANAFI-FIQH-QANOON-E-SHARIAT/README.md) — previous year: introductory worship and fiqh vocabulary
+- [D-15 سالِ پنجم — فقہِ حنفی / قانونِ شریعت](../../YEAR-05/ARCHIVE-LEGACY-05-HANAFI-FIQH-QANOON-E-SHARIAT/README.md) — previous year: introductory worship and fiqh vocabulary
 - [C-8 سالِ چہارم — قانونِ شریعت اور نور الایضاح کے موضوعاتی خاکے](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-04/02-HANAFI-FIQH-QANOON-SHARIAT-NOOR-UL-IDAH/README.md) — comparative subject map only; D-15 edition/scope still needs approval
 
 ## تدریس، مراجعہ اور جانچ
