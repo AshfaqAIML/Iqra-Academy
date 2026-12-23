@@ -58,3 +58,16 @@
 - **پیشگی مضامین:** علمِ منطق
 
 > باقی کتب کے باب فائلیں جیسے جیسے ان کا درسی مواد سلسلۂ ریلیز میں تیار ہوگا شامل کیا جائے گا — نا مکمل مواد کبھی مکمل کہلا کر پیش نہیں کیا جاتا۔
+
+
+## پانچوں مضامین کے C-8 subject indexes
+
+| مضمون | C-8 subject index | Outline count |
+|---|---|---:|
+| حدیث | [مشکوٰۃ + موطأین + مرقاة](./01-HADITH-MISHKAT-MUWATTA-MIRQAT/README.md) | 8 |
+| اصولِ حدیث | [بنیادی اصطلاحات و اسناد](./02-USUL-UL-HADITH-FOUNDATIONS/README.md) | 6 |
+| تفسیرِ قرآن | [نور العرفان — منتخب سورتیں](./03-TAFSIR-NOOR-UL-IRFAN-SELECTED-SURAHS/README.md) | 6 |
+| اصولِ تفسیر | [الفوز الكبير](./04-USUL-UL-TAFSIR-FAWZ-UL-KABIR/README.md) | اصل کتاب کے 5 ابواب |
+| تحقیقی منہج | [Research Methodology Foundation](./05-RESEARCH-METHODOLOGY-FOUNDATIONS/README.md) | 5 |
+
+Year 07 کا research foundation Year 08 research capstone سے مربوط ہے۔ Usul al-Hadith foundation اور Year 08 Sharh Ma'ani al-Athar advanced study الگ سطحیں ہیں۔
