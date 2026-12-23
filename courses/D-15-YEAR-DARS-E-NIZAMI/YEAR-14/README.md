@@ -72,4 +72,4 @@
 
 ---
 
-**حیثیت:** تین subject indexes اور نو تفصیلی تدریسی خاکے تیار کیے جا رہے ہیں۔ یہ مکمل حدیثی دورہ، مکمل مقالہ، approved edition reading list، استاد answer keys یا specialist sign-off نہیں۔
+**حیثیت:** تین subject indexes اور نو تفصیلی تدریسی خاکے `main` پر موجود اور مضمون وار جانچے گئے ہیں۔ یہ مکمل حدیثی دورہ، مکمل مقالہ، approved edition reading list، استاد answer keys یا specialist sign-off نہیں۔
