@@ -54,3 +54,15 @@
   - پالیسی: چہارم سال مکمل کتاب: تمام بارہ ابواب ۶۱ اسباق کے ساتھ؛ ماڈیول وار امتحان + سالانہ جامع جانچ۔
 
 > باقی کتب کے باب فائلیں جیسے جیسے ان کا درسی مواد سلسلۂ ریلیز میں تیار ہوگا شامل کیا جائے گا — نا مکمل مواد کبھی مکمل کہلا کر پیش نہیں کیا جاتا۔
+
+
+## چاروں مضامین کے C-8 subject indexes
+
+| مضمون | C-8 subject index | Outline / canonical mapping |
+|---|---|---|
+| علمِ نحو | [الکافیہ کا آغاز](./01-ILM-UN-NAHW-AL-KAFIYA-INTRODUCTION/README.md) | 5 provisional introductory units; canonical book files A-3 میں |
+| فقہِ حنفی | [قانونِ شریعت + نور الایضاح](./02-HANAFI-FIQH-QANOON-SHARIAT-NOOR-UL-IDAH/README.md) | 6 عباداتی teaching units |
+| علمِ منطق | [إيساغوجي](./03-ILM-UL-MANTIQ-ISAGHUJI/README.md) | 6 outlines |
+| ادبِ عربی | [مقاماتِ حریری — تسلسل](./04-ARABIC-LITERATURE-MAQAMAT-CONTINUATION/README.md) | 6 continuing reading units |
+
+**Kafiya scope remains provisional:** C-8 Year 04 calls for initial selected chapters, but no later C-8 year page explicitly maps the remaining book or the Mulla Jami progression.
