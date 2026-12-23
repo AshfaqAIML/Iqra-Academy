@@ -63,4 +63,17 @@
 - [**نحوِ میر**](../../A-3-YEAR-DARS-E-NIZAMI/YEAR-01/NAHW-MIR/README.md) — باب ۱، ۲، ۳، ۴، ۵، ۶، ۷، ۸ · ۳۹ مطبوعہ اسباق اس سال کے احاطہ میں (کتاب میں کل ۳۹)
   - پالیسی: دوسرے سال مراجعہ و تطبیق: جملہ تجزیہ کی اضافی مشقیں۔
 
+
+## پانچوں مضامین کے مستقل subject indexes اور خاکے
+
+| مضمون | Subject index | باب وار خاکوں کی حیثیت |
+|---|---|---|
+| علمِ صرف | [میزان الصرف — مراجعہ](./01-ILM-US-SARF-MIZAN-REVISION/README.md) | 3 B-5 revision units؛ اصل 5 book chapters A-3 canonical source میں |
+| علمِ نحو | [نحوِ میر + الکافیہ کا آغاز](./02-ILM-UN-NAHW-NAHW-MIR-AL-KAFIYA-BEGINNING/README.md) | نحوِ میر اور الکافیہ کے canonical outlines سے mapped؛ Year 02/03 split pending |
+| ادبِ عربی | [Arabic Literature](./03-ARABIC-LITERATURE/README.md) | 5 Academy-designed outlines؛ anthology selection pending |
+| فقہِ حنفی | [قانونِ شریعت + نور الایضاح](./04-HANAFI-FIQH-QANOON-SHARIAT-NOOR-UL-IDAH/README.md) | 6 topic outlines؛ exact edition and source collation pending |
+| عقائد و علمِ کلام | [طحاویہ + نسفیہ](./05-AQIDAH-TAHAWIYYAH-NASAFIYYAH/README.md) | 6 thematic outlines؛ editions and specialist review pending |
+
+یہ پانچوں مضامین کے subject indexes اور chapter outlines کا مرحلہ ہے؛ actual full lesson contents ابھی نہیں لکھے گئے۔
+
 > باقی کتب کے باب فائلیں جیسے جیسے ان کا درسی مواد سلسلۂ ریلیز میں تیار ہوگا شامل کیا جائے گا — نا مکمل مواد کبھی مکمل کہلا کر پیش نہیں کیا جاتا۔
