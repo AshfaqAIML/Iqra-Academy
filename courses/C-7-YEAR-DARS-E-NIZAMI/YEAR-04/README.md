@@ -48,6 +48,18 @@
   - مقامات حریری (منتخب مقامات)
 - **پیشگی مضامین:** ادبِ عربی
 
+
+## چاروں مضامین کے C-7 subject indexes اور باب وار خاکے
+
+| مضمون | C-7 subject index | باب وار نقشہ |
+|---|---|---|
+| فقہِ حنفی | [مراقی الفلاح + مختصر القدوری](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/README.md) | مراقی الفلاح کے 6 units؛ قدوری کے ابتدائی معاملات A-3 canonical outline سے linked |
+| علمِ منطق | [إيساغوجي + شرح التہذیب](./02-ILM-UL-MANTIQ-ISAGHUJI-SHARH-TAHDHIB/README.md) | Isaghuji کے 6 اور Sharh Tahdhib کے 5 introductory units |
+| علمِ نحو | [الکافیہ کی تکمیل](./03-ILM-UN-NAHW-AL-KAFIYA-COMPLETION/README.md) | canonical Chapters 08–12؛ Chapter files A-3 میں |
+| ادبِ عربی | [مقاماتِ حریری](./04-ARABIC-LITERATURE-MAQAMAT-AL-HARIRI/README.md) | 6 Academy-selected reading units؛ selected maqamat pending |
+
+یہ چار C-7 subject mappings ہیں؛ shared Kafiya chapters canonical location پر رہتے ہیں، duplicate نہیں کیے گئے۔
+
 ## دستیاب باب فائلیں — اصل مطالعہ
 
 نیچے کی کتب کے اصل باب فائلیں تیار ہیں — ہر باب کی فائل میں مکمل مطبوعہ اسباق (عربی متن، اردو ترجمہ، تشریح، مشقیں و جوابات) درج ہیں:
