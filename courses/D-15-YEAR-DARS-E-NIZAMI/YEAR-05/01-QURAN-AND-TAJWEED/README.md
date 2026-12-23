@@ -58,6 +58,16 @@
 
 **باب 01 کی حیثیت:** مفصل طالب علم سبق، الگ استاد رہنما/جوابی کلید اور ماخذی رجسٹر شامل کر دیے گئے ہیں۔ مصحف، قرأت، آڈیو ماخذ، منتخب عملی عبارتوں اور ماہر کی منظوری کی تفصیلات ابھی ادارے/مضمون کے ماہر سے مکمل ہونا باقی ہیں۔ یہ مواد خودبخود کسی ادارے کی منظور شدہ نصابی کتاب نہیں بنتا۔
 
+
+## باب 02 — مکمل سبق اور تدریسی معاون مواد
+
+- [باب 02 — مکمل طالب علم سبق: منتخب قرآنی موضوعات اور مستند اردو ترجمہ](./CHAPTER-02-SELECTED-QURANIC-THEMES-AND-VERIFIED-TRANSLATION-LESSONS.md)
+- [باب 02 — استاد کی رہنما کتاب اور جوابی کلید](./CHAPTER-02-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [باب 02 — ماخذی رجسٹر اور تصدیقی ریکارڈ](./CHAPTER-02-SOURCE-REGISTER.md)
+- [باب 02 — اصل تدریسی خاکہ](./CHAPTER-02-SELECTED-QURANIC-THEMES-AND-VERIFIED-TRANSLATION.md)
+
+**باب 02 کی حیثیت:** اردو learner lesson، الگ instructor guide/answer key اور source register شامل ہیں۔ منتخب آیات، منظور شدہ مصحف و ترجمہ، تفسیر، اشاعتی حقوق اور اہل ماہر کی نظرثانی درج/مکمل ہونے تک مواد تدریسی مسودہ ہے، ادارہ جاتی منظوری کا دعویٰ نہیں۔
+
 ---
 
 **حیثیت:** Primary IV کا مضمون انڈیکس اور تین موضوعاتی outlines تیار؛ مکمل اردو learner lessons، الگ instructor answer key، exact editions، source register اور specialist sign-off آئندہ الگ مراحل ہیں۔
