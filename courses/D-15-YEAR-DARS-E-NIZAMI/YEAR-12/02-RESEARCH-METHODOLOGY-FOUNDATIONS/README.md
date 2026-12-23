@@ -4,9 +4,9 @@
 
 | تفصیل | دائرہ |
 |---|---|
-| سال / مرحلہ | 12 / مرحلۂ عالمیت |
-| ساعات | 90 |
-| یونٹ تقسیم | 30 + 35 + 25 |
+| سال / مرحلہ | 12 / عالمیت اول — Alimiyat I |
+| ساعات | 90* |
+| یونٹ تقسیم | 30** + 35** + 25** |
 | مقصد | تحقیقی سوال، مآخذ، حوالہ نگاری اور مختصر source-based تحریر |
 | حیثیت | Academy-designed؛ مخصوص textbook نامزد نہیں |
 
@@ -46,3 +46,5 @@
 
 ---
 **حیثیت:** subject index اور تین خاکے تیار؛ policy، template اور deliverable specification باقی ہیں۔
+
+> تمام اوقاتِ تدریس اور unit allocations provisional Academy planning estimates ہیں، منظور شدہ institutional timetable نہیں۔

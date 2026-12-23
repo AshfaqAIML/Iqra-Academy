@@ -4,9 +4,9 @@
 
 | تفصیل | دائرہ |
 |---|---|
-| سال / مرحلہ | 12 / مرحلۂ عالمیت |
-| ساعات | 150 |
-| یونٹ تقسیم | 55 + 65 + 30 |
+| سال / مرحلہ | 12 / عالمیت اول — Alimiyat I |
+| ساعات | 150* |
+| یونٹ تقسیم | 55** + 65** + 30** |
 | سالانہ مقصد | مشکوٰۃ کے بقیہ نصابی ابواب + موطأ امام محمد کے منتخب ابواب |
 | حیثیت | Academy-designed؛ edition اور passages کی منظوری باقی |
 
@@ -18,7 +18,7 @@
 | یونٹ | موضوع | ساعات | خاکہ |
 |---|---|---:|---|
 | 1 | مشکوٰۃ کے بقیہ ابواب: قرأت، ترجمہ اور تکمیل | 55 | [باب 01](./CHAPTER-01-MATN-READING-TRANSLATION-AND-COMMENTARY.md) |
-| 2 | موطأ امام محمد: منتخب ابواب، آثار اور فقہی سیاق | 65 | [باب 02](./CHAPTER-02-SANAD-SOURCES-AND-TAKHRIJ.md) |
+| 2 | موطأ امام محمد: منتخب ابواب، آثار اور فقہی سیاق | 65 | [باب 02](./CHAPTER-02-MUWATTA-MUHAMMAD-SELECTED-CHAPTERS-AND-REPORTS.md) |
 | 3 | مشکوٰۃ و موطأ کا تقابلی مطالعہ اور فقہ الحدیث | 30 | [باب 03](./CHAPTER-03-FIQH-AL-HADITH-AND-COMPARISON.md) |
 | **کل** | | **150** | |
 
@@ -41,3 +41,5 @@
 
 ---
 **حیثیت:** subject index اور تین تفصیلی خاکے تیار؛ selected passages، edition اور مکمل اردو اسباق باقی ہیں۔
+
+> تمام اوقاتِ تدریس اور unit allocations provisional Academy planning estimates ہیں، منظور شدہ institutional timetable نہیں۔

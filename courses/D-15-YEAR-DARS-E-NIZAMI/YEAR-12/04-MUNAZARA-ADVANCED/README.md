@@ -4,9 +4,9 @@
 
 | تفصیل | دائرہ |
 |---|---|
-| سال / مرحلہ | 12 / مرحلۂ عالمیت |
-| ساعات | 80 |
-| یونٹ تقسیم | 25 + 30 + 25 |
+| سال / مرحلہ | 12 / عالمیت اول — Alimiyat I |
+| ساعات | 80* |
+| یونٹ تقسیم | 25** + 30** + 25** |
 | مقصد | دعویٰ کی تحدید، evidence audit، اعتراض و جواب اور moderated dialogue |
 | حیثیت | Academy-designed؛ مخصوص textbook نامزد نہیں |
 
@@ -38,3 +38,5 @@
 
 ---
 **حیثیت:** subject index اور تین تفصیلی خاکے تیار؛ moderator، topic bank اور rubric approval باقی ہے۔
+
+> تمام اوقاتِ تدریس اور unit allocations provisional Academy planning estimates ہیں، منظور شدہ institutional timetable نہیں۔

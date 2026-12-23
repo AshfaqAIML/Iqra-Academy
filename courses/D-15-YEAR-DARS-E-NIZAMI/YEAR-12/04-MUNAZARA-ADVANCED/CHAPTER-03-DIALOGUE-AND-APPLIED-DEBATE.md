@@ -2,31 +2,31 @@
 
 **Scholarly Dialogue, Moderated Debate and Applied Assessment**
 
-> D-15 · سال 12 · مرحلۂ عالمیت · مناظرہ و آدابِ بحث — 25 تدریسی گھنٹے
+> D-15 · سال 12 · عالمیت اول / Alimiyat I · مناظرہ و آدابِ بحث — 25* تدریسی گھنٹے
 
 ## تدریسی دائرہ
 یہ یونٹ مہارتوں کو محدود، منصفانہ اور استاد کی نگرانی میں عملی مکالمے تک پہنچائے گا۔ موضوعات غیرشخصی علمی سوالات ہوں گے؛ کسی فرد، مذہبی جماعت یا سماجی گروہ کو نشانہ نہیں بنایا جائے گا۔
 
 ## تدریسی ترتیب
-### مکالمے کی تیاری — 5 گھنٹے
+### مکالمے کی تیاری — 5* گھنٹے
 - منظور شدہ محدود academic topic، واضح سوال اور مشترک اصطلاحات۔
 - دونوں فریقوں کے position briefs، ابتدائی sources اور ممکنہ اعتراضات۔
 - مخالف موقف کے منصفانہ خلاصے کی تصدیق۔
 - حساس مسئلے کے لیے moderator اور subject specialist کی منظوری۔
 
-### Moderated dialogue protocol — 7 گھنٹے
+### Moderated dialogue protocol — 7* گھنٹے
 - افتتاحی دعویٰ، دلیل، وضاحتی سوال، اعتراض، جواب، خلاصہ اور reflection کی ترتیب۔
 - باری، وقت، متعلقہ سوال، citation اور moderator کے اصول۔
 - paraphrase-back اور clarification سے غلط فہمی دور کرنا۔
 - غیر مصدقہ بات کو تسلیم کرنے کا طریقہ۔
 
-### عملی مکالمہ اور تحریری خلاصہ — 8 گھنٹے
+### عملی مکالمہ اور تحریری خلاصہ — 8* گھنٹے
 - منظور شدہ موضوع پر منظم جوڑی/گروپ مکالمہ۔
 - observer کے ذریعے accuracy، relevance، fairness اور civility کا جائزہ۔
 - مختصر brief میں دونوں موقف، مشترک بنیاد، اختلافی نکتہ، evidence اور unresolved questions۔
 - "جیت/ہار" کے بجائے علمی پیش رفت اور دلیل کی اصلاح پر reflection۔
 
-### اختتامی مراجعہ — 5 گھنٹے
+### اختتامی مراجعہ — 5* گھنٹے
 - oral dialogue، source-based brief اور فردی reflection۔
 - اپنی ایک کمزور دلیل یا غلط فہمی شناخت کرکے revise کرنا۔
 
@@ -45,4 +45,6 @@
 - شخصی حملہ، تحقیر، غلط نسبت، fabricated citation یا کسی گروہ کو نشانہ بنانا ممنوع۔
 - moderator qualification، topic bank، classroom protocol اور rubric کی منظوری کے بغیر public debate activity نہ ہو۔
 
-**حیثیت:** 25 گھنٹوں کا عملی خاکہ؛ moderator، topic bank اور rubric sign-off باقی ہے۔
+**حیثیت:** 25* گھنٹوں کا عملی خاکہ؛ moderator، topic bank اور rubric sign-off باقی ہے۔
+
+> تمام تدریسی اوقات اور ذیلی تقسیم provisional Academy planning estimates ہیں؛ یہ کسی ادارے کا منظور شدہ timetable نہیں۔

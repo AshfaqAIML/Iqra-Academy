@@ -4,18 +4,18 @@
 
 | تفصیل | دائرہ |
 |---|---|
-| سال / مرحلہ | 12 / مرحلۂ عالمیت |
-| ساعات | 100 |
-| یونٹ تقسیم | 30 + 40 + 30 |
+| سال / مرحلہ | 12 / عالمیت اول — Alimiyat I |
+| ساعات | 100* |
+| یونٹ تقسیم | 30** + 40** + 30** |
 | مقصد | اختلافِ روایت، جمع و تطبیق، ترجیح اور applied source dossier |
 | حیثیت | Academy-designed advanced continuation؛ مخصوص متن نامزد نہیں |
 
 ## تین یونٹ
 | یونٹ | موضوع | ساعات | خاکہ |
 |---|---|---:|---|
-| 1 | اختلافِ روایت کی صورتیں، اسباب اور تشخیص | 30 | [باب 01](./CHAPTER-01-HADITH-TERMINOLOGY-AND-TRANSMISSION.md) |
-| 2 | مختلف الحدیث، جمع و تطبیق اور ترجیح | 40 | [باب 02](./CHAPTER-02-ISNAD-AND-CRITICISM.md) |
-| 3 | تطبیقی مطالعۂ روایت، ماخذی ملف اور فضیلت کی تیاری | 30 | [باب 03](./CHAPTER-03-VARIATION-COMPARISON-AND-CAUSES.md) |
+| 1 | اختلافِ روایت کی صورتیں، اسباب اور تشخیص | 30 | [باب 01](./CHAPTER-01-VARIATIONS-CAUSES-AND-DIAGNOSIS.md) |
+| 2 | مختلف الحدیث، جمع و تطبیق اور ترجیح | 40 | [باب 02](./CHAPTER-02-MUKHTALIF-AL-HADITH-JAM-AND-TARJIH.md) |
+| 3 | تطبیقی مطالعۂ روایت، ماخذی ملف اور فضیلت کی تیاری | 30 | [باب 03](./CHAPTER-03-APPLIED-REPORT-STUDY-AND-SOURCE-DOSSIER.md) |
 | **کل** | | **100** | |
 
 ## progression اور canonical reference
@@ -37,3 +37,5 @@
 
 ---
 **حیثیت:** subject index اور تین advanced خاکے تیار؛ متن، examples اور specialist review باقی ہیں۔
+
+> تمام اوقاتِ تدریس اور unit allocations provisional Academy planning estimates ہیں، منظور شدہ institutional timetable نہیں۔
