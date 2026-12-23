@@ -29,8 +29,8 @@
 
 ## مشترک canonical مواد اور progression
 
-- [A-3 Year 3 — البلاغۃ الواضحۃ](../../../../A-3-YEAR-DARS-E-NIZAMI/YEAR-03/05-ILM-UL-BALAGHA-AL-BALAGHAH-AL-WADIHAH/README.md) — نو teaching units اور source reviews؛ 60-hour selected-topic design۔
-- [C-8 Year 5 — البلاغۃ الواضحۃ اور تلخیص المفتاح](../../../../C-8-YEAR-DARS-E-NIZAMI/YEAR-05/03-ILM-UL-BALAGHA-WADIHAH-TALKHIS-AL-MIFTAH/README.md) — موضوعاتی تقابل اور بعد کے نصابی مباحث؛ D-15 Year 8 کا بدیل نہیں۔
+- [A-3 Year 3 — البلاغۃ الواضحۃ](../../../../courses/A-3-YEAR-DARS-E-NIZAMI/YEAR-03/05-ILM-UL-BALAGHA-AL-BALAGHAH-AL-WADIHAH/README.md) — نو teaching units اور source reviews؛ 60-hour selected-topic design۔
+- [C-8 Year 5 — البلاغۃ الواضحۃ اور تلخیص المفتاح](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-05/03-ILM-UL-BALAGHA-WADIHAH-TALKHIS-AL-MIFTAH/README.md) — موضوعاتی تقابل اور بعد کے نصابی مباحث؛ D-15 Year 8 کا بدیل نہیں۔
 - [D-15 Year 9 — مختصر المعانی](../../YEAR-09/02-ILM-UL-BALAGHA-MUKHTASAR-AL-MAANI/README.md) — اگلے سال کا متوسط مرحلہ؛ Year 8 کی بنیادی اصطلاحات اور متن کے بعد۔
 
 ## تدریس اور جانچ

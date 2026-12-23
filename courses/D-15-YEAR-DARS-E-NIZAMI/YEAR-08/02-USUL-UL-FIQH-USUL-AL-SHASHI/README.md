@@ -27,8 +27,8 @@
 
 ## مشترک canonical مواد اور progression
 
-- [A-3 Year 3 — اصول الشاشی](../../../../A-3-YEAR-DARS-E-NIZAMI/YEAR-03/02-USUL-UL-FIQH-USUL-AL-SHASHI/README.md) — دس canonical teaching units، پچاس اردو اسباق، source notes اور باقی collation gates۔
-- [C-8 Year 6 — منار/نور الانوار](../../../../C-8-YEAR-DARS-E-NIZAMI/YEAR-06/02-USUL-UL-FIQH-MANAR-NOOR-UL-ANWAR/README.md) — تقابلی و اگلی سطح کا متن؛ اصول الشاشی کا بدل نہیں۔
+- [A-3 Year 3 — اصول الشاشی](../../../../courses/A-3-YEAR-DARS-E-NIZAMI/YEAR-03/02-USUL-UL-FIQH-USUL-AL-SHASHI/README.md) — دس canonical teaching units، پچاس اردو اسباق، source notes اور باقی collation gates۔
+- [C-8 Year 6 — منار/نور الانوار](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-06/02-USUL-UL-FIQH-MANAR-NOOR-UL-ANWAR/README.md) — تقابلی و اگلی سطح کا متن؛ اصول الشاشی کا بدل نہیں۔
 - [D-15 Year 7 — علمِ منطق](../../YEAR-07/03-ILM-UL-MANTIQ-ISAGHUJI/README.md) — اصطلاحی و استدلالی بنیاد؛ اصولِ فقہ کا مضمون الگ ہے۔
 
 ## تدریسی اور علمی اصول

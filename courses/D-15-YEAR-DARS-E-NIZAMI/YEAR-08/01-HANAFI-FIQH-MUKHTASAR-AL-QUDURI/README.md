@@ -33,8 +33,8 @@
 
 ## مشترک canonical مواد
 
-- [A-3 Year 3 — مختصر القدوری](../../../../A-3-YEAR-DARS-E-NIZAMI/YEAR-03/01-HANAFI-FIQH-MUKHTASAR-AL-QUDURI/README.md) — بیوع و نکاح کے منتخب canonical teaching units، Arabic source audits اور lesson links۔
-- [C-8 Year 5 — مراقی الفلاح اور مختصر القدوری](../../../../C-8-YEAR-DARS-E-NIZAMI/YEAR-05/01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/README.md) — مراقی اور قدوری کے انتخاب/متن کی تقابلی رہنمائی؛ D-15 کی حد الگ ہے۔
+- [A-3 Year 3 — مختصر القدوری](../../../../courses/A-3-YEAR-DARS-E-NIZAMI/YEAR-03/01-HANAFI-FIQH-MUKHTASAR-AL-QUDURI/README.md) — بیوع و نکاح کے منتخب canonical teaching units، Arabic source audits اور lesson links۔
+- [C-8 Year 5 — مراقی الفلاح اور مختصر القدوری](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-05/01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/README.md) — مراقی اور قدوری کے انتخاب/متن کی تقابلی رہنمائی؛ D-15 کی حد الگ ہے۔
 
 ## تدریس اور جانچ
 
