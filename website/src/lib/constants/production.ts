@@ -11,13 +11,21 @@
  *     verify coverage → report).
  */
 
-/** Part 4 — the eight exercise categories (labelled on every exercise). */
+/** Part 4 — the exercise categories (labelled on every exercise). The five
+ *  upper-block categories beyond the original eight are the ones the
+ *  Year-03 content authors already use (tafsir / usul exercises) — added
+ *  here so the taxonomy matches what is actually published. */
 export const EXERCISE_TYPES = [
   "BASIC_UNDERSTANDING", // بنیادی فہم
   "SHORT_ANSWER", // مختصر جواب
   "DETAILED_QUESTION", // تفصیلی سوال
   "ARABIC_TRANSLATION", // عربی ترجمہ کی مشق
   "TERMINOLOGY", // اصطلاحات کی مشق
+  "COMPARISON", // موازنہ (فرق و تمییز کے سوالات)
+  "COMPREHENSION", // فہمِ نص
+  "SOURCE_CRITICISM", // تنقیدِ مصادر
+  "CONTEXTUAL_ANALYSIS", // سیاق و سباق کا تجزیہ
+  "GRAMMAR", // قواعد کی مشق
   "APPLICATION", // عملی تطبیق
   "MULTIPLE_CHOICE", // کثیر الاختیاری
   "ANSWER_KEY", // جامع جوابات و تشریحات
@@ -31,6 +39,11 @@ export const EXERCISE_TYPE_LABELS_UR: Record<ExerciseType, string> = {
   DETAILED_QUESTION: "تفصیلی سوال",
   ARABIC_TRANSLATION: "عربی ترجمہ کی مشق",
   TERMINOLOGY: "اصطلاحات کی مشق",
+  COMPARISON: "موازنہ",
+  COMPREHENSION: "فہمِ نص",
+  SOURCE_CRITICISM: "تنقیدِ مصادر",
+  CONTEXTUAL_ANALYSIS: "سیاق و سباق کا تجزیہ",
+  GRAMMAR: "قواعد کی مشق",
   APPLICATION: "عملی تطبیق",
   MULTIPLE_CHOICE: "کثیر الاختیاری",
   ANSWER_KEY: "جامع جوابات و تشریحات",

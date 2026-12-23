@@ -26,7 +26,12 @@ const nextConfig: NextConfig = {
   // gateway (*.space-z.ai) — Next.js dev blocks cross-origin /_next resources
   // (incl. the HMR websocket, which stalls hydration) without these.
   allowedDevOrigins: ["127.0.0.1", "*.space-z.ai"],
+  // The repo root holds a second package-lock.json (tooling + embedded DB),
+  // which makes Turbopack treat the WHOLE repo as the app root and scan
+  // unrelated directories — the dev server then dies silently on heavy
+  // route compiles (reproduced; fixed by scoping the root here).
   turbopack: {
+    root: __dirname,
     rules: {
       "*.css": {
         loaders: ["@tailwindcss/turbopack"],

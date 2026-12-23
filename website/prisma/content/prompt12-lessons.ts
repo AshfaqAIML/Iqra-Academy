@@ -36,6 +36,11 @@ export type P12Block =
           | "DETAILED_QUESTION"
           | "ARABIC_TRANSLATION"
           | "TERMINOLOGY"
+          | "COMPARISON"
+          | "COMPREHENSION"
+          | "SOURCE_CRITICISM"
+          | "CONTEXTUAL_ANALYSIS"
+          | "GRAMMAR"
           | "APPLICATION"
           | "MULTIPLE_CHOICE"
           | "ANSWER_KEY";
