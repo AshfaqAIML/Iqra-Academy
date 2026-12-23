@@ -228,10 +228,10 @@ export const fifteenYear: ProgrammeSpec = {
     },
     {
       objectivesUr:
-        "عالمیت کا پہلا سال (سال ۱۲): مشکوٰۃ جاری مع موطأ امام محمد، تحقیقی منہج کا آغاز، اصولِ حدیث جاری اور مناظرہ۔",
+        "عالمیت اول / Alimiyat I (سال ۱۲): دو سالہ عالمیت مرحلے کا پہلا سال؛ مشکوٰۃ کے منظور شدہ بقیہ ابواب، موطأ امام محمد کے منتخب ابواب، تحقیقی منہج، اختلافِ روایت اور مناظرہ۔ ۴۲۰ annual hours are provisional Academy planning estimates.",
       revisionUnitsUr: REVISION_UNITS("حدیثی متون + تحقیقی حوالوں کا مراجعہ"),
-      examinationsUr: EXAM_INTERNAL("متونِ حدیث کی زبانی جانچ") + " " + EXAM_ANNUAL("حدیث، تحقیق، اصولِ حدیث و مناظرہ کے چار کاغذات"),
-      completionCriteriaUr: COMPLETION("تمام مضامین میں کم از کم ۵۵٪ — مرحلۂ عالمیت کی تکمیل۔"),
+      examinationsUr: "Academy-proposed assessment: ہر یونٹ کے بعد داخلی جانچ، سال میں دو داخلی reviews (متونِ حدیث کی قرأت و ترجمہ سمیت) اور سالانہ چار papers — حدیث، تحقیق، اصولِ حدیث اور مناظرہ؛ یہ کسی ادارے کا published examination schedule نہیں.",
+      completionCriteriaUr: COMPLETION("تمام مضامین میں ۵۵٪ Academy-proposed provisional Year 12 threshold؛ کسی ادارے کا سرکاری pass mark یا certificate rule نہیں۔"),
       totalLearningHours: 420,
       subjects: [
         { slug: "hadith", objectivesUr: "مشکوٰۃ جاری + موطأ امام محمد کے منتخب ابواب۔", hours: 150, assessmentUr: "ترجمہ، تشریح و حوالہ۔", prereqs: ["hadith"], books: [{ slug: "mishkat-al-masabih", scopeUr: "بقیہ ابواب" }, { slug: "muwatta-muhammad", scopeUr: "منتخب ابواب" }] },
@@ -243,10 +243,10 @@ export const fifteenYear: ProgrammeSpec = {
     // ---------- فضیلت / Fazilat (y14–15); y13 remains Alimiyat ----------
     {
       objectivesUr:
-        "عالمیت کا دوسرا سال (سال ۱۳): موطأ امام مالک + سنن کے منتخب ابواب، شرح معانی الآثار کے منتخب مباحث اور تفسیر نعیمی کا آغاز۔",
+        "عالمیت دوم / Alimiyat II (سال ۱۳): دو سالہ عالمیت مرحلے کا دوسرا سال؛ موطأ امام مالک اور نامزد سنن کے منتخب ابواب، شرح معانی الآثار کے تطبیقی مباحث اور تفسیر نعیمی۔ ۴۰۰ annual hours are provisional Academy planning estimates.",
       revisionUnitsUr: REVISION_UNITS("دورۂ حدیث کی تیاری + تفسیری مواد کا مراجعہ"),
-      examinationsUr: EXAM_INTERNAL("متون کی زبانی سماعتی جانچ") + " " + EXAM_ANNUAL("حدیث، اصولِ حدیث و تفسیر کے چار کاغذات"),
-      completionCriteriaUr: COMPLETION("تمام مضامین میں کم از کم ۵۵٪۔"),
+      examinationsUr: "Academy-proposed internal written/oral reviews and recitation assessments; four annual papers are proposed, with subject allocation and rubric still pending approval; this is not an institutional examination schedule.",
+      completionCriteriaUr: COMPLETION("تمام مضامین میں ۵۵٪ Academy-proposed provisional Year 13 threshold؛ کسی ادارے کا سرکاری pass mark یا certificate rule نہیں۔"),
       totalLearningHours: 400,
       subjects: [
         { slug: "hadith", objectivesUr: "موطأ امام مالک کے منتخب ابواب + سننِ اربعہ کے منتخب نصابی ابواب۔", hours: 200, assessmentUr: "متعدد کاغذات + زبانی جانچ۔", prereqs: ["hadith"], books: [{ slug: "muwatta-malik", scopeUr: "منتخب ابواب" }, { slug: "sunan-abu-dawud", scopeUr: "منتخب ابواب" }, { slug: "jami-tirmidhi", scopeUr: "منتخب ابواب" }] },
