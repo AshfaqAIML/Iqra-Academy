@@ -18,7 +18,7 @@ The existing C-7 folder contains:
 - Seven year README files with year objectives, subject lists, books, annual hours, exams and completion criteria.
 - Canonical links to Arabic Foundations, Mizan al-Sarf, Nahw-e-Mir and al-Kafiyah in the three-year pathway.
 
-The year README files do **not** yet provide C-7-specific subject folders, subject indexes or new chapter-outline inventories for their subjects. Some book links point to existing A-3 material; those links are material reuse, not evidence that every C-7 requirement has been mapped, reviewed or completed.
+**Baseline observation before this delivery:** the year README files did not provide C-7-specific subject folders, subject indexes or new chapter-outline inventories. This task has now added 33 subject indexes and 156 new outline files; the final inventory and live-tree verification are recorded below. Existing A-3 links remain material reuse, not proof that every C-7 requirement has been taught or published.
 
 ## A-3 canonical material already available
 
@@ -89,7 +89,7 @@ These are source leads for book identity and contents structure. They do not con
 
 ## Status
 
-> **OUTLINE-FIRST PHASE:** C-7-specific subject indexes and chapter/teaching-unit outlines are being created. Full chapter lessons have not been started. Edition collation, selected-text approval and specialist review remain required before lesson publication.
+> **Baseline status at the time this plan was first drafted:** C-7 subject indexes and outlines had not yet been created. The completed delivery is recorded in the later section of this document. Full lesson contents have not been started.
 
 ## C-7 subject indexes and chapter-outline delivery — 23 December 2026
 
