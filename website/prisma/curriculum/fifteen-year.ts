@@ -3,52 +3,49 @@ import { EXAM_ANNUAL, EXAM_INTERNAL, REVISION_UNITS, COMPLETION } from "./types"
 
 /**
  * PROGRAMME D — Fifteen-Year Dars-e-Nizami (پندرہ سالہ درسِ نظامی).
- * Configurable academic stages: مرحلۂ تعدیب (y1–3) → ابتدائی (y4–6) →
- * ثانوی (y7–9) → عالمیت (y10–12) → فضیلت (y13–15).
+ * Structural reference: Al-Jamiatul Ashrafia's published 15-year framework:
+ * Nursery (y1) → Primary (y2–6) → Secondary (y7–11) →
+ * Alimiyat (y12–13) → Fazilat (y14–15).
  *
- * SOURCE (Prompt 5 §Validation): Al-Jamiatul Ashrafia's official site
- * (aljamiatulashrafia.in/syllabus.php) confirms that the institution
- * currently publishes a FIFTEEN-YEAR syllabus beginning with a Nursery year
- * and including Dars-e-Quran, Tafsir, Hadith and Usul; the full official
- * year/subject/book structure could not be retrieved and verified from this
- * environment. Following the project rule — never fabricate an official
- * syllabus and never mix institutions' curricula — this stage structure is
- * therefore a clearly-labelled PROPOSED Academy curriculum; the Ashrafia
- * source record is stored with verificationStatus RESEARCHING and the
- * institutional mapping will replace this structure only after the official
- * document is verified.
+ * The official summary confirms stage durations and lists 12 subjects for
+ * Primary classes, but it does not publish a Nursery-specific subject/book
+ * allocation. The linked 1437–1438 AH detailed schedule does not explicitly
+ * label its first اعدادیہ category as Nursery. Year 1 below is therefore an
+ * Academy-designed Nursery proposal; it is not represented as an official
+ * Ashrafia yearwise syllabus. Existing Year 2–15 allocations remain Academy
+ * proposals pending the wider subject/book crosswalk audit.
  */
 export const fifteenYear: ProgrammeSpec = {
   slug: "fifteen-year",
   entryRequirementsUr:
-    "ابتدائی داخلہ: مبلغِ عمر تقریباً پانچ-چھ سال (مرحلۂ تعدیب سے آغاز) یا بعد کے مراحل میں داخلے کے لیے متعلقہ مرحلے کی سطح کے مطابق سابقہ تعلیم۔ پندرہ سالہ مکمل سلسلے میں ناظرہ/حفظ سمیت مدرسہ کی مکمل تعلیمی ترتیب شامل ہے۔",
+    "داخلہ اطفال/Nursery سال سے ہوگا؛ مخصوص عمر، سابقہ ابتدائی مہارت، placement اور داخلے کے ضوابط ادارہ جاتی منظوری کے منتظر ہیں۔ بعد کے سالوں میں داخلے کے لیے متعلقہ مرحلے کی سطح کا جائزہ درکار ہوگا۔",
   depthOfStudyUr:
-    "مدرسہ کا مکمل تعلیمی سلسلہ: مرحلۂ تعدیب میں قرأت و ناظرہ و حفظ کی بنیاد، ابتدائی مرحلے میں عربی و فارسی اور فقہ کا آغاز، ثانوی مرحلے میں تمام اہم علوم (منطق، بلاغت، اصول، فرائض)، عالمیت میں حدیث و تفسیر کا مکمل نصاب اور فضیلت میں دورۂ حدیث کے ساتھ تحقیقی تخصص۔ یہ سب سے طویل اور سب سے تفصیلی نصاب ہے۔",
+    "ساختی مدت جامعہ اشرفیہ کے شائع شدہ خاکے کے مطابق رکھی گئی ہے: اطفال ایک سال، ابتدائی پانچ سال، ثانوی پانچ سال، عالمیت دو سال اور فضیلت دو سال۔ Year 1 میں قرآن سے مانوسیت، بنیادی دینیات، سیرت اور آداب کی Nursery سطح کی تعلیم ہے۔ Years 2–15 کے موجودہ مضامین، کتب، اوقات اور امتحانات اکیڈمی کے مجوزہ مواد ہیں؛ ان کی سال بہ سال ادارہ جاتی مطابقت ابھی audit ہونا باقی ہے۔",
   completionRequirementsUr:
-    "ہر مراحل کا اپنا داخلی و سالانہ نظام: ہر سال تمام کاغذات کم از کم ۵۰٪، عالمیت کے سالوں میں کم از کم ۵۵٪، دورۂ حدیث (فضیلت) میں کم از کم ۵۵٪ + تحقیقی مقالہ، حفظ کے سالوں میں زبانی تلوین کی مکمل جانچ۔ کامیابی پر مرحلہ وار سرٹیفکیٹ اور اختتام پر اکیڈمی کا پندرہ سالہ فضیلت سرٹیفکیٹ۔",
+    "Year 1 میں تکمیل بچے کی انفرادی پیش رفت، استاد کے مشاہدے، زبانی شرکت اور portfolio سے دیکھی جائے گی؛ Nursery کے لیے percentage یا تحریری امتحان مقرر نہیں۔ Years 2–15 کے موجودہ امتحانی معیار اور کامیابی کی شرائط اکیڈمی کے provisional rules ہیں اور مرحلہ وار academic review کے بعد منظور ہوں گی۔",
   coveredScopeUr:
-    "پندرہ سالہ نسخ میں شامل: مرحلۂ تعدیب (سال ۱–۳) میں ناظرہ، تجوید اور حفظ کی بنیاد مع اخلاقی تربیت؛ ابتدائی مرحلہ (سال ۴–۶) میں میزان الصرف مکمل، نحوِ میر مکمل، قانونِ شریعت عبادات و نور الایضاح مکمل و مراقی الفلاح کا آغاز؛ ثانوی مرحلہ (سال ۷–۹) میں کافیہ، عقیدہ طحاویہ، اساغوجی، مختصر القدوری منتخب ابواب، اصول الشاشی، واضحہ، کنز الایمان کا ترجمہ؛ عالمیت (سال ۱۰–۱۲) میں مختصر المعانی، السراجیہ، اربعین نوویہ مکمل، ریاض الصالحین منتخب، تفسیر جلالین، خزائن العرفان، الفوز الکبیر، نور العرفان، مشکوٰۃ المصابیح اور موطأ امام محمد منتخب ابواب؛ فضیلت (سال ۱۳–۱۵) میں موطأ امام مالک، سننِ اربعہ منتخب ابواب اور صحیح بخاری و صحیح مسلم سمیت مکمل دورۂ حدیث۔",
+    "ساختی crosswalk: اطفال/Nursery (سال ۱)، ابتدائی/Primary (سال ۲–۶)، ثانوی/Secondary (سال ۷–۱۱)، عالمیت (سال ۱۲–۱۳)، فضیلت (سال ۱۴–۱۵)۔ یہ تقسیم صرف سرکاری صفحے پر شائع شدہ مرحلہ جاتی مدت سے اخذ کی گئی ہے؛ D-15 کے Years 2–15 کے مضامین، کتابوں، editions، ساعات، امتحانات اور prerequisites کی exact yearwise allocation ابھی اکیڈمی کا مجوزہ نقشہ ہے، Ashrafia کی ثابت شدہ تقسیم نہیں۔",
   notCoveredUr:
-    "اہم وضاحت (مصدریت): الجامعۃ الاشرفیہ کے سرکاری صفحے سے صرف اتنا تصدیق شدہ ہے کہ ادارہ پندرہ سالہ نصاب شائع کرتا ہے؛ مکمل سرکاری سالانہ/کتابی ڈھانچہ دستاویزی طور پر حاصل و تصدیق نہیں ہو سکا۔ لہٰذا یہ مرحلہ جاتی ترتیب (تعدیب، ابتدائی، ثانوی، عالمیت، فضیلت) اکیڈمی کا مجوزہ نقشہ ہے اور کسی ادارے سے منسوب نہیں۔ اس نسخ میں رد المحتار، فتاویٰ رضویہ، بہار شریعت، مطول کا مکمل متن اور تلویح و حسامی جیسے اعلیٰ تخصصی متون بھی شامل نہیں — یہ فضیلت کے بعد کے تخصص (تخصص فی الفقہ و الافتاء) کا دائرہ ہے۔",
+    "سرکاری summary میں Nursery کے لیے الگ subjects، books، hours، age-band یا exam rubric شائع نہیں؛ اسی لیے Year 1 کا تفصیلی مواد Academy-designed ہے۔ Primary کے 12 مضامین کو Years 2–6 میں کس سال اور کس کتاب کے ساتھ پڑھایا جائے، اس کی تفصیلی crosswalk ابھی باقی ہے۔ موجودہ D-15 سال 2–15 کو کسی ادارے کے ساتھ مساوی یا منظور شدہ نصاب نہیں کہا جاتا۔ تخصص فی الفقہ/الافتاء یا بعد از فضیلت postgraduate study اس پندرہ سالہ ڈھانچے سے الگ ہے.",
   years: [
-    // ---------- مرحلۂ تعدیب (y1–3) ----------
+    // ---------- اطفال / Nursery (y1) ----------
     {
       objectivesUr:
-        "مرحلۂ تعدیب کا پہلا سال: ناظرہ قرأت کی درست تربیت، سیرت و اخلاق کا ابتدائی تعارف اور تعلیمی اطوار کی بنیاد۔",
-      revisionUnitsUr: REVISION_UNITS("پڑھے ہوئے سبق کا روزانہ اعادہ"),
-      examinationsUr: EXAM_INTERNAL("زبانی قرأت کی ماہانہ جانچ") + " " + EXAM_ANNUAL("قرأت، سیرت و اخلاق کے تین کاغذات"),
-      completionCriteriaUr: COMPLETION("قرأت میں اعراب سے درست قرأت + سالانہ کاغذات میں کم از کم ۵۰٪۔"),
+        "اطفال/Nursery کا سال: قرآن سے مانوسیت، بنیادی دینی تصورات، منتخب سیرتی قصے اور قابلِ مشاہدہ آداب و اخلاق؛ تمام سرگرمیاں بچے کی انفرادی readiness کے مطابق۔",
+      revisionUnitsUr: REVISION_UNITS("مختصر زبانی مراجعہ، کہانی، تصویری ترتیب اور عملی کھیل کے ذریعے اعادہ"),
+      examinationsUr: "تحریری سالانہ پرچہ یا percentage مقرر نہیں؛ سال بھر teacher observation، زبانی گفتگو، عملی سرگرمیوں اور learner portfolio سے پیش رفت دیکھی جائے گی۔",
+      completionCriteriaUr: "سال کی تکمیل: بچے کی انفرادی پیش رفت کا teacher-reviewed portfolio؛ قرآن سے مانوسیت، بنیادی دینی تعارف، سادہ سیرتی فہم اور روزمرہ آداب میں مشاہدہ شدہ کوشش۔ کوئی یکساں رفتار یا نمبراتی حد مقرر نہیں۔",
       totalLearningHours: 370,
       subjects: [
-        { slug: "quran-tajweed", objectivesUr: "ناظرہ قرأت: صحیح مخارج کے ساتھ روانی سے قرآن کی قرأت۔", hours: 250, assessmentUr: "روزانہ سبق + زبانی تلوین کی جانچ۔", books: [] },
-        { slug: "islamic-history", objectivesUr: "اسلامی تاریخ کے ابتدائی واقعات کا تعارف۔", hours: 40, assessmentUr: "سالانہ کاغذ۔", books: [] },
-        { slug: "seerah", objectivesUr: "سیرتِ طیبہ کے ابتدائی واقعات۔", hours: 40, assessmentUr: "سالانہ کاغذ۔", books: [] },
-        { slug: "tasawwuf-ethics", objectivesUr: "اخلاقی اطوار کی ابتدائی تربیت — ادب و نظم۔", hours: 40, assessmentUr: "عملی رپورٹ۔", books: [] },
+        { slug: "quran-tajweed", objectivesUr: "قرآن سے مانوسیت، آدابِ تلاوت، حروف کی بصری و صوتی پہچان اور readiness کے مطابق ابتدائی قرأت؛ مکمل تجوید یا حفظ لازم نہیں۔", hours: 120, assessmentUr: "سماعت، حرف شناسی، guided practice اور انفرادی portfolio کا مشاہدہ۔", books: [] },
+        { slug: "aqeedah-kalam", objectivesUr: "ابتدائی دینیات: اللہ تعالیٰ، ایمان کے بنیادی تصورات، انبیاء، قرآن اور عبادت کے ماحول سے سادہ تعارف؛ فنی علمِ کلام نہیں۔", hours: 80, assessmentUr: "تصویری شناخت، سادہ گفتگو، کہانی اور روزمرہ سرگرمیوں میں شرکت۔", books: [] },
+        { slug: "seerah", objectivesUr: "رسول اللہ ﷺ سے تعارف اور ماخذ سے جانچے گئے مختصر واقعات کے ذریعے رحمت، سچائی اور حسنِ سلوک کی مثالیں۔", hours: 70, assessmentUr: "کہانی کا زبانی اعادہ، تصویری ترتیب اور ایک واضح اخلاقی سبق کی شناخت۔", books: [] },
+        { slug: "tasawwuf-ethics", objectivesUr: "Nursery سطح کے آداب و اخلاق: سلام، احترام، صفائی، نرم گفتگو، تعاون، ذمہ داری اور محفوظ طریقے سے مدد مانگنا؛ روحانی درجے کی جانچ نہیں۔", hours: 100, assessmentUr: "قابلِ مشاہدہ عادات، teacher feedback اور بچے کے portfolio کا جائزہ۔", books: [] },
       ],
     },
     {
       objectivesUr:
-        "تعدیب کا دوسرا سال: قرأت کی روانی میں اضافہ اور عربی زبان کا نرم آغاز۔",
+        "ابتدائی/Primary کا پہلا سال (سال ۲): قرأت کی روانی میں اضافہ اور عربی زبان کا نرم آغاز۔",
       revisionUnitsUr: REVISION_UNITS("قرأت کا مسلسل اعادہ + نئے عربی الفاظ کی مشق"),
       examinationsUr: EXAM_INTERNAL("زبانی قرأت + عربی الفاظ کی جانچ") + " " + EXAM_ANNUAL("قرأت، عربی، تاریخ و اخلاق کے چار کاغذات"),
       completionCriteriaUr: COMPLETION("قرأت روانی + عربی کاغذ میں کم از کم ۵۰٪۔"),
@@ -62,7 +59,7 @@ export const fifteenYear: ProgrammeSpec = {
     },
     {
       objectivesUr:
-        "تعدیب کا تیسرا سال: قرأت مکمل روانی پر، عربی کی تیاری اور صرف کا پہلا قدم۔",
+        "ابتدائی/Primary کا دوسرا سال (سال ۳): قرأت مکمل روانی پر، عربی کی تیاری اور صرف کا پہلا قدم۔",
       revisionUnitsUr: REVISION_UNITS("قرأت و الفاظ کا اعادہ + صرفی جداول کی ابتدائی مشق"),
       examinationsUr: EXAM_INTERNAL("قرأت + عربی کی زبانی جانچ") + " " + EXAM_ANNUAL("قرأت، عربی، سیرت و صرف کے چار کاغذات"),
       completionCriteriaUr: COMPLETION("مرحلۂ تعدیب کی تکمیل: روانی قرأت + صرف کے پہلے جداول پر گرفت۔"),
@@ -74,10 +71,10 @@ export const fifteenYear: ProgrammeSpec = {
         { slug: "ilm-us-sarf", objectivesUr: "میزان الصرف کا آغاز: پہلے صرفی جداول۔", hours: 60, assessmentUr: "صرفی جداول کی جانچ۔", books: [{ slug: "mizan-as-sarf", scopeUr: "ابتدائی ابواب" }] },
       ],
     },
-    // ---------- مرحلۂ ابتدائی (y4–6) ----------
+    // ---------- ابتدائی / Primary (y2–6) — existing draft entries ----------
     {
       objectivesUr:
-        "مرحلۂ ابتدائی کا آغاز: میزان مکمل، نحو کا آغاز، فارسی کی باقاعدہ تربیت اور ادبِ عربی کا تعارف۔",
+        "ابتدائی/Primary کا تیسرا سال (سال ۴): میزان مکمل، نحو کا آغاز، فارسی کی باقاعدہ تربیت اور ادبِ عربی کا تعارف۔",
       revisionUnitsUr: REVISION_UNITS("صرفی و نحوی قواعد کی روزانہ مشق"),
       examinationsUr: EXAM_INTERNAL("نصف سالہ صرف و نحو کی جانچ") + " " + EXAM_ANNUAL("صرف، نحو، فارسی و ادب کے چار کاغذات"),
       completionCriteriaUr: COMPLETION("تمام کاغذات میں کم از کم ۵۰٪۔"),
@@ -91,7 +88,7 @@ export const fifteenYear: ProgrammeSpec = {
     },
     {
       objectivesUr:
-        "ابتدائی کا دوسرا سال: نحوِ میر مکمل، عربی تحریر، ادب جاری اور فقہ کا پہلا عملی آغاز (قانونِ شریعت)۔",
+        "ابتدائی/Primary کا چوتھا سال (سال ۵): نحوِ میر مکمل، عربی تحریر، ادب جاری اور فقہ کا پہلا عملی آغاز (قانونِ شریعت)۔",
       revisionUnitsUr: REVISION_UNITS("نحوی قواعد کا مراجعہ + فقہی احکام کی مشق"),
       examinationsUr: EXAM_INTERNAL("اعراب و انشاء کی جانچ + فقہی مسائل") + " " + EXAM_ANNUAL("صرف، نحو، انشاء، ادب و فقہ کے پانچ کاغذات"),
       completionCriteriaUr: COMPLETION("تمام کاغذات میں کم از کم ۵۰٪۔"),
@@ -106,7 +103,7 @@ export const fifteenYear: ProgrammeSpec = {
     },
     {
       objectivesUr:
-        "ابتدائی کا تیسرا سال: فقہ میں نور الایضاح کا آغاز، نحو میں کافیہ، فارسی جاری اور مقامات کا تعارف۔",
+        "ابتدائی/Primary کا پانچواں سال (سال ۶): فقہ میں نور الایضاح کا آغاز، نحو میں کافیہ، فارسی جاری اور مقامات کا تعارف۔",
       revisionUnitsUr: REVISION_UNITS("فقہی احکام + نحوی قواعد کا مراجعہ"),
       examinationsUr: EXAM_INTERNAL("فقہ و نحو کی تحریری جانچ") + " " + EXAM_ANNUAL("فقہ، نحو، فارسی و ادب کے چار کاغذات"),
       completionCriteriaUr: COMPLETION("تمام کاغذات میں کم از کم ۵۰٪ — مرحلۂ ابتدائی کی تکمیل۔"),
@@ -118,10 +115,10 @@ export const fifteenYear: ProgrammeSpec = {
         { slug: "persian", objectivesUr: "فارسی جاری: نصابی متون کا مطالعہ۔", hours: 80, assessmentUr: "سالانہ کاغذ۔", prereqs: ["persian"], books: [] },
       ],
     },
-    // ---------- مرحلۂ ثانوی (y7–9) ----------
+    // ---------- ثانوی / Secondary (y7–11) — existing draft entries ----------
     {
       objectivesUr:
-        "مرحلۂ ثانوی کا آغاز: فقہ کی تفصیل (نور الایضاح مکمل + مراقی)، عقائد (طحاویہ)، منطق (اساغوجی) اور تفسیر کا پہلا باقاعدہ تعارف۔",
+        "ثانوی/Secondary کا پہلا سال (سال ۷): فقہ کی تفصیل (نور الایضاح مکمل + مراقی)، عقائد (طحاویہ)، منطق (اساغوجی) اور تفسیر کا پہلا باقاعدہ تعارف۔",
       revisionUnitsUr: REVISION_UNITS("فقہی ابواب + منطقی اصطلاحات کا مراجعہ"),
       examinationsUr: EXAM_INTERNAL("فقہی مسائل + منطق کی جانچ") + " " + EXAM_ANNUAL("فقہ، عقائد، منطق و تفسیر کے چار کاغذات"),
       completionCriteriaUr: COMPLETION("تمام کاغذات میں کم از کم ۵۰٪۔"),
@@ -135,7 +132,7 @@ export const fifteenYear: ProgrammeSpec = {
     },
     {
       objectivesUr:
-        "ثانوی کا دوسرا سال: فقہ میں قدوری کا آغاز، اصول الشاشی، بلاغت (واضحہ) اور سیرتِ حلبیہ۔",
+        "ثانوی/Secondary کا دوسرا سال (سال ۸): فقہ میں قدوری کا آغاز، اصول الشاشی، بلاغت (واضحہ) اور سیرتِ حلبیہ۔",
       revisionUnitsUr: REVISION_UNITS("اصولی و بلاغتی اصطلاحات کا مراجعہ"),
       examinationsUr: EXAM_INTERNAL("اصول و بلاغت کی تحریری جانچ") + " " + EXAM_ANNUAL("فقہ، اصول، بلاغت و سیرت کے چار کاغذات"),
       completionCriteriaUr: COMPLETION("تمام کاغذات میں کم از کم ۵۰٪۔"),
@@ -149,7 +146,7 @@ export const fifteenYear: ProgrammeSpec = {
     },
     {
       objectivesUr:
-        "ثانوی کا تیسرا سال: قدوری جاری، مختصر المعانی کا آغاز، فرائض (سراجیہ)، ادب اور مناظرہ کی بنیاد۔",
+        "ثانوی/Secondary کا تیسرا سال (سال ۹): قدوری جاری، مختصر المعانی کا آغاز، فرائض (سراجیہ)، ادب اور مناظرہ کی بنیاد۔",
       revisionUnitsUr: REVISION_UNITS("فقہی معاملات + میراثی مسائل کا مراجعہ"),
       examinationsUr: EXAM_INTERNAL("فقہ و فرائض کی جانچ + مناظرے کی عملی تربیت") + " " + EXAM_ANNUAL("فقہ، بلاغت، فرائض، ادب و مناظرہ کے پانچ کاغذات"),
       completionCriteriaUr: COMPLETION("تمام کاغذات میں کم از کم ۵۰٪ — مرحلۂ ثانوی کی تکمیل۔"),
@@ -162,10 +159,10 @@ export const fifteenYear: ProgrammeSpec = {
         { slug: "munazara", objectivesUr: "مناظرہ کی بنیاد: آداب و منہج۔", hours: 60, assessmentUr: "عملی مکالمہ۔", prereqs: ["ilm-ul-mantiq"], books: [] },
       ],
     },
-    // ---------- مرحلۂ عالمیت (y10–12) ----------
+    // ---------- عالمیت / Alimiyat (y12–13); y10–11 remain Secondary ----------
     {
       objectivesUr:
-        "مرحلۂ عالمیت کا آغاز: حدیث کا پہلا سال (اربعین + ریاض الصالحین)، اصولِ حدیث کی بنیاد اور تفسیر جلالین کا آغاز۔",
+        "ثانوی/Secondary کا چوتھا سال (سال ۱۰): حدیث کا پہلا سال (اربعین + ریاض الصالحین)، اصولِ حدیث کی بنیاد اور تفسیر جلالین کا آغاز۔",
       revisionUnitsUr: REVISION_UNITS("احادیثِ نصابیہ + اصطلاحاتِ حدیث کا مراجعہ"),
       examinationsUr: EXAM_INTERNAL("احادیث کی زبانی قرأت و ترجمہ") + " " + EXAM_ANNUAL("حدیث، اصولِ حدیث، تفسیر و اصولِ تفسیر کے چار کاغذات"),
       completionCriteriaUr: COMPLETION("تمام مضامین میں کم از کم ۵۵٪۔"),
@@ -179,7 +176,7 @@ export const fifteenYear: ProgrammeSpec = {
     },
     {
       objectivesUr:
-        "عالمیت کا دوسرا سال: مشکوٰۃ کا آغاز، اصول میں المنار و نور الانوار، عقائد میں شرح العقائد اور نور العرفان۔",
+        "ثانوی/Secondary کا پانچواں سال (سال ۱۱): مشکوٰۃ کا آغاز، اصول میں المنار و نور الانوار، عقائد میں شرح العقائد اور نور العرفان۔",
       revisionUnitsUr: REVISION_UNITS("حدیثی و اصولی متون کا مراجعہ"),
       examinationsUr: EXAM_INTERNAL("متون کی زبانی قرأت و ترجمہ") + " " + EXAM_ANNUAL("حدیث، اصولِ فقہ، عقائد و تفسیر کے چار کاغذات"),
       completionCriteriaUr: COMPLETION("تمام مضامین میں کم از کم ۵۵٪۔"),
@@ -193,7 +190,7 @@ export const fifteenYear: ProgrammeSpec = {
     },
     {
       objectivesUr:
-        "عالمیت کا تیسرا سال: مشکوٰۃ جاری مع موطأ امام محمد، تحقیقی منہج کا آغاز، اصولِ حدیث جاری اور مناظرہ۔",
+        "عالمیت کا پہلا سال (سال ۱۲): مشکوٰۃ جاری مع موطأ امام محمد، تحقیقی منہج کا آغاز، اصولِ حدیث جاری اور مناظرہ۔",
       revisionUnitsUr: REVISION_UNITS("حدیثی متون + تحقیقی حوالوں کا مراجعہ"),
       examinationsUr: EXAM_INTERNAL("متونِ حدیث کی زبانی جانچ") + " " + EXAM_ANNUAL("حدیث، تحقیق، اصولِ حدیث و مناظرہ کے چار کاغذات"),
       completionCriteriaUr: COMPLETION("تمام مضامین میں کم از کم ۵۵٪ — مرحلۂ عالمیت کی تکمیل۔"),
@@ -205,10 +202,10 @@ export const fifteenYear: ProgrammeSpec = {
         { slug: "munazara", objectivesUr: "مناظرہ جاری — عقائد و اصول کے مکالمے۔", hours: 80, assessmentUr: "عملی مکالمہ۔", prereqs: ["munazara"], books: [] },
       ],
     },
-    // ---------- مرحلۂ فضیلت (y13–15) ----------
+    // ---------- فضیلت / Fazilat (y14–15); y13 remains Alimiyat ----------
     {
       objectivesUr:
-        "مرحلۂ فضیلت کا آغاز: موطأ امام مالک + سنن کے منتخب ابواب، شرح معانی الآثار کے منتخب مباحث اور تفسیر نعیمی کا آغاز۔",
+        "عالمیت کا دوسرا سال (سال ۱۳): موطأ امام مالک + سنن کے منتخب ابواب، شرح معانی الآثار کے منتخب مباحث اور تفسیر نعیمی کا آغاز۔",
       revisionUnitsUr: REVISION_UNITS("دورۂ حدیث کی تیاری + تفسیری مواد کا مراجعہ"),
       examinationsUr: EXAM_INTERNAL("متون کی زبانی سماعتی جانچ") + " " + EXAM_ANNUAL("حدیث، اصولِ حدیث و تفسیر کے چار کاغذات"),
       completionCriteriaUr: COMPLETION("تمام مضامین میں کم از کم ۵۵٪۔"),
@@ -221,7 +218,7 @@ export const fifteenYear: ProgrammeSpec = {
     },
     {
       objectivesUr:
-        "فضیلت کا دوسرا سال: صحیح بخاری کا آغاز + بقیہ سنن — دورۂ حدیث کا مرکزی مرحلہ۔",
+        "فضیلت کا پہلا سال (سال ۱۴): صحیح بخاری کا آغاز + بقیہ سنن — دورۂ حدیث کا مرکزی مرحلہ۔",
       revisionUnitsUr: REVISION_UNITS("دورۂ حدیث کے مجموعی مراجعے"),
       examinationsUr: EXAM_INTERNAL("متونِ حدیث کی باقاعدہ سماعتی جانچ") + " " + EXAM_ANNUAL("بخاری + سنن کے متعدد کاغذات + تحقیقی منہج"),
       completionCriteriaUr: COMPLETION("تمام کاغذات میں کم از کم ۵۵٪۔"),
@@ -234,7 +231,7 @@ export const fifteenYear: ProgrammeSpec = {
     },
     {
       objectivesUr:
-        "فضیلت کا آخری سال: دورۂ حدیث کی تکمیل (صحیح بخاری + صحیح مسلم + سنن)، تحقیقی مقالہ اور اخلاقِ عالیہ کا اختتامی مطالعہ۔",
+        "فضیلت کا دوسرا سال (سال ۱۵): دورۂ حدیث کی تکمیل (صحیح بخاری + صحیح مسلم + سنن)، تحقیقی مقالہ اور اخلاقِ عالیہ کا اختتامی مطالعہ۔",
       revisionUnitsUr: REVISION_UNITS("دورۂ حدیث کا مکمل مجموعی مراجعہ"),
       examinationsUr: EXAM_INTERNAL("متونِ حدیث کی باقاعدہ سماعتی جانچ") + " " + EXAM_ANNUAL("دورۂ حدیث کے متعدد کاغذات + تحقیقی مقالہ کا دفاع"),
       completionCriteriaUr: COMPLETION("دورۂ حدیث کے تمام کاغذات میں کم از کم ۵۵٪ + تحقیقی مقالے کی قبولیت — پندرہ سالہ سلسلے کی تکمیل۔"),

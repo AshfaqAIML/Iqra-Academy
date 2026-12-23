@@ -9,27 +9,27 @@ This register covers subject indexes, year-specific chapter/teaching-unit outlin
 
 ## Programme totals
 
-- 15 year pages and 5 stages: Ta'dib (Years 1–3), Primary (4–6), Secondary (7–9), Alimiyyah (10–12), Fazilat (13–15).
-- **6,230 planned learning hours**, **59 year-specific subject placements** and **177 D-15 outline files** (three per placement). The file count measures structural coverage; quality review is tracked separately.
+- 15 year pages and the Ashrafia structural crosswalk: Nursery (Year 1), Primary (Years 2–6), Secondary (Years 7–11), Alimiyat (Years 12–13), Fazilat (Years 14–15).
+- **6,230 planned learning hours**, **59 year-specific subject placements** and **186 variably scoped D-15 learning-unit outline files** (Year 1 has 21; the remaining 55 placements currently have three each). The file count measures structural coverage; quality review is tracked separately.
 - 22 distinct subject categories. Shared A-3/B-5/C-7/C-8 materials are linked, not copied.
 
 | Year | Stage | Hours | Subject indexes | New D-15 outlines |
 |---:|---|---:|---:|---:|
 | 1 | مرحلۂ تعدیب | 370 | 4 | 12 |
-| 2 | مرحلۂ تعدیب | 390 | 4 | 12 |
-| 3 | مرحلۂ تعدیب | 400 | 4 | 12 |
-| 4 | مرحلۂ ابتدائی | 400 | 4 | 12 |
-| 5 | مرحلۂ ابتدائی | 420 | 5 | 15 |
-| 6 | مرحلۂ ابتدائی | 380 | 4 | 12 |
-| 7 | مرحلۂ ثانوی | 420 | 4 | 12 |
-| 8 | مرحلۂ ثانوی | 410 | 4 | 12 |
-| 9 | مرحلۂ ثانوی | 450 | 5 | 15 |
-| 10 | مرحلۂ عالمیت | 410 | 4 | 12 |
-| 11 | مرحلۂ عالمیت | 450 | 4 | 12 |
-| 12 | مرحلۂ عالمیت | 420 | 4 | 12 |
-| 13 | مرحلۂ فضیلت | 400 | 3 | 9 |
-| 14 | مرحلۂ فضیلت | 430 | 3 | 9 |
-| 15 | مرحلۂ فضیلت | 480 | 3 | 9 |
+| 2 | ابتدائی / Primary | 390 | 4 | 12 |
+| 3 | ابتدائی / Primary | 400 | 4 | 12 |
+| 4 | ابتدائی / Primary | 400 | 4 | 12 |
+| 5 | ابتدائی / Primary | 420 | 5 | 15 |
+| 6 | ابتدائی / Primary | 380 | 4 | 12 |
+| 7 | ثانوی / Secondary | 420 | 4 | 12 |
+| 8 | ثانوی / Secondary | 410 | 4 | 12 |
+| 9 | ثانوی / Secondary | 450 | 5 | 15 |
+| 10 | ثانوی / Secondary | 410 | 4 | 12 |
+| 11 | ثانوی / Secondary | 450 | 4 | 12 |
+| 12 | عالمیت / Alimiyat | 420 | 4 | 12 |
+| 13 | عالمیت / Alimiyat | 400 | 3 | 9 |
+| 14 | فضیلت / Fazilat | 430 | 3 | 9 |
+| 15 | فضیلت / Fazilat | 480 | 3 | 9 |
 | **Total** | **5 stages** | **6230** | **59** | **177** |
 
 ## Canonical reuse policy
@@ -37,18 +37,28 @@ This register covers subject indexes, year-specific chapter/teaching-unit outlin
 1. The year-by-year subject allocation, books, hours and objectives are retained from `website/prisma/curriculum/fifteen-year.ts` and the D-15 year README pages.
 2. Arabic Foundations, Mizan al-Sarf, Nahw-e-Mir and al-Kafiya remain linked to their existing A-3 canonical folders.
 3. Other reusable book outlines are linked from A-3/B-5/C-7/C-8. A source link does not mean the D-15 sequence is identical to the source programme.
-4. Every D-15 subject placement has a year-specific README and three local annual outline files; these define its D-15 scope and do not duplicate the complete canonical manuscript. Their presence is structural coverage; subject-specific depth is reviewed separately.
+4. Every D-15 subject placement has a year-specific README and a variable number of local learning-unit outlines. The count follows the actual scope of the subject and source text; there is no artificial three-outline quota. Year 1 now has 21 Nursery learning units across four foundational subjects. Existing Years 2–15 outline counts remain unchanged pending the wider stage/book audit.
 5. No page ranges, hadith numbers, surah/ayah ranges or maqamah numbers are invented. Edition-specific mapping remains pending where the year page says "selected" or does not name a text.
 
 ## Academic review items — preserve pending decisions
 
 ### Institutional status
 
-The programme source states that the public institutional source confirms the existence of a fifteen-year syllabus, but its complete official year/subject/book mapping could not be retrieved and verified. D-15 therefore remains Academy-designed; no Al-Jamiatul Ashrafia, Tanzeem-ul-Madaris or other institutional equivalence is claimed.
+The official Al-Jamiatul Ashrafia syllabus page confirms the published 15-year sequence: Nursery (1), Primary (5), Secondary (5), Alimiyat (2), Fazilat (2). It separately lists 12 subjects for Primary classes. It does not give a Nursery-specific subject/book allocation on the summary page. The linked two-page detailed schedule is dated 1437–1438 AH and its first listed category is اعدادیہ; it does not explicitly identify that row as Nursery. Therefore Year 1 is an Academy-designed Nursery plan, not a reproduction of an official Ashrafia Nursery syllabus.
 
-### Stage summary crosswalk
+D-15 adopts the stage-duration crosswalk only: Year 1 Nursery; Years 2–6 Primary; Years 7–11 Secondary; Years 12–13 Alimiyat; Years 14–15 Fazilat. The subject, book, edition, hours and annual assessment mapping for Years 2–15 remains an Academy proposal and must be audited against primary institutional documents before any equivalence claim. No institutional accreditation or exact yearwise match is claimed.
 
-The short `coveredScopeUr` description in the programme source should be reconciled against the year-by-year schedule. The year data places al-Kafiya in Year 6 and Mukhtasar al-Ma'ani/Sirajiyyah in Year 9, while the short scope paragraph groups some texts under different stages. This delivery preserves the detailed year pages; stage placement must not be changed without academic approval.
+Sources: [Ashrafia Urdu syllabus](https://aljamiatulashrafia.in/syllabus.php) · [Ashrafia English syllabus](https://www.aljamiatulashrafia.in/syllabus.php?lang=EN) · [Detailed class-wise schedule (1437–1438 AH)](https://aljamiatulashrafia.in/pdf/syllabus-books-all-classes.pdf).
+
+### Year 1 Nursery reconstruction
+
+Year 1 is now the one-year Nursery band in the published structural framework. Its four formal Diniyat placements are Quranic familiarity/early reading, foundational Diniyat and belief, introductory Seerah stories, and observable Akhlaq/Adab. It contains 21 variable learning units (6 + 5 + 4 + 6), not three outlines per subject.
+
+The four subject hours (120 + 80 + 70 + 100) total 370 and are Academy planning estimates only; Ashrafia's summary page does not publish Nursery hours. Urdu oral language, early number sense, nature/community awareness, motor development and child safeguarding are integrated cross-curricular strands, not falsely listed as official Ashrafia Nursery subjects. Formal Hindi and English subject allocation is not assumed for Nursery.
+
+## Remaining stage and book crosswalk
+
+The structural stage map is corrected to 1 + 5 + 5 + 2 + 2 years. Existing Year 2–15 subjects and chapter outlines were not rewritten in this Year 1 pass. Their year-level stage labels, textbook progression, prerequisite links, hours, examinations and the Primary subject list must be audited in subsequent work. The 12 Primary subjects listed by Ashrafia must be mapped across Years 2–6; they must not be compressed into Nursery or ignored.
 
 ### Year 13: Sharh Ma'ani al-Athar
 
@@ -86,4 +96,4 @@ Early Tajweed/Qiraat, history, Seerah, Tasawwuf, Persian, Arabic literature/comp
 
 **Structural coverage:** 59/59 subject indexes and 177/177 outline files are present in Git. **Internal outline refinement:** 59/59 subject placements and 177/177 outlines have received a subject-specific planning pass with learning outcomes, sequencing, hour allocation, practice/assessment and source cautions. This is an editorial/planning milestone, not institutional accreditation or specialist approval. Full learner lessons, instructor answer keys, exact edition crosswalks, selected-text registers and qualified specialist sign-offs remain separate later gates.
 
-Earlier refinement work covered Years 1–14; the current Year 15 pass has removed the generic repeated template and defined distinct progression across Daurah Hadith, thesis capstone and Tasawwuf/Akhlaq.
+Year 1 has now been rebuilt as a Nursery proposal with 21 variable learning units across four foundational subjects. Years 2–15 retain their prior Academy-designed material and require a separate stage/book crosswalk review before further lesson production.
