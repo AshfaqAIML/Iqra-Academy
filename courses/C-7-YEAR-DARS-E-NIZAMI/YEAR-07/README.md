@@ -50,3 +50,15 @@
 - **پیشگی مضامین:** تصوف و اخلاق
 
 > باقی کتب کے باب فائلیں جیسے جیسے ان کا درسی مواد سلسلۂ ریلیز میں تیار ہوگا شامل کیا جائے گا — نا مکمل مواد کبھی مکمل کہلا کر پیش نہیں کیا جاتا۔
+
+
+## چاروں مضامین کے C-7 subject indexes اور باب وار خاکے
+
+| مضمون | C-7 subject index | outlines |
+|---|---|---:|
+| دورۂ حدیث | [صحاح و سنن کے منتخب ابواب](./01-DAURAH-HADITH-SIHAH-SITTah/README.md) | 8 groups |
+| اعلیٰ اصولِ حدیث | [شرح معانی الآثار](./02-ADVANCED-USUL-UL-HADITH-SHARH-MAANI-AL-ATHAR/README.md) | 5 units |
+| تحقیقی منہج | [Islamic Research Methodology](./03-ISLAMIC-RESEARCH-METHODOLOGY/README.md) | 6 units |
+| تصوف و اخلاق | [Advanced Tasawwuf](./04-TASAWWUF-AND-AKHLAQ-ADVANCED/README.md) | 6 units |
+
+**Syllabus issue:** Year 07 objectives mention Sunan al-Arba'ah but the listed books name only Abu Dawud and Tirmidhi. Nasa'i and Ibn Majah have not been added; curriculum approval required.
