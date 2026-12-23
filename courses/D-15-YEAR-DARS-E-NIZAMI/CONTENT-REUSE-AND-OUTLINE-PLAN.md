@@ -1,0 +1,82 @@
+# D-15 — Content Reuse and Outline Plan
+
+**Family D · پندرہ سالہ درسِ نظامی · branch main**  
+**Classification: `ACADEMY_DESIGNED` — a proposed Academy pathway, not an institutionally verified syllabus.
+
+## Delivery scope
+
+This register covers subject indexes, year-specific chapter/teaching-unit outlines and canonical reuse references. It does not claim that full lesson manuscripts have been written. An outline is a planning document, not a complete lesson, authenticated source quotation, instructor answer key or edition-specific chapter map.
+
+## Programme totals
+
+- 15 year pages and 5 stages: Ta'dib (Years 1–3), Primary (4–6), Secondary (7–9), Alimiyyah (10–12), Fazilat (13–15).
+- **6,230 planned learning hours**, **59 year-specific subject placements** and **177 D-15-specific teaching-unit outlines** (three per placement).
+- 22 distinct subject categories. Shared A-3/B-5/C-7/C-8 materials are linked, not copied.
+
+| Year | Stage | Hours | Subject indexes | New D-15 outlines |
+|---:|---|---:|---:|---:|
+| 1 | مرحلۂ تعدیب | 370 | 4 | 12 |
+| 2 | مرحلۂ تعدیب | 390 | 4 | 12 |
+| 3 | مرحلۂ تعدیب | 400 | 4 | 12 |
+| 4 | مرحلۂ ابتدائی | 400 | 4 | 12 |
+| 5 | مرحلۂ ابتدائی | 420 | 5 | 15 |
+| 6 | مرحلۂ ابتدائی | 380 | 4 | 12 |
+| 7 | مرحلۂ ثانوی | 420 | 4 | 12 |
+| 8 | مرحلۂ ثانوی | 410 | 4 | 12 |
+| 9 | مرحلۂ ثانوی | 450 | 5 | 15 |
+| 10 | مرحلۂ عالمیت | 410 | 4 | 12 |
+| 11 | مرحلۂ عالمیت | 450 | 4 | 12 |
+| 12 | مرحلۂ عالمیت | 420 | 4 | 12 |
+| 13 | مرحلۂ فضیلت | 400 | 3 | 9 |
+| 14 | مرحلۂ فضیلت | 430 | 3 | 9 |
+| 15 | مرحلۂ فضیلت | 480 | 3 | 9 |
+| **Total** | **5 stages** | **6230** | **59** | **177** |
+
+## Canonical reuse policy
+
+1. The year-by-year subject allocation, books, hours and objectives are retained from `website/prisma/curriculum/fifteen-year.ts` and the D-15 year README pages.
+2. Arabic Foundations, Mizan al-Sarf, Nahw-e-Mir and al-Kafiya remain linked to their existing A-3 canonical folders.
+3. Other reusable book outlines are linked from A-3/B-5/C-7/C-8. A source link does not mean the D-15 sequence is identical to the source programme.
+4. Every D-15 subject placement has a year-specific README and three local annual teaching-unit outlines; these define its D-15 scope and do not duplicate the complete canonical manuscript.
+5. No page ranges, hadith numbers, surah/ayah ranges or maqamah numbers are invented. Edition-specific mapping remains pending where the year page says "selected" or does not name a text.
+
+## Academic review items — preserve pending decisions
+
+### Institutional status
+
+The programme source states that the public institutional source confirms the existence of a fifteen-year syllabus, but its complete official year/subject/book mapping could not be retrieved and verified. D-15 therefore remains Academy-designed; no Al-Jamiatul Ashrafia, Tanzeem-ul-Madaris or other institutional equivalence is claimed.
+
+### Stage summary crosswalk
+
+The short `coveredScopeUr` description in the programme source should be reconciled against the year-by-year schedule. The year data places al-Kafiya in Year 6 and Mukhtasar al-Ma'ani/Sirajiyyah in Year 9, while the short scope paragraph groups some texts under different stages. This delivery preserves the detailed year pages; stage placement must not be changed without academic approval.
+
+### Year 13: Sharh Ma'ani al-Athar
+
+Year 13 places *Sharh Ma'ani al-Athar* under the heading Usul al-Hadith. The work is principally applied Hadith/Athar and comparative fiqh, not a generic Mustalah text. The Year 13 subject index flags the mismatch; this delivery does not silently change the year page or the CMS subject label.
+
+### Daurah workload and scope
+
+Years 13–15 distribute Muwatta Malik, selected Sunan readings, Sahih al-Bukhari and Sahih Muslim across Fazilat. Year 15 describes completion of Daurah while assigning 280 hours to Hadith. The exact kitab/baab/hadith-number schedule, oral reading plan and assessment map must be reviewed for feasibility before claiming complete textual reading. Until a reviewed mapping exists, distinguish "prescribed readings" from full cover-to-cover completion.
+
+### Pending selected-text mapping
+
+Year 5 Qanoon-e-Shariat edition and boundaries; Year 7 Kanz al-Iman surah list; Year 8–9 Quduri split and no-overlap map; Year 9 Mukhtasar al-Ma'ani and Maqamat selections; Years 10–11 Jalalayn, Khazain and Noor al-Irfan surahs; Year 11 Mishkat/Mirqat passages; Year 12 Muwatta Muhammad; Year 13 Muwatta Malik/Sunan passages and Tafsir Naeemi volumes; Years 14–15 Bukhari, Muslim and Sunan mappings.
+
+### Assessment mismatch
+
+Year 13 lists three subject placements but the annual exam description mentions four papers. The discrepancy is recorded; no fourth subject has been invented.
+
+### Foundation subjects without a fixed text
+
+Early Tajweed/Qiraat, history, Seerah, Tasawwuf, Persian, Arabic literature/composition, Qanoon-e-Shariat, selected Tafsir and some advanced Hadith/Usul strands need an approved source register and selected edition. Teacher-led Academy-designed outlines are not represented as a classical prescribed book.
+
+## Editorial standard for later lesson writing
+
+- Urdu is the primary explanatory language. Arabic source text is included where needed with its Urdu translation immediately beneath it; English is limited to metadata/technical terms.
+- No invented quotation, page, hadith number, ayah range or institutional claim.
+- Separate primary sources, commentary and modern research; preserve genuine scholarly disagreement.
+- Full learner lesson, separate instructor answer key, source register and integration verification are required later.
+
+## Delivery status
+
+**Subject-index and outline phase:** 59/59 subject indexes and 177/177 D-15-specific teaching-unit outlines are included. Full lesson manuscripts, instructor answer keys, edition crosswalks and specialist sign-off are not part of this phase.
