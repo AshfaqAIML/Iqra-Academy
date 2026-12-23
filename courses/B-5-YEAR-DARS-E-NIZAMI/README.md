@@ -12,6 +12,15 @@
 
 ---
 
+## مواد کا تقابلی جائزہ اور chapter-outline workflow
+
+- [تین سالہ پروگرام سے مشترک مواد، reuse decisions اور باقی coverage](./CONTENT-REUSE-AND-OUTLINE-PLAN.md)
+- سالِ اول کے پانچوں مضامین کے مستقل subject indexes اور باب وار خاکے سالانہ صفحے سے منسلک ہیں: [YEAR-01](./YEAR-01/README.md)۔
+- موجودہ کام کی ترتیب: پہلے subjects اور مکمل chapter outlines؛ اس کے بعد source/edition verification؛ پھر actual chapter lessons۔
+- A-3 میں موجود canonical lesson material کو copy کرکے duplicate نہیں بنایا جائے گا؛ B-5 subject README اس کی اصل جگہ سے link کرے گا اور B-5 کی مختلف سالانہ coverage الگ درج کرے گا۔
+- فارسی اور تجوید کے لیے چونکہ موجودہ سالانہ syllabus کسی مخصوص کتاب کا نام نہیں دیتا، اس لیے ان کے چھ چھ outlines کو Academy-designed proposed units کے طور پر label کیا گیا ہے؛ کتاب اور specialist approval pending ہیں۔
+
+
 ## سالانہ صفحات — GitHub پر نیویگیشن
 
 ہر سال کا صفحہ اس سال کے مضامین، کتب، مقاصد، امتحانات اور دستیاب باب فائلوں کے روابط رکھتا ہے:
