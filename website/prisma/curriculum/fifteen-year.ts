@@ -170,16 +170,16 @@ export const fifteenYear: ProgrammeSpec = {
     },
     {
       objectivesUr:
-        "ثانوی/Secondary کا دوسرا سال (سال ۸): فقہ میں قدوری کا آغاز، اصول الشاشی، بلاغت (واضحہ) اور سیرتِ حلبیہ۔",
-      revisionUnitsUr: REVISION_UNITS("اصولی و بلاغتی اصطلاحات کا مراجعہ"),
-      examinationsUr: EXAM_INTERNAL("اصول و بلاغت کی تحریری جانچ") + " " + EXAM_ANNUAL("فقہ، اصول، بلاغت و سیرت کے چار کاغذات"),
-      completionCriteriaUr: COMPLETION("تمام کاغذات میں کم از کم ۵۰٪۔"),
+        "ثانوی/Secondary کا دوسرا سال (سال ۸): Year 7 کے منتخب عباداتی فقہ اور ابتدائی منطق کے بعد مختصر القدوری کے منتخب معاملات، اصول الشاشی، البلاغۃ الواضحۃ اور السیرۃ الحلبیۃ کی منتخب عبارتوں کا مطالعہ۔ یہ Academy-designed Secondary II map ہے؛ advanced Arabic grammar کی سابقہ تکمیل فرض نہیں۔",
+      revisionUnitsUr: REVISION_UNITS("Year 7 کی فقہی اصطلاحات/عبادات، منطقی بنیاد، عربی عبارت خوانی، اصولی دلالات، بلاغی اصطلاحات اور ماخذی سیرت کا مراجعہ"),
+      examinationsUr: "Academy-proposed assessment: دو داخلی امتحانات اور سالانہ چار papers (فقہ، اصول، بلاغت، سیرت)؛ یہ کسی ادارے کا شائع شدہ Year 8 exam schedule نہیں۔",
+      completionCriteriaUr: "تمام چار سالانہ papers میں کم از کم ۵۰٪ Academy-proposed provisional threshold ہے؛ اسے جامعہ اشرفیہ کا سرکاری pass mark نہ سمجھا جائے۔",
       totalLearningHours: 410,
       subjects: [
-        { slug: "hanafi-fiqh", objectivesUr: "مختصر القدوری کا آغاز — معاملات کا پہلا تفصیلی متن۔", hours: 130, assessmentUr: "مسائل کی وضاحت۔", prereqs: ["hanafi-fiqh"], books: [{ slug: "mukhtasar-al-quduri", scopeUr: "ابتدائی ابواب" }] },
-        { slug: "usul-ul-fiqh", objectivesUr: "اصول الشاشی مکمل — اصولِ فقہ کی بنیاد۔", hours: 100, assessmentUr: "اصولی اصطلاحات۔", prereqs: ["hanafi-fiqh"], books: [{ slug: "usul-al-shashi", scopeUr: "مکمل کتاب" }] },
-        { slug: "ilm-ul-balagha", objectivesUr: "البلاغۃ الواضحہ — بلاغت کی پہلی باقاعدہ کتاب۔", hours: 100, assessmentUr: "تحلیلِ مثالوں۔", prereqs: ["ilm-un-nahw"], books: [{ slug: "balagha-wadihah", scopeUr: "مکمل کتاب" }] },
-        { slug: "seerah", objectivesUr: "سیرتِ حلبیہ کے منتخب ابواب — سیرت کا تفصیلی مطالعہ۔", hours: 80, assessmentUr: "سالانہ کاغذ۔", prereqs: ["seerah"], books: [{ slug: "sirat-e-halabiyya", scopeUr: "منتخب ابواب" }] },
+        { slug: "hanafi-fiqh", objectivesUr: "Year 7 کے منتخب عباداتی مطالعے کے بعد مختصر القدوری کے ابتدائی منتخب معاملات/بیوع کی عبارت خوانی؛ Year 9 میں منظور شدہ باقی selection جاری ہوگی۔", hours: 130, assessmentUr: "مبیع، ثمن، عقد، شرط اور selected sale passages کا source-based analysis۔", prereqs: ["hanafi-fiqh"], books: [{ slug: "mukhtasar-al-quduri", scopeUr: "ابتدائی منتخب معاملات/بیوع؛ exact Year 8/9 passage boundary pending" }] },
+        { slug: "usul-ul-fiqh", objectivesUr: "اصول الشاشی کے حنفی اصولی مباحث کا منظم مطالعہ، Year 7 logic foundation کے ساتھ۔", hours: 100, assessmentUr: "اصولی اصطلاحات، ادلہ، دلالات اور متن سے استدلال کی جانچ۔", prereqs: ["hanafi-fiqh", "ilm-ul-mantiq"], books: [{ slug: "usul-al-shashi", scopeUr: "Academy target: مکمل کتاب؛ approved edition اور passage checklist pending" }] },
+        { slug: "ilm-ul-balagha", objectivesUr: "البلاغۃ الواضحۃ کے معانی، بیان اور بدیع کے مطالعے کا Academy target؛ عربی reading diagnostic اور remedial support لازم۔", hours: 100, assessmentUr: "فصاحت، معانی، بیان، بدیع اور source-based text analysis۔", prereqs: ["ilm-ul-mantiq"], books: [{ slug: "balagha-wadihah", scopeUr: "Academy target: مکمل کتاب؛ contents mapping and specialist review pending" }] },
+        { slug: "seerah", objectivesUr: "السیرۃ الحلبیۃ کے منظور شدہ منتخب passages کی عربی/اردو close reading اور روایت/تاریخ/شرح کی source identification۔", hours: 80, assessmentUr: "source card، selected passage reading، روایتوں کا محتاط تقابل اور portfolio۔", prereqs: ["seerah"], books: [{ slug: "sirat-e-halabiyya", scopeUr: "منظور شدہ منتخب ابواب؛ edition, volume and overlap register pending" }] },
       ],
     },
     {

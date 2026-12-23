@@ -22,7 +22,7 @@ This register covers subject indexes, year-specific chapter/teaching-unit outlin
 | 5 | ابتدائی / Primary IV | 420* | 12 | 36 |
 | 6 | ابتدائی / Primary V | 380* | 12 | 36 |
 | 7 | ثانوی اول / Secondary I | 420* | 4 | 12 |
-| 8 | ثانوی / Secondary | 410 | 4 | 12 |
+| 8 | ثانوی دوم / Secondary II | 410* | 4 | 12 |
 | 9 | ثانوی / Secondary | 450 | 5 | 15 |
 | 10 | ثانوی / Secondary | 410 | 4 | 12 |
 | 11 | ثانوی / Secondary | 450 | 4 | 12 |
@@ -34,9 +34,9 @@ This register covers subject indexes, year-specific chapter/teaching-unit outlin
 
 ### Secondary-stage source boundary
 
-The published Ashrafia summary lists 25 disciplines collectively for the five-year Secondary stage. It does not allocate them to individual Secondary years. D-15 Year 7 contains four selected placements — Hanafi Fiqh, Aqeedah, Logic and Tafsir — across 12 outlines. This is an Academy-designed Year 7 selection, not a claim that all 25 domains are covered in Year 7 or that the five-year Secondary crosswalk is complete.
+The published Ashrafia summary lists 25 disciplines collectively for the five-year Secondary stage. It does not allocate them to individual Secondary years. D-15 Year 7 contains four selected placements — Hanafi Fiqh, Aqeedah, Logic and Tafsir — across 12 outlines. Year 8 contains four placements — Mukhtasar al-Quduri, Usul al-Shashi, al-Balaghah al-Wadihah and al-Sirah al-Halabiyyah — across 12 outlines. These are Academy-designed annual selections, not a claim that all 25 domains are covered in either year or that the five-year Secondary crosswalk is complete.
 
-The Primary V transition is material: Year 6 no longer contains the former advanced Fiqh/Arabic-grammar draft as active content. Year 7 Fiqh starts selected Noor al-Idah study from foundational worship topics; Logic includes an Arabic-reading diagnostic/support bridge and does not assume al-Kafiya completion. The Year 7 annual hour value is a provisional Academy planning estimate.
+The Primary V transition is material: Year 6 no longer contains the former advanced Fiqh/Arabic-grammar draft as active content. Year 7 Fiqh starts selected Noor al-Idah study from foundational worship topics; Logic includes an Arabic-reading diagnostic/support bridge and does not assume al-Kafiya completion. The Year 7 and Year 8 annual hour values are provisional Academy planning estimates. Year 8 also requires an Arabic reading-readiness diagnostic and foundation support because advanced Nahw/Sarf is not an active subject allocation in the rebuilt Primary/Year 7 sequence.
 
 ## Canonical reuse policy
 

@@ -5,9 +5,9 @@
 | تفصیل | دائرہ |
 |---|---|
 | پروگرام | D — پندرہ سالہ درسِ نظامی؛ Academy-designed |
-| سال / مرحلہ | 8 / مرحلۂ ثانوی |
-| مضمون کے ساعات | 100 گھنٹے |
-| سال کے مجموعی ساعات | 410 گھنٹے |
+| سال / مرحلہ | 8 / ثانوی دوم — Secondary II |
+| مضمون کے ساعات | 100* — provisional Academy estimate |
+| سال کے مجموعی ساعات | 410* — provisional Academy estimate |
 | سالانہ مقصد | اصول الشاشی کا مکمل متنی مطالعہ اور حنفی اصولِ فقہ کی بنیادی اصطلاحات۔ |
 
 ## مقررہ متن
@@ -18,12 +18,17 @@
 
 | یونٹ | ساعات | دائرہ | خاکہ |
 |---|---:|---|---|
-| 01 | 30 | اصولِ فقہ کا تعارف، حکمِ شرعی اور ادلّۂ اربعہ | [تعارف، حکمِ شرعی اور ادلّہ](./CHAPTER-01-AHKAM-AND-SHARIAH-EVIDENCES.md) |
-| 02 | 40 | دلالاتِ الفاظ، مراتبِ نصوص اور امر و نہی | [دلالاتِ الفاظ اور مراتبِ نصوص](./CHAPTER-02-TEXTUAL-INDICATIONS-AND-LEGAL-LANGUAGE.md) |
-| 03 | 30 | سنت، اجماع، قیاس، مجتہد اور حکمِ شرعی کی تکمیل | [اجتہاد، قیاس اور حکمِ شرعی](./CHAPTER-03-IJTIHAD-TAQLID-AND-TARJIH.md) |
-| **کل** | **100** | | |
+| 01 | 30* | اصولِ فقہ کا تعارف، حکمِ شرعی اور ادلّۂ اربعہ | [تعارف، حکمِ شرعی اور ادلّہ](./CHAPTER-01-AHKAM-AND-SHARIAH-EVIDENCES.md) |
+| 02 | 40* | دلالاتِ الفاظ، مراتبِ نصوص اور امر و نہی | [دلالاتِ الفاظ اور مراتبِ نصوص](./CHAPTER-02-TEXTUAL-INDICATIONS-AND-LEGAL-LANGUAGE.md) |
+| 03 | 30* | سنت، اجماع، قیاس، مجتہد اور حکمِ شرعی کی تکمیل | [اجتہاد، قیاس اور حکمِ شرعی](./CHAPTER-03-IJTIHAD-TAQLID-AND-TARJIH.md) |
+| **کل** | **100*** | | |
 
 یہ Academy teaching units ہیں؛ اصل کتاب کی مؤلفانہ فصلوں کی نئی نمبرنگ نہیں۔ پورے متن کی reading checklist اور chapter/passage crosswalk الگ برقرار ہوگی۔
+
+## سابقہ علمی بنیاد اور عربی متن خوانی
+
+- [D-15 Year 7 — اساغوجی/علمِ منطق](../../YEAR-07/03-ILM-UL-MANTIQ-ISAGHUJI/README.md) — تصور، تصدیق اور ابتدائی منطقی اصطلاحات کی بنیاد۔
+- عربی نحو/صرف کی مکمل تکمیل فرض نہ کریں؛ Year 8 entrance diagnostic اور حسبِ ضرورت [A-3 Arabic Foundations](../../../../courses/A-3-YEAR-DARS-E-NIZAMI/YEAR-01/ARABIC-FOUNDATIONS/README.md)، [Nahw-e-Mir](../../../../courses/A-3-YEAR-DARS-E-NIZAMI/YEAR-01/NAHW-MIR/README.md) اور [Mizan al-Sarf](../../../../courses/A-3-YEAR-DARS-E-NIZAMI/YEAR-01/MIZAN-AS-SARF/README.md) سے bridge sessions دیے جائیں۔
 
 ## مشترک canonical مواد اور progression
 
