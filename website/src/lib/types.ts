@@ -37,7 +37,8 @@ export type SubjectGroupId =
   | "hadith"
   | "logic"
   | "history"
-  | "ethics";
+  | "ethics"
+  | "primary";
 
 export interface Subject {
   slug: string;

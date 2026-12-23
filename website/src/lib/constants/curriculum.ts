@@ -41,6 +41,7 @@ export const SUBJECT_GROUPS = [
   "LOGIC",
   "HISTORY",
   "ETHICS",
+  "PRIMARY",
 ] as const;
 
 /** Urdu labels for subject groups (taxonomy labels, not curriculum data). */
@@ -53,5 +54,6 @@ export const SUBJECT_GROUP_LABELS_UR: Record<(typeof SUBJECT_GROUPS)[number], st
   LOGIC: "منطق و فکر",
   HISTORY: "تاریخ و سیرت",
   ETHICS: "تصوف و اخلاق",
+  PRIMARY: "ابتدائی و عمومی تعلیم",
 };
 export const PREREQUISITE_TYPES = ["SUBJECT", "LESSON"] as const;

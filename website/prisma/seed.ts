@@ -1,7 +1,7 @@
 /**
  * Database seed — strictly the documented scope (DATABASE_ARCHITECTURE §6.2):
  *   1. Roles + Permissions (the RBAC default matrix)
- *   2. The 22-subject global taxonomy (real reference data)
+ *   2. The 32-subject global taxonomy (real reference data)
  *   3. ONE dev-fixture super admin (env-driven, clearly flagged)
  * Never a substitute for real curriculum population (that is Prompt 11's
  * job through the CMS).
@@ -57,6 +57,17 @@ const SUBJECTS: {
   { slug: "tasawwuf-ethics", nameUr: "تصوف و اخلاق", nameEn: "Tasawwuf and ethics", groupKey: "ETHICS", descriptionUr: "قلبی سنوں اور اخلاقِ حسنہ کے نصابی متون۔" },
   { slug: "munazara", nameUr: "علمِ مناظرہ", nameEn: "Munazara (polemics)", groupKey: "LOGIC", descriptionUr: "مناظرہ کے آداب اور طرزِ استدلال۔" },
   { slug: "research-methodology", nameUr: "تحقیقی منہج", nameEn: "Islamic research methodology", groupKey: "LOGIC", descriptionUr: "تحریر و تحقیق کے اصول۔" },
+
+  { slug: "diniyat", nameUr: "دینیات", nameEn: "Theology and Diniyat", groupKey: "AQEEDAH", descriptionUr: "ابتدائی دینی فہم، ایمان، قرآن، نبوت اور عبادت کے بنیادی تصورات۔" },
+  { slug: "social-studies", nameUr: "معاشرت", nameEn: "Sociology and Social Life", groupKey: "PRIMARY", descriptionUr: "خاندان، مدرسہ، محلہ، سماجی تعلقات اور مشترک ذمہ داریاں۔" },
+  { slug: "urdu-language", nameUr: "اردو زبان", nameEn: "Urdu Language", groupKey: "PRIMARY", descriptionUr: "اردو سماعت، گفتگو، مطالعہ، فہم اور تحریر۔" },
+  { slug: "hindi-language", nameUr: "ہندی زبان", nameEn: "Hindi Language", groupKey: "PRIMARY", descriptionUr: "ہندی زبان، دیوناگری رسم الخط، ابتدائی الفاظ اور مطالعہ۔" },
+  { slug: "science", nameUr: "سائنس", nameEn: "Science", groupKey: "PRIMARY", descriptionUr: "قدرتی دنیا، مشاہدہ، جاندار، مادہ، صحت اور ماحول۔" },
+  { slug: "mathematics", nameUr: "حساب", nameEn: "Mathematics", groupKey: "PRIMARY", descriptionUr: "عدد شناسی، بنیادی عملیات، اشکال، پیمائش اور عددی استدلال۔" },
+  { slug: "geography", nameUr: "جغرافیہ", nameEn: "Geography", groupKey: "PRIMARY", descriptionUr: "مقامات، سمتیں، نقشے اور قدرتی و انسانی ماحول۔" },
+  { slug: "urdu-grammar", nameUr: "اردو قواعد", nameEn: "Urdu Grammar", groupKey: "PRIMARY", descriptionUr: "اردو لفظ، جملہ، بنیادی قواعد اور رموزِ اوقاف۔" },
+  { slug: "basic-english", nameUr: "ابتدائی انگریزی", nameEn: "Basic English", groupKey: "PRIMARY", descriptionUr: "بنیادی انگریزی حروف، آوازیں، الفاظ اور روزمرہ جملے۔" },
+  { slug: "general-knowledge", nameUr: "عام معلومات", nameEn: "General Knowledge", groupKey: "PRIMARY", descriptionUr: "روزمرہ دنیا، قدرت، مقامی ماحول، وقت، حفاظت اور شہری آگاہی۔" },
 ];
 
 async function main() {
@@ -101,7 +112,7 @@ async function main() {
   }
   console.log(`  ${ROLE_KEYS.length} roles × ${PERMISSION_KEYS.length} permissions`);
 
-  console.log("Seeding the 22-subject taxonomy…");
+  console.log("Seeding the 32-subject taxonomy…");
   for (let i = 0; i < SUBJECTS.length; i++) {
     const s = SUBJECTS[i];
     await prisma.subject.upsert({

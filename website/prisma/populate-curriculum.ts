@@ -49,7 +49,7 @@ async function main() {
     update: {
       sourceUrl: "https://aljamiatulashrafia.in/syllabus.php?lang=EN",
       notesUr:
-        "سرکاری صفحے سے تصدیق: ادارہ فی الحال پندرہ سالہ نصاب شائع کرتا ہے (پہلا سال Nursery اور مضامین میں درسِ قرآن، تفسیر، حدیث و اصول شامل ہیں)۔ مکمل باقاعدہ سالانہ/مضامین/کتابات کا ڈھانچہ ابھی تک دستاویز کی صورت میں حاصل و تصدیق نہیں ہو سکا — اس لیے اکیڈمی کا پندرہ سالہ مرحلہ جات نقشہ مجوزہ (Academy-designed) ہے اور ادارے سے منسوب نہیں۔ تصدیق کے بعد باقاعدہ ادارہ جاتی نقشہ اسی ریکارڈ سے منسلک ہوگا۔",
+        "سرکاری summary سے تصدیق: پندرہ سالہ مرحلے اطفال (۱)، ابتدائی/Primary (۵)، ثانوی (۵)، عالمیت (۲)، فضیلت (۲) ہیں؛ Primary classes کے لیے بارہ subject areas درج ہیں۔ summary میں Nursery یا Primary کے ہر سال کی مکمل کتاب/edition timetable نہیں۔ منسلک ۱۴۳۷ھ–۱۴۳۸ھ تفصیلی chart میں پہلی category اعدادیہ ہے، مگر اسے Nursery یا Year 2 کے ساتھ قطعی map نہیں کیا گیا۔ D-15 کا yearwise subject/book/hour allocation Academy-designed اور review کے لیے pending ہے؛ اسے ادارے سے منسوب نہ کیا جائے۔",
     },
     create: {
       nameUr: "الجامعۃ الاشرفیہ (مبارک پور)",
@@ -57,7 +57,7 @@ async function main() {
       instType: "MADRASA",
       sourceUrl: "https://aljamiatulashrafia.in/syllabus.php?lang=EN",
       notesUr:
-        "سرکاری صفحے سے تصدیق: ادارہ فی الحال پندرہ سالہ نصاب شائع کرتا ہے (پہلا سال Nursery اور مضامین میں درسِ قرآن، تفسیر، حدیث و اصول شامل ہیں)۔ مکمل باقاعدہ سالانہ/مضامین/کتابات کا ڈھانچہ ابھی تک دستاویز کی صورت میں حاصل و تصدیق نہیں ہو سکا — اس لیے اکیڈمی کا پندرہ سالہ مرحلہ جات نقشہ مجوزہ (Academy-designed) ہے اور ادارے سے منسوب نہیں۔ تصدیق کے بعد باقاعدہ ادارہ جاتی نقشہ اسی ریکارڈ سے منسلک ہوگا۔",
+        "سرکاری summary سے تصدیق: پندرہ سالہ مرحلے اطفال (۱)، ابتدائی/Primary (۵)، ثانوی (۵)، عالمیت (۲)، فضیلت (۲) ہیں؛ Primary classes کے لیے بارہ subject areas درج ہیں۔ summary میں Nursery یا Primary کے ہر سال کی مکمل کتاب/edition timetable نہیں۔ منسلک ۱۴۳۷ھ–۱۴۳۸ھ تفصیلی chart میں پہلی category اعدادیہ ہے، مگر اسے Nursery یا Year 2 کے ساتھ قطعی map نہیں کیا گیا۔ D-15 کا yearwise subject/book/hour allocation Academy-designed اور review کے لیے pending ہے؛ اسے ادارے سے منسوب نہ کیا جائے۔",
     },
   });
 
@@ -115,7 +115,7 @@ async function main() {
             ? {
                 authorityType: "ACADEMY_DESIGNED",
                 evidenceUr:
-                  "مجوزہ اکیڈمی نقشہ۔ الجامعۃ الاشرفیہ کے سرکاری نصابی اعلان سے صرف اتنا تصدیق شدہ ہے کہ ادارہ پندرہ سالہ نصاب شائع کرتا ہے؛ مکمل ڈھانچہ حاصل و تصدیق نہیں ہو سکا، اس لیے یہ نقشہ ادارے سے منسوب نہیں۔",
+                  "مجوزہ اکیڈمی نقشہ۔ الجامعۃ الاشرفیہ کے سرکاری خلاصے سے پندرہ سالہ stages اور Primary کے بارہ subject areas کی تصدیق ہوتی ہے؛ ہر سال کی کتاب/edition allocation summary میں نہیں۔ Year 2 کا بارہ مضامین پر مشتمل map Academy-designed ہے، اسے اشرفیہ کا prescribed Year 2 نہیں کہا جا رہا۔",
                 sourceUrl: "https://aljamiatulashrafia.in/syllabus.php?lang=EN",
                 sourcePublicationUr: "Al-Jamiatul Ashrafia — Syllabus (سرکاری ویب صفحہ)",
                 sourceAcademicYear: "2026",

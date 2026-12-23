@@ -16,7 +16,7 @@ export interface BookSpec {
 }
 
 export interface SubjectSpec {
-  /** Subject slug from the global 22-subject taxonomy. */
+  /** Subject slug from the global 32-subject taxonomy. */
   slug: string;
   objectivesUr: string;
   hours: number;

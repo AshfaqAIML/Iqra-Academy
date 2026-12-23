@@ -9,9 +9,10 @@ export const SUBJECT_GROUPS: Record<SubjectGroupId, string> = {
   logic: "منطق و فکر",
   history: "تاریخ و سیرت",
   ethics: "تصوف و اخلاق",
+  primary: "ابتدائی و عمومی تعلیم",
 };
 
-/** Global subject taxonomy — 22 subjects (Prompt 1 §4). */
+/** Global subject taxonomy — 32 subject areas (Prompt 1 §4). */
 export const SUBJECTS: readonly Subject[] = [
   { slug: "quran-tajweed", nameUr: "تجوید و قرأت", nameEn: "Quran reading and Tajweed", group: "quran", descriptionUr: "قرآنِ کریم کی درست قرأت اور احکامِ تجوید — ناظرہ اور حفظ کی بنیاد۔" },
   { slug: "arabic-language", nameUr: "زبانِ عربی", nameEn: "Arabic language", group: "arabic", descriptionUr: "عربی زبان کی بنیادی تعلیم — ذخیرۂ الفاظ، جملہ سازی اور محادثہ۔" },
@@ -35,6 +36,17 @@ export const SUBJECTS: readonly Subject[] = [
   { slug: "tasawwuf-ethics", nameUr: "تصوف و اخلاق", nameEn: "Tasawwuf and ethics", group: "ethics", descriptionUr: "قلبی سنوں، اخلاقِ حسنہ اور سلوک کے نصابی متون۔" },
   { slug: "munazara", nameUr: "علمِ مناظرہ", nameEn: "Munazara (polemics)", group: "logic", descriptionUr: "مناظرہ کے آداب اور طرزِ استدلال — دعاوی کا تحلیلی جائزہ۔" },
   { slug: "research-methodology", nameUr: "تحقیقی منہج", nameEn: "Islamic research methodology", group: "logic", descriptionUr: "تحریر و تحقیق کے اصول — حوالہ جات اور علمی روش۔" },
+
+  { slug: "diniyat", nameUr: "دینیات", nameEn: "Theology and Diniyat", group: "aqeedah", descriptionUr: "ابتدائی دینی فہم، ایمان، قرآن، نبوت اور عبادت کے بنیادی تصورات۔" },
+  { slug: "social-studies", nameUr: "معاشرت", nameEn: "Sociology and Social Life", group: "primary", descriptionUr: "خاندان، مدرسہ، محلہ، سماجی تعلقات اور مشترک ذمہ داریاں۔" },
+  { slug: "urdu-language", nameUr: "اردو زبان", nameEn: "Urdu Language", group: "primary", descriptionUr: "اردو سماعت، گفتگو، مطالعہ، فہم اور تحریر۔" },
+  { slug: "hindi-language", nameUr: "ہندی زبان", nameEn: "Hindi Language", group: "primary", descriptionUr: "ہندی زبان، دیوناگری رسم الخط، ابتدائی الفاظ اور مطالعہ۔" },
+  { slug: "science", nameUr: "سائنس", nameEn: "Science", group: "primary", descriptionUr: "قدرتی دنیا، مشاہدہ، جاندار، مادہ، صحت اور ماحول۔" },
+  { slug: "mathematics", nameUr: "حساب", nameEn: "Mathematics", group: "primary", descriptionUr: "عدد شناسی، بنیادی عملیات، اشکال، پیمائش اور عددی استدلال۔" },
+  { slug: "geography", nameUr: "جغرافیہ", nameEn: "Geography", group: "primary", descriptionUr: "مقامات، سمتیں، نقشے اور قدرتی و انسانی ماحول۔" },
+  { slug: "urdu-grammar", nameUr: "اردو قواعد", nameEn: "Urdu Grammar", group: "primary", descriptionUr: "اردو لفظ، جملہ، بنیادی قواعد اور رموزِ اوقاف۔" },
+  { slug: "basic-english", nameUr: "ابتدائی انگریزی", nameEn: "Basic English", group: "primary", descriptionUr: "بنیادی انگریزی حروف، آوازیں، الفاظ اور روزمرہ جملے۔" },
+  { slug: "general-knowledge", nameUr: "عام معلومات", nameEn: "General Knowledge", group: "primary", descriptionUr: "روزمرہ دنیا، قدرت، مقامی ماحول، وقت، حفاظت اور شہری آگاہی۔" },
 ];
 
 export function subjectBySlug(slug: string): Subject | undefined {

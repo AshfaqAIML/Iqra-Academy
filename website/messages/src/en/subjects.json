@@ -1,9 +1,9 @@
 {
-  "title": "Islamic Sciences",
-  "description": "The complete directory of the Islamic sciences — from the Quran to the research methodology.",
+  "title": "Subjects and Learning Areas",
+  "description": "The academy catalogue covers Islamic sciences and primary/general learning areas.",
   "breadcrumb": "Subjects",
   "heading": "Directory of Islamic Sciences",
-  "lead": "The academy's scholarly catalogue — {count} subjects, each detailed separately year by year in every programme. No subject is considered part of a year without a curricular link.",
+  "lead": "The academy catalogue — {count} subject areas, each linked to the year and programme where it is taught.",
   "groups": {
     "QURAN": "Quran and Quranic Sciences",
     "ARABIC": "Arabic Sciences",
@@ -12,7 +12,8 @@
     "HADITH": "Hadith and Usul",
     "LOGIC": "Logic and Thought",
     "HISTORY": "History and Sirah",
-    "ETHICS": "Tasawwuf and Ethics"
+    "ETHICS": "Tasawwuf and Ethics",
+    "PRIMARY": "Primary and General Education"
   },
   "notFoundTitle": "Subject",
   "usedInTitle": "Programmes including this subject (proposed outline)",
