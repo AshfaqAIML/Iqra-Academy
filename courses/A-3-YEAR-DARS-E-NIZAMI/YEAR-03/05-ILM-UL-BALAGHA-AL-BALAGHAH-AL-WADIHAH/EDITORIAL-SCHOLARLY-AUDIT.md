@@ -272,3 +272,18 @@ This is a digital desk review. No printed-edition collation or specialist approv
 ### Chapter 07 manuscript correction
 
 The unsupported illustrative sentence previously used under شبه كمال الانقطاع has been removed from the manuscript. The section now states the potential ambiguity in general terms, labels its schematic pattern as non-textbook, and explicitly leaves a canonical example pending verification from the selected printed edition or an authoritative commentary. The additional headings تتمیم، إيغال، توشیع and جمع/تفصیل are now labelled as supplementary study in the manuscript. See [CHAPTER-07-SOURCE-REVIEW.md](./CHAPTER-07-SOURCE-REVIEW.md).
+
+
+## Chapter 08 — detailed source review (23 December 2026)
+
+A dedicated review is recorded in [CHAPTER-08-SOURCE-REVIEW.md](./CHAPTER-08-SOURCE-REVIEW.md). The Urdu-first manuscript was compared with the available *البلاغة الواضحة* digital text: الجناس pp. 263–268, الاقتباس pp. 269–271, and السجع pp. 272–275.
+
+Key findings and corrections:
+- The core manuscript aligns with the prescribed sequence of الجناس، الاقتباس and السجع. Rules 68, 69 and 70 cover the basic definitions of complete/incomplete paronomasia, quotation from Qur'an/Hadith, and agreement of prose end-words in the final letter.
+- The hadith quotation under sajʿ incorrectly included the explanatory phrase «ويقول الآخر» inside the quoted wording. It was removed; the two supplicatory clauses are now quoted as the hadith wording.
+- The sentence «الحر إذا وعد وفى، وإذا أعان كفى، وإذا ملك عفا» was incorrectly labelled an Academy-created example; it is present in the prescribed text's sajʿ examples, digital p. 272. Attribution was corrected.
+- The manuscript's three sajʿ subtypes and extended jinas classifications are useful supplementary material, but should not be presented as the prescribed text's core rules in this section.
+- Qur'anic phrase-final sound patterns are identified as فواصل قرآنية rather than automatically treated as the textbook's prose-sajʿ examples.
+- The textbook allows slight alteration in literary اقتباس; Academy's stricter exact-text practice is identified as an editorial safeguard, not the wording of rule 69.
+
+Digital page references are not asserted as pagination of a yet-unselected printed edition. Arabic proofreading, hadith-source collation, literary attribution checks and specialist approval remain pending.
