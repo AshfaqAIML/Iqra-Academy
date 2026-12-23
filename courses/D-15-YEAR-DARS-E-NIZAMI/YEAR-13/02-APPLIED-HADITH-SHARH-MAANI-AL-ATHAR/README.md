@@ -1,6 +1,6 @@
 # سال ۱۳ — اصولِ حدیث: شرح معانی الآثار کا تطبیقی مطالعہ
 
-> [← سال کے مضامین](../../README.md) · [D-15 پروگرام](../../README.md) · [Year 12](../../YEAR-12/03-USUL-UL-HADITH-CONTINUATION/README.md) · [Year 14](../../YEAR-14/02-USUL-UL-HADITH-ISNAD-AND-ILAL/README.md)
+> [← سال کے مضامین](../README.md) · [D-15 پروگرام](../../README.md) · [Year 12](../../YEAR-12/03-USUL-UL-HADITH-CONTINUATION/README.md) · [Year 14](../../YEAR-14/02-USUL-UL-HADITH-ISNAD-AND-ILAL/README.md)
 
 | تفصیل | دائرہ |
 |---|---|

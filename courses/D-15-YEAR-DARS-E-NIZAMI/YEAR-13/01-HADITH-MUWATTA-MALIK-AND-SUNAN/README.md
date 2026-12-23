@@ -1,6 +1,6 @@
 # سال ۱۳ — حدیث: موطأ امام مالک اور منتخب سنن
 
-> [← سال کے مضامین](../../README.md) · [D-15 پروگرام](../../README.md) · [Year 12](../../YEAR-12/01-HADITH-MISHKAT-AND-MUWATTA-MUHAMMAD/README.md) · [Year 14](../../YEAR-14/01-HADITH-BUKHARI-AND-SUNAN/README.md)
+> [← سال کے مضامین](../README.md) · [D-15 پروگرام](../../README.md) · [Year 12](../../YEAR-12/01-HADITH-MISHKAT-AND-MUWATTA-MUHAMMAD/README.md) · [Year 14](../../YEAR-14/01-HADITH-BUKHARI-AND-SUNAN/README.md)
 
 | تفصیل | دائرہ |
 |---|---|

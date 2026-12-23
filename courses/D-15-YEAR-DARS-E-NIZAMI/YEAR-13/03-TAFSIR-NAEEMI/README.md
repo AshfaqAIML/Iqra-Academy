@@ -1,6 +1,6 @@
 # سال ۱۳ — تفسیرِ قرآن: تفسیر نعیمی
 
-> [← سال کے مضامین](../../README.md) · [D-15 پروگرام](../../README.md) · [Year 11](../../YEAR-11/04-TAFSIR-NOOR-UL-IRFAN/README.md) · [Year 14](../../YEAR-14/README.md)
+> [← سال کے مضامین](../README.md) · [D-15 پروگرام](../../README.md) · [Year 11](../../YEAR-11/04-TAFSIR-NOOR-UL-IRFAN/README.md) · [Year 14](../../YEAR-14/README.md)
 
 | تفصیل | دائرہ |
 |---|---|
