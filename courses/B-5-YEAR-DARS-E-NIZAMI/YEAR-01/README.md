@@ -19,35 +19,46 @@
 - **مقاصد:** عربی الفاظ کا وسیع ذخیرہ، جملہ سازی اور ابتدائی محادثہ — سبقِ متن کی مدد کے لیے۔
 - **جانچ:** ماہانہ ترجمہ و محادثہ کی جانچ۔
 - **کتب:**
-  - [**بنیادی تعلیمِ عربی — اکیڈمی نصابی کتاب** (مکمل کورس کتاب (۸ ابواب) — سالِ اول کی عربی تعلیم کا بنیادی متن۔) — ابواب کی فائلیں](../../A-3-YEAR-DARS-E-NIZAMI/YEAR-01/ARABIC-FOUNDATIONS/README.md)
+  - [**بنیادی تعلیمِ عربی — اکیڈمی نصابی کتاب** (۸ ابواب) — B-5 subject index](./01-ARABIC-LANGUAGE-FOUNDATIONS/README.md)
 
 ### ۲. علمِ صرف (Ilm-us-Sarf (morphology)) — ۱۱۰ گھنٹے
 
 - **مقاصد:** میزان الصرف مکمل: تمام صرفی جداول، اوزان اور اشتقاق پر گرفت۔
 - **جانچ:** صرفی جداول کی زبانی و تحریری جانچ۔
 - **کتب:**
-  - [**میزان الصرف** (مکمل کتاب) — ابواب کی فائلیں](../../A-3-YEAR-DARS-E-NIZAMI/YEAR-01/MIZAN-AS-SARF/README.md)
+  - [**میزان الصرف** (مکمل کتاب) — B-5 subject index](./02-ILM-US-SARF-MIZAN-AS-SARF/README.md)
 
 ### ۳. علمِ نحو (Ilm-un-Nahw (grammar)) — ۱۱۰ گھنٹے
 
 - **مقاصد:** نحوِ میر کا پہلا مرحلہ: اعراب، اجزائے جملہ اور بنیادی قواعد۔
 - **جانچ:** اعراب کی مشقیں + نصف سالہ جانچ۔
 - **کتب:**
-  - [**نحوِ میر** (پہلا نصف) — ابواب کی فائلیں](../../A-3-YEAR-DARS-E-NIZAMI/YEAR-01/NAHW-MIR/README.md)
+  - [**نحوِ میر** (مکمل بنیادی کتاب) — B-5 subject index](./03-ILM-UN-NAHW-NAHW-MIR/README.md)
 
 ### ۴. زبانِ فارسی (Persian (where prescribed)) — ۸۰ گھنٹے
 
 - **مقاصد:** فارسی کی تمہید: حروف، سادہ جملے اور ابتدائی مطالعہ — بعد کے متون کے لیے۔
 - **جانچ:** سالانہ کاغذ۔
-- **کتب:**
-  —
+- **کتب:** کوئی مخصوص متن درج نہیں؛ Academy-designed چھ ابواب کے خاکے [subject index](./04-PERSIAN-LANGUAGE/README.md) میں ہیں۔
 
 ### ۵. تجوید و قرأت (Quran reading and Tajweed) — ۱۱۰ گھنٹے
 
 - **مقاصد:** تجوید کے احکام کی مکمل عملی تربیت — باقاعدہ قرأت۔
 - **جانچ:** عملی قرأت کی زبانی جانچ۔
-- **کتب:**
-  —
+- **کتب:** کوئی مخصوص متن درج نہیں؛ Academy-designed چھ ابواب کے خاکے [subject index](./05-TAJWEED-AND-QIRAAT/README.md) میں ہیں۔
+
+
+## پانچوں مضامین کے مستقل subject indexes
+
+| مضمون | Subject index | Chapter-outline status |
+|---|---|---|
+| زبانِ عربی | [بنیادی تعلیمِ عربی](./01-ARABIC-LANGUAGE-FOUNDATIONS/README.md) | A-3 کے canonical 8 chapter outlines اور lesson files reuse |
+| علمِ صرف | [میزان الصرف](./02-ILM-US-SARF-MIZAN-AS-SARF/README.md) | A-3 کے canonical 5 chapter outlines reuse؛ 18/21 lesson sources درج |
+| علمِ نحو | [نحوِ میر](./03-ILM-UN-NAHW-NAHW-MIR/README.md) | A-3 کے canonical 8 chapter outlines اور 39 lesson sources reuse |
+| زبانِ فارسی | [فارسی](./04-PERSIAN-LANGUAGE/README.md) | 6 نئے Academy-designed chapter outlines |
+| تجوید و قرأت | [تجوید](./05-TAJWEED-AND-QIRAAT/README.md) | 6 نئے Academy-designed chapter outlines |
+
+یہ مرحلہ صرف subject folders، chapter titles اور تفصیلی outlines کا ہے۔ actual chapter lesson contents ابھی شروع نہیں ہوئے۔
 
 ## دستیاب باب فائلیں — اصل مطالعہ
 
