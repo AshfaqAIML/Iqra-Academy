@@ -1,6 +1,6 @@
 # سال 14 — Islamic Research Methodology — تحقیقی منہج
 
-> [سال کے مضامین ←](../README.md) · [پندرہ سالہ پروگرام](../../README.md)
+> [سال کے مضامین ←](../../README.md) · [پندرہ سالہ پروگرام](../../../README.md)
 
 | تفصیل | دائرہ |
 |---|---|
@@ -27,10 +27,10 @@
 
 ## مشترک canonical مواد اور عدمِ تکرار
 
-- [مشترک canonical مواد 1](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-07/05-RESEARCH-METHODOLOGY-FOUNDATIONS/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
-- [مشترک canonical مواد 2](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-08/03-RESEARCH-METHODOLOGY-CAPSTONE/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
+- [مشترک canonical مواد 1](../../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-07/05-RESEARCH-METHODOLOGY-FOUNDATIONS/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
+- [مشترک canonical مواد 2](../../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-08/03-RESEARCH-METHODOLOGY-CAPSTONE/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
 
-پچھلا D-15 مرحلہ: سال 12 — [اس مضمون کا پچھلا اشاریہ](../YEAR-12/02-RESEARCH-METHODOLOGY-FOUNDATIONS/README.md)۔
+پچھلا D-15 مرحلہ: سال 12 — [اس مضمون کا پچھلا اشاریہ](../../YEAR-12/02-RESEARCH-METHODOLOGY-FOUNDATIONS/README.md)۔
 
 ## تدریس، مراجعہ اور جانچ
 
