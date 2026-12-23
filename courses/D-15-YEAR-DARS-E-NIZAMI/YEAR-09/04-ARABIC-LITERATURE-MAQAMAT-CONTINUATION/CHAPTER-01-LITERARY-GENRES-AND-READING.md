@@ -39,7 +39,7 @@ D-15 Year 6 کا سابقہ Arabic-literature/Maqamat draft Primary V map کی �
 
 1. متن کے narrative map میں راوی، کردار، موقع اور انجام کی شناخت۔
 2. نئے selected passage کا vocabulary preview اور oral reading۔
-3. Year 6/C-8 Years 3–4 کے passages کے ساتھ no-overlap check۔
+3. ARCHIVE-LEGACY Year 6 draft اور C-8 Years 3–4 کے فعال selections کے ساتھ no-overlap check؛ archive کو سابقہ تدریس کا ثبوت نہ سمجھنا۔
 4. مختصر written summary؛ اسے اصل متن کا لفظی ترجمہ نہ کہا جائے۔
 
 ## ماخذی و ادبی احتیاط
