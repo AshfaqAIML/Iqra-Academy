@@ -55,4 +55,4 @@
 
 ---
 
-**حیثیت:** ۵۹ subject indexes اور ۱۷۷ تدریسی خاکوں کی structural coverage مکمل؛ داخلی refinement مکمل؛ مکمل اسباق، answer keys، edition crosswalks اور specialist approvals الگ gates ہیں۔
+**حیثیت:** ۵۹ subject indexes اور ۱۸۶ متغیر تعلیمی وحدتوں/خاکوں کی structural coverage موجود؛ Year 1 Nursery proposal مکمل؛ Years 2–15 کا تفصیلی stage/book crosswalk، مکمل اسباق، answer keys، edition crosswalks اور specialist approvals الگ gates ہیں۔

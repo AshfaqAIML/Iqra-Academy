@@ -15,7 +15,7 @@ This register covers subject indexes, year-specific chapter/teaching-unit outlin
 
 | Year | Stage | Hours | Subject indexes | New D-15 outlines |
 |---:|---|---:|---:|---:|
-| 1 | مرحلۂ تعدیب | 370 | 4 | 12 |
+| 1 | اطفال / Nursery | 370* | 4 | 21 |
 | 2 | ابتدائی / Primary | 390 | 4 | 12 |
 | 3 | ابتدائی / Primary | 400 | 4 | 12 |
 | 4 | ابتدائی / Primary | 400 | 4 | 12 |
@@ -30,7 +30,7 @@ This register covers subject indexes, year-specific chapter/teaching-unit outlin
 | 13 | عالمیت / Alimiyat | 400 | 3 | 9 |
 | 14 | فضیلت / Fazilat | 430 | 3 | 9 |
 | 15 | فضیلت / Fazilat | 480 | 3 | 9 |
-| **Total** | **5 stages** | **6230** | **59** | **177** |
+| **Total** | **5 stages** | **6230** | **59** | **186** |
 
 ## Canonical reuse policy
 
