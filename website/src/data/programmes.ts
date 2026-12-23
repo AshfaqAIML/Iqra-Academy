@@ -240,7 +240,7 @@ export const PROGRAMMES: readonly Programme[] = [
       { order: 12, titleUr: "بارھواں سال", stageUr: "عالمیت اول / Alimiyat I", focusUr: "دو سالہ عالمیت مرحلے کا پہلا سال: مشکوٰۃ، موطأ امام محمد، تحقیق، اصولِ حدیث اور مناظرہ", subjectSlugs: ["hadith", "research-methodology", "usul-ul-hadith", "munazara"] },
       { order: 13, titleUr: "تیرھواں سال", stageUr: "عالمیت دوم / Alimiyat II", focusUr: "دو سالہ عالمیت مرحلے کا دوسرا سال: موطأ امام مالک، منتخب سنن، شرح معانی الآثار اور تفسیر نعیمی", subjectSlugs: ["hadith", "usul-ul-hadith", "tafsir"] },
       { order: 14, titleUr: "چودھواں سال", stageUr: "فضیلت اول / Fazilat I", focusUr: "فضیلت کا پہلا سال: دورۂ حدیث اور اعلیٰ تخصصی مطالعہ", subjectSlugs: ["hadith", "usul-ul-hadith", "research-methodology"] },
-      { order: 15, titleUr: "پندرھواں سال", stageUr: "فضیلت / Fazilat", focusUr: "فضیلت کا تکمیلی سال — تحقیق و تخصص", subjectSlugs: ["hadith", "research-methodology", "tasawwuf-ethics"] },
+      { order: 15, titleUr: "پندرھواں سال", stageUr: "فضیلت دوم / Fazilat II", focusUr: "فضیلت کا دوسرا سال: دورۂ حدیث کی تکمیل، اعلیٰ تحقیق و تخصص", subjectSlugs: ["hadith", "research-methodology", "tasawwuf-ethics"] },
     ],
   },
 ];
