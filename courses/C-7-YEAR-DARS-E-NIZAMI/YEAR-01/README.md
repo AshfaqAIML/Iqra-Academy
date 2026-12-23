@@ -49,6 +49,19 @@
 - **کتب:**
   —
 
+
+## پانچوں مضامین کے مستقل subject indexes
+
+| مضمون | C-7 subject index | باب وار نقشہ |
+|---|---|---|
+| زبانِ عربی | [بنیادی تعلیمِ عربی](./01-ARABIC-FOUNDATIONS/README.md) | A-3 canonical کتاب کے تمام 8 ابواب/42 planned lessons |
+| علمِ صرف | [میزان الصرف](./02-ILM-US-SARF-MIZAN-AS-SARF/README.md) | A-3 canonical کتاب کے تمام 5 ابواب؛ 21 planned lessons کی availability caveat برقرار |
+| علمِ نحو | [نحوِ میر — پہلا مرحلہ](./03-ILM-UN-NAHW-NAHW-MIR/README.md) | Chapters 01–04؛ Chapters 05–08 سالِ دوم میں |
+| زبانِ فارسی | [فارسی](./04-PERSIAN-LANGUAGE/README.md) | 5 Academy-designed proposed outlines |
+| تجوید و قرأت | [تجوید](./05-TAJWEED-AND-QIRAAT/README.md) | 6 Academy-designed practical outlines |
+
+اصل عربی، صرف اور نحو کی مشترک کتابی فائلیں A-3 کے canonical folders میں ہیں؛ یہاں صرف C-7 mapping درج ہے۔ فارسی/تجوید کے outline files نئی C-7 planning documents ہیں، کسی نامزد کلاسیکی کتاب کے اصل ابواب نہیں۔
+
 ## دستیاب باب فائلیں — اصل مطالعہ
 
 نیچے کی کتب کے اصل باب فائلیں تیار ہیں — ہر باب کی فائل میں مکمل مطبوعہ اسباق (عربی متن، اردو ترجمہ، تشریح، مشقیں و جوابات) درج ہیں:
