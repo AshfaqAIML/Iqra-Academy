@@ -12,6 +12,15 @@
 
 ---
 
+## سات سالہ پروگرام — موجودہ subject/outline مرحلہ
+
+> **Variant 1 · Family C · سات سالہ راستہ۔** یہ B-5 کا ترمیم شدہ نسخہ یا C-8 کا مختصر ورژن نہیں؛ اپنی سال وار ترتیب اور اپنے نصابی records رکھتا ہے۔
+
+- [C-7 موجودہ مواد، A-3 overlap اور outline workflow](./CONTENT-REUSE-AND-OUTLINE-PLAN.md)
+- [سالِ ۱](./YEAR-01/README.md) · [سالِ ۲](./YEAR-02/README.md) · [سالِ ۳](./YEAR-03/README.md) · [سالِ ۴](./YEAR-04/README.md) · [سالِ ۵](./YEAR-05/README.md) · [سالِ ۶](./YEAR-06/README.md) · [سالِ ۷](./YEAR-07/README.md)
+
+ہر سال میں پہلے subject indexes اور chapter/teaching-unit outlines درج ہوں گے؛ مکمل اسباق اس مرحلے کے بعد شروع ہوں گے۔ مشترک A-3 کتابوں کے canonical متون نقل نہیں کیے جائیں گے۔ C-7 کی programme-specific year mapping اور assessment الگ برقرار رہیں گے۔
+
 ## سالانہ صفحات — GitHub پر نیویگیشن
 
 ہر سال کا صفحہ اس سال کے مضامین، کتب، مقاصد، امتحانات اور دستیاب باب فائلوں کے روابط رکھتا ہے:
