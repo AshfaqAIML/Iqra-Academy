@@ -317,22 +317,41 @@ bdi,
   initial-value: 25deg;
 }
 
+/* Spotlight — soft radial highlight following the pointer (JS sets
+   --spot-x/--spot-y). One radial gradient — cheap to composite.
+   Keep this rule ABOVE .atmosphere / .aurora-band in the file: it shares
+   elements with them and sets background-image, so their fuller stacks
+   (declared later, same specificity) must win the cascade. */
+.spotlight {
+  --spot-x: 50%;
+  --spot-y: 32%;
+  background-image: radial-gradient(
+    28rem 28rem at var(--spot-x) var(--spot-y),
+    color-mix(in srgb, var(--pk-accent) 16%, transparent),
+    transparent 70%
+  );
+}
+
 /* Atmospheric hero — layered radial lighting over the deep primary.
-   Works in all three themes because it derives from the active tokens. */
+   Works in all three themes because it derives from the active tokens.
+   The solid background-color base guarantees the band stays dark (and its
+   cream text visible) even if a later rule overrides the image layers. */
 .atmosphere {
-  background:
+  background-color: var(--pk-primary-deep);
+  background-image:
     radial-gradient(52% 60% at 78% 18%, color-mix(in srgb, var(--pk-accent) 26%, transparent), transparent 70%),
     radial-gradient(60% 70% at 12% 82%, color-mix(in srgb, var(--pk-primary-soft) 55%, transparent), transparent 72%),
     linear-gradient(160deg, var(--pk-primary-deep), color-mix(in srgb, var(--pk-primary) 82%, #000 18%) 58%, var(--pk-primary-deep));
 }
 
 /* Soft aurora for light section bands — barely-there tinting derived from
-   the theme's own surface + accent. */
+   the theme's own surface + accent. Solid base colour for the same
+   never-transparent guarantee as .atmosphere. */
 .aurora-band {
-  background:
+  background-color: var(--pk-surface-alt);
+  background-image:
     radial-gradient(45% 45% at 85% 10%, color-mix(in srgb, var(--pk-accent) 10%, transparent), transparent 70%),
-    radial-gradient(55% 55% at 8% 90%, color-mix(in srgb, var(--pk-primary) 9%, transparent), transparent 72%),
-    var(--pk-surface-alt);
+    radial-gradient(55% 55% at 8% 90%, color-mix(in srgb, var(--pk-primary) 9%, transparent), transparent 72%);
 }
 
 /* Glass surfaces — used sparingly (reader control bar, floating panels).
@@ -456,18 +475,6 @@ bdi,
 .rise-in-delay-1 { animation-delay: 0.12s; }
 .rise-in-delay-2 { animation-delay: 0.24s; }
 .rise-in-delay-3 { animation-delay: 0.36s; }
-
-/* Spotlight — soft radial highlight following the pointer (JS sets
-   --spot-x/--spot-y). One radial gradient — cheap to composite. */
-.spotlight {
-  --spot-x: 50%;
-  --spot-y: 32%;
-  background-image: radial-gradient(
-    28rem 28rem at var(--spot-x) var(--spot-y),
-    color-mix(in srgb, var(--pk-accent) 16%, transparent),
-    transparent 70%
-  );
-}
 
 /* Section divider — geometric line with the ornament gap. */
 .divider-ornament {
