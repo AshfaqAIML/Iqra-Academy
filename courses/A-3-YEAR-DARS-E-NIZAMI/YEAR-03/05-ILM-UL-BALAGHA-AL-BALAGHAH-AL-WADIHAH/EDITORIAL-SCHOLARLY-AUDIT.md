@@ -287,3 +287,18 @@ Key findings and corrections:
 - The textbook allows slight alteration in literary اقتباس; Academy's stricter exact-text practice is identified as an editorial safeguard, not the wording of rule 69.
 
 Digital page references are not asserted as pagination of a yet-unselected printed edition. Arabic proofreading, hadith-source collation, literary attribution checks and specialist approval remain pending.
+
+
+## Chapter 09 — detailed source review (23 December 2026)
+
+A dedicated review is recorded in [CHAPTER-09-SOURCE-REVIEW.md](./CHAPTER-09-SOURCE-REVIEW.md). The Urdu-first manuscript was compared with the available digital text of *البلاغة الواضحة*, المحسنات المعنوية: التورية (digital pp. 276–279), الطباق (280–283), المقابلة (284–287), حسن التعليل (288–290), تأكيد المدح بما يشبه الذم وعكسه (291–294), and أسلوب الحكيم (295–298).
+
+Key findings and corrections:
+- The prescribed sequence of six central topics aligns with the textbook's contents list.
+- The expression «رأيت أسدًا يخطب في الناس» was incorrectly presented as تورية. It is an استعارة تصريحية: «أسد» denotes a brave person, and «يخطب» prevents the literal animal meaning. The manuscript now explicitly corrects this and uses the textbook's «حبيب» example as its principal toriya witness.
+- The Quranic word «جرحتم», the phrase «عن يد» in التوبة: 29, and the unverified verses involving «مطوّق» and «ساقية» are no longer presented as established textbook toriya examples. Toriya's four subtypes are labelled supplementary, with unverified example texts removed.
+- The البقرة: 185 example is no longer treated as a definitive illustration of استخدام.
+- The core examples and definitions for طباق، مقابلة، حسن التعليل، تأكيد المدح/الذم and أسلوب الحكيم were checked against the digital text. البقرة: 189 and 215 are both treated in the textbook's discussion of أسلوب الحكيم.
+- مراعاة النظير، لف ونشر، جمع، تفريق، تقسيم and تجاهل العارف remain supplementary rather than being presented as the six central textbook headings.
+
+The digital page numbers are not claimed as pagination of a selected printed edition. Full Arabic proofreading, Qur'anic tafsir/context review, hadith takhrij, printed-edition collation and specialist approval remain pending.
