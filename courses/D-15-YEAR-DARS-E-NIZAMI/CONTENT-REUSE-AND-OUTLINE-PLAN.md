@@ -10,7 +10,7 @@ This register covers subject indexes, year-specific chapter/teaching-unit outlin
 ## Programme totals
 
 - 15 year pages and 5 stages: Ta'dib (Years 1–3), Primary (4–6), Secondary (7–9), Alimiyyah (10–12), Fazilat (13–15).
-- **6,230 planned learning hours**, **59 year-specific subject placements** and **177 D-15-specific teaching-unit outlines** (three per placement).
+- **6,230 planned learning hours**, **59 year-specific subject placements** and **177 D-15 outline files** (three per placement). The file count measures structural coverage; subject-specific academic depth is being audited and refined separately.
 - 22 distinct subject categories. Shared A-3/B-5/C-7/C-8 materials are linked, not copied.
 
 | Year | Stage | Hours | Subject indexes | New D-15 outlines |
@@ -37,7 +37,7 @@ This register covers subject indexes, year-specific chapter/teaching-unit outlin
 1. The year-by-year subject allocation, books, hours and objectives are retained from `website/prisma/curriculum/fifteen-year.ts` and the D-15 year README pages.
 2. Arabic Foundations, Mizan al-Sarf, Nahw-e-Mir and al-Kafiya remain linked to their existing A-3 canonical folders.
 3. Other reusable book outlines are linked from A-3/B-5/C-7/C-8. A source link does not mean the D-15 sequence is identical to the source programme.
-4. Every D-15 subject placement has a year-specific README and three local annual teaching-unit outlines; these define its D-15 scope and do not duplicate the complete canonical manuscript.
+4. Every D-15 subject placement has a year-specific README and three local annual outline files; these define its D-15 scope and do not duplicate the complete canonical manuscript. Their presence is a structural count, not automatic evidence of sufficient subject-specific detail; each placement requires quality review.
 5. No page ranges, hadith numbers, surah/ayah ranges or maqamah numbers are invented. Edition-specific mapping remains pending where the year page says "selected" or does not name a text.
 
 ## Academic review items — preserve pending decisions
@@ -79,4 +79,4 @@ Early Tajweed/Qiraat, history, Seerah, Tasawwuf, Persian, Arabic literature/comp
 
 ## Delivery status
 
-**Subject-index and outline phase:** 59/59 subject indexes and 177/177 D-15-specific teaching-unit outlines are included. Full lesson manuscripts, instructor answer keys, edition crosswalks and specialist sign-off are not part of this phase.
+**Structural coverage:** 59/59 subject indexes and 177/177 outline files are present in Git. This is a file-completeness count, not proof that every outline is sufficiently subject-specific. **Quality refinement:** in progress. D-15 Year 1, subject 01 (Quran Reading and Tajweed) now has a revised subject index and three topic-specific outlines. The remaining 58 subject placements require content-quality review and, where needed, refinement before the outline phase can be considered academically complete. Full lesson manuscripts, instructor answer keys, edition crosswalks and specialist sign-off remain separate later gates.
