@@ -21,13 +21,13 @@ This is a **structural and editorial audit**, not a specialist certification. It
 | 01 | فصاحت، بلاغت، اسلوب اور علمِ بیان کا تعارف | 34,322 | 580 | 15 | 10 | 0 |
 | 02 | تشبیہ: ارکان، اقسام اور اغراض | 40,185 | 969 | 20 | 12 | 12 |
 | 03 | حقیقت، مجاز اور استعارات | 47,791 | 1,118 | 20 | 12 | 12 |
-| 04 | مجازِ مرسل، مجازِ عقلی اور کنایہ | 51,839 | 1,397 | 25 | 23 | 15 |
+| 04 | مجازِ مرسل، مجازِ عقلی اور کنایہ | 52,555 | 1,397 | 25 | 23 | 15 |
 | 05 | علمِ معانی: خبر، اغراض اور مقتضائے حال | 50,681 | 1,335 | 25 | 20 | 15 |
 | 06 | انشاء طلبی: امر، نہی، استفہام، تمنی اور ندا | 69,323 | 2,124 | 30 | 25 | 15 |
 | 07 | قصر، فصل و وصل اور ایجاز و اطناب | 59,716 | 1,574 | 30 | 25 | 15 |
 | 08 | علمِ بدیع: محسناتِ لفظیہ | 48,201 | 1,201 | 32 | 25 | 15 |
 | 09 | علمِ بدیع: محسناتِ معنویہ اور جامع تطبیق | 59,732 | 1,442 | 34 | 25 | 25 |
-| **Total** | **Nine chapters** | **461,790** | **11,740** | **231** | **177** | **124** |
+| **Total** | **Nine chapters** | **462,506** | **11,740** | **231** | **177** | **124** |
 
 *Counts were obtained from the current GitHub read-back. Chapter 01 uses a different exercise-heading format and has ten solved applications but no separately numbered independent-practice section. The later chapters use more explicit exercise-section headings.*
 
@@ -208,3 +208,19 @@ Key findings and corrections:
 - The اختلاف concerning استعارة مكنية/تخييلية remains flagged rather than being presented as settled consensus.
 
 The manuscript was revised in these limited areas. The source review is desk-based and uses the Ahlulbayt Library digital pagination; it does not establish the Academy's final printed base edition or replace Arabic specialist approval.
+
+
+## Chapter 04 — detailed source review (23 December 2026)
+
+A dedicated comparison is recorded in [CHAPTER-04-SOURCE-REVIEW.md](./CHAPTER-04-SOURCE-REVIEW.md). The Chapter 04 manuscript was compared with *البلاغة الواضحة*, digital pages 108–112 (المجاز المرسل), 116–118 (المجاز العقلي), and 123–127 (الكناية).
+
+Key corrections:
+- The prescribed textbook's eight core relations of المجاز المرسل are now distinguished from الآلية, which appears as an additional relation in the دليل's footnote.
+- The non-textbook example أَمْطَرَتِ السَّمَاءُ نَبَاتًا was replaced by the textbook's Qur'anic example وَيُنَزِّلُ لَكُمْ مِنَ السَّمَاءِ رِزْقًا (غافر 40:13), with the textbook's mسببية analysis and contextual caution.
+- The six forms of المجاز العقلي are explicitly mapped to rule 25: attribution to cause, time, place or source; active-form predicate assigned to an object; and passive-form predicate assigned to an agent.
+- The doubtful teaching example عِيشَةٌ رَاضِيَةٌ was replaced by the textbook's example لَا عَاصِمَ الْيَوْمَ, while retaining the book's own footnote about a possible literal reading.
+- The source example for مصدرية was changed to the textbook's Abu Tammam verse تكاد عطاياه يجن جنونها; exact printed-edition ضبط remains pending.
+- The non-textbook kināyah example ابنة اليم was replaced with the prescribed examples بنت عدنان and مجامع الأضغان; the نسبہ example now uses the book's wording المجد بين ثوبيك والكرم ملء برديك.
+- The definitions of تلويح، رمز، إيماء/إشارة and تعريض were aligned with the textbook's footnote. Near/far kināyah remains marked as supplementary.
+
+This is a desk-based comparison using the Ahlulbayt Library digital pagination. Printed-edition collation, full Arabic proofreading, tafsir-based review of Qur'anic examples and specialist sign-off remain pending.
