@@ -30,8 +30,8 @@
 ## سابقہ مطالعہ اور عدمِ تکرار
 
 - [D-15 Year 1 — سیرتِ طیبہ](../../YEAR-01/03-SEERAH/README.md) — نسب، ولادت، ابتدائی زندگی، آغازِ وحی، دعوت، ہجرت اور مدنی ابتدائی جماعت کا تعارف۔
-- [D-15 Year 2 — تاریخِ اسلام](../../YEAR-02/03-ISLAMIC-HISTORY/README.md) — بدر، اُحد، احزاب، حدیبیہ، فتحِ مکہ، تبوک، وفود اور حجۃ الوداع کی عمومی تاریخی ترتیب۔
-- [D-15 Year 3 — سیرت کا موضوعاتی مطالعہ](../../YEAR-03/03-SEERAH/README.md) — ماخذ و منہج، نبوی تعلیم و تربیت، شمائل اور روزمرہ زندگی۔
+- **D-15 Years 2–6 — Primary I–V:** فعال year maps میں مستقل سیرت کی کتاب یا سیرت subject نہیں؛ General Knowledge/Social Studies کے عمومی مضامین کو classical Seerah کی تکمیل نہ سمجھا جائے۔
+- Year 3 کا سابقہ Seerah draft [ARCHIVE-LEGACY](../../YEAR-03/ARCHIVE-LEGACY-03-SEERAH/README.md) میں محفوظ ہے، مگر موجودہ active Year 3 subject map کا حصہ نہیں۔ اسے historical draft/reference سمجھیں، پڑھائے گئے لازمی سابقہ نصاب کا ثبوت نہیں۔
 - [C-8 Year 2 — السیرۃ الحلبیۃ، مکی دور](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-02/05-SEERAH-MAKKI-PERIOD-SIRAT-E-HALABIYYA/README.md) — حلبیہ کے چھ مکی teaching units؛ D-15 selection کے ساتھ overlap audit ضروری ہے۔
 
 Year 8 کا مقصد پہلے سے پڑھی ہوئی chronology کو دوبارہ پڑھانا نہیں؛ منتخب حلبی عبارتوں کی گہری قرأت، ماخذی تقابل اور متن فہمی ہے۔ اگر کوئی منتخب passage پہلے کورس میں آتا ہو تو اسے صرف واضح comparative textual study کے طور پر رکھیں، دوبارہ ابتدائی سبق نہ بنائیں۔
