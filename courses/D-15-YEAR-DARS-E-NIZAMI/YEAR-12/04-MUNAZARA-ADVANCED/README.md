@@ -1,6 +1,6 @@
 # سال 12 — Munazara and Adab al-Bahth — مناظرہ و آدابِ بحث
 
-> [سال کے مضامین ←](../README.md) · [پندرہ سالہ پروگرام](../../README.md)
+> [سال کے مضامین ←](../../README.md) · [پندرہ سالہ پروگرام](../../../README.md)
 
 | تفصیل | دائرہ |
 |---|---|
@@ -27,9 +27,9 @@
 
 ## مشترک canonical مواد اور عدمِ تکرار
 
-- [مشترک canonical مواد 1](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-06/05-MUNAZARA-AND-ADAB-AL-BAHTH/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
+- [مشترک canonical مواد 1](../../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-06/05-MUNAZARA-AND-ADAB-AL-BAHTH/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
 
-پچھلا D-15 مرحلہ: سال 9 — [اس مضمون کا پچھلا اشاریہ](../YEAR-09/05-MUNAZARA-AND-ADAB-AL-BAHTH/README.md)۔
+پچھلا D-15 مرحلہ: سال 9 — [اس مضمون کا پچھلا اشاریہ](../../YEAR-09/05-MUNAZARA-AND-ADAB-AL-BAHTH/README.md)۔
 
 ## تدریس، مراجعہ اور جانچ
 

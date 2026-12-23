@@ -1,6 +1,6 @@
 # سال 13 — Usul-ul-Hadith — اصولِ حدیث
 
-> [سال کے مضامین ←](../README.md) · [پندرہ سالہ پروگرام](../../README.md)
+> [سال کے مضامین ←](../../README.md) · [پندرہ سالہ پروگرام](../../../README.md)
 
 | تفصیل | دائرہ |
 |---|---|
@@ -30,10 +30,10 @@
 
 ## مشترک canonical مواد اور عدمِ تکرار
 
-- [مشترک canonical مواد 1](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-07/02-USUL-UL-HADITH-FOUNDATIONS/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
-- [مشترک canonical مواد 2](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-08/02-ADVANCED-USUL-UL-HADITH-SHARH-MAANI-AL-ATHAR/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
+- [مشترک canonical مواد 1](../../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-07/02-USUL-UL-HADITH-FOUNDATIONS/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
+- [مشترک canonical مواد 2](../../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-08/02-ADVANCED-USUL-UL-HADITH-SHARH-MAANI-AL-ATHAR/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
 
-پچھلا D-15 مرحلہ: سال 12 — [اس مضمون کا پچھلا اشاریہ](../YEAR-12/03-USUL-UL-HADITH-CONTINUATION/README.md)۔
+پچھلا D-15 مرحلہ: سال 12 — [اس مضمون کا پچھلا اشاریہ](../../YEAR-12/03-USUL-UL-HADITH-CONTINUATION/README.md)۔
 
 ## تدریس، مراجعہ اور جانچ
 
