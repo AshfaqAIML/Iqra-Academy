@@ -156,16 +156,16 @@ export const fifteenYear: ProgrammeSpec = {
     // ---------- ثانوی / Secondary (y7–11) — existing draft entries ----------
     {
       objectivesUr:
-        "ثانوی/Secondary کا پہلا سال (سال ۷): فقہ کی تفصیل (نور الایضاح مکمل + مراقی)، عقائد (طحاویہ)، منطق (اساغوجی) اور تفسیر کا پہلا باقاعدہ تعارف۔",
-      revisionUnitsUr: REVISION_UNITS("فقہی ابواب + منطقی اصطلاحات کا مراجعہ"),
-      examinationsUr: EXAM_INTERNAL("فقہی مسائل + منطق کی جانچ") + " " + EXAM_ANNUAL("فقہ، عقائد، منطق و تفسیر کے چار کاغذات"),
-      completionCriteriaUr: COMPLETION("تمام کاغذات میں کم از کم ۵۰٪۔"),
+        "ثانوی/Secondary کا پہلا سال (سال ۷): Primary V کے بعد منتخب فقہی عباداتی مباحث کا آغاز، العقیدۃ الطحاویۃ، اساغوجی اور کنز الایمان کے منتخب قرآنی مطالعے کی بنیاد۔ Year 6 میں نور الایضاح یا الکافیہ کا active مطالعہ نہیں؛ اساغوجی میں Arabic-reading readiness support شامل ہے۔",
+      revisionUnitsUr: REVISION_UNITS("Primary V کی عمومی دینیات/قرآن کی بنیاد، فقہی اصطلاحات، عقائدی متن، عربی قرأت، منطقی اصطلاحات اور قرآنی ترجمہ خوانی کا مراجعہ"),
+      examinationsUr: "اکیڈمی کا مجوزہ assessment: دو داخلی جائزے اور سالانہ چار کاغذات (فقہ، عقائد، منطق اور تفسیر)؛ Ashrafia کا شائع شدہ Year 7 exam schedule نہیں۔",
+      completionCriteriaUr: "چار Academy-proposed papers میں کم از کم ۵۰٪ provisional completion threshold ہے؛ Ashrafia کا سرکاری pass mark نہیں اور academic approval کے تابع ہے۔",
       totalLearningHours: 420,
       subjects: [
-        { slug: "hanafi-fiqh", objectivesUr: "نور الایضاح مکمل + مراقی الفلاح کا آغاز۔", hours: 130, assessmentUr: "مسائل کی وضاحت۔", prereqs: ["hanafi-fiqh"], books: [{ slug: "noor-ul-idah", scopeUr: "مکمل کتاب کی تکمیل" }, { slug: "maraqi-al-falah", scopeUr: "ابتدائی ابواب" }] },
-        { slug: "aqeedah-kalam", objectivesUr: "عقیدہ طحاویہ مکمل — عقائد کی باقاعدہ بنیاد۔", hours: 100, assessmentUr: "سوالات و جواب۔", books: [{ slug: "aqeedah-tahawiyyah", scopeUr: "مکمل متن" }] },
-        { slug: "ilm-ul-mantiq", objectivesUr: "اساغوجی مکمل — منطق کی پہلی کتاب۔", hours: 90, assessmentUr: "اصطلاحات و استدلال۔", prereqs: ["ilm-un-nahw"], books: [{ slug: "isaghuji", scopeUr: "مکمل کتاب" }] },
-        { slug: "tafsir", objectivesUr: "تفسیر کا پہلا سال: کنز الایمان کے ترجمے کے ساتھ منتخب سورتیں۔", hours: 100, assessmentUr: "تفسیری وضاحت۔", prereqs: ["quran-tajweed"], books: [{ slug: "kanz-ul-iman", scopeUr: "منتخب سورتوں کا ترجمہ" }] },
+        { slug: "hanafi-fiqh", objectivesUr: "Primary V کے بعد نور الایضاح کے منتخب ابتدائی عباداتی مباحث سے متن خوانی شروع؛ مراقی الفلاح کے 50-hour selected introductory passages، مکمل کتاب نہیں۔", hours: 130, assessmentUr: "فقہی اصطلاحات، عبادات کے source-based مسائل، متن/شرح کا فرق اور selected passage analysis۔", prereqs: ["diniyat"], books: [{ slug: "noor-ul-idah", scopeUr: "منظور شدہ edition کے منتخب ابتدائی عباداتی مباحث؛ مکمل کتاب نہیں" }, { slug: "maraqi-al-falah", scopeUr: "50-hour تعارفی selected passages؛ مکمل کتاب نہیں" }] },
+        { slug: "aqeedah-kalam", objectivesUr: "العقیدۃ الطحاویۃ کا متنی مطالعہ اور بنیادی عقائد کی source-aware تفہیم۔", hours: 100, assessmentUr: "متن خوانی، اصطلاحی سوالات، اردو مفہوم اور source-aware جواب۔", prereqs: ["diniyat"], books: [{ slug: "aqeedah-tahawiyyah", scopeUr: "مکمل متن؛ approved edition اور phrase coverage map pending" }] },
+        { slug: "ilm-ul-mantiq", objectivesUr: "اساغوجی کے بنیادی مباحث؛ Arabic-reading diagnostic اور ضرورت کے مطابق foundational support؛ Year 6 al-Kafiya completion فرض نہیں۔", hours: 90, assessmentUr: "Arabic-readiness check، اصطلاحات، تصور/تصدیق، کلیات، تعریف اور استدلال۔", books: [{ slug: "isaghuji", scopeUr: "مکمل کتاب کا Academy target؛ edition-based coverage audit pending" }] },
+        { slug: "tafsir", objectivesUr: "کنز الایمان کے ترجمے کے ساتھ approved selected surahs/passages کا پہلا مطالعہ؛ supplementary tafsir الگ source attribution کے ساتھ۔", hours: 100, assessmentUr: "قرآنی متن و ترجمہ، vocabulary، context map اور source card۔", prereqs: ["quran-tajweed"], books: [{ slug: "kanz-ul-iman", scopeUr: "منتخب سورتوں/آیات کا ترجمہ؛ فہرست اور edition approval pending" }] },
       ],
     },
     {

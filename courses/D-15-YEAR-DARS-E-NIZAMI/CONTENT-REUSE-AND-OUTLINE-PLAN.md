@@ -21,7 +21,7 @@ This register covers subject indexes, year-specific chapter/teaching-unit outlin
 | 4 | ابتدائی / Primary III | 400* | 12 | 36 |
 | 5 | ابتدائی / Primary IV | 420* | 12 | 36 |
 | 6 | ابتدائی / Primary V | 380* | 12 | 36 |
-| 7 | ثانوی / Secondary | 420 | 4 | 12 |
+| 7 | ثانوی اول / Secondary I | 420* | 4 | 12 |
 | 8 | ثانوی / Secondary | 410 | 4 | 12 |
 | 9 | ثانوی / Secondary | 450 | 5 | 15 |
 | 10 | ثانوی / Secondary | 410 | 4 | 12 |
@@ -31,6 +31,12 @@ This register covers subject indexes, year-specific chapter/teaching-unit outlin
 | 14 | فضیلت / Fazilat | 430 | 3 | 9 |
 | 15 | فضیلت / Fazilat | 480 | 3 | 9 |
 | **Total** | **5 stages** | **6230** | **98** | **311** |
+
+### Secondary-stage source boundary
+
+The published Ashrafia summary lists 25 disciplines collectively for the five-year Secondary stage. It does not allocate them to individual Secondary years. D-15 Year 7 contains four selected placements — Hanafi Fiqh, Aqeedah, Logic and Tafsir — across 12 outlines. This is an Academy-designed Year 7 selection, not a claim that all 25 domains are covered in Year 7 or that the five-year Secondary crosswalk is complete.
+
+The Primary V transition is material: Year 6 no longer contains the former advanced Fiqh/Arabic-grammar draft as active content. Year 7 Fiqh starts selected Noor al-Idah study from foundational worship topics; Logic includes an Arabic-reading diagnostic/support bridge and does not assume al-Kafiya completion. The Year 7 annual hour value is a provisional Academy planning estimate.
 
 ## Canonical reuse policy
 

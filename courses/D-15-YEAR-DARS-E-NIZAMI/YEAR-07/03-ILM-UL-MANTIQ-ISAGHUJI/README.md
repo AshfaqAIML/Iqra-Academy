@@ -5,9 +5,9 @@
 | تفصیل | دائرہ |
 |---|---|
 | پروگرام | D — پندرہ سالہ درسِ نظامی؛ Academy-designed |
-| سال / مرحلہ | 7 / مرحلۂ ثانوی |
-| مضمون کے ساعات | 90 گھنٹے |
-| سال کے مجموعی ساعات | 420 گھنٹے |
+| سال / مرحلہ | 7 / ثانوی اول — Secondary I |
+| مضمون کے ساعات | 90* — provisional Academy estimate |
+| سال کے مجموعی ساعات | 420* — provisional Academy estimate |
 | سالانہ مقصد | اساغوجی کا مکمل ابتدائی متنی مطالعہ اور منطقی اصطلاحات و استدلال کی بنیاد۔ |
 
 ## مقررہ متن
@@ -28,7 +28,9 @@
 ## مشترک canonical مواد اور progression
 
 - [B-5 Year 3 — إيساغوجي](../../../../courses/B-5-YEAR-DARS-E-NIZAMI/YEAR-03/02-ILM-UL-MANTIQ-ISAGHUJI/README.md) — اسی متن کے چھ canonical teaching units؛ D-15 انہیں تین وسیع تدریسی حصوں میں منظم کرتا ہے۔
-- [D-15 Year 6 — الکافیہ](../../YEAR-06/03-ILM-UN-NAHW-AL-KAFIYA/README.md) — عربی عبارت خوانی کی پیشگی بنیاد۔
+- [A-3 Year 1 — Arabic Foundations](../../../../courses/A-3-YEAR-DARS-E-NIZAMI/YEAR-01/ARABIC-FOUNDATIONS/README.md) — قرأت اور ابتدائی جملہ فہمی۔
+- [A-3 Year 1 — Nahw Mir](../../../../courses/A-3-YEAR-DARS-E-NIZAMI/YEAR-01/NAHW-MIR/README.md) اور [Mizan al-Sarf](../../../../courses/A-3-YEAR-DARS-E-NIZAMI/YEAR-01/MIZAN-AS-SARF/README.md) — remedial/bridging references؛ D-15 Year 6 completion فرض نہیں۔
+- Year 6 اب Primary V ہے؛ اس میں الکافیہ نہیں۔ اساغوجی سے پہلے diagnostic Arabic-reading check اور ضرورت کے مطابق support لازمی ہے۔
 - [D-15 Year 8 — اصول الشاشی](../../YEAR-08/02-USUL-UL-FIQH-USUL-AL-SHASHI/README.md) — اگلے سال اصولِ فقہ کا الگ مضمون؛ منطق اور اصول الفقہ خلط نہ ہوں۔
 
 ## تدریسی و جانچ کا معیار

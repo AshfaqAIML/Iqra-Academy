@@ -2,11 +2,15 @@
 
 **Introduction to Logic, Conception, Assent and Signification**
 
-> D-15 · سال 7 · مرحلۂ ثانوی · علمِ منطق · 25 گھنٹے
+> D-15 · سال 7 · ثانوی اول · علمِ منطق · 25 گھنٹے (provisional Academy estimate)
 
 ## تدریسی مقصد اور حد
 
 اساغوجی سالِ ہفتم کا پہلا باقاعدہ منطقی متن ہے۔ اس یونٹ میں طالب علم علمِ منطق کا مقصد، لفظ و معنی، تصور و تصدیق اور دلالت کے بنیادی مباحث سمجھے۔ ترتیب B-5 کے canonical Isaghuji subject index سے اخذ کردہ تدریسی grouping ہے؛ اصل کتاب کی فصل نمبرنگ edition-based collation کے بعد ہوگی۔
+
+## عربی عبارت خوانی کی تیاری
+
+Year 6 اب Primary V ہے، اس لیے الکافیہ یا مکمل عربی نحو کی سابقہ تکمیل فرض نہ کریں۔ اساغوجی کے متن سے پہلے مانوس الفاظ، جملہ حد بندی، بنیادی مفردات اور اردو مفہوم کا diagnostic check لیں۔ ضرورت کے مطابق A-3 Arabic Foundations، Nahw Mir اور Mizan al-Sarf سے guided support دیں؛ یہ D-15 Year 6 completion نہیں۔
 
 ## مجوزہ تدریسی تقسیم
 
@@ -44,4 +48,4 @@
 - جدید فلسفے یا formal logic کی اصطلاحات کو اصل متن میں موجود ظاہر نہ کریں؛ supplementary example الگ label ہو۔
 - منطق استدلال کی تربیت ہے، نصوصِ شرعیہ یا اہلِ تخصص کے فیصلے کی جگہ نہیں لیتی۔
 
-**حیثیت:** 25 گھنٹے کا introductory teaching unit؛ متن، edition اور terminology proofread کی منظوری باقی ہے۔
+**حیثیت:** 25 provisional Academy hours کا introductory teaching unit؛ متن، edition اور terminology proofread کی منظوری باقی ہے۔
