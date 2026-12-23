@@ -57,3 +57,16 @@
   - پالیسی: پہلے سال مکمل کورس: تمام ۸ ابواب — میزان الصرف کے پہلے حصے کے ہم زمانہ۔
 - [**میزان الصرف**](../../A-3-YEAR-DARS-E-NIZAMI/YEAR-01/MIZAN-AS-SARF/README.md) — باب ۱، ۲ · ۳ مطبوعہ اسباق اس سال کے احاطہ میں (کتاب میں کل ۱۸)
   - پالیسی: پہلے سال باب اول و دوم: تعارف، صیغے اور بنیادی گردان (پہلے ۶ نصابی اسباق)۔
+
+
+## پانچوں مضامین کے C-8 subject indexes
+
+| مضمون | C-8 subject index | Outline / canonical mapping |
+|---|---|---|
+| زبانِ عربی | [بنیادی تعلیمِ عربی](./01-ARABIC-FOUNDATIONS/README.md) | A-3 canonical 8 chapters/42 lesson links |
+| تجوید و قرأت | [تجوید](./02-QURAN-TAJWEED-AND-QIRAAT/README.md) | 6 Academy-designed practical outlines |
+| علمِ صرف | [میزان الصرف — آغاز](./03-ILM-US-SARF-MIZAN-BEGINNING/README.md) | canonical Chapters 01–02 |
+| تاریخِ اسلام | [تاریخ — بنیاد](./04-ISLAMIC-HISTORY-FOUNDATIONS/README.md) | 5 Academy-designed outlines |
+| تصوف و اخلاق | [بنیادی تربیت](./05-TASAWWUF-AND-AKHLAQ-FOUNDATIONS/README.md) | A-3 canonical foundation linked |
+
+C-8 year-specific subject mapping is kept separate from C-7; shared Arabic and Sarf lesson files remain at their A-3 canonical paths.
