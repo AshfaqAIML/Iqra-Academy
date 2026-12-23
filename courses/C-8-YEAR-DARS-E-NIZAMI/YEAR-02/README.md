@@ -61,3 +61,16 @@
   - پالیسی: دوسرے سال باب اول تا چہارم: مبانی، علامات، تقسیماتِ اسم اور اعرابِ مضارع (پہلے ۲۰ نصابی اسباق)۔
 
 > باقی کتب کے باب فائلیں جیسے جیسے ان کا درسی مواد سلسلۂ ریلیز میں تیار ہوگا شامل کیا جائے گا — نا مکمل مواد کبھی مکمل کہلا کر پیش نہیں کیا جاتا۔
+
+
+## پانچوں مضامین کے C-8 subject indexes
+
+| مضمون | C-8 subject index | Outline / canonical mapping |
+|---|---|---|
+| زبانِ فارسی | [فارسی](./01-PERSIAN-LANGUAGE/README.md) | 5 Academy-designed outlines |
+| علمِ صرف | [میزان الصرف — تکمیل](./02-ILM-US-SARF-MIZAN-COMPLETION/README.md) | canonical Chapters 03–05 |
+| علمِ نحو | [نحوِ میر — آغاز](./03-ILM-UN-NAHW-NAHW-MIR-FOUNDATION/README.md) | canonical Chapters 01–04 |
+| انشائے عربی | [Arabic Composition](./04-ARABIC-COMPOSITION/README.md) | 5 Academy-designed outlines |
+| سیرتِ طیبہ | [السيرة الحلبية — مکی دور](./05-SEERAH-MAKKI-PERIOD-SIRAT-E-HALABIYYA/README.md) | 6 thematic outlines |
+
+میزان اور نحوِ میر کے اصل متون A-3 canonical folders میں ہیں؛ C-8 year mapping الگ برقرار ہے۔
