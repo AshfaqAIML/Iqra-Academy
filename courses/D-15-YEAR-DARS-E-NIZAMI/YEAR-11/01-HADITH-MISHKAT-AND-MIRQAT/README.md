@@ -1,6 +1,6 @@
 # سال 11 — Hadith Studies — حدیث
 
-> [سال کے مضامین ←](../README.md) · [پندرہ سالہ پروگرام](../../README.md)
+> [سال کے مضامین ←](../../README.md) · [پندرہ سالہ پروگرام](../../../README.md)
 
 | تفصیل | دائرہ |
 |---|---|
@@ -27,11 +27,11 @@
 
 ## مشترک canonical مواد اور عدمِ تکرار
 
-- [مشترک canonical مواد 1](../../../../courses/A-3-YEAR-DARS-E-NIZAMI/YEAR-03/04-HADITH-ARBAEEN-NAWAWIYAH/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
-- [مشترک canonical مواد 2](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-07/01-HADITH-MISHKAT-MUWATTA-MIRQAT/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
-- [مشترک canonical مواد 3](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-08/01-DAURAH-HADITH-SIHAH-SITTah/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
+- [مشترک canonical مواد 1](../../../../../courses/A-3-YEAR-DARS-E-NIZAMI/YEAR-03/04-HADITH-ARBAEEN-NAWAWIYAH/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
+- [مشترک canonical مواد 2](../../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-07/01-HADITH-MISHKAT-MUWATTA-MIRQAT/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
+- [مشترک canonical مواد 3](../../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-08/01-DAURAH-HADITH-SIHAH-SITTah/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
 
-پچھلا D-15 مرحلہ: سال 10 — [اس مضمون کا پچھلا اشاریہ](../YEAR-10/01-HADITH-ARBAEEN-AND-RIYAD/README.md)۔
+پچھلا D-15 مرحلہ: سال 10 — [اس مضمون کا پچھلا اشاریہ](../../YEAR-10/01-HADITH-ARBAEEN-AND-RIYAD/README.md)۔
 
 ## تدریس، مراجعہ اور جانچ
 
