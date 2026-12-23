@@ -184,16 +184,16 @@ export const fifteenYear: ProgrammeSpec = {
     },
     {
       objectivesUr:
-        "ثانوی/Secondary کا تیسرا سال (سال ۹): قدوری جاری، مختصر المعانی کا آغاز، فرائض (سراجیہ)، ادب اور مناظرہ کی بنیاد۔",
+        "ثانوی/Secondary کا تیسرا سال (سال ۹): پانچ سالہ Secondary band کا تیسرا سال — قدوری کے منتخب بقیہ مباحث، مختصر المعانی، فرائض/سراجیہ، نئے منتخب مقاماتِ حریری اور مناظرہ۔ Years 10–11 ابھی Secondary IV/V ہیں۔",
       revisionUnitsUr: REVISION_UNITS("فقہی معاملات + میراثی مسائل کا مراجعہ"),
-      examinationsUr: EXAM_INTERNAL("فقہ و فرائض کی جانچ + مناظرے کی عملی تربیت") + " " + EXAM_ANNUAL("فقہ، بلاغت، فرائض، ادب و مناظرہ کے پانچ کاغذات"),
-      completionCriteriaUr: COMPLETION("تمام کاغذات میں کم از کم ۵۰٪ — مرحلۂ ثانوی کی تکمیل۔"),
+      examinationsUr: "Academy-proposed assessment: دو داخلی reviews اور سالانہ پانچ papers — فقہ، بلاغت، فرائض، ادب اور مناظرہ؛ یہ Ashrafia کا published Year 9 exam schedule نہیں۔",
+      completionCriteriaUr: COMPLETION("تمام پانچ papers میں کم از کم ۵۰٪ Academy-proposed provisional Year 9 threshold؛ Secondary stage کی تکمیل نہیں، Years 10–11 باقی ہیں۔"),
       totalLearningHours: 450,
       subjects: [
         { slug: "hanafi-fiqh", objectivesUr: "قدوری کے بقیہ ابواب جاری۔", hours: 130, assessmentUr: "مسائل کی وضاحت۔", prereqs: ["hanafi-fiqh"], books: [{ slug: "mukhtasar-al-quduri", scopeUr: "بقیہ منتخب ابواب" }] },
         { slug: "ilm-ul-balagha", objectivesUr: "مختصر المعانی کے ابتدائی مباحث — بلاغت کا متوسط مرحلہ۔", hours: 100, assessmentUr: "تحلیلِ مثالوں۔", prereqs: ["ilm-ul-balagha"], books: [{ slug: "mukhtasar-al-maani", scopeUr: "ابتدائی مباحث" }] },
         { slug: "faraid", objectivesUr: "السراجیہ کے بنیادی ابواب — میراثی مسائل کا آغاز۔", hours: 90, assessmentUr: "میراثی مسائل کی جانچ۔", prereqs: ["hanafi-fiqh"], books: [{ slug: "al-sirajiyya", scopeUr: "بنیادی ابواب" }] },
-        { slug: "arabic-literature", objectivesUr: "ادب کا اعلیٰ ابتدائی مرحلہ: مقامات جاری۔", hours: 70, assessmentUr: "ترجمہ و تشریح۔", prereqs: ["arabic-literature"], books: [{ slug: "maqamat-al-hariri", scopeUr: "منتخب مقامات" }] },
+        { slug: "arabic-literature", objectivesUr: "مقاماتِ حریری کے نئے approved selected passages؛ Arabic reading diagnostic، vocabulary/nahw support لازم۔ D-15 Year 6 کا سابقہ draft archive ہے، سابقہ تدریس فرض نہیں۔", hours: 70, assessmentUr: "ترجمہ، parsing، ادبی تجزیہ اور non-overlap portfolio۔", books: [{ slug: "maqamat-al-hariri", scopeUr: "C-8 Year 3/4 selections اور D-15 archive سے overlap audit کے بعد نئے منتخب مقامات" }] },
         { slug: "munazara", objectivesUr: "مناظرہ کی بنیاد: آداب و منہج۔", hours: 60, assessmentUr: "عملی مکالمہ۔", prereqs: ["ilm-ul-mantiq"], books: [] },
       ],
     },

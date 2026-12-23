@@ -23,20 +23,20 @@ This register covers subject indexes, year-specific chapter/teaching-unit outlin
 | 6 | ابتدائی / Primary V | 380* | 12 | 36 |
 | 7 | ثانوی اول / Secondary I | 420* | 4 | 12 |
 | 8 | ثانوی دوم / Secondary II | 410* | 4 | 12 |
-| 9 | ثانوی / Secondary | 450 | 5 | 15 |
-| 10 | ثانوی / Secondary | 410 | 4 | 12 |
-| 11 | ثانوی / Secondary | 450 | 4 | 12 |
-| 12 | عالمیت / Alimiyat | 420 | 4 | 12 |
-| 13 | عالمیت / Alimiyat | 400 | 3 | 9 |
-| 14 | فضیلت / Fazilat | 430 | 3 | 9 |
-| 15 | فضیلت / Fazilat | 480 | 3 | 9 |
+| 9 | ثانوی سوم / Secondary III | 450* | 5 | 15 |
+| 10 | ثانوی چہارم / Secondary IV | 410* | 4 | 12 |
+| 11 | ثانوی پنجم / Secondary V | 450* | 4 | 12 |
+| 12 | عالمیت / Alimiyat | 420* | 4 | 12 |
+| 13 | عالمیت / Alimiyat | 400* | 3 | 9 |
+| 14 | فضیلت / Fazilat | 430* | 3 | 9 |
+| 15 | فضیلت / Fazilat | 480* | 3 | 9 |
 | **Total** | **5 stages** | **6230** | **98** | **311** |
 
 ### Secondary-stage source boundary
 
-The published Ashrafia summary lists 25 disciplines collectively for the five-year Secondary stage. It does not allocate them to individual Secondary years. D-15 Year 7 contains four selected placements — Hanafi Fiqh, Aqeedah, Logic and Tafsir — across 12 outlines. Year 8 contains four placements — Mukhtasar al-Quduri, Usul al-Shashi, al-Balaghah al-Wadihah and al-Sirah al-Halabiyyah — across 12 outlines. These are Academy-designed annual selections, not a claim that all 25 domains are covered in either year or that the five-year Secondary crosswalk is complete.
+The published Ashrafia summary lists 25 disciplines collectively for the five-year Secondary stage. It does not allocate them to individual Secondary years. D-15 Year 7 contains four selected placements — Hanafi Fiqh, Aqeedah, Logic and Tafsir — across 12 outlines. Year 8 contains four placements — Mukhtasar al-Quduri, Usul al-Shashi, al-Balaghah al-Wadihah and al-Sirah al-Halabiyyah — across 12 outlines. Year 9 contains five placements — the continuation of Mukhtasar al-Quduri, Mukhtasar al-Ma'ani, al-Sirajiyyah, new selected Maqamat texts and Munazara — across 15 outlines. Years 7–11 form the five-year Secondary band: Year 9 is Secondary III, while Years 10 and 11 remain Secondary IV/V. These are Academy-designed annual selections, not a claim that all 25 domains are covered or that the full five-year Secondary crosswalk is complete.
 
-The Primary V transition is material: Year 6 no longer contains the former advanced Fiqh/Arabic-grammar draft as active content. Year 7 Fiqh starts selected Noor al-Idah study from foundational worship topics; Logic includes an Arabic-reading diagnostic/support bridge and does not assume al-Kafiya completion. The Year 7 and Year 8 annual hour values are provisional Academy planning estimates. Year 8 also requires an Arabic reading-readiness diagnostic and foundation support because advanced Nahw/Sarf is not an active subject allocation in the rebuilt Primary/Year 7 sequence.
+The Primary V transition is material: Year 6 no longer contains the former advanced Fiqh/Arabic-grammar draft as active content. Year 7 Fiqh starts selected Noor al-Idah study from foundational worship topics; Logic includes an Arabic-reading diagnostic/support bridge and does not assume al-Kafiya completion. All D-15 annual hour values shown with an asterisk are provisional Academy planning estimates, not official Ashrafia timetables. Year 9's earlier D-15 Year 6 Maqamat/Arabic Literature draft is archived after Primary V reconstruction and is not treated as active prior teaching. The Year 9 literature continuation must use a fresh overlap audit against that archive and C-8 Year 3–4 materials. Year 8 also requires an Arabic reading-readiness diagnostic and foundation support because advanced Nahw/Sarf is not an active subject allocation in the rebuilt Primary/Year 7 sequence.
 
 ## Canonical reuse policy
 

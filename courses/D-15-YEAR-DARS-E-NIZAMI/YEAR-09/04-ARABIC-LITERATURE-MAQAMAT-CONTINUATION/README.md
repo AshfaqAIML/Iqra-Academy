@@ -5,32 +5,37 @@
 | تفصیل | دائرہ |
 |---|---|
 | پروگرام | D — پندرہ سالہ درسِ نظامی؛ Academy-designed |
-| سال / مرحلہ | 9 / مرحلۂ ثانوی |
-| مضمون کے ساعات | 70 گھنٹے |
-| سال کے مجموعی ساعات | 450 گھنٹے |
+| سال / مرحلہ | 9 / ثانوی سوم — Secondary III |
+| مضمون کے ساعات | 70* — provisional Academy estimate |
+| سال کے مجموعی ساعات | 450* — provisional Academy estimate |
 | سالانہ مقصد | مقاماتِ حریری کے پہلے سے نہ پڑھے گئے منتخب مقامات کی advanced reading اور literary analysis۔ |
 
 ## مقررہ متن اور عدمِ تکرار
 
 - **مقاماتِ حریری** — نئے منتخب مقامات؛ edition، exact names/numbers اور passages ابھی منظور ہونے ہیں۔
-- D-15 Year 6 میں تعارفی selected maqamat؛ C-8 Year 3 میں foundation؛ C-8 Year 4 میں continuation کے units موجود ہیں۔ Year 9 selection ان تمام فہرستوں کے ساتھ overlap audit کے بعد freeze ہوگا۔
+- D-15 Year 6 کا سابقہ Maqamat/Arabic-literature draft [ARCHIVE-LEGACY](../../YEAR-06/ARCHIVE-LEGACY-02-ARABIC-LITERATURE-MAQAMAT/README.md) میں محفوظ ہے؛ Year 6 کے فعال Primary V نصاب میں یہ مضمون شامل نہیں، اس لیے اسے طالب علم کا پڑھا ہوا متن نہ سمجھیں۔
+- C-8 Year 3 میں foundation اور C-8 Year 4 میں continuation کے active teaching units موجود ہیں۔ Year 9 selection archive کو reference اور C-8 selections کو actual overlap checks کے لیے دیکھ کر freeze ہوگی۔
 
 ## سالانہ گھنٹوں اور خاکوں کی تقسیم
 
 | یونٹ | ساعات | دائرہ | خاکہ |
 |---|---:|---|---|
-| 01 | 20 | نئے منتخب متون، صنف اور قرأت کا منہج | [مقامات اور متن خوانی](./CHAPTER-01-LITERARY-GENRES-AND-READING.md) |
-| 02 | 25 | مشکل لغت، صرفی تحلیل، نحو اور ترجمہ | [لغت، نحو اور تشریح](./CHAPTER-02-VOCABULARY-NAHW-AND-COMMENTARY.md) |
-| 03 | 25 | بلاغت، اسلوب، ترجمہ اور ادبی تبصرہ | [بلاغت اور ادبی تجزیہ](./CHAPTER-03-BALAGHAH-STYLE-AND-SELECTED-TEXTS.md) |
-| **کل** | **70** | | |
+| 01 | 20* | نئے منتخب متون، صنف اور قرأت کا منہج | [مقامات اور متن خوانی](./CHAPTER-01-LITERARY-GENRES-AND-READING.md) |
+| 02 | 25* | مشکل لغت، صرفی تحلیل، نحو اور ترجمہ | [لغت، نحو اور تشریح](./CHAPTER-02-VOCABULARY-NAHW-AND-COMMENTARY.md) |
+| 03 | 25* | بلاغت، اسلوب، ترجمہ اور ادبی تبصرہ | [بلاغت اور ادبی تجزیہ](./CHAPTER-03-BALAGHAH-STYLE-AND-SELECTED-TEXTS.md) |
+| **کل** | **70*** | | |
 
 ## مشترک canonical مواد اور progression
 
-- [D-15 Year 6 — مقاماتِ حریری کا تعارف](../../YEAR-06/02-ARABIC-LITERATURE-MAQAMAT/README.md) — previous selection and non-duplication register۔
+- [D-15 Year 6 — ARCHIVE-LEGACY Maqamat](../../YEAR-06/ARCHIVE-LEGACY-02-ARABIC-LITERATURE-MAQAMAT/README.md) — سابقہ draft/selection reference؛ active Primary V تدریسی مواد نہیں۔
 - [C-8 Year 3 — مقاماتِ حریری کی بنیاد](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-03/03-ARABIC-LITERATURE-MAQAMAT-FOUNDATION/README.md) — reading and selection framework۔
 - [C-8 Year 4 — مقاماتِ حریری کا تسلسل](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-04/04-ARABIC-LITERATURE-MAQAMAT-CONTINUATION/README.md) — advanced vocabulary/nahw/balagha framework۔
 
-یہ روابط teaching design کی رہنمائی ہیں؛ کسی مقامہ نمبر کو خودکار طور پر D-15 selection نہیں بنایا جائے گا۔
+یہ روابط teaching design کی رہنمائی ہیں؛ D-15 Year 6 archive سابقہ تدریس کا ثبوت نہیں، اور کسی مقامہ نمبر کو خودکار طور پر D-15 Year 9 selection نہیں بنایا جائے گا۔
+
+## عربی عبارت خوانی کی readiness
+
+Year 9 میں مقاماتِ حریری کی advanced reading سے پہلے عربی قرأت، مفردات، صرفی شناخت، بنیادی نحوی ترکیب اور جملہ فہمی کا diagnostic check لازم ہے۔ D-15 Year 6 کی پرانی ادبی map archive میں ہے، فعال prerequisite نہیں۔ ضرورت کے مطابق guided Arabic reading، vocabulary support اور foundation revision فراہم کی جائے؛ Year 8 کے Arabic-text subjects سے حاصل صلاحیت کا بھی براہِ راست جائزہ لیا جائے۔
 
 ## تدریس، مراجعہ اور جانچ
 
