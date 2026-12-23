@@ -12,6 +12,19 @@
 | امتحانات | ہر سبق کے بعد مشق، ہر باب پر داخلی جانچ، اور سال میں دو بار داخلی امتحانات (تفسیر و اصول کے متون کی زبانی قرأت و ترجمہ)۔ سالانہ امتحان: فقہ، اصول، بلاغت، تفسیر و اخلاق کے پانچ کاغذات۔ نتیجے میں سال کی تکمیل کا فیصلہ ہوتا ہے۔ |
 | معیاراتِ تکمیل | سال کی تکمیل: تمام مضامین میں کم از کم ۵۰٪، تفسیر میں منتخب آیات کی وضاحت۔ |
 
+
+## پانچوں مضامین کے subject indexes اور باب وار خاکے
+
+| مضمون | Subject index | Outline map |
+|---|---|---|
+| فقہِ حنفی | [قدوری + شرح الوقایہ](./01-HANAFI-FIQH-QUDURI-SHARH-WIQAYAH/README.md) | 4 proposed Sharh al-Wiqayah units؛ Quduri A-3 Chapters 06–10 کی provisional continuation |
+| اصولِ فقہ | [اصول الشاشی + المنار](./02-USUL-UL-FIQH-USUL-AL-SHASHI-AL-MANAR/README.md) | Shashi کے 10 canonical A-3 chapters reuse؛ المنار کے 4 proposed units |
+| علمِ بلاغت | [البلاغة الواضحة + مختصر المعاني](./03-ILM-UL-BALAGHA-BALAGHAH-WADIHAH-MUKHTASAR-MAANI/README.md) | A-3 کے 9 selected chapters reuse؛ مختصر المعاني کے 3 comparative units |
+| تفسیرِ قرآن | [جلالین + خزائن العرفان](./04-TAFSIR-UL-QURAN-JALALAYN-KHAZAIN-UL-IRFAN/README.md) | 30 Juz کے 10 coverage groups + method unit + Khazain selected unit |
+| تصوف و اخلاق | [Advanced Tasawwuf](./05-TASAWWUF-AND-AKHLAQ/README.md) | A-3 کے 8 canonical chapters reuse؛ 2 proposed advanced units |
+
+یہ indexes اور outlines ہیں؛ full lesson content ابھی تیار نہیں کیا گیا۔ A-3 کے موجودہ متون کو duplicate نہیں کیا گیا۔
+
 ## مضامین
 
 ### ۱. فقہِ حنفی (Hanafi Fiqh) — ۱۱۰ گھنٹے
