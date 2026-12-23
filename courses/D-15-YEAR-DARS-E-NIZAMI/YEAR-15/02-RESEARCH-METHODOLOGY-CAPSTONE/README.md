@@ -1,6 +1,6 @@
 # سال ۱۵ — تحقیقی منہج: مقالے کی تکمیل اور علمی دفاع
 
-> [سال کے مضامین ←](../../README.md) · [پندرہ سالہ پروگرام](../../../README.md) · [سال ۱۴ — تحقیقی منہج](../../YEAR-14/03-RESEARCH-METHODOLOGY-THESIS-PREPARATION/README.md)
+> [سال کے مضامین ←](../README.md) · [پندرہ سالہ پروگرام](../../README.md) · [سال ۱۴ — تحقیقی منہج](../../YEAR-14/03-RESEARCH-METHODOLOGY-THESIS-PREPARATION/README.md)
 
 | تفصیل | دائرہ |
 |---|---|
