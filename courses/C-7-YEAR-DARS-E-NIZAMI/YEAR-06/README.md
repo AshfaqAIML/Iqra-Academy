@@ -65,3 +65,17 @@
 - **پیشگی مضامین:** علمِ منطق
 
 > باقی کتب کے باب فائلیں جیسے جیسے ان کا درسی مواد سلسلۂ ریلیز میں تیار ہوگا شامل کیا جائے گا — نا مکمل مواد کبھی مکمل کہلا کر پیش نہیں کیا جاتا۔
+
+
+## چھوں مضامین کے C-7 subject indexes اور باب وار خاکے
+
+| مضمون | C-7 subject index | outlines |
+|---|---|---:|
+| حدیث | [مشکوٰۃ + موطأ امام محمد + مرقاة](./01-HADITH-MISHKAT-MUWATTA-MIRQAT/README.md) | 8 thematic units |
+| اصولِ حدیث | [Usul al-Hadith](./02-USUL-UL-HADITH/README.md) | 6 Academy-designed units |
+| تفسیرِ قرآن | [خزائن العرفان](./03-TAFSIR-KHAZAIN-UL-IRFAN/README.md) | 6 proposed selected-surah units |
+| اصولِ تفسیر | [الفوز الكبير](./04-USUL-UL-TAFSIR-FAWZ-UL-KABIR/README.md) | اصل کتاب کے 5 ابواب |
+| علمِ فرائض | [السراجیہ](./05-FARAID-SIRAJIYYAH/README.md) | 5 outlines |
+| علمِ مناظرہ | [آدابِ بحث و مناظرہ](./06-MUNAZARA-AND-ADAB-AL-BAHTH/README.md) | 5 Academy-designed units |
+
+اس سال کے 35 نئے outline documents اور subject indexes موجود ہیں؛ full lessons ابھی شروع نہیں ہوئے۔
