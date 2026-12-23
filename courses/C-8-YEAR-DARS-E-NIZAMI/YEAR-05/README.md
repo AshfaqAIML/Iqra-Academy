@@ -57,3 +57,16 @@
 - **پیشگی مضامین:** تاریخِ اسلام
 
 > باقی کتب کے باب فائلیں جیسے جیسے ان کا درسی مواد سلسلۂ ریلیز میں تیار ہوگا شامل کیا جائے گا — نا مکمل مواد کبھی مکمل کہلا کر پیش نہیں کیا جاتا۔
+
+
+## پانچوں مضامین کے C-8 subject indexes
+
+| مضمون | C-8 subject index | Outline / canonical mapping |
+|---|---|---|
+| فقہِ حنفی | [مراقی الفلاح + مختصر القدوری](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/README.md) | مراقی کے 6 units؛ قدوری کے canonical outlines linked |
+| عقائد | [شرح العقائد](./02-AQEEDAH-SHARH-AL-AQAID/README.md) | 6 selected teaching units |
+| علمِ بلاغت | [واضحہ + تلخيص المفتاح](./03-ILM-UL-BALAGHA-WADIHAH-TALKHIS-AL-MIFTAH/README.md) | A-3 کے 9 canonical chapters؛ تلخيص کے 3 units |
+| اصولِ فقہ | [اصول الشاشی](./04-USUL-UL-FIQH-USUL-AL-SHASHI/README.md) | تمام 10 canonical chapter outlines linked |
+| تاریخِ اسلام | [دوسرا تاریخی مرحلہ](./05-ISLAMIC-HISTORY-ADVANCED/README.md) | 5 Academy-designed outlines |
+
+C-8 Year 05 میں shared canonical content duplicated نہیں؛ programme/year-specific mapping الگ ہے۔
