@@ -19,7 +19,7 @@
 |---|---|---|
 | 01 | منطق کا تعارف، موضوع اور لفظ و معنی | [خاکہ](./CHAPTER-01-INTRODUCTION-TO-MANTIQ.md) |
 | 02 | کلیاتِ خمس: جنس، نوع، فصل، خاصہ اور عرضِ عام | [خاکہ](./CHAPTER-02-KULLIYAT-E-KHAMS.md) |
-| 03 | تعریف، حد اور رسم | [خاکہ](./CHAPTER-03-TA'REEF-HADD-AND-RASM.md) |
+| 03 | تعریف، حد اور رسم | [خاکہ](./CHAPTER-03-DEFINITION-HADD-AND-RASM.md) |
 | 04 | قضیہ، حملیہ و شرطیہ اور صدق و کذب | [خاکہ](./CHAPTER-04-QADIYYAH-AND-PROPOSITIONS.md) |
 | 05 | قیاس، مقدمات اور نتیجہ | [خاکہ](./CHAPTER-05-QIYAS-PREMISES-AND-CONCLUSION.md) |
 | 06 | استدلال کی جانچ، مغالطہ اور تطبیقی مراجعہ | [خاکہ](./CHAPTER-06-REASONING-FALLACIES-AND-REVISION.md) |
