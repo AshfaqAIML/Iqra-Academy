@@ -192,3 +192,19 @@ These online materials support topic-sequence and terminology checks. They do no
 **Scholarly publication approval: PENDING.** The selected printed edition, exact source mapping, complete Arabic proofreading, Qur'anic/Hadith review and specialist sign-off remain outstanding.
 
 Do not label the course as fully verified, academically approved or final-published until those outstanding checks have been completed and documented.
+
+
+## Chapter 03 — detailed source review (23 December 2026)
+
+A dedicated source review is recorded in [CHAPTER-03-SOURCE-REVIEW.md](./CHAPTER-03-SOURCE-REVIEW.md). The chapter was compared with the available digital contents index and relevant sections of *البلاغة الواضحة*.
+
+Key findings and corrections:
+- The core sequence aligns with the textbook: الحقيقة والمجاز (digital p. 69), التصريحية والمكنية (p. 75), أصلية/تبعية (p. 82), مرشحة/مجردة/مطلقة (p. 89), and الاستعارة التمثيلية (p. 97). The contents index and page 90 rule/explanation were consulted.
+- The manuscript's main definitions and taxonomy are broadly aligned; the difference between مرشحة، مجردة and مطلقة is consistent with the textbook's digital page 90.
+- The شرعی صوم definition was widened: Ramadan fasting is now an example, not the entire meaning of the term.
+- The explanation of «سبق السيف العذل» now identifies the two compound situations and the contextual basis for treating it as استعارة تمثيلية; proverb status alone is not treated as proof.
+- The distinction between مجاز and lying now explicitly depends on context, intent and the actual claim.
+- The Qur'anic excerpts at al-Isra 17:24 and al-Nahl 16:112 are identified, but a definitive rhetorical classification remains subject to tafsir-based specialist review.
+- The اختلاف concerning استعارة مكنية/تخييلية remains flagged rather than being presented as settled consensus.
+
+The manuscript was revised in these limited areas. The source review is desk-based and uses the Ahlulbayt Library digital pagination; it does not establish the Academy's final printed base edition or replace Arabic specialist approval.
