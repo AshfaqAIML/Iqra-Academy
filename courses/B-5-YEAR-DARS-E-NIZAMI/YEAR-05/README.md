@@ -63,4 +63,18 @@
   —
 - **پیشگی مضامین:** علمِ منطق
 
+
+## چھوں مضامین کے مستقل subject indexes اور باب وار خاکے
+
+| مضمون | Subject index | باب وار خاکے |
+|---|---|---|
+| حدیث | [مشکوٰۃ المصابیح + مرقاة](./01-HADITH-MISHKAT-AL-MASABIH/README.md) | 8 thematic units؛ exact hadith selection pending |
+| اصولِ حدیث | [اصولِ حدیث](./02-USUL-UL-HADITH/README.md) | 6 Academy-designed units؛ کتاب کا انتخاب pending |
+| تفسیرِ قرآن | [نور العرفان](./03-TAFSIR-NOOR-UL-IRFAN/README.md) | 6 thematic units؛ منتخب سورتیں pending approval |
+| اصولِ تفسیر | [الفوز الكبير](./04-USUL-UL-TAFSIR-FAWZ-UL-KABIR/README.md) | اصل کتاب کے 5 ابواب کے outlines |
+| علمِ فرائض | [السراجیہ](./05-FARAID-SIRAJIYYAH/README.md) | 5 topic outlines، کتاب کے بنیادی ابواب پر مبنی |
+| علمِ مناظرہ | [آدابِ بحث و مناظرہ](./06-MUNAZARA-AND-ADAB-AL-BAHTH/README.md) | 5 Academy-designed units؛ prescribed text pending |
+
+یہ مرحلہ subjects اور chapter outlines تک محدود ہے؛ actual full lesson content ابھی نہیں لکھا گیا۔
+
 > باقی کتب کے باب فائلیں جیسے جیسے ان کا درسی مواد سلسلۂ ریلیز میں تیار ہوگا شامل کیا جائے گا — نا مکمل مواد کبھی مکمل کہلا کر پیش نہیں کیا جاتا۔
