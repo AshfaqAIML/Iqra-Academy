@@ -58,3 +58,16 @@
 - **پیشگی مضامین:** علمِ منطق
 
 > باقی کتب کے باب فائلیں جیسے جیسے ان کا درسی مواد سلسلۂ ریلیز میں تیار ہوگا شامل کیا جائے گا — نا مکمل مواد کبھی مکمل کہلا کر پیش نہیں کیا جاتا۔
+
+
+## پانچوں مضامین کے C-8 subject indexes
+
+| مضمون | C-8 subject index | Outline count |
+|---|---|---:|
+| فقہِ حنفی | [قدوری + الہدایہ](./01-HANAFI-FIQH-QUDURI-AND-HIDAYAH/README.md) | 6 units; Quduri canonical outlines linked |
+| اصولِ فقہ | [المنار + نور الانوار](./02-USUL-UL-FIQH-MANAR-NOOR-UL-ANWAR/README.md) | 5 units |
+| علمِ فرائض | [السراجیہ](./03-FARAID-SIRAJIYYAH/README.md) | 5 units |
+| تفسیرِ قرآن | [جلالین + خزائن العرفان](./04-TAFSIR-JALALAYN-AND-KHAZAIN/README.md) | 12 units |
+| علمِ مناظرہ | [آدابِ بحث](./05-MUNAZARA-AND-ADAB-AL-BAHTH/README.md) | 5 units |
+
+**Tafsir workload issue:** C-8 assigns full 30-Juz Jalalayn plus selected Khazain readings to 110 hours. A verse-level feasibility audit is required before claiming complete lesson coverage.
