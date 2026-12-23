@@ -50,3 +50,15 @@
 - **پیشگی مضامین:** علمِ نحو
 
 > باقی کتب کے باب فائلیں جیسے جیسے ان کا درسی مواد سلسلۂ ریلیز میں تیار ہوگا شامل کیا جائے گا — نا مکمل مواد کبھی مکمل کہلا کر پیش نہیں کیا جاتا۔
+
+
+## چاروں مضامین کے C-7 subject indexes اور باب وار خاکے
+
+| مضمون | Subject index | C-7 outline map |
+|---|---|---|
+| فقہِ حنفی | [قدوری + شرح الوقایہ](./01-HANAFI-FIQH-QUDURI-SHARH-WIQAYAH/README.md) | قدوری کے canonical A-3 outlines کی continuation؛ شرح الوقایہ کے 4 proposed units |
+| اصولِ فقہ | [اصول الشاشی + نور الانوار](./02-USUL-UL-FIQH-SHASHI-NOOR-UL-ANWAR/README.md) | Shashi کے 10 canonical outlines link؛ نور الانوار کے 5 units |
+| علمِ بلاغت | [البلاغة الواضحة + مختصر المعاني](./03-ILM-UL-BALAGHA-BALAGHAH-WADIHAH-MUKHTASAR-MAANI/README.md) | A-3 کے 9 chapters کا full-text crosswalk؛ مختصر المعاني کے 3 units |
+| تفسیرِ قرآن | [تفسیر جلالین — مکمل](./04-TAFSIR-JALALAYN-FULL/README.md) | 30 Juz کی 10 coverage groups + method and revision units |
+
+یہ 4 C-7 subject indexes اور ان کے 24 نئے teaching-unit/chapter-outline documents ہیں؛ ابھی full lessons نہیں لکھے گئے۔
