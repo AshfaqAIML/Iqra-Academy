@@ -56,3 +56,15 @@
   - پالیسی: تیسرے سال باب پنجم تا ہشتم: حروفِ عاملہ، افعال و معمولات، اسمائے عاملہ، توابع اور خاتمہ — کتاب کی تکمیل (سبقات ۲۱ تا ۳۹)۔
 
 > باقی کتب کے باب فائلیں جیسے جیسے ان کا درسی مواد سلسلۂ ریلیز میں تیار ہوگا شامل کیا جائے گا — نا مکمل مواد کبھی مکمل کہلا کر پیش نہیں کیا جاتا۔
+
+
+## چاروں مضامین کے C-8 subject indexes
+
+| مضمون | C-8 subject index | Outline / canonical mapping |
+|---|---|---|
+| علمِ صرف | [میزان الصرف — تطبیق](./01-ILM-US-SARF-MIZAN-APPLIED/README.md) | 3 applied revision units |
+| علمِ نحو | [نحوِ میر — تکمیل](./02-ILM-UN-NAHW-NAHW-MIR-COMPLETION/README.md) | canonical Chapters 05–08 |
+| ادبِ عربی | [مقاماتِ حریری — آغاز](./03-ARABIC-LITERATURE-MAQAMAT-FOUNDATION/README.md) | 5 C-8 reading units |
+| عقائد | [طحاویہ + نسفیہ](./04-AQEEDAH-TAHAWIYYAH-AND-NASAFIYYAH/README.md) | 7 C-8 teaching units; two texts kept distinct |
+
+C-8 Year 03 is the transition from basic Arabic grammar into selected classical literature and formal Aqeedah texts.
