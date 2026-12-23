@@ -108,4 +108,53 @@ Existing canonical files are linked, not copied. Their presence does not imply t
 
 ## Delivery status
 
-> **SUBJECT INDEX AND OUTLINE PHASE:** C-8-specific subject folders, subject READMEs and chapter/teaching-unit outlines are being created. Full lesson manuscripts are not part of this phase. Edition collation, selected-text approval, hadith/ayah mapping, specialist review and curriculum decisions remain required before lesson production.
+> **Initial status when this plan was drafted:** C-8 subject indexes and chapter/teaching-unit outlines did not yet exist. The completed delivery is recorded below. Full lesson manuscripts were not part of this phase.
+
+## C-8 subject indexes and chapter-outline delivery — 23 December 2026
+
+**Completed structural layer: 37/37 subject indexes, 173 new C-8-specific chapter/teaching-unit outline files and 8 year navigation pages.** Shared A-3 canonical chapter files are linked, not copied and not included in the new-outline count. Full C-8 lesson manuscripts have not been written in this phase.
+
+| Year | Subject indexes | New C-8 outlines | Coverage summary |
+|---|---:|---:|---|
+| 01 | 5 | 11 | Arabic Foundations and Mizan linked; Tajweed 6 and History 5 outlines; Tasawwuf foundation mapped |
+| 02 | 5 | 16 | Mizan/Nahw linked; Persian 5, Arabic Composition 5 and Meccan Seerah 6 |
+| 03 | 4 | 15 | Sarf applied 3; Nahw remaining chapters linked; Maqamat 5; Tahawiyyah/Nasafiyyah 7 |
+| 04 | 4 | 23 | Kafiya intro 5; Qanoon/Noor al-Idah 6; Isaghuji 6; Maqamat continuation 6 |
+| 05 | 5 | 20 | Maraqi 6; Sharh al-Aqaid 6; Talkhis 3; History 5; canonical Quduri/Balagha/Shashi linked |
+| 06 | 5 | 33 | Quduri/Hidayah 6; Manar/Noor al-Anwar 5; Sirajiyyah 5; Jalalayn/Khazain 12; Munazara 5 |
+| 07 | 5 | 30 | Mishkat/Muwatta/Mirqat 8; Usul Hadith 6; Noor al-Irfan 6; Fawz al-Kabir 5; Research Foundation 5 |
+| 08 | 4 | 25 | Daurah 8; Sharh Ma'ani al-Athar 5; Research Capstone 6; Advanced Tasawwuf 6 |
+| **Total** | **37** | **173** | all eight year pages linked to their subject indexes |
+
+### Additional C-8-specific sequencing decisions and cautions
+
+- **Mizan al-Sarf:** C-8 maps Chapters 01–02 to Year 01 and Chapters 03–05 to Year 02; Year 03 is applied revision. The C-8 year pages show 3 + 15 = 18 lesson slots; the A-3 canonical index also reports 18 published sources but separately retains a 21-slot plan. Confirm current CMS status and resolve the three-slot planning discrepancy before asserting that every planned lesson is published.
+- **Nahw-e-Mir:** C-8 maps Chapters 01–04 to Year 02 and Chapters 05–08 to Year 03 (20 + 19 lesson slots). The canonical A-3 texts remain linked.
+- **Kafiya:** C-8 Year 04 only says "initial selected chapters". No subsequent C-8 year page explicitly maps the rest of Kafiya or a Mulla Jami progression. The Year 04 subject index contains provisional teaching units, but the missing continuation is a curriculum decision, not an assumed completion.
+- **Aqeedah:** Year 03 maps full Tahawiyyah and the beginning of Nasafiyyah; Year 05 maps selected Sharh al-Aqaid. The exact Nasafiyyah range and the Sharh al-Aqaid selection must be cross-checked to prevent unexplained gaps or repetition.
+- **Quduri/Hidayah:** early Quduri in Year 05, remaining Quduri and selected Hidayah beginning in Year 06. The exact split depends on the approved printed edition.
+- **Maqamat al-Hariri:** Year 03 and Year 04 use selected teaching units. Exact maqamah numbers and titles remain pending edition approval; the two years require a no-overlap reading list.
+- **Balaghah al-Wadihah/Talkhis:** current A-3 nine-chapter content is linked to C-8's full-book scope. A printed-edition contents crosswalk is still required to prove that every subtopic is covered. Talkhis al-Miftah remains a selected reading, not the full book.
+- **Fawz al-Kabir:** the five outlines follow its five-part book structure. Exact internal headings and page ranges still require the selected edition.
+- **Tafsir Jalalayn:** Year 06 maps all 30 Juz into ten three-Juz blocks plus method/revision, with selected Khazain readings. The 110-hour total is a workload risk; verse-level ranges and feasible lesson hours must be approved before full coverage is claimed.
+- **Noor al-Irfan:** selected surahs are not named in Year 07. The six thematic units await the selected surah/ayah list.
+- **Mishkat/Muwatta/Mirqat:** Year 07 is 140 hours; exact Mishkat readings, Muwatta Malik/Muhammad chapters, hadith numbers and Mirqat passages require edition-specific selection and a Hadith review.
+- **Usul al-Hadith:** Year 07 has a 100-hour foundation without a named textbook; the six proposed units remain Academy-designed until a primary text is approved.
+- **Daurah:** C-8 Year 08 explicitly lists six books—Bukhari, Muslim, Abu Dawud, Tirmidhi, Nasa'i and Ibn Majah. It is distinct from C-7's shorter book list. The 320-hour schedule must specify the actual selected chapters, narrations and sama' sessions.
+- **Sharh Ma'ani al-Athar:** the Year 08 course is advanced comparative hadith/fiqh analysis of reports, differences and reconciliation. It is not merely an introductory Mustalah manual; Year 07 contains the general Usul al-Hadith foundation.
+- **Research Methodology:** Year 07 foundation (90 hours) leads into the Year 08 paper/capstone (100 hours). Proposal, source register and academic-integrity records must carry forward rather than restart.
+- **Tajweed, Persian, History, Arabic Composition, Usul al-Hadith, Munazara, Research Methodology and Tasawwuf:** unless an approved primary textbook is added, these courses remain clearly labelled Academy-designed.
+- **Recognition:** C-8 remains an Academy-designed pathway until an institutional or board syllabus is separately verified. Do not label it an official Alimiyyah/equivalence programme without documentary evidence.
+
+## Final checks before full lesson production
+
+1. Verify all 37 subject README files and all 8 year pages in the live `main` tree; check every relative Markdown link target.
+2. Record the selected printed editions, authors/editors, publishers, years, volumes, pages and copyright/permission basis.
+3. Resolve the Kafiya continuation and the Year 03/05 Aqeedah progression.
+4. Freeze Quduri/Hidayah, Maqamat, Talkhis, Noor al-Anwar, Mishkat, both Muwattas, Mirqat and Daurah selections.
+5. Reconcile the Tafsir Jalalayn 30-Juz map with the 110-hour workload and approve the Noor al-Irfan surah list.
+6. Approve the unprescribed course reading lists or retain their Academy-designed status explicitly.
+7. Obtain qualified subject-specialist review for Fiqh, Aqeedah, Balaghah, Hadith, Tafsir, Faraid and Tasawwuf.
+8. Only then write actual Urdu-first lessons, with original Arabic text and immediate Urdu translation, detailed Urdu explanation, examples, exercises, answer keys, source registers and independent review.
+
+> **FINAL STAGE LABEL: SUBJECT INDEXES AND OUTLINES CREATED — 37 subjects, 173 new C-8 outlines, 8 year navigation pages.** Full lesson contents have not started. Edition collation, selected-text approval, specialist review, source/rights checks and unresolved sequencing decisions remain outstanding.
