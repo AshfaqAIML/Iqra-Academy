@@ -6,7 +6,7 @@
 |---|---|
 | سال / مرحلہ | 12 / عالمیت اول — Alimiyat I |
 | ساعات | 90* |
-| یونٹ تقسیم | 30** + 35** + 25** |
+| یونٹ تقسیم | 30* + 35* + 25* |
 | مقصد | تحقیقی سوال، مآخذ، حوالہ نگاری اور مختصر source-based تحریر |
 | حیثیت | Academy-designed؛ مخصوص textbook نامزد نہیں |
 
@@ -16,10 +16,10 @@
 ## تین یونٹ
 | یونٹ | موضوع | ساعات | خاکہ |
 |---|---|---:|---|
-| 1 | تحقیقی سوال، دائرہ اور منصوبہ بندی | 30 | [باب 01](./CHAPTER-01-RESEARCH-QUESTION-AND-SOURCES.md) |
-| 2 | مصادر، نسخہ شناسی، حوالہ نگاری اور متن کی تصدیق | 35 | [باب 02](./CHAPTER-02-REFERENCING-TAKHRIJ-AND-METHOD.md) |
-| 3 | تحقیقی نوٹ، تنقید، نظرثانی اور پیشکش | 25 | [باب 03](./CHAPTER-03-DRAFTING-CRITIQUE-AND-REVISION.md) |
-| **کل** | | **90** | |
+| 1 | تحقیقی سوال، دائرہ اور منصوبہ بندی | 30* | [باب 01](./CHAPTER-01-RESEARCH-QUESTION-AND-SOURCES.md) |
+| 2 | مصادر، نسخہ شناسی، حوالہ نگاری اور متن کی تصدیق | 35* | [باب 02](./CHAPTER-02-REFERENCING-TAKHRIJ-AND-METHOD.md) |
+| 3 | تحقیقی نوٹ، تنقید، نظرثانی اور پیشکش | 25* | [باب 03](./CHAPTER-03-DRAFTING-CRITIQUE-AND-REVISION.md) |
+| **کل** | | **90* | |
 
 ## canonical مواد
 - [C-8 Year 7 — تحقیقی منہج کی بنیاد](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-07/05-RESEARCH-METHODOLOGY-FOUNDATIONS/README.md): سوال، scope، sources، متن کی تصدیق اور bibliography۔

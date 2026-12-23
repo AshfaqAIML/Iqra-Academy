@@ -1,6 +1,6 @@
 # باب 03 — تطبیقی مطالعۂ روایت، ماخذی ملف اور سالِ عالمیت دوم / Year 13 کی تیاری
 
-**Applied Report Study, Source Dossier and Preparation for Fazilat**
+**Applied Report Study, Source Dossier and Preparation for Alimiyat II**
 
 > D-15 · سال 12 · عالمیت اول / Alimiyat I · اصولِ حدیث — 30* تدریسی گھنٹے
 

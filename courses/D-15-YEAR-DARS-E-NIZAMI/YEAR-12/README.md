@@ -16,7 +16,7 @@
 
 سال ۱۲، دو سالہ عالمیت مرحلے کا پہلا سال ہے (عالمیت اول / Alimiyat I)؛ Year 13 اس مرحلے کا دوسرا سال اور Years 14–15 فضیلت کے دو سال ہیں۔ جامعہ اشرفیہ کے شائع شدہ خاکے میں اطفال ۱، ابتدائی ۵، ثانوی ۵، عالمیت ۲ اور فضیلت ۲ سال درج ہیں؛ یہ صرف stage-duration crosswalk ہے، D-15 کے انفرادی سالوں کے subjects، books، editions، hours یا assessment کی ادارہ جاتی منظوری نہیں۔ [سرکاری نصاب](https://aljamiatulashrafia.in/syllabus.php)۔
 
-Year 12 کے ۴۲۰ گھنٹے، مضمون وار اوقات، منتخب متون، چار papers اور ۵۵٪ threshold Academy-designed provisional proposals ہیں۔ Year 11 کے Mishkat حصے اور Year 12 کے بقیہ ابواب کا قطعی split صرف منظور شدہ edition/reading register کی مدد سے طے ہوگا۔
+Year 12 کے ۴۲۰* گھنٹے، مضمون وار اوقات، منتخب متون، چار papers اور ۵۵٪ threshold Academy-designed provisional proposals ہیں۔ Year 11 کے Mishkat حصے اور Year 12 کے بقیہ ابواب کا قطعی split صرف منظور شدہ edition/reading register کی مدد سے طے ہوگا۔
 
 ## مضامین
 
@@ -43,19 +43,19 @@ Year 12 کے ۴۲۰ گھنٹے، مضمون وار اوقات، منتخب مت�
 ## مضامین کے اشاریے اور باب وار خاکے
 | شمار | مضمون | ساعات | سالانہ مقصد |
 |---:|---|---:|---|
-| 1 | [حدیث](./01-HADITH-MISHKAT-AND-MUWATTA-MUHAMMAD/README.md) | 150 | مشکوٰۃ کے بقیہ ابواب + موطأ امام محمد کے منتخب ابواب۔ |
-| 2 | [تحقیقی منہج](./02-RESEARCH-METHODOLOGY-FOUNDATIONS/README.md) | 90 | سوال، مآخذ، حوالہ اور مختصر تحقیق۔ |
-| 3 | [اصولِ حدیث](./03-USUL-UL-HADITH-CONTINUATION/README.md) | 100 | اختلافِ روایت اور جمع و ترجیح۔ |
-| 4 | [مناظرہ و آدابِ بحث](./04-MUNAZARA-ADVANCED/README.md) | 80 | advanced علمی مکالمہ اور evidence-based practice۔ |
+| 1 | [حدیث](./01-HADITH-MISHKAT-AND-MUWATTA-MUHAMMAD/README.md) | 150* | مشکوٰۃ کے بقیہ ابواب + موطأ امام محمد کے منتخب ابواب۔ |
+| 2 | [تحقیقی منہج](./02-RESEARCH-METHODOLOGY-FOUNDATIONS/README.md) | 90* | سوال، مآخذ، حوالہ اور مختصر تحقیق۔ |
+| 3 | [اصولِ حدیث](./03-USUL-UL-HADITH-CONTINUATION/README.md) | 100* | اختلافِ روایت اور جمع و ترجیح۔ |
+| 4 | [مناظرہ و آدابِ بحث](./04-MUNAZARA-ADVANCED/README.md) | 80* | advanced علمی مکالمہ اور evidence-based practice۔ |
 
 ## تین یونٹوں کی گھنٹہ وار تقسیم
 | مضمون | یونٹ اول | یونٹ دوم | یونٹ سوم | مجموعہ |
 |---|---:|---:|---:|---:|
-| حدیث | 55 | 65 | 30 | 150 |
-| تحقیقی منہج | 30 | 35 | 25 | 90 |
-| اصولِ حدیث | 30 | 40 | 30 | 100 |
-| مناظرہ | 25 | 30 | 25 | 80 |
-| **کل** | | | | **420** |
+| حدیث | 55* | 65* | 30* | 150* |
+| تحقیقی منہج | 30* | 35* | 25* | 90* |
+| اصولِ حدیث | 30* | 40* | 30* | 100* |
+| مناظرہ | 25* | 30* | 25* | 80* |
+| **کل** | | | | **420* |
 
 ہر مضمون کے صفحے میں تین تفصیلی تدریسی خاکے، canonical روابط، سابقہ/اگلے مرحلے سے عدمِ تکرار اور باقی علمی تصدیقات درج ہیں۔ یہ خاکے مکمل learner lessons یا instructor answer keys نہیں۔
 

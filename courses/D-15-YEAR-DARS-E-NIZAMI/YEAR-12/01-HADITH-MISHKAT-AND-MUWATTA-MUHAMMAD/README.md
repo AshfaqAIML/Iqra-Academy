@@ -6,7 +6,7 @@
 |---|---|
 | سال / مرحلہ | 12 / عالمیت اول — Alimiyat I |
 | ساعات | 150* |
-| یونٹ تقسیم | 55** + 65** + 30** |
+| یونٹ تقسیم | 55* + 65* + 30* |
 | سالانہ مقصد | مشکوٰۃ کے بقیہ نصابی ابواب + موطأ امام محمد کے منتخب ابواب |
 | حیثیت | Academy-designed؛ edition اور passages کی منظوری باقی |
 
@@ -17,10 +17,10 @@
 ## تین یونٹ
 | یونٹ | موضوع | ساعات | خاکہ |
 |---|---|---:|---|
-| 1 | مشکوٰۃ کے بقیہ ابواب: قرأت، ترجمہ اور تکمیل | 55 | [باب 01](./CHAPTER-01-MATN-READING-TRANSLATION-AND-COMMENTARY.md) |
-| 2 | موطأ امام محمد: منتخب ابواب، آثار اور فقہی سیاق | 65 | [باب 02](./CHAPTER-02-MUWATTA-MUHAMMAD-SELECTED-CHAPTERS-AND-REPORTS.md) |
-| 3 | مشکوٰۃ و موطأ کا تقابلی مطالعہ اور فقہ الحدیث | 30 | [باب 03](./CHAPTER-03-FIQH-AL-HADITH-AND-COMPARISON.md) |
-| **کل** | | **150** | |
+| 1 | مشکوٰۃ کے بقیہ ابواب: قرأت، ترجمہ اور تکمیل | 55* | [باب 01](./CHAPTER-01-MATN-READING-TRANSLATION-AND-COMMENTARY.md) |
+| 2 | موطأ امام محمد: منتخب ابواب، آثار اور فقہی سیاق | 65* | [باب 02](./CHAPTER-02-MUWATTA-MUHAMMAD-SELECTED-CHAPTERS-AND-REPORTS.md) |
+| 3 | مشکوٰۃ و موطأ کا تقابلی مطالعہ اور فقہ الحدیث | 30* | [باب 03](./CHAPTER-03-FIQH-AL-HADITH-AND-COMPARISON.md) |
+| **کل** | | **150* | |
 
 ## canonical مواد اور عدمِ تکرار
 - [D-15 Year 11 — مشکوٰۃ و مرقاۃ](../../YEAR-11/01-HADITH-MISHKAT-AND-MIRQAT/README.md): سال 11 میں مشکوٰۃ کا آغاز؛ Year 12 کی بقیہ نصوص edition crosswalk کے بعد طے ہوں گی۔
