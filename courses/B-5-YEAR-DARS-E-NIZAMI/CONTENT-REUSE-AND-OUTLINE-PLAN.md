@@ -55,3 +55,48 @@ Repository میں تین سالہ پروگرام کا اصل فولڈر `courses
 - Year 05 میں Mishkat، Noor al-Irfan، Fawz al-Kabir اور Sirajiyyah کے منتخب editions/copy-texts درج کرنا لازم ہے۔
 
 > **Working status:** A-3 overlap inventory recorded; Year 01 subject folders and outlines are the first production batch. No B-5 full lesson chapters are being written at this stage.
+
+## B-5 subject indexes اور chapter-outline delivery — 23 دسمبر 2026
+
+**اس مرحلے کی تکمیل: 27/27 subject indexes؛ 120 نئے B-5 outline documents۔** یہ شمار A-3 کے canonical chapter outlines/manuscripts کی duplicate copies کو شامل نہیں کرتا۔ کسی مضمون کے لیے lesson content ابھی تیار نہیں کیا گیا۔
+
+| سال | مضامین | نئے B-5 outlines | A-3 reuse اور outline policy |
+|---|---:|---:|---|
+| Year 01 | 5 | 12 | بنیادی عربی، میزان اور نحوِ میر کے canonical sources reuse؛ فارسی اور تجوید کے لیے 6+6 Academy-designed proposed units |
+| Year 02 | 5 | 20 | میزان revision 3، ادب 5، فقہ 6، عقائد 6؛ نحوِ میر/کافیہ canonical references |
+| Year 03 | 6 | 28 | مراقی 6، اساغوجی 6، سیرت 6، تاریخ 5، انشاء 5؛ قدوری/کافیہ canonical references |
+| Year 04 | 5 | 25 | شرح الوقایہ framework 4، المنار 4، مختصر المعانی 3، جلالین coverage 12، تصوف extension 2؛ Shashi/Balagha/Quduri/Tasawwuf reuse |
+| Year 05 | 6 | 35 | مشکوٰۃ 8، اصول حدیث 6، نور العرفان 6، الفوز الكبير 5، السراجیہ 5، مناظرہ 5 |
+| **کل** | **27** | **120** | shared A-3 materials linked, not copied |
+
+### نصابی ترتیب اور source mapping کے اہم فیصلے
+
+- **Year 01:** عربی، میزان الصرف اور نحوِ میر کے لیے B-5-specific copies بنانے کے بجائے A-3 canonical sources سے روابط قائم کیے۔ میزان الصرف کے لیے 21 planned lessons بمقابلہ 18 موجودہ published sources کی کمی برقرار دکھائی گئی۔
+- **Year 02:** الکافیہ کا B-5 آغاز Year 02 اور تکمیل Year 03 میں provisional طور پر تقسیم کیا گیا ہے؛ 61 planned lessons میں سے دستیاب lesson files کی مکمل status audit ابھی درکار ہے۔
+- **Year 03–04:** مختصر القدوری کے 10 A-3 تدریسی outlines کو B-5 میں Year03/Year04 کے درمیان تقسیم کیا گیا ہے؛ یہ pacing proposal ہے، final academic approval نہیں۔ مراقی الفلاح الگ شرح/متن ہے اور قدوری کا متبادل نہیں۔
+- **Year 04:** A-3 کے 9 منتخب بلاغت chapters کو full *البلاغة الواضحة* کی تکمیل تصور نہیں کیا گیا۔ 30 Juz کی جلالین coverage کے لیے 10 Juz groups بنائے گئے، مگر ہر group کی exact surah/ayah mapping منتخب مصحف اور edition کے بعد ہوگی۔
+- **Year 05:** A-3 کی اربعین نوویہ مشکوٰۃ المصابیح کا بدل نہیں۔ مشکوٰۃ کے 8 groups کتاب کے major topic headings پر مبنی proposed selection ہیں؛ 140-hour exact hadith list اور مرقاة کے selected passages ابھی منظور نہیں۔
+- فارسی، تجوید، ادبِ عربی، تاریخِ اسلام، انشائے عربی، اصولِ حدیث اور مناظرہ کے لیے B-5 README میں کوئی specific textbook نامزد نہیں تھا؛ ان کے outlines Academy-designed proposed units کے طور پر نشان زد ہیں، کلاسیکی کتاب کی اصل chapter list نہیں۔
+
+## مزید تحقیقی فہرستیں — متن کے ساختی lead sources
+
+یہ روابط chapter naming/coverage کی تحقیق کے لیے ہیں؛ ان سے کسی مطبوعہ edition کا حتمی انتخاب یا scholarly approval خودبخود ثابت نہیں ہوتا:
+
+- *البلاغة الواضحة*: A-3 source review and selected material reused as foundation; full B-5 contents audit remains open.
+- *شرح الوقاية*: دستیاب ایک نئی edition کی فہرست میں تمہید، طہارت، نماز، زکوٰۃ، صوم اور حج کے 6 بڑے blocks دکھائے گئے ہیں؛ B-5 میں selected chapters کی منظوری ابھی مطلوب ہے: [فہرست و edition record](https://uselabbaik.com/library/sharh-al-wiqayah-new-edition).
+- *مختصر المعاني*: علم المعاني کے احوالِ اسنادِ خبری، مسند الیہ، مسند، متعلقاتِ فعل، قصر، انشاء، فصل و وصل اور ایجاز/اطناب؛ اس کے بعد بیان اور بدیع کے ابواب کی فہرست دستیاب ہے: [contents](https://thahabi.org/en/book/13395).
+- *تفسير جلالين*: B-5 mapping کو 30 Juz میں منظم کیا گیا ہے؛ A-3 کے منتخب سورتوں والے 8 teaching units مکمل جلالین coverage نہیں ہیں.
+- *Mishkat al-Masabih*: دستیاب فہرست میں ایمان، علم، طہارت، نماز، جنازہ، زکوٰۃ، صوم، فضائل القرآن، دعوات، مناسک، بیوع، فرائض/وصایا، نکاح اور دیگر کتابیں درج ہیں: [Sunnah.com contents](https://sunnah.com/mishkat)۔ مختلف editions میں حدیث نمبر اور ترتیب کے اختلاف کی تصدیق منتخب نسخے سے ضروری ہے۔
+- *الفوز الكبير*: مصنف نے اپنے مقاصد پانچ ابواب میں بیان کیے ہیں: علومِ خمسہ، نظم کے فہم میں خفاء، لطائفِ نظم، مناہجِ تفسیر/اختلاف، اور غریب القرآن/اسباب نزول: [مقدمہ و فہرست](https://books.islam-db.com/book/%D8%A7%D9%84%D9%81%D9%88%D8%B2_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1_%D9%81%D9%8A_%D8%A7%D8%B5%D9%88%D9%84_%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1/3).
+- *السراجية*: فہرست میں حقوقِ متعلقہ بالترکہ، موانع، اصحابِ فروض، عصبات، رد، مقاسمۂ جد، مناسخہ اور ذوی الارحام درج ہیں: [فہرست](https://arabicdawateislami.net/bookslibrary/3465/page/3).
+
+## اگلا درکار مرحلہ — full lessons سے پہلے
+
+1. تمام B-5 subject READMEs کے links اور outline files کا repository read-back verification مکمل کرنا۔
+2. ہر prescribed textbook کا منتخب مطبوعہ edition، author/editor، publisher، year/volume اور copyright basis درج کرنا۔
+3. Year02/03 Kafiya split، Year03/04 Quduri split، شرح الوقایہ/المنار/مختصر المعانی کے selected chapters، مشکوٰۃ hadith selection اور نور العرفان کی selected surahs کی نصابی منظوری۔
+4. جلالین کی 30 Juz mapping کو 120-hour pacing میں حقیقت پسندانہ طور پر تقسیم کرنا اور exact verse ranges تیار کرنا۔
+5. no-book subjects کے لیے approved primary text یا Academy-designed status and learning materials کی منظوری۔
+6. اس کے بعد ہر subject میں chapter-outline-to-textbook coverage audit، پھر ہی actual Urdu-first lesson contents کی تیاری۔
+
+> **حتمی مرحلہ:** SUBJECT INDEXES AND OUTLINES CREATED. **FULL LESSON CONTENTS NOT STARTED.** Print-edition collation, exact selection approval, specialist review and lesson production remain pending.
