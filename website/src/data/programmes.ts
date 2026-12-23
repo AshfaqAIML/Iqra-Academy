@@ -227,8 +227,8 @@ export const PROGRAMMES: readonly Programme[] = [
     structureStatusUr: STRUCTURE_NOTE,
     years: [
       { order: 1, titleUr: "پہلا سال", stageUr: "اطفال / Nursery", focusUr: "Nursery میں قرآن سے مانوسیت، دینیات، سیرت اور آداب", subjectSlugs: ["quran-tajweed", "diniyat", "seerah", "tasawwuf-ethics"] },
-      { order: 2, titleUr: "دوسرا سال", stageUr: "ابتدائی / Primary", focusUr: "Primary کے بارہ مضامین کا تعارفی سال", subjectSlugs: ["quran-tajweed", "diniyat", "tasawwuf-ethics", "social-studies", "urdu-language", "hindi-language", "science", "mathematics", "geography", "urdu-grammar", "basic-english", "general-knowledge"] },
-      { order: 3, titleUr: "تیسرا سال", stageUr: "ابتدائی / Primary", focusUr: "عربی زبان کا آغاز اور بنیادی معلومات", subjectSlugs: ["arabic-language", "quran-tajweed", "seerah", "ilm-us-sarf"] },
+      { order: 2, titleUr: "دوسرا سال", stageUr: "ابتدائی / Primary I", focusUr: "Primary کے بارہ مضامین کا تعارفی سال", subjectSlugs: ["quran-tajweed", "diniyat", "tasawwuf-ethics", "social-studies", "urdu-language", "hindi-language", "science", "mathematics", "geography", "urdu-grammar", "basic-english", "general-knowledge"] },
+      { order: 3, titleUr: "تیسرا سال", stageUr: "ابتدائی / Primary II", focusUr: "Primary کے بارہ مضامین کی تعمیق، روانی اور اطلاق", subjectSlugs: ["quran-tajweed", "diniyat", "tasawwuf-ethics", "social-studies", "urdu-language", "hindi-language", "science", "mathematics", "geography", "urdu-grammar", "basic-english", "general-knowledge"] },
       { order: 4, titleUr: "چوتھا سال", stageUr: "ابتدائی / Primary", focusUr: "عربی صرف و نحو کی بنیاد اور فارسی", subjectSlugs: ["ilm-us-sarf", "ilm-un-nahw", "persian", "arabic-literature"] },
       { order: 5, titleUr: "پانچواں سال", stageUr: "ابتدائی / Primary", focusUr: "صرف و نحو کی مضبوطی اور انشا", subjectSlugs: ["ilm-us-sarf", "ilm-un-nahw", "arabic-composition", "arabic-literature", "hanafi-fiqh"] },
       { order: 6, titleUr: "چھٹا سال", stageUr: "ابتدائی / Primary", focusUr: "فقہِ حنفی کا آغاز اور عربی ادب", subjectSlugs: ["hanafi-fiqh", "arabic-literature", "ilm-un-nahw", "persian"] },

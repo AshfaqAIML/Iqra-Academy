@@ -20,13 +20,13 @@ export const fifteenYear: ProgrammeSpec = {
   entryRequirementsUr:
     "داخلہ اطفال/Nursery سال سے ہوگا؛ مخصوص عمر، سابقہ ابتدائی مہارت، placement اور داخلے کے ضوابط ادارہ جاتی منظوری کے منتظر ہیں۔ بعد کے سالوں میں داخلے کے لیے متعلقہ مرحلے کی سطح کا جائزہ درکار ہوگا۔",
   depthOfStudyUr:
-    "ساختی مدت جامعہ اشرفیہ کے شائع شدہ خاکے کے مطابق رکھی گئی ہے: اطفال ایک سال، ابتدائی پانچ سال، ثانوی پانچ سال، عالمیت دو سال اور فضیلت دو سال۔ Year 1 میں قرآن سے مانوسیت، بنیادی دینیات، سیرت اور آداب کی Nursery سطح کی تعلیم ہے۔ Year 2 کے بارہ Primary subject headings سرکاری summary سے ماخوذ ہیں، مگر اس سال کی تقسیم، ساعات، assessment اور کتابیں اکیڈمی کی provisional ترتیب ہیں؛ Years 3–15 کا yearwise mapping بھی اکیڈمی کے audit کا منتظر ہے۔",
+    "ساختی مدت جامعہ اشرفیہ کے شائع شدہ خاکے کے مطابق رکھی گئی ہے: اطفال ایک سال، ابتدائی پانچ سال، ثانوی پانچ سال، عالمیت دو سال اور فضیلت دو سال۔ Year 1 Nursery proposal، Year 2 Primary I introduction اور Year 3 Primary II progression اکیڈمی کی مرتب کردہ ہیں۔ Years 2–3 کے بارہ Primary domains سرکاری summary میں درج subject list سے aligned ہیں، مگر yearwise ترتیب، ساعات، assessment اور کتابیں اکیڈمی کی provisional تجاویز ہیں؛ Years 4–15 کا yearwise mapping مرحلہ وار audit کے منتظر ہے۔",
   completionRequirementsUr:
     "Year 1 میں تکمیل بچے کی انفرادی پیش رفت، استاد کے مشاہدے، زبانی شرکت اور portfolio سے دیکھی جائے گی؛ Nursery کے لیے percentage یا تحریری امتحان مقرر نہیں۔ Years 2–15 کے موجودہ امتحانی معیار اور کامیابی کی شرائط اکیڈمی کے provisional rules ہیں اور مرحلہ وار academic review کے بعد منظور ہوں گی۔",
   coveredScopeUr:
     "ساختی crosswalk: اطفال/Nursery (سال ۱)، ابتدائی/Primary (سال ۲–۶)، ثانوی/Secondary (سال ۷–۱۱)، عالمیت (سال ۱۲–۱۳)، فضیلت (سال ۱۴–۱۵)۔ یہ تقسیم صرف سرکاری صفحے پر شائع شدہ مرحلہ جاتی مدت سے اخذ کی گئی ہے؛ D-15 کے Years 2–15 کے مضامین، کتابوں، editions، ساعات، امتحانات اور prerequisites کی exact yearwise allocation ابھی اکیڈمی کا مجوزہ نقشہ ہے، Ashrafia کی ثابت شدہ تقسیم نہیں۔",
   notCoveredUr:
-    "سرکاری summary میں Nursery کے لیے الگ subjects، books، hours، age-band یا exam rubric شائع نہیں؛ اسی لیے Year 1 کا تفصیلی مواد Academy-designed ہے۔ Year 2 میں بارہ Primary subject headings کا تعارفی Academy mapping شامل ہے؛ Years 3–6 میں انہی domains کی progression، تکرار، کتابوں، hours اور موجودہ Arabic/Farsi/Fiqh draft مواد کی تفصیلی crosswalk ابھی باقی ہے۔ موجودہ D-15 سال 2–15 کو کسی ادارے کے ساتھ مساوی یا منظور شدہ نصاب نہیں کہا جاتا۔ تخصص فی الفقہ/الافتاء یا بعد از فضیلت postgraduate study اس پندرہ سالہ ڈھانچے سے الگ ہے.",
+    "سرکاری summary میں Nursery کے لیے الگ subjects، books، hours، age-band یا exam rubric شائع نہیں؛ اسی لیے Year 1 Academy-designed ہے۔ Years 2 اور 3 میں بارہ Primary subject domains کو تعارفی اور ترقی یافتہ سطح پر Academy mapping کے طور پر شامل کیا گیا ہے؛ یہ سرکاری yearwise assignment نہیں۔ Years 4–6 کے سابقہ Arabic/Farsi/Sarf/Nahw/Fiqh allocations legacy drafts ہیں اور Primary domains کے مطابق reallocation باقی ہے۔ Hours، books اور assessment کی institutional yearwise verification نہیں ہوئی۔ موجودہ D-15 کو کسی ادارے کے ساتھ مساوی یا منظور شدہ نصاب نہیں کہا جاتا۔ تخصص فی الفقہ/الافتاء یا بعد از فضیلت postgraduate study اس پندرہ سالہ ڈھانچے سے الگ ہے.",
   years: [
     // ---------- اطفال / Nursery (y1) ----------
     {
@@ -67,31 +67,24 @@ export const fifteenYear: ProgrammeSpec = {
     },
     {
       objectivesUr:
-        "ابتدائی/Primary کا دوسرا سال (سال ۳): قرأت مکمل روانی پر، عربی کی تیاری اور صرف کا پہلا قدم۔",
-      revisionUnitsUr: REVISION_UNITS("قرأت و الفاظ کا اعادہ + صرفی جداول کی ابتدائی مشق"),
-      examinationsUr: EXAM_INTERNAL("قرأت + عربی کی زبانی جانچ") + " " + EXAM_ANNUAL("قرأت، عربی، سیرت و صرف کے چار کاغذات"),
-      completionCriteriaUr: COMPLETION("مرحلۂ تعدیب کی تکمیل: روانی قرأت + صرف کے پہلے جداول پر گرفت۔"),
+        "ابتدائی/Primary کا دوسرا سال (سال ۳): Year 2 میں متعارف بارہ Primary domains کو زیادہ روانی، فہم، اظہار، عددی مسئلہ حل، سائنسی مشاہدے اور سماجی ذمہ داری کے ساتھ آگے بڑھانا۔ یہ Academy-designed progression ہے، سرکاری Ashrafia Year 3 allocation نہیں۔",
+      revisionUnitsUr: REVISION_UNITS("قرآن، زبانوں، حساب، سائنس، نقشہ خوانی اور معاشرتی فہم کا cumulative review"),
+      examinationsUr: "اکیڈمی کا مجوزہ assessment: بارہ مضامین میں formative assessment، زبانی/تحریری نمونے، عملی سرگرمیاں، term review اور سالانہ portfolio review؛ Ashrafia summary کسی مقررہ paper count یا pass percentage کی تصدیق نہیں کرتی۔",
+      completionCriteriaUr: "سال کی تکمیل: ہر مضمون میں grade-appropriate مہارت کے شواہد، طالب علم کا portfolio، استاد کی تحریری رائے اور support plan؛ 400 ساعات provisional Academy estimate ہیں۔",
       totalLearningHours: 400,
       subjects: [
-        { slug: "arabic-language", objectivesUr: "عربی جملے اور روزمرہ الفاظ — میزان کی تیاری۔", hours: 80, assessmentUr: "زبانی و تحریری جانچ۔", prereqs: ["arabic-language"], books: [] },
-        { slug: "quran-tajweed", objectivesUr: "قرأت مکمل روانی پر + تجوید کے ابتدائی احکام۔", hours: 200, assessmentUr: "زبانی تلوین کی جانچ۔", prereqs: ["quran-tajweed"], books: [] },
-        { slug: "seerah", objectivesUr: "سیرت کے اہم پہلوؤں کا تعارف۔", hours: 60, assessmentUr: "سالانہ کاغذ۔", prereqs: ["seerah"], books: [] },
-        { slug: "ilm-us-sarf", objectivesUr: "میزان الصرف کا آغاز: پہلے صرفی جداول۔", hours: 60, assessmentUr: "صرفی جداول کی جانچ۔", books: [{ slug: "mizan-as-sarf", scopeUr: "ابتدائی ابواب" }] },
-      ],
-    },
-    // ---------- ابتدائی / Primary (y2–6) — existing draft entries ----------
-    {
-      objectivesUr:
-        "ابتدائی/Primary کا تیسرا سال (سال ۴): میزان مکمل، نحو کا آغاز، فارسی کی باقاعدہ تربیت اور ادبِ عربی کا تعارف۔",
-      revisionUnitsUr: REVISION_UNITS("صرفی و نحوی قواعد کی روزانہ مشق"),
-      examinationsUr: EXAM_INTERNAL("نصف سالہ صرف و نحو کی جانچ") + " " + EXAM_ANNUAL("صرف، نحو، فارسی و ادب کے چار کاغذات"),
-      completionCriteriaUr: COMPLETION("تمام کاغذات میں کم از کم ۵۰٪۔"),
-      totalLearningHours: 400,
-      subjects: [
-        { slug: "ilm-us-sarf", objectivesUr: "میزان الصرف مکمل — صرفی تربیت مکمل۔", hours: 120, assessmentUr: "صرفی جداول کی زبانی و تحریری جانچ۔", prereqs: ["ilm-us-sarf"], books: [{ slug: "mizan-as-sarf", scopeUr: "مکمل کتاب کی تکمیل" }] },
-        { slug: "ilm-un-nahw", objectivesUr: "نحوِ میر کا آغاز: اعراب و بنیادی جملے۔", hours: 120, assessmentUr: "اعراب کی مشقیں۔", books: [{ slug: "nahw-mir", scopeUr: "ابتدائی ابواب" }] },
-        { slug: "persian", objectivesUr: "فارسی کی باقاعدہ تربیت کا آغاز۔", hours: 80, assessmentUr: "سالانہ کاغذ۔", books: [] },
-        { slug: "arabic-literature", objectivesUr: "عربی ادب کا تعارف: سادہ نصابی نمونے۔", hours: 80, assessmentUr: "ترجمہ و فہم۔", books: [] },
+        { slug: "quran-tajweed", objectivesUr: "مسلسل ناظرہ، بنیادی تجوید/وقف کا عملی اطلاق، قرأت portfolio اور منتخب عبارت کا ابتدائی فہم۔", hours: 70, assessmentUr: "استاد کے سامنے قرأت، تلفظ/روانی کا ریکارڈ، سماعت اور فہم کے سوالات۔", prereqs: ["quran-tajweed"], books: [] },
+        { slug: "diniyat", objectivesUr: "ایمان کے بنیادی تصورات، نبوت و وحی، قرآن کی رہنمائی اور عبادت/اسلامی تقویم کا عمر کے مطابق تعارف۔", hours: 35, assessmentUr: "زبانی وضاحت، ماخذ سے جانچا ہوا واقعہ، بنیادی اصطلاح اور عملی سرگرمی کا مشاہدہ۔", prereqs: ["diniyat"], books: [] },
+        { slug: "tasawwuf-ethics", objectivesUr: "سچائی، امانت، حقوق، ہمدردی، ضبطِ نفس اور غلطی کی اصلاح جیسی قابلِ مشاہدہ اخلاقی عادات۔", hours: 25, assessmentUr: "فرضی صورتِ حال، classroom observation اور reflective portfolio؛ باطنی مرتبے کی جانچ نہیں۔", prereqs: ["tasawwuf-ethics"], books: [] },
+        { slug: "social-studies", objectivesUr: "خاندان، مدرسہ، محلہ، عوامی خدمات، مشترک وسائل اور ابتدائی شہری ذمہ داری کی سمجھ۔", hours: 25, assessmentUr: "نقشہ/چارٹ، زبانی گفتگو، ادارے اور خدمت کی شناخت، گروہی سرگرمی۔", prereqs: ["social-studies"], books: [] },
+        { slug: "urdu-language", objectivesUr: "روان مطالعہ، عبارت فہمی، کہانی/واقعہ کا زبانی اعادہ اور مربوط پیراگراف/خط نویسی۔", hours: 40, assessmentUr: "قرأت، comprehension response، زبانی پیشکش اور writing portfolio۔", prereqs: ["urdu-language"], books: [] },
+        { slug: "hindi-language", objectivesUr: "دیوناگری مطالعہ و املا، مختصر عبارت کی فہم، روزمرہ گفتگو اور guided writing۔", hours: 25, assessmentUr: "reading/writing samples، لفظی شناخت اور مختصر زبانی مکالمہ۔", prereqs: ["hindi-language"], books: [] },
+        { slug: "science", objectivesUr: "پودے/جانور/مسکن، انسانی جسم و صحت مند عادات، مادّے، پانی/ہوا اور محفوظ سادہ تحقیق۔", hours: 35, assessmentUr: "مشاہداتی worksheet، درجہ بندی، محفوظ demonstration اور نتیجے کی وضاحت۔", prereqs: ["science"], books: [] },
+        { slug: "mathematics", objectivesUr: "مقامی قدر، جمع/تفریق، ضرب/تقسیم، بنیادی کسر، پیمائش، جیومیٹری اور سادہ data۔", hours: 50, assessmentUr: "تحریری/عملی مسائل، concrete models، زبانی reasoning اور غلطی کی اصلاح۔", prereqs: ["mathematics"], books: [] },
+        { slug: "geography", objectivesUr: "سمتیں، نقشے کی علامات، زمینی شکلیں، پانی، موسم اور مقامی سے قومی جغرافیے کا تعارف۔", hours: 25, assessmentUr: "نقشہ خوانی، علامات کی شناخت، مشاہداتی chart اور جغرافیائی مثال۔", prereqs: ["geography"], books: [] },
+        { slug: "urdu-grammar", objectivesUr: "اسم، ضمیر، فعل، واحد/جمع، مذکر/مونث، جملہ سازی، رموزِ اوقاف اور بنیادی تدوین۔", hours: 25, assessmentUr: "لفظی درجہ بندی، جملہ سازی، proofreading اور تحریری نمونہ۔", prereqs: ["urdu-grammar"], books: [] },
+        { slug: "basic-english", objectivesUr: "روزمرہ vocabulary، oral interaction، سادہ پیراگراف کی قرأت اور رہنمائی میں جملہ/پیراگراف نویسی۔", hours: 25, assessmentUr: "زبانی vocabulary، read-aloud، comprehension اور مختصر writing task۔", prereqs: ["basic-english"], books: [] },
+        { slug: "general-knowledge", objectivesUr: "وقت و تقویم، سماجی ادارے، ہندوستانی جغرافیائی/ثقافتی تنوع، ٹیکنالوجی اور معلوماتی حفاظت۔", hours: 20, assessmentUr: "تقویم/نقشہ سے معلومات، ادارے اور خدمت کی matching، source-awareness سوالات۔", prereqs: ["general-knowledge"], books: [] },
       ],
     },
     {

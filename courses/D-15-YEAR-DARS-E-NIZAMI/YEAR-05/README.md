@@ -2,6 +2,8 @@
 
 > [← سالِ ۴](../YEAR-04/README.md) · [پروگرام کا صفحہ](../README.md) · [سالِ ۶ →](../YEAR-06/README.md)
 
+> **اہم حیثیت:** یہ صفحہ Primary progression کی ازسرِ نو ترتیب سے پہلے کا Academy legacy draft ہے۔ جامعہ اشرفیہ کے شائع شدہ خلاصے میں Primary کے بارہ subject domains درج ہیں، مگر ان کی yearwise allocation نہیں۔ اس صفحے کے موجودہ Arabic/Sarf/Nahw/Persian/Fiqh یا دیگر مضامین کو final Primary map یا Ashrafia-prescribed yearwise syllabus نہ سمجھا جائے؛ subject allocation اور outlines rebuild ہونے تک یہ provisional draft ہیں۔
+>
 > ویب ایپ راستہ: `/ur/programmes/fifteen-year/years/5`
 
 | | |
