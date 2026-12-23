@@ -20,14 +20,14 @@ This is a **structural and editorial audit**, not a specialist certification. It
 |---|---|---:|---:|---:|---:|---:|
 | 01 | فصاحت، بلاغت، اسلوب اور علمِ بیان کا تعارف | 34,322 | 580 | 15 | 10 | 0 |
 | 02 | تشبیہ: ارکان، اقسام اور اغراض | 40,185 | 969 | 20 | 12 | 12 |
-| 03 | حقیقت، مجاز اور استعارات | 47,200 | 1,118 | 20 | 12 | 12 |
+| 03 | حقیقت، مجاز اور استعارات | 47,791 | 1,118 | 20 | 12 | 12 |
 | 04 | مجازِ مرسل، مجازِ عقلی اور کنایہ | 51,839 | 1,397 | 25 | 23 | 15 |
 | 05 | علمِ معانی: خبر، اغراض اور مقتضائے حال | 50,681 | 1,335 | 25 | 20 | 15 |
 | 06 | انشاء طلبی: امر، نہی، استفہام، تمنی اور ندا | 69,323 | 2,124 | 30 | 25 | 15 |
 | 07 | قصر، فصل و وصل اور ایجاز و اطناب | 59,716 | 1,574 | 30 | 25 | 15 |
 | 08 | علمِ بدیع: محسناتِ لفظیہ | 48,201 | 1,201 | 32 | 25 | 15 |
 | 09 | علمِ بدیع: محسناتِ معنویہ اور جامع تطبیق | 59,732 | 1,442 | 34 | 25 | 25 |
-| **Total** | **Nine chapters** | **461,199** | **11,740** | **231** | **177** | **124** |
+| **Total** | **Nine chapters** | **461,790** | **11,740** | **231** | **177** | **124** |
 
 *Counts were obtained from the current GitHub read-back. Chapter 01 uses a different exercise-heading format and has ten solved applications but no separately numbered independent-practice section. The later chapters use more explicit exercise-section headings.*
 
