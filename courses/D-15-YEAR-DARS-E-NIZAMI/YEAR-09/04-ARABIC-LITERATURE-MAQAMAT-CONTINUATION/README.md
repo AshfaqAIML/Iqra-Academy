@@ -4,47 +4,43 @@
 
 | تفصیل | دائرہ |
 |---|---|
-| پروگرام | D — پندرہ سالہ درسِ نظامی (مجوزہ اکیڈمی نصاب) |
+| پروگرام | D — پندرہ سالہ درسِ نظامی؛ Academy-designed |
 | سال / مرحلہ | 9 / مرحلۂ ثانوی |
-| اس مضمون کے ساعات | 70 گھنٹے |
+| مضمون کے ساعات | 70 گھنٹے |
 | سال کے مجموعی ساعات | 450 گھنٹے |
-| سالانہ مقصد | ادب کا اعلیٰ ابتدائی مرحلہ: مقامات جاری۔ |
-| نصابی درجہ بندی | Academy-designed؛ کسی ادارے/بورڈ سے منسوب نہیں |
+| سالانہ مقصد | مقاماتِ حریری کے پہلے سے نہ پڑھے گئے منتخب مقامات کی advanced reading اور literary analysis۔ |
 
-## مقررہ کتب اور مواد
+## مقررہ متن اور عدمِ تکرار
 
-- مقاماتِ حریری — منتخب مقامات؛ سال ۶ کے مقامات سے عدم تکرار ضروری۔
+- **مقاماتِ حریری** — نئے منتخب مقامات؛ edition، exact names/numbers اور passages ابھی منظور ہونے ہیں۔
+- D-15 Year 6 میں تعارفی selected maqamat؛ C-8 Year 3 میں foundation؛ C-8 Year 4 میں continuation کے units موجود ہیں۔ Year 9 selection ان تمام فہرستوں کے ساتھ overlap audit کے بعد freeze ہوگا۔
 
-**حدودِ انتخاب:** سالانہ صفحے میں درج scope ہی اس سال کی حد ہے۔ جہاں منتخب ابواب، سورتیں، روایات یا مباحث مقرر ہیں وہاں exact chapter، جلد، آیت یا حدیث نمبر منظور شدہ edition crosswalk کے بغیر حتمی نہیں ہوگا۔
+## سالانہ گھنٹوں اور خاکوں کی تقسیم
 
-## باب وار تفصیلی تدریسی خاکے
+| یونٹ | ساعات | دائرہ | خاکہ |
+|---|---:|---|---|
+| 01 | 20 | نئے منتخب متون، صنف اور قرأت کا منہج | [مقامات اور متن خوانی](./CHAPTER-01-LITERARY-GENRES-AND-READING.md) |
+| 02 | 25 | مشکل لغت، صرفی تحلیل، نحو اور ترجمہ | [لغت، نحو اور تشریح](./CHAPTER-02-VOCABULARY-NAHW-AND-COMMENTARY.md) |
+| 03 | 25 | بلاغت، اسلوب، ترجمہ اور ادبی تبصرہ | [بلاغت اور ادبی تجزیہ](./CHAPTER-03-BALAGHAH-STYLE-AND-SELECTED-TEXTS.md) |
+| **کل** | **70** | | |
 
-یہ تین فائلیں اس سال کے مضمون کو تین تدریسی حصوں میں تقسیم کرتی ہیں۔ ہر خاکے میں تمہید، متن/مواد، تشریح، متوقع نتائج، مشق اور ماخذی احتیاط شامل ہے۔ یہ مکمل سبق نہیں ہیں۔
+## مشترک canonical مواد اور progression
 
-- [1. اصنافِ ادب اور قرأت کا منہج](./CHAPTER-01-LITERARY-GENRES-AND-READING.md)
-- [2. لغت، نحو اور تشریح](./CHAPTER-02-VOCABULARY-NAHW-AND-COMMENTARY.md)
-- [3. بلاغت، اسلوب اور منتخب متون](./CHAPTER-03-BALAGHAH-STYLE-AND-SELECTED-TEXTS.md)
+- [D-15 Year 6 — مقاماتِ حریری کا تعارف](../../YEAR-06/02-ARABIC-LITERATURE-MAQAMAT/README.md) — previous selection and non-duplication register۔
+- [C-8 Year 3 — مقاماتِ حریری کی بنیاد](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-03/03-ARABIC-LITERATURE-MAQAMAT-FOUNDATION/README.md) — reading and selection framework۔
+- [C-8 Year 4 — مقاماتِ حریری کا تسلسل](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-04/04-ARABIC-LITERATURE-MAQAMAT-CONTINUATION/README.md) — advanced vocabulary/nahw/balagha framework۔
 
-## مشترک canonical مواد اور عدمِ تکرار
-
-- [مشترک canonical مواد 1](../../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-03/03-ARABIC-LITERATURE-MAQAMAT-FOUNDATION/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
-- [مشترک canonical مواد 2](../../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-04/04-ARABIC-LITERATURE-MAQAMAT-CONTINUATION/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
-
-پچھلا D-15 مرحلہ: سال 6 — [اس مضمون کا پچھلا اشاریہ](../../YEAR-06/02-ARABIC-LITERATURE-MAQAMAT/README.md)۔
+یہ روابط teaching design کی رہنمائی ہیں؛ کسی مقامہ نمبر کو خودکار طور پر D-15 selection نہیں بنایا جائے گا۔
 
 ## تدریس، مراجعہ اور جانچ
 
-- ہر باب کے بعد formative سوالات، زبانی/تحریری مشق یا عملی سرگرمی؛ سالانہ امتحان کا طریقہ متعلقہ سال کے صفحے کے مطابق ہوگا۔
-- غیر مصدقہ نمبراتی تقسیم یا ایسا امتحانی تقاضا شامل نہیں کیا گیا جو سال کے موجودہ ریکارڈ میں موجود نہ ہو۔
-- اردو بنیادی زبان ہوگی؛ عربی اصل عبارت جہاں لازم ہو، اس کے فوراً بعد اردو ترجمہ دیا جائے گا۔
+عربی اصل عبارت کے فوراً بعد اردو ترجمہ/مفہوم؛ vocabulary، صرف، نحو، اسلوب اور طالب علم کی commentary الگ۔ ہر selected passage کا edition/source record بنایا جائے۔ oral reading، translation, parsing اور short literary commentary سے جانچ ہوگی۔
 
-## مکمل سبق لکھنے سے پہلے تصدیقات
+## مکمل learner lessons سے پہلے تصدیقات
 
-- کتاب کا ناشر، طباعت، سنِ اشاعت اور منظور شدہ edition register۔
-- منتخب ابواب/سورتوں/روایات کی قطعی فہرست اور پچھلے/اگلے سال سے عدمِ تکرار۔
-- قرآنی، حدیثی، فقہی اور تاریخی نسبتوں کی ماخذی جانچ۔
-- طالب علم کے لیے مکمل اردو سبق، الگ استاد answer key اور حوالہ جاتی فہرست۔
+- [ ] مقاماتِ حریری کی edition، ناشر، جلدیں، ضبط اور حقوق۔
+- [ ] D-15 Year 6 اور C-8 Years 3–4 کے exact maqamat lists کا overlap crosswalk۔
+- [ ] Year 9 کی approved new selection اور 70-hour pacing۔
+- [ ] difficult vocabulary، اعراب، شعر و نثر اور ادبی صنعتوں کی specialist review۔
 
----
-
-**حیثیت:** مضمون کا subject index اور تین تفصیلی تدریسی خاکے تیار؛ مکمل اسباق ابھی نہیں لکھے گئے۔
+**حیثیت:** subject index اور تین detailed teaching outlines تیار؛ exact selection، edition اور specialist sign-off باقی ہیں۔

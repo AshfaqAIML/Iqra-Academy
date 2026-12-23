@@ -4,46 +4,46 @@
 
 | تفصیل | دائرہ |
 |---|---|
-| پروگرام | D — پندرہ سالہ درسِ نظامی (مجوزہ اکیڈمی نصاب) |
+| پروگرام | D — پندرہ سالہ درسِ نظامی؛ Academy-designed |
 | سال / مرحلہ | 9 / مرحلۂ ثانوی |
-| اس مضمون کے ساعات | 60 گھنٹے |
+| مضمون کے ساعات | 60 گھنٹے |
 | سال کے مجموعی ساعات | 450 گھنٹے |
-| سالانہ مقصد | مناظرہ کی بنیاد: آداب و منہج۔ |
-| نصابی درجہ بندی | Academy-designed؛ کسی ادارے/بورڈ سے منسوب نہیں |
+| سالانہ مقصد | علمی اختلاف، دعویٰ، دلیل، اعتراض، جواب اور moderated dialogue کی عملی بنیاد۔ |
 
-## مقررہ کتب اور مواد
+## مقررہ متن اور حیثیت
 
-- آدابِ بحث و مناظرہ کے اصولی متون؛ کتاب/ایڈیشن کی منظوری درکار۔
+- Year 9 curriculum میں کوئی مخصوص textbook نامزد نہیں؛ یہ Academy-designed skill course ہے۔
+- [C-8 Year 6 — مناظرہ و آدابِ بحث](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-06/05-MUNAZARA-AND-ADAB-AL-BAHTH/README.md) کے پانچ practical units canonical teaching reference ہیں، نہ کہ D-15 کا prescribed textbook۔
 
-**حدودِ انتخاب:** سالانہ صفحے میں درج scope ہی اس سال کی حد ہے۔ جہاں منتخب ابواب، سورتیں، روایات یا مباحث مقرر ہیں وہاں exact chapter، جلد، آیت یا حدیث نمبر منظور شدہ edition crosswalk کے بغیر حتمی نہیں ہوگا۔
+## سالانہ گھنٹوں اور خاکوں کی تقسیم
 
-## باب وار تفصیلی تدریسی خاکے
+| یونٹ | ساعات | دائرہ | خاکہ |
+|---|---:|---|---|
+| 01 | 20 | آدابِ بحث، محلِ نزاع اور دعویٰ کی تحدید | [آدابِ بحث اور دعویٰ](./CHAPTER-01-ADAB-OF-DISCUSSION-AND-CLAIM.md) |
+| 02 | 20 | دلیل، ماخذ، اعتراض اور جواب | [دلیل، اعتراض اور جواب](./CHAPTER-02-EVIDENCE-OBJECTION-AND-RESPONSE.md) |
+| 03 | 20 | عملی مکالمہ، تحریری نقد اور سالانہ مشق | [عملی مکالمہ](./CHAPTER-03-DIALOGUE-AND-APPLIED-DEBATE.md) |
+| **کل** | **60** | | |
 
-یہ تین فائلیں اس سال کے مضمون کو تین تدریسی حصوں میں تقسیم کرتی ہیں۔ ہر خاکے میں تمہید، متن/مواد، تشریح، متوقع نتائج، مشق اور ماخذی احتیاط شامل ہے۔ یہ مکمل سبق نہیں ہیں۔
+## اخلاقی اور تدریسی معیار
 
-- [1. آدابِ بحث اور دعویٰ](./CHAPTER-01-ADAB-OF-DISCUSSION-AND-CLAIM.md)
-- [2. دلیل، اعتراض اور جواب](./CHAPTER-02-EVIDENCE-OBJECTION-AND-RESPONSE.md)
-- [3. مکالمہ اور عملی مناظرہ](./CHAPTER-03-DIALOGUE-AND-APPLIED-DEBATE.md)
+- مقصد تحقیقِ حق اور درست فہم ہے، محض مخالف پر غلبہ نہیں۔
+- شخصی حملے، تحقیر، غلط نسبت، گھڑا ہوا حوالہ، سیاق سے کٹی عبارت یا مذہبی گروہ کو نشانہ بنانے والی مشق ممنوع ہے۔
+- debate topics غیرشخصی اور academic ہوں؛ حساس فقہی/عقائدی مسائل specialist moderator کی منظوری اور نگرانی کے بغیر نہ دیے جائیں۔
+- طالب علم کو مخالف موقف کی درست ترجمانی، evidence checking، عدمِ علم کے اعتراف اور اپنی رائے کی اصلاح کی تربیت دی جائے۔
 
-## مشترک canonical مواد اور عدمِ تکرار
+## مشترک canonical مواد
 
-- [مشترک canonical مواد 1](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-06/05-MUNAZARA-AND-ADAB-AL-BAHTH/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
+- [C-8 Year 6 — مناظرہ و آدابِ بحث](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-06/05-MUNAZARA-AND-ADAB-AL-BAHTH/README.md) — discussion ethics، claim/evidence، objection/answer، source checking and practical dialogue۔
 
-یہ D-15 میں اس مضمون کا پہلا درج شدہ سال ہے۔
+## جانچ
 
-## تدریس، مراجعہ اور جانچ
+moderated paired dialogue، تحریری source-based brief، claim/evidence map، relevance اور civility rubric۔ غیرمنظور شدہ marks distribution ایجاد نہیں کیا گیا۔
 
-- ہر باب کے بعد formative سوالات، زبانی/تحریری مشق یا عملی سرگرمی؛ سالانہ امتحان کا طریقہ متعلقہ سال کے صفحے کے مطابق ہوگا۔
-- غیر مصدقہ نمبراتی تقسیم یا ایسا امتحانی تقاضا شامل نہیں کیا گیا جو سال کے موجودہ ریکارڈ میں موجود نہ ہو۔
-- اردو بنیادی زبان ہوگی؛ عربی اصل عبارت جہاں لازم ہو، اس کے فوراً بعد اردو ترجمہ دیا جائے گا۔
+## مکمل platform lesson سے پہلے تصدیقات
 
-## مکمل سبق لکھنے سے پہلے تصدیقات
+- [ ] qualified moderator/teacher کے معیار اور ذمہ داریاں۔
+- [ ] approved non-personal topic bank۔
+- [ ] claim/evidence/objection/response کی evaluation rubric۔
+- [ ] classroom safety، fair representation اور source verification procedures۔
 
-- کتاب کا ناشر، طباعت، سنِ اشاعت اور منظور شدہ edition register۔
-- منتخب ابواب/سورتوں/روایات کی قطعی فہرست اور پچھلے/اگلے سال سے عدمِ تکرار۔
-- قرآنی، حدیثی، فقہی اور تاریخی نسبتوں کی ماخذی جانچ۔
-- طالب علم کے لیے مکمل اردو سبق، الگ استاد answer key اور حوالہ جاتی فہرست۔
-
----
-
-**حیثیت:** مضمون کا subject index اور تین تفصیلی تدریسی خاکے تیار؛ مکمل اسباق ابھی نہیں لکھے گئے۔
+**حیثیت:** subject index اور تین detailed teaching outlines تیار؛ teacher approval، topic bank اور moderated assessment rubric باقی ہیں۔
