@@ -68,6 +68,16 @@
 
 **باب 02 کی حیثیت:** اردو learner lesson، الگ instructor guide/answer key اور source register شامل ہیں۔ منتخب آیات، منظور شدہ مصحف و ترجمہ، تفسیر، اشاعتی حقوق اور اہل ماہر کی نظرثانی درج/مکمل ہونے تک مواد تدریسی مسودہ ہے، ادارہ جاتی منظوری کا دعویٰ نہیں۔
 
+
+## باب 03 — مکمل سبق اور تدریسی معاون مواد
+
+- [باب 03 — مکمل طالب علم سبق: تلاوتی پورٹ فولیو، مجموعی مراجعہ اور مستند حوالہ](./CHAPTER-03-RECITATION-PORTFOLIO-REVISION-AND-RESPONSIBLE-REFERENCE-LESSONS.md)
+- [باب 03 — استاد کی رہنما کتاب اور جوابی کلید](./CHAPTER-03-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [باب 03 — ماخذی رجسٹر اور پورٹ فولیو تصدیقی ریکارڈ](./CHAPTER-03-SOURCE-REGISTER.md)
+- [باب 03 — اصل تدریسی خاکہ](./CHAPTER-03-RECITATION-PORTFOLIO-REVISION-AND-RESPONSIBLE-REFERENCE.md)
+
+**باب 03 کی حیثیت:** اردو learner lesson، الگ instructor guide/answer key اور source register شامل ہیں۔ منظور شدہ مصحف، منتخب تلاوتی متن، ترجمہ، تجوید رہنمائی، حقوق، رازداری کی پالیسی اور اہل ماہر کی نظرثانی مکمل ہونے تک یہ مواد تدریسی مسودہ ہے، ادارہ جاتی منظوری کا دعویٰ نہیں۔
+
 ---
 
 **حیثیت:** Primary IV کا مضمون انڈیکس اور تین موضوعاتی outlines تیار؛ مکمل اردو learner lessons، الگ instructor answer key، exact editions، source register اور specialist sign-off آئندہ الگ مراحل ہیں۔
