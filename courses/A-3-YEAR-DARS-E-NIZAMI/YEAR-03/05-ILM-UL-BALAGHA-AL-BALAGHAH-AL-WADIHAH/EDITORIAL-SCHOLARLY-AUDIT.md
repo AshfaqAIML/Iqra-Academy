@@ -252,3 +252,18 @@ Key findings and corrections:
 - النداء: rules 52–56 (digital pp. 210–212) support the eight particles, near/far convention and three highlighted contextual purposes (الزجر، التحسر، الإغراء). Other headings are marked supplementary.
 
 The detailed review is a desk-based comparison with the available digital copy. Full print-edition collation, Quranic-context review, Arabic proofreading and specialist approval remain pending.
+
+
+## Chapter 07 — detailed source review (23 December 2026)
+
+A dedicated review is recorded in [CHAPTER-07-SOURCE-REVIEW.md](./CHAPTER-07-SOURCE-REVIEW.md). The Urdu-first manuscript was compared with the available digital contents and text of *البلاغة الواضحة*: القصر begins at digital page 216, الفصل والوصل at 227, and الإيجاز والإطناب والمساواة at 239.
+
+Key findings:
+- The chapter's scope and principal topic sequence align with the prescribed علم المعاني topics.
+- The manuscript appropriately cautions that قصر cannot be classified solely from a surface particle or word order; context and the audience's prior belief matter.
+- The فصل/وصل section covers the familiar five-part teaching framework, but its short explanation of شبه كمال الانقطاع needs validation against a full authoritative example and should not be treated as a final definition yet.
+- The definitions of إيجاز، إطناب and مساواة are broadly aligned with the textbook's structure; حذف must retain a contextual clue and completeness of meaning.
+- Terms such as التتميم، الإيغال، التوشيع and جمع/تفصيل should remain supplementary unless direct comparison with the full prescribed chapter confirms their core status.
+- Qur'anic and poetic examples need individual source/context and Arabic proofreading; no blanket certification is implied.
+
+This is a digital desk review. No printed-edition collation or specialist approval is claimed. The dedicated review link has been added to the subject README and source register.
