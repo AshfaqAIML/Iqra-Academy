@@ -55,7 +55,7 @@
 | [`C-8-YEAR-DARS-E-NIZAMI/YEAR-01`](../../../C-8-YEAR-DARS-E-NIZAMI/YEAR-01/README.md) | ۱، ۲ | پہلے سال باب اول و دوم: تعارف، صیغے اور بنیادی گردان (پہلے ۶ نصابی اسباق)۔ |
 | [`C-8-YEAR-DARS-E-NIZAMI/YEAR-02`](../../../C-8-YEAR-DARS-E-NIZAMI/YEAR-02/README.md) | ۳، ۴، ۵ | دوسرے سال باب سوم تا پنجم: قاعدے، مشتقات اور منشعب — کتاب کی تکمیل (سبقات ۷ تا ۲۱)۔ |
 | [`C-8-YEAR-DARS-E-NIZAMI/YEAR-03`](../../../C-8-YEAR-DARS-E-NIZAMI/YEAR-03/README.md) | ۱، ۲، ۳، ۴، ۵ | تیسرے سال تطبیقی مراجعہ: صرفی تحلیل اور اشتقاق کی مشقیں۔ |
-| [`D-15-YEAR-DARS-E-NIZAMI/YEAR-03`](../../../D-15-YEAR-DARS-E-NIZAMI/YEAR-03/README.md) | ۱، ۲ | تیسرے تعلیمی سال ابتدائی ابواب: باب اول و دوم (پہلے ۶ اسباق) — بھاری کورس کا پہلا حصہ۔ |
+| [`D-15-YEAR-DARS-E-NIZAMI/YEAR-03`](../../../D-15-YEAR-DARS-E-NIZAMI/YEAR-03/README.md) | ۱، ۲ | سالِ سوم: باب اوّل کے ۳ موجودہ اسباق + باب دوم کے ابتدائی صیغہ، ماضی، مضارع اور امر کے مباحث (۶ سالانہ تدریسی مقامات)؛ باب دوم کے lesson IDs اور مکمل متن کا crosswalk زیرِ تصدیق۔ |
 | [`D-15-YEAR-DARS-E-NIZAMI/YEAR-04`](../../../D-15-YEAR-DARS-E-NIZAMI/YEAR-04/README.md) | ۳، ۴، ۵ | چہارم سال باب سوم تا پنجم — کتاب مکمل (سبقات ۷ تا ۲۱)۔ |
 | [`D-15-YEAR-DARS-E-NIZAMI/YEAR-05`](../../../D-15-YEAR-DARS-E-NIZAMI/YEAR-05/README.md) | ۱، ۲، ۳، ۴، ۵ | پنجم سال مراجعہ: پورے کتاب کی دہرائی + تطبیقی مشقیں۔ |
 
