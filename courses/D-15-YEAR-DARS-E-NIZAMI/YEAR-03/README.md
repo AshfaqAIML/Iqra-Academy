@@ -60,7 +60,7 @@
 |---:|---|---:|---|
 | 1 | [Arabic Language — زبانِ عربی](./01-ARABIC-LANGUAGE-FOUNDATIONS/README.md) | 80 | عربی جملے اور روزمرہ الفاظ — میزان کی تیاری۔ |
 | 2 | [Quran Reading and Tajweed — تجوید و قرأت](./02-QURAN-TAJWEED-AND-QIRAAT/README.md) | 200 | قرأت مکمل روانی پر + تجوید کے ابتدائی احکام۔ |
-| 3 | [Prophetic Biography — سیرتِ طیبہ](./03-SEERAH/README.md) | 60 | سیرت کے اہم پہلوؤں کا تعارف۔ |
+| 3 | [Prophetic Biography — سیرتِ طیبہ](./03-SEERAH/README.md) | 60 | ماخذی منہج، نبوی تعلیم و تربیت اور شمائل و روزمرہ زندگی۔ |
 | 4 | [Ilm-us-Sarf — علمِ صرف](./04-ILM-US-SARF-MIZAN-AS-SARF/README.md) | 60 | میزان الصرف کا آغاز: پہلے صرفی جداول۔ |
 
 ہر مضمون کے صفحے میں مقررہ کتب، تین تفصیلی تدریسی خاکے، مشترک canonical مواد کے روابط اور باقی ماخذی تصدیقات موجود ہیں۔ یہ خاکے مکمل درسی اسباق نہیں ہیں۔
