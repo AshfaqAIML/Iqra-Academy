@@ -55,4 +55,4 @@
 
 ---
 
-**حیثیت:** ۹۰ active subject indexes اور ۲۸۷ متغیر تعلیمی وحدتوں/خاکوں کی structural coverage موجود؛ Years 1–4 کے Nursery/Primary I/Primary II/Primary III proposals مرتب؛ Year 6 کی Primary reallocation، Years 7–15 کا detailed stage/book crosswalk، مکمل اسباق، answer keys، edition crosswalks اور specialist approvals الگ gates ہیں۔
+**حیثیت:** ۹۰ active subject indexes اور ۲۸۷ متغیر تعلیمی وحدتوں/خاکوں کی structural coverage موجود؛ Years 1–5 کے Nursery/Primary I/Primary II/Primary III/Primary IV proposals مرتب؛ Year 6 کی Primary reallocation، Years 7–15 کا detailed stage/book crosswalk، مکمل اسباق، answer keys، edition crosswalks اور specialist approvals الگ gates ہیں۔

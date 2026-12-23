@@ -39,7 +39,7 @@
 ## مشترک canonical مواد اور تقابلی روابط
 
 - [C-8 سالِ دوم — انشائے عربی کے skill-based خاکے](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-02/04-ARABIC-COMPOSITION/README.md) — comparative skill reference
-- [D-15 سالِ سوم — زبانِ عربی](../../YEAR-03/01-ARABIC-LANGUAGE-FOUNDATIONS/README.md) — language foundation
+- [D-15 سالِ سوم — زبانِ عربی](../../YEAR-03/ARCHIVE-LEGACY-01-ARABIC-LANGUAGE-FOUNDATIONS/README.md) — language foundation
 
 ## تدریس، مراجعہ اور جانچ
 

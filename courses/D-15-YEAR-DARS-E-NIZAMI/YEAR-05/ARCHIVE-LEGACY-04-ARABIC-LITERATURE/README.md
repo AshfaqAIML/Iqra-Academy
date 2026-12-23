@@ -38,7 +38,7 @@
 
 ## مشترک canonical مواد اور تقابلی روابط
 
-- [D-15 سالِ چہارم — ادبِ عربی کی بنیاد](../../YEAR-04/04-ARABIC-LITERATURE/README.md) — previous year foundation
+- [D-15 سالِ چہارم — ادبِ عربی کی بنیاد](../../YEAR-04/ARCHIVE-LEGACY-04-ARABIC-LITERATURE/README.md) — previous year foundation
 - [D-15 سالِ ششم — مقاماتِ حریری](../../YEAR-06/02-ARABIC-LITERATURE-MAQAMAT/README.md) — next prescribed classical text
 - [C-8 — مقاماتِ حریری کے ابتدائی منتخب متون](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-03/03-ARABIC-LITERATURE-MAQAMAT-FOUNDATION/README.md) — comparison only; not D-15 Year 5 required text
 

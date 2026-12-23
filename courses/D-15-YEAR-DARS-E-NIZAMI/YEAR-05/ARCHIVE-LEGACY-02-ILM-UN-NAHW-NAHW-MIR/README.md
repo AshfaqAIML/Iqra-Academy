@@ -39,7 +39,7 @@
 ## مشترک canonical مواد اور تقابلی روابط
 
 - [نحوِ میر — canonical نصابی صفحہ](../../../../courses/A-3-YEAR-DARS-E-NIZAMI/YEAR-01/NAHW-MIR/README.md) — canonical book
-- [D-15 سالِ چہارم — نحوِ میر کے پہلے ابواب](../../YEAR-04/02-ILM-UN-NAHW-NAHW-MIR/README.md) — previous year: Chapters 1–4
+- [D-15 سالِ چہارم — نحوِ میر کے پہلے ابواب](../../YEAR-04/ARCHIVE-LEGACY-02-ILM-UN-NAHW-NAHW-MIR/README.md) — previous year: Chapters 1–4
 - [الکافیہ — اگلا نحوی مرحلہ](../../../../courses/A-3-YEAR-DARS-E-NIZAMI/YEAR-02/AL-KAFIYA/README.md) — next-stage reference only
 
 ## تدریس، مراجعہ اور جانچ

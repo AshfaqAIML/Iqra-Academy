@@ -39,7 +39,7 @@
 ## مشترک canonical مواد اور تقابلی روابط
 
 - [میزان الصرف — canonical نصابی صفحہ](../../../../courses/A-3-YEAR-DARS-E-NIZAMI/YEAR-01/MIZAN-AS-SARF/README.md) — canonical book
-- [D-15 سالِ چہارم — علمِ صرف](../../YEAR-04/01-ILM-US-SARF-MIZAN-AS-SARF/README.md) — previous year coverage
+- [D-15 سالِ چہارم — علمِ صرف](../../YEAR-04/ARCHIVE-LEGACY-01-ILM-US-SARF-MIZAN-AS-SARF/README.md) — previous year coverage
 
 ## تدریس، مراجعہ اور جانچ
 
