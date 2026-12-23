@@ -12,6 +12,20 @@
 
 ---
 
+## موجودہ outline مرحلے کی پیش رفت
+
+<small>موجودہ مرحلہ: **Subjects + chapter titles + outlines** · Full lesson writing ابھی شروع نہیں ہوئی۔</small>
+
+| سال | مضامین کے indexes | نئے B-5 outline files | موجودہ navigation |
+|---|---:|---:|---|
+| [سالِ ۱](./YEAR-01/README.md) | 5 | 12 | عربی، صرف اور نحو A-3 سے reuse؛ فارسی و تجوید کے 6+6 مجوزہ outlines |
+| [سالِ ۲](./YEAR-02/README.md) | 5 | 20 | مراجعۂ صرف، ادب، فقہ اور عقائد کے outlines؛ الکافیہ canonical source سے map |
+| [سالِ ۳](./YEAR-03/README.md) | 6 | 28 | مراقی، اساغوجی، سیرت، تاریخ اور انشاء؛ قدوری و کافیہ reuse |
+| [سالِ ۴](./YEAR-04/README.md) | 5 | 25 | شرح الوقایہ، المنار، مختصر المعانی، جلالین coverage اور تصوف extension |
+| [سالِ ۵](./YEAR-05/README.md) | 6 | 35 | مشکوٰۃ، اصولِ حدیث، نور العرفان، الفوز الكبير، السراجیہ اور مناظرہ |
+| **کل** | **27** | **120** | canonical A-3 materials کے links الگ؛ duplicate lesson copies نہیں |
+
+
 ## مواد کا تقابلی جائزہ اور chapter-outline workflow
 
 - [تین سالہ پروگرام سے مشترک مواد، reuse decisions اور باقی coverage](./CONTENT-REUSE-AND-OUTLINE-PLAN.md)
@@ -27,10 +41,10 @@
 
 | سال | ساعات | مضامین | دستیاب باب فائلیں |
 |---|---|---|---|
-| [سالِ ۱](./YEAR-01/README.md) | ۵۲۰ | ۵ | بنیادی تعلیمِ عربی — اکیڈمی نصابی کتاب · میزان الصرف · نحوِ میر |
-| [سالِ ۲](./YEAR-02/README.md) | ۵۲۰ | ۵ | میزان الصرف · نحوِ میر |
-| [سالِ ۳](./YEAR-03/README.md) | ۵۴۰ | ۶ | الكافیہ فی النحو |
-| [سالِ ۴](./YEAR-04/README.md) | ۵۲۰ | ۵ | — |
-| [سالِ ۵](./YEAR-05/README.md) | ۵۴۰ | ۶ | — |
+| [سالِ ۱](./YEAR-01/README.md) | ۵۲۰ | ۵ | 5 subject indexes؛ فارسی و تجوید کے 12 نئے outlines؛ باقی A-3 canonical sources سے |
+| [سالِ ۲](./YEAR-02/README.md) | ۵۲۰ | ۵ | 5 subject indexes · 20 outlines |
+| [سالِ ۳](./YEAR-03/README.md) | ۵۴۰ | ۶ | 6 subject indexes · 28 outlines |
+| [سالِ ۴](./YEAR-04/README.md) | ۵۲۰ | ۵ | 5 subject indexes · 25 outlines |
+| [سالِ ۵](./YEAR-05/README.md) | ۵۴۰ | ۶ | 6 subject indexes · 35 outlines |
 
 اس راہِ تعلیم کے شامل کردہ بنیادی کتب (بنیادی تعلیمِ عربی، میزان الصرف، نحوِ میر، الکافیہ) کی اصل باب فائلیں مشترکہ واحدیں ہیں — انہیں [تین سالہ راہِ تعلیم](../A-3-YEAR-DARS-E-NIZAMI/README.md) کے سال اول و دوم کے فولڈرز میں ایک ہی جگہ رکھا گیا ہے تاکہ مواد کی ایک ہی مصدقہ نقل رہے۔ اوپر ہر سال کے صفحے سے ان فائلوں کے براہِ راست روابط موجود ہیں۔
