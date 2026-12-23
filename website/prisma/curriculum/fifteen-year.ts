@@ -200,14 +200,14 @@ export const fifteenYear: ProgrammeSpec = {
     // ---------- عالمیت / Alimiyat (y12–13); y10–11 remain Secondary ----------
     {
       objectivesUr:
-        "ثانوی/Secondary کا چوتھا سال (سال ۱۰): حدیث کا پہلا سال (اربعین + ریاض الصالحین)، اصولِ حدیث کی بنیاد اور تفسیر جلالین کا آغاز۔",
+        "ثانوی/Secondary کا چوتھا سال (سال ۱۰): Secondary IV؛ حدیث و اصولِ حدیث کا D-15 میں پہلا سال، اربعین نوویہ و ریاض الصالحین کے منتخب مباحث، جلالین/خزائن العرفان کے منتخب مقامات، اور الفوز الکبیر کے ابتدائی اصولِ تفسیر مباحث۔ Secondary V Year 11 کے بعد عالمیت Year 12 سے شروع ہوگی۔",
       revisionUnitsUr: REVISION_UNITS("احادیثِ نصابیہ + اصطلاحاتِ حدیث کا مراجعہ"),
-      examinationsUr: EXAM_INTERNAL("احادیث کی زبانی قرأت و ترجمہ") + " " + EXAM_ANNUAL("حدیث، اصولِ حدیث، تفسیر و اصولِ تفسیر کے چار کاغذات"),
-      completionCriteriaUr: COMPLETION("تمام مضامین میں کم از کم ۵۵٪۔"),
+      examinationsUr: "Academy-proposed assessment: دو داخلی reviews (حدیث کی قرأت و ترجمہ سمیت) اور سالانہ چار papers — حدیث، اصولِ حدیث، تفسیر، اصولِ تفسیر؛ یہ Ashrafia کا published Year 10 exam schedule نہیں۔",
+      completionCriteriaUr: COMPLETION("تمام چار papers میں ۵۵٪ Academy-proposed provisional Year 10 threshold؛ کسی ادارے کا سرکاری pass mark نہیں۔"),
       totalLearningHours: 410,
       subjects: [
-        { slug: "hadith", objectivesUr: "اربعین نوویہ مکمل + ریاض الصالحین کے منتخب ابواب۔", hours: 130, assessmentUr: "ترجمہ، تشریح و حوالہ۔", prereqs: ["hanafi-fiqh"], books: [{ slug: "arbaeen-nawawiyyah", scopeUr: "مکمل متن" }, { slug: "riyad-us-saliheen", scopeUr: "منتخب ابواب" }] },
-        { slug: "usul-ul-hadith", objectivesUr: "اصولِ حدیث کی بنیاد: اصطلاحات و اسناد۔", hours: 90, assessmentUr: "اصطلاحات کی جانچ۔", prereqs: ["hadith"], books: [] },
+        { slug: "hadith", objectivesUr: "D-15 کا پہلا حدیثی سال: اربعین نوویہ کے 42 احادیث پر higher-level reading اور ریاض الصالحین کے منظور شدہ منتخب ابواب؛ A-3 materials کو reference سمجھیں، D-15 سابقہ تکمیل نہیں۔", hours: 130, assessmentUr: "ترجمہ، تشریح، مصدر شناسی، اختلافِ الفاظ اور فقہ الحدیث۔", prereqs: [], books: [{ slug: "arbaeen-nawawiyyah", scopeUr: "مکمل متن" }, { slug: "riyad-us-saliheen", scopeUr: "منتخب ابواب" }] },
+        { slug: "usul-ul-hadith", objectivesUr: "حدیث کے ساتھ متوازی بنیاد: اصطلاحات، سند/متن کی شناخت اور ابتدائی تخریج؛ یہ اسی سال کے Hadith course کا concurrent companion ہے، سابقہ Hadith prerequisite نہیں۔", hours: 90, assessmentUr: "اصطلاحات، sanad mapping اور source-tracing کی جانچ؛ independent grading نہیں۔", prereqs: [], books: [] },
         { slug: "tafsir", objectivesUr: "تفسیر جلالین کا آغاز + خزائن العرفان کے منتخب ابواب۔", hours: 110, assessmentUr: "تفسیری وضاحت۔", prereqs: ["tafsir"], books: [{ slug: "tafsir-al-jalalayn", scopeUr: "ابتدائی منتخب سورتیں" }, { slug: "khazain-ul-irfan", scopeUr: "منتخب ابواب" }] },
         { slug: "usul-ul-tafsir", objectivesUr: "الفوز الکبیر کا آغاز — اصولِ تفسیر کی تربیت۔", hours: 80, assessmentUr: "اصولی سوالات۔", prereqs: ["tafsir"], books: [{ slug: "al-fawz-al-kabir", scopeUr: "ابتدائی مباحث" }] },
       ],
