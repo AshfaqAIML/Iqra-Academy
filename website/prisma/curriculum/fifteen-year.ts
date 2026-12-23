@@ -20,13 +20,13 @@ export const fifteenYear: ProgrammeSpec = {
   entryRequirementsUr:
     "داخلہ اطفال/Nursery سال سے ہوگا؛ مخصوص عمر، سابقہ ابتدائی مہارت، placement اور داخلے کے ضوابط ادارہ جاتی منظوری کے منتظر ہیں۔ بعد کے سالوں میں داخلے کے لیے متعلقہ مرحلے کی سطح کا جائزہ درکار ہوگا۔",
   depthOfStudyUr:
-    "ساختی مدت جامعہ اشرفیہ کے شائع شدہ خاکے کے مطابق رکھی گئی ہے: اطفال ایک سال، ابتدائی پانچ سال، ثانوی پانچ سال، عالمیت دو سال اور فضیلت دو سال۔ Year 1 Nursery proposal، Year 2 Primary I introduction اور Year 3 Primary II progression اکیڈمی کی مرتب کردہ ہیں۔ Years 2–3 کے بارہ Primary domains سرکاری summary میں درج subject list سے aligned ہیں، مگر yearwise ترتیب، ساعات، assessment اور کتابیں اکیڈمی کی provisional تجاویز ہیں؛ Years 4–15 کا yearwise mapping مرحلہ وار audit کے منتظر ہے۔",
+    "ساختی مدت جامعہ اشرفیہ کے شائع شدہ خاکے کے مطابق رکھی گئی ہے: اطفال ایک سال، ابتدائی پانچ سال، ثانوی پانچ سال، عالمیت دو سال اور فضیلت دو سال۔ Years 1–4 میں Nursery اور Primary I/II/III کی ترتیب اکیڈمی کی مرتب کردہ ہے۔ Years 2–4 کے بارہ Primary domains سرکاری summary میں درج subject list سے aligned ہیں، مگر ہر سال کی تقسیم، ساعات، assessment اور کتابیں اکیڈمی کی provisional تجاویز ہیں؛ Years 5–15 کا yearwise mapping مرحلہ وار audit کے منتظر ہے۔",
   completionRequirementsUr:
     "Year 1 میں تکمیل بچے کی انفرادی پیش رفت، استاد کے مشاہدے، زبانی شرکت اور portfolio سے دیکھی جائے گی؛ Nursery کے لیے percentage یا تحریری امتحان مقرر نہیں۔ Years 2–15 کے موجودہ امتحانی معیار اور کامیابی کی شرائط اکیڈمی کے provisional rules ہیں اور مرحلہ وار academic review کے بعد منظور ہوں گی۔",
   coveredScopeUr:
     "ساختی crosswalk: اطفال/Nursery (سال ۱)، ابتدائی/Primary (سال ۲–۶)، ثانوی/Secondary (سال ۷–۱۱)، عالمیت (سال ۱۲–۱۳)، فضیلت (سال ۱۴–۱۵)۔ یہ تقسیم صرف سرکاری صفحے پر شائع شدہ مرحلہ جاتی مدت سے اخذ کی گئی ہے؛ D-15 کے Years 2–15 کے مضامین، کتابوں، editions، ساعات، امتحانات اور prerequisites کی exact yearwise allocation ابھی اکیڈمی کا مجوزہ نقشہ ہے، Ashrafia کی ثابت شدہ تقسیم نہیں۔",
   notCoveredUr:
-    "سرکاری summary میں Nursery کے لیے الگ subjects، books، hours، age-band یا exam rubric شائع نہیں؛ اسی لیے Year 1 Academy-designed ہے۔ Years 2 اور 3 میں بارہ Primary subject domains کو تعارفی اور ترقی یافتہ سطح پر Academy mapping کے طور پر شامل کیا گیا ہے؛ یہ سرکاری yearwise assignment نہیں۔ Years 4–6 کے سابقہ Arabic/Farsi/Sarf/Nahw/Fiqh allocations legacy drafts ہیں اور Primary domains کے مطابق reallocation باقی ہے۔ Hours، books اور assessment کی institutional yearwise verification نہیں ہوئی۔ موجودہ D-15 کو کسی ادارے کے ساتھ مساوی یا منظور شدہ نصاب نہیں کہا جاتا۔ تخصص فی الفقہ/الافتاء یا بعد از فضیلت postgraduate study اس پندرہ سالہ ڈھانچے سے الگ ہے.",
+    "سرکاری summary میں Nursery کے لیے الگ subjects، books، hours، age-band یا exam rubric شائع نہیں؛ اس لیے Year 1 Academy-designed ہے۔ Years 2–4 میں بارہ Primary domains کو تعارفی، ترقی یافتہ اور اطلاقی سطحوں پر Academy mapping کے طور پر رکھا گیا ہے؛ یہ سرکاری yearwise assignment نہیں۔ Years 5–6 کے سابقہ Arabic/Farsi/Sarf/Nahw/Fiqh allocations legacy drafts ہیں اور Primary domains کے مطابق reallocation باقی ہے۔ Hours، books اور assessment کی institutional yearwise verification نہیں ہوئی۔ موجودہ D-15 کو کسی ادارے کے ساتھ مساوی یا منظور شدہ نصاب نہیں کہا جاتا۔ تخصص فی الفقہ/الافتاء یا بعد از فضیلت postgraduate study اس پندرہ سالہ ڈھانچے سے الگ ہے.",
   years: [
     // ---------- اطفال / Nursery (y1) ----------
     {
@@ -85,6 +85,28 @@ export const fifteenYear: ProgrammeSpec = {
         { slug: "urdu-grammar", objectivesUr: "اسم، ضمیر، فعل، واحد/جمع، مذکر/مونث، جملہ سازی، رموزِ اوقاف اور بنیادی تدوین۔", hours: 25, assessmentUr: "لفظی درجہ بندی، جملہ سازی، proofreading اور تحریری نمونہ۔", prereqs: ["urdu-grammar"], books: [] },
         { slug: "basic-english", objectivesUr: "روزمرہ vocabulary، oral interaction، سادہ پیراگراف کی قرأت اور رہنمائی میں جملہ/پیراگراف نویسی۔", hours: 25, assessmentUr: "زبانی vocabulary، read-aloud، comprehension اور مختصر writing task۔", prereqs: ["basic-english"], books: [] },
         { slug: "general-knowledge", objectivesUr: "وقت و تقویم، سماجی ادارے، ہندوستانی جغرافیائی/ثقافتی تنوع، ٹیکنالوجی اور معلوماتی حفاظت۔", hours: 20, assessmentUr: "تقویم/نقشہ سے معلومات، ادارے اور خدمت کی matching، source-awareness سوالات۔", prereqs: ["general-knowledge"], books: [] },
+      ],
+    },
+    {
+      objectivesUr:
+        "ابتدائی/Primary کا تیسرا سال (سال ۴): Year 2 کے تعارفی اور Year 3 کے روانی/اطلاقی مرحلے کے بعد بارہ Primary domains میں خودمختار فہم، منظم اظہار، سائنسی مشاہدہ، نقشہ خوانی اور multi-step مسئلہ حل کو مضبوط کرنا۔ یہ Academy-designed Primary III progression ہے، official Ashrafia Year 4 timetable نہیں۔",
+      revisionUnitsUr: REVISION_UNITS("قرآن، زبانوں، حساب، سائنس، نقشہ خوانی، source-checking اور معاشرتی ذمہ داری کا cumulative review"),
+      examinationsUr: "اکیڈمی کا مجوزہ assessment: بارہ مضامین میں formative assessment، زبانی/تحریری نمونے، محفوظ عملی سرگرمیاں، term review اور سالانہ portfolio review؛ official summary کسی مقررہ paper count یا pass percentage کی تصدیق نہیں کرتی۔",
+      completionCriteriaUr: "سال کی تکمیل: ہر مضمون میں grade-appropriate مہارت کے شواہد، learner portfolio، استاد کی تحریری رائے اور support plan؛ 400 ساعات provisional Academy estimate ہیں۔",
+      totalLearningHours: 400,
+      subjects: [
+        { slug: "quran-tajweed", objectivesUr: "مسلسل قرأت، تجوید/وقف کا نئے مقامات میں اطلاق اور مستند ترجمے سے منتخب موضوعاتی فہم۔", hours: 60, assessmentUr: "عملی تلاوت، استاد کی اصلاح کے بعد ادائیگی اور منتخب مفہوم کی وضاحت۔", prereqs: ["quran-tajweed"], books: [] },
+        { slug: "diniyat", objectivesUr: "بنیادی عقائد، عبادت کے معمولات، اسلامی تقویم اور روزمرہ دینی ذمہ داری کا مربوط تعارف۔", hours: 30, assessmentUr: "تصور/مثال، ماخذ کی شناخت اور supervised practice۔", prereqs: ["diniyat"], books: [] },
+        { slug: "tasawwuf-ethics", objectivesUr: "گفتگو کے آداب، اختلاف، صبر، خود ضبط، حقوق اور غلطی کی تلافی۔", hours: 20, assessmentUr: "فرضی case، role-play اور قابلِ مشاہدہ احترام/حفاظت کا جائزہ۔", prereqs: ["tasawwuf-ethics"], books: [] },
+        { slug: "social-studies", objectivesUr: "مقامی ادارے، عوامی خدمات، مشترک وسائل، کمیونٹی تنوع اور تعاون۔", hours: 20, assessmentUr: "ادارے/خدمت کی شناخت، چارٹ/نقشہ اور گروہی مسئلے کا حل۔", prereqs: ["social-studies"], books: [] },
+        { slug: "urdu-language", objectivesUr: "طویل متن کی فہم، استنباط، زبانی پیشکش، نوٹ سازی، خلاصہ اور رپورٹ/خط نویسی۔", hours: 35, assessmentUr: "قرأت، comprehension، نوٹس، زبانی پیشکش اور تحریری rubric۔", prereqs: ["urdu-language"], books: [] },
+        { slug: "hindi-language", objectivesUr: "دیوناگری عبارت خوانی، مختصر فہم، افعال/صفات اور مربوط مکالمہ/پیراگراف۔", hours: 20, assessmentUr: "reading sample، comprehension سوالات اور تحریری/زبانی نمونہ۔", prereqs: ["hindi-language"], books: [] },
+        { slug: "science", objectivesUr: "ماحولیاتی نظام، مواد/آمیزے، تبدیلیاں، روشنی، آواز اور محفوظ تحقیق۔", hours: 35, assessmentUr: "مشاہداتی sheet، محفوظ سرگرمی، evidence-based result اور زبانی وضاحت۔", prereqs: ["science"], books: [] },
+        { slug: "mathematics", objectivesUr: "بڑے اعداد کے عملیات، کثیر مرحلہ مسائل، کسور/اعشاریات، پیمائش، محیط/رقبہ اور data۔", hours: 55, assessmentUr: "تحریری/عملی مسائل، مراحل، units اور جواب کی جانچ۔", prereqs: ["mathematics"], books: [] },
+        { slug: "geography", objectivesUr: "نقشے کا پیمانہ و grid، ہندوستان کے طبعی خطے، آبی نظام، موسم اور وسائل۔", hours: 25, assessmentUr: "نقشہ/چارٹ سے معلومات اخذ کرنے اور ماخذ کی شناخت کا task۔", prereqs: ["geography"], books: [] },
+        { slug: "urdu-grammar", objectivesUr: "جملے کی ساخت، لفظی کردار، فعل کے زمانے، مطابقت، نفی، رموز اور proofreading۔", hours: 25, assessmentUr: "لفظی/جملاتی شناخت، editing task اور نظرثانی شدہ تحریر۔", prereqs: ["urdu-grammar"], books: [] },
+        { slug: "basic-english", objectivesUr: "کہانی/معلوماتی متن کی فہم، بنیادی زمانے، prepositions، connectors اور paragraph/letter writing۔", hours: 35, assessmentUr: "reading comprehension، vocabulary، oral response اور writing rubric۔", prereqs: ["basic-english"], books: [] },
+        { slug: "general-knowledge", objectivesUr: "ہندوستان/دنیا کا تعارف، timelines، ایجادات، ادارے، ماخذ کی جانچ اور digital safety۔", hours: 40, assessmentUr: "timeline/source card، معلوماتی تقابل اور source-check سوالات۔", prereqs: ["general-knowledge"], books: [] },
       ],
     },
     {
