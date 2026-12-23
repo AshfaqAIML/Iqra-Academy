@@ -1,6 +1,6 @@
 # سال 06 — Arabic Literature — ادبِ عربی
 
-> [سال کے مضامین ←](../README.md) · [پندرہ سالہ پروگرام](../../README.md)
+> [سال کے مضامین ←](../../README.md) · [پندرہ سالہ پروگرام](../../../README.md)
 
 | تفصیل | دائرہ |
 |---|---|
@@ -27,10 +27,10 @@
 
 ## مشترک canonical مواد اور عدمِ تکرار
 
-- [مشترک canonical مواد 1](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-03/03-ARABIC-LITERATURE-MAQAMAT-FOUNDATION/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
-- [مشترک canonical مواد 2](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-04/04-ARABIC-LITERATURE-MAQAMAT-CONTINUATION/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
+- [مشترک canonical مواد 1](../../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-03/03-ARABIC-LITERATURE-MAQAMAT-FOUNDATION/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
+- [مشترک canonical مواد 2](../../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-04/04-ARABIC-LITERATURE-MAQAMAT-CONTINUATION/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
 
-پچھلا D-15 مرحلہ: سال 5 — [اس مضمون کا پچھلا اشاریہ](../YEAR-05/04-ARABIC-LITERATURE/README.md)۔
+پچھلا D-15 مرحلہ: سال 5 — [اس مضمون کا پچھلا اشاریہ](../../YEAR-05/04-ARABIC-LITERATURE/README.md)۔
 
 ## تدریس، مراجعہ اور جانچ
 

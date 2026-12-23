@@ -1,6 +1,6 @@
 # سال 06 — Hanafi Fiqh — فقہِ حنفی
 
-> [سال کے مضامین ←](../README.md) · [پندرہ سالہ پروگرام](../../README.md)
+> [سال کے مضامین ←](../../README.md) · [پندرہ سالہ پروگرام](../../../README.md)
 
 | تفصیل | دائرہ |
 |---|---|
@@ -27,11 +27,11 @@
 
 ## مشترک canonical مواد اور عدمِ تکرار
 
-- [مشترک canonical مواد 1](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-04/02-HANAFI-FIQH-QANOON-SHARIAT-NOOR-UL-IDAH/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
-- [مشترک canonical مواد 2](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-05/01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
-- [مشترک canonical مواد 3](../../../../courses/A-3-YEAR-DARS-E-NIZAMI/YEAR-03/01-HANAFI-FIQH-MUKHTASAR-AL-QUDURI/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
+- [مشترک canonical مواد 1](../../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-04/02-HANAFI-FIQH-QANOON-SHARIAT-NOOR-UL-IDAH/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
+- [مشترک canonical مواد 2](../../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-05/01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
+- [مشترک canonical مواد 3](../../../../../courses/A-3-YEAR-DARS-E-NIZAMI/YEAR-03/01-HANAFI-FIQH-MUKHTASAR-AL-QUDURI/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
 
-پچھلا D-15 مرحلہ: سال 5 — [اس مضمون کا پچھلا اشاریہ](../YEAR-05/05-HANAFI-FIQH-QANOON-E-SHARIAT/README.md)۔
+پچھلا D-15 مرحلہ: سال 5 — [اس مضمون کا پچھلا اشاریہ](../../YEAR-05/05-HANAFI-FIQH-QANOON-E-SHARIAT/README.md)۔
 
 ## تدریس، مراجعہ اور جانچ
 
