@@ -16,7 +16,7 @@
 | 1 | آدابِ بحث، محلِ نزاع اور دعویٰ کی تحدید | 25* | [باب 01](./CHAPTER-01-ADAB-OF-DISCUSSION-AND-CLAIM.md) |
 | 2 | دلیل کی جانچ، اعتراض کی اقسام اور جواب | 30* | [باب 02](./CHAPTER-02-EVIDENCE-OBJECTION-AND-RESPONSE.md) |
 | 3 | علمی مکالمہ، منظم مناظرہ اور عملی جانچ | 25* | [باب 03](./CHAPTER-03-DIALOGUE-AND-APPLIED-DEBATE.md) |
-| **کل** | | **80* | |
+| **کل** | | 80* | |
 
 ## progression اور canonical reference
 - [D-15 Year 9 — مناظرہ کی بنیاد](../../YEAR-09/05-MUNAZARA-AND-ADAB-AL-BAHTH/README.md): 60-hour foundation؛ Year 12 میں advanced claim delimitation، evidence audit اور moderated dialogue۔

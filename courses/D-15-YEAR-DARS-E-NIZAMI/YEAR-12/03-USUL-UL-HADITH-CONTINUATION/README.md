@@ -16,7 +16,7 @@
 | 1 | اختلافِ روایت کی صورتیں، اسباب اور تشخیص | 30* | [باب 01](./CHAPTER-01-VARIATIONS-CAUSES-AND-DIAGNOSIS.md) |
 | 2 | مختلف الحدیث، جمع و تطبیق اور ترجیح | 40* | [باب 02](./CHAPTER-02-MUKHTALIF-AL-HADITH-JAM-AND-TARJIH.md) |
 | 3 | تطبیقی مطالعۂ روایت، ماخذی ملف اور سالِ عالمیت دوم / Year 13 کی تیاری | 30* | [باب 03](./CHAPTER-03-APPLIED-REPORT-STUDY-AND-SOURCE-DOSSIER.md) |
-| **کل** | | **100* | |
+| **کل** | | 100* | |
 
 ## progression اور canonical reference
 - [D-15 Year 10 — اصولِ حدیث کی بنیاد](../../YEAR-10/02-USUL-UL-HADITH-FOUNDATIONS/README.md): اصطلاحات، سند/متن اور ابتدائی تخریج؛ Year 12 مختصر مراجعے کے بعد advanced اختلافِ روایت پڑھتا ہے۔
