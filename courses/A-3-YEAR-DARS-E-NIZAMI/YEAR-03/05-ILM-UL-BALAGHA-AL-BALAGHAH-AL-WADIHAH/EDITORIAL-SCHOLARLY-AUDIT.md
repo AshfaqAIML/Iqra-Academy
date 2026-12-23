@@ -22,12 +22,12 @@ This is a **structural and editorial audit**, not a specialist certification. It
 | 02 | تشبیہ: ارکان، اقسام اور اغراض | 40,185 | 969 | 20 | 12 | 12 |
 | 03 | حقیقت، مجاز اور استعارات | 47,791 | 1,118 | 20 | 12 | 12 |
 | 04 | مجازِ مرسل، مجازِ عقلی اور کنایہ | 52,750 | 1,397 | 25 | 23 | 15 |
-| 05 | علمِ معانی: خبر، اغراض اور مقتضائے حال | 50,681 | 1,335 | 25 | 20 | 15 |
+| 05 | علمِ معانی: خبر، اغراض اور مقتضائے حال | 50,959 | 1,338 | 25 | 20 | 15 |
 | 06 | انشاء طلبی: امر، نہی، استفہام، تمنی اور ندا | 69,323 | 2,124 | 30 | 25 | 15 |
 | 07 | قصر، فصل و وصل اور ایجاز و اطناب | 59,716 | 1,574 | 30 | 25 | 15 |
 | 08 | علمِ بدیع: محسناتِ لفظیہ | 48,201 | 1,201 | 32 | 25 | 15 |
 | 09 | علمِ بدیع: محسناتِ معنویہ اور جامع تطبیق | 59,732 | 1,442 | 34 | 25 | 25 |
-| **Total** | **Nine chapters** | **462,701** | **11,740** | **231** | **177** | **124** |
+| **Total** | **Nine chapters** | **462,979** | **11,743** | **231** | **177** | **124** |
 
 *Counts were obtained from the current GitHub read-back. Chapter 01 uses a different exercise-heading format and has ten solved applications but no separately numbered independent-practice section. The later chapters use more explicit exercise-section headings.*
 
@@ -224,3 +224,16 @@ Key corrections:
 - The definitions of تلويح، رمز، إيماء/إشارة and تعريض were aligned with the textbook's footnote. Near/far kināyah remains marked as supplementary.
 
 This is a desk-based comparison using the Ahlulbayt Library digital pagination. Printed-edition collation, full Arabic proofreading, tafsir-based review of Qur'anic examples and specialist sign-off remain pending.
+
+## Chapter 05 — detailed source review (23 December 2026)
+
+A dedicated review is recorded in [CHAPTER-05-SOURCE-REVIEW.md](./CHAPTER-05-SOURCE-REVIEW.md). The manuscript was compared with *البلاغة الواضحة*, digital pages 147–166.
+
+Key findings and corrections:
+- The two principal purposes of khabar and the five notable contextual purposes listed in the prescribed text (الاسترحام، إظهار التحسر، إظهار الضعف، الفخر، الحث على السعي والجد) are now distinguished from additional teaching examples such as praise, reproach, warning and admonition.
+- The earlier example for إظهار التحسر from Āl ʿImrān 3:36 was removed and replaced with the textbook's own Abu al-ʿAtāhiyah elegiac verse (digital pp. 148–149).
+- The three basic forms of خروج الخبر عن مقتضى الظاهر are aligned with rules 34–35 on digital pp. 162–165. The additional form تنزيل العالم منزلة الجاهل is labelled supplementary rather than part of the prescribed core.
+- The three forms of الخبر (ابتدائي، طلبي، إنكاري) and the emphatic devices were checked against digital pp. 153–156. The manuscript correctly avoids treating the number of emphatic devices as a rigid numerical rule.
+- The manuscript now links the relevant textbook pages in its source section. Its Arabic poetic text, Qur'anic context and all examples still require full print-edition collation and specialist proofreading.
+
+This is a desk-based comparison with the available digital copy, not a final scholarly certification or a collation against the Academy's selected printed edition.
