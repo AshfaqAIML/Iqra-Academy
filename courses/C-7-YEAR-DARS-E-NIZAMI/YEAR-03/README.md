@@ -51,6 +51,19 @@
 - **کتب:**
   —
 
+
+## پانچوں مضامین کے subject indexes اور باب وار خاکے
+
+| مضمون | C-7 subject index | باب وار نقشہ |
+|---|---|---|
+| علمِ نحو | [الکافیہ کا آغاز](./01-ILM-UN-NAHW-AL-KAFIYA-FOUNDATION/README.md) | canonical Chapters 01–07؛ Year 04 میں 08–12 |
+| فقہِ حنفی | [قانونِ شریعت + نور الایضاح](./02-HANAFI-FIQH-QANOON-SHARIAT-NOOR-UL-IDAH/README.md) | 6 عباداتی teaching outlines |
+| عقائد | [عقیدہ طحاویہ](./03-AQIDAH-TAHAWIYYAH/README.md) | 7 thematic groupings؛ اصل متن کی ترتیب برقرار |
+| سیرت | [السيرة الحلبية](./04-SEERAH-SEERAT-AL-HALABIYYAH/README.md) | 6 thematic outlines |
+| تصوف و اخلاق | [تزکیہ کے نصابی مباحث](./05-TASAWWUF-AND-AKHLAQ/README.md) | A-3 کے 8 canonical chapters بطور بنیادی مواد؛ C-7 mapping الگ |
+
+**Kafiya status caution:** اصل index 61 planned lessons اور 16 published sources دکھاتا ہے؛ اسے 30 C-7 first-year lesson slots کے دعوے کے ساتھ نہ ملایا جائے۔ باقی lessons کی CMS/source audit pending ہے۔
+
 ## دستیاب باب فائلیں — اصل مطالعہ
 
 نیچے کی کتب کے اصل باب فائلیں تیار ہیں — ہر باب کی فائل میں مکمل مطبوعہ اسباق (عربی متن، اردو ترجمہ، تشریح، مشقیں و جوابات) درج ہیں:
