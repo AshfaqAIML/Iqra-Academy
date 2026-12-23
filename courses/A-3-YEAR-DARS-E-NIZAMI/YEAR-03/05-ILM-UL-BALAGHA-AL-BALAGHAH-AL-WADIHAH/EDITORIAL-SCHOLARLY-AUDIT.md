@@ -267,3 +267,8 @@ Key findings:
 - Qur'anic and poetic examples need individual source/context and Arabic proofreading; no blanket certification is implied.
 
 This is a digital desk review. No printed-edition collation or specialist approval is claimed. The dedicated review link has been added to the subject README and source register.
+
+
+### Chapter 07 manuscript correction
+
+The unsupported illustrative sentence previously used under شبه كمال الانقطاع has been removed from the manuscript. The section now states the potential ambiguity in general terms, labels its schematic pattern as non-textbook, and explicitly leaves a canonical example pending verification from the selected printed edition or an authoritative commentary. The additional headings تتمیم، إيغال، توشیع and جمع/تفصیل are now labelled as supplementary study in the manuscript. See [CHAPTER-07-SOURCE-REVIEW.md](./CHAPTER-07-SOURCE-REVIEW.md).
