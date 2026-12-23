@@ -1,6 +1,6 @@
 # سال 03 — Arabic Language — زبانِ عربی
 
-> [سال کے مضامین ←](../README.md) · [پندرہ سالہ پروگرام](../../README.md)
+> [سال کے مضامین ←](../../README.md) · [پندرہ سالہ پروگرام](../../../README.md)
 
 | تفصیل | دائرہ |
 |---|---|
@@ -27,9 +27,9 @@
 
 ## مشترک canonical مواد اور عدمِ تکرار
 
-- [مشترک canonical مواد 1](../../../../courses/A-3-YEAR-DARS-E-NIZAMI/YEAR-01/ARABIC-FOUNDATIONS/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
+- [مشترک canonical مواد 1](../../../../../courses/A-3-YEAR-DARS-E-NIZAMI/YEAR-01/ARABIC-FOUNDATIONS/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
 
-پچھلا D-15 مرحلہ: سال 2 — [اس مضمون کا پچھلا اشاریہ](../YEAR-02/02-ARABIC-LANGUAGE-FOUNDATIONS/README.md)۔
+پچھلا D-15 مرحلہ: سال 2 — [اس مضمون کا پچھلا اشاریہ](../../YEAR-02/02-ARABIC-LANGUAGE-FOUNDATIONS/README.md)۔
 
 ## تدریس، مراجعہ اور جانچ
 

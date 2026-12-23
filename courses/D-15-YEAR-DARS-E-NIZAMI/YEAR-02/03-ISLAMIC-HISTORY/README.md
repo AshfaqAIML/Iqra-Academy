@@ -1,6 +1,6 @@
 # سال 02 — Islamic History — تاریخِ اسلام
 
-> [سال کے مضامین ←](../README.md) · [پندرہ سالہ پروگرام](../../README.md)
+> [سال کے مضامین ←](../../README.md) · [پندرہ سالہ پروگرام](../../../README.md)
 
 | تفصیل | دائرہ |
 |---|---|
@@ -27,9 +27,9 @@
 
 ## مشترک canonical مواد اور عدمِ تکرار
 
-- [مشترک canonical مواد 1](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-01/04-ISLAMIC-HISTORY-FOUNDATIONS/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
+- [مشترک canonical مواد 1](../../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-01/04-ISLAMIC-HISTORY-FOUNDATIONS/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
 
-پچھلا D-15 مرحلہ: سال 1 — [اس مضمون کا پچھلا اشاریہ](../YEAR-01/02-ISLAMIC-HISTORY/README.md)۔
+پچھلا D-15 مرحلہ: سال 1 — [اس مضمون کا پچھلا اشاریہ](../../YEAR-01/02-ISLAMIC-HISTORY/README.md)۔
 
 ## تدریس، مراجعہ اور جانچ
 
