@@ -23,11 +23,11 @@ This is a **structural and editorial audit**, not a specialist certification. It
 | 03 | حقیقت، مجاز اور استعارات | 47,791 | 1,118 | 20 | 12 | 12 |
 | 04 | مجازِ مرسل، مجازِ عقلی اور کنایہ | 52,750 | 1,397 | 25 | 23 | 15 |
 | 05 | علمِ معانی: خبر، اغراض اور مقتضائے حال | 50,959 | 1,338 | 25 | 20 | 15 |
-| 06 | انشاء طلبی: امر، نہی، استفہام، تمنی اور ندا | 69,323 | 2,124 | 30 | 25 | 15 |
+| 06 | انشاء طلبی: امر، نہی، استفہام، تمنی اور ندا | 71,536 | 2,129 | 30 | 25 | 15 |
 | 07 | قصر، فصل و وصل اور ایجاز و اطناب | 59,716 | 1,574 | 30 | 25 | 15 |
 | 08 | علمِ بدیع: محسناتِ لفظیہ | 48,201 | 1,201 | 32 | 25 | 15 |
 | 09 | علمِ بدیع: محسناتِ معنویہ اور جامع تطبیق | 59,732 | 1,442 | 34 | 25 | 25 |
-| **Total** | **Nine chapters** | **462,979** | **11,743** | **231** | **177** | **124** |
+| **Total** | **Nine chapters** | **465,192** | **11,748** | **231** | **177** | **124** |
 
 *Counts were obtained from the current GitHub read-back. Chapter 01 uses a different exercise-heading format and has ten solved applications but no separately numbered independent-practice section. The later chapters use more explicit exercise-section headings.*
 
@@ -237,3 +237,18 @@ Key findings and corrections:
 - The manuscript now links the relevant textbook pages in its source section. Its Arabic poetic text, Qur'anic context and all examples still require full print-edition collation and specialist proofreading.
 
 This is a desk-based comparison with the available digital copy, not a final scholarly certification or a collation against the Academy's selected printed edition.
+
+## Chapter 06 — detailed source review (23 December 2026)
+
+A dedicated review is recorded in [CHAPTER-06-SOURCE-REVIEW.md](./CHAPTER-06-SOURCE-REVIEW.md). The manuscript was compared with *البلاغة الواضحة*, digital pages 169–215.
+
+Key findings and corrections:
+- The five forms of الإنشاء الطلبي align with rule 36 on digital page 170.
+- The four forms of الأمر and its nine highlighted contextual meanings align with rules 37–39 on digital page 179. The supplementary headings were distinguished from the textbook's core list.
+- The manuscript's example **آمِينَ** was removed from the list of general اسم فعل الأمر examples; it is a supplicatory expression and was liable to confuse the morphological category. The textbook's «عليكم أنفسكم» was added as a traceable reference example.
+- The eight highlighted meanings of النهي were distinguished from further teaching extensions; the misspelling «تیئیس» was corrected to «مایوس کرنا — التيئيس».
+- الاستفهام: rules 43–45 (digital pp. 192–194) support the distinction between hamza and هل, and between تصور and تصديق. The rhetorical purposes remain context-dependent.
+- التمني والترجي: rules 49–51 (digital p. 207) support the distinction and the qualified rhetorical use of هل، لو، لعل alongside ليت.
+- النداء: rules 52–56 (digital pp. 210–212) support the eight particles, near/far convention and three highlighted contextual purposes (الزجر، التحسر، الإغراء). Other headings are marked supplementary.
+
+The detailed review is a desk-based comparison with the available digital copy. Full print-edition collation, Quranic-context review, Arabic proofreading and specialist approval remain pending.
