@@ -73,3 +73,14 @@
 - [ماخذی رجسٹر اور تصدیقی فہرست](./CHAPTER-02-SOURCE-REGISTER.md)
 
 **تدریسی حیثیت:** learner lesson، instructor guide اور source register تیار ہیں۔ منظور شدہ حنفی فقہی متن/ایڈیشن، وضو و نماز کی عملی و علمی تصدیق، اہل استاد کی نظرثانی اور ادارہ جاتی منظوری ابھی مطلوب ہیں۔ یہ مواد Academy-designed ہے، فتویٰ یا مکمل فقہی رہنما نہیں۔
+
+
+## مکمل تدریسی مواد — Chapter 03
+
+**اسلامی تقویم، دینی آداب اور روزمرہ اطلاق**
+
+- [طالب علم کا تفصیلی سبق](./CHAPTER-03-ISLAMIC-CALENDAR-ADAB-AND-DAILY-APPLICATION-LESSONS.md)
+- [استاد کی رہنمائی اور جواب نامہ](./CHAPTER-03-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [ماخذی رجسٹر اور تصدیقی فہرست](./CHAPTER-03-SOURCE-REGISTER.md)
+
+**تدریسی حیثیت:** learner lesson، instructor guide اور source register تیار ہیں۔ اسلامی مہینوں کے لیے منظور شدہ تقویم، مقامی اعلان کے طریقۂ کار، منتخب دینی مراجع، اہل حنفی استاد کی نظرثانی اور ادارہ جاتی منظوری ابھی مطلوب ہیں۔ یہ مواد Academy-designed ہے؛ فتویٰ یا سرکاری ادارہ جاتی نصاب نہیں۔
