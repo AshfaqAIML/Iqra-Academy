@@ -214,13 +214,13 @@ export const fifteenYear: ProgrammeSpec = {
     },
     {
       objectivesUr:
-        "ثانوی/Secondary کا پانچواں سال (سال ۱۱): مشکوٰۃ کا آغاز، اصول میں المنار و نور الانوار، عقائد میں شرح العقائد اور نور العرفان۔",
+        "ثانوی پنجم / Secondary V (سال ۱۱): پانچ سالہ Secondary stage کا آخری سال؛ مشکوٰۃ المصابیح کے منتخب ابتدائی ابواب اور انہی منظور شدہ متون سے متعلق مرقاۃ کے منتخب شرحی مباحث، المنار و نور الانوار، شرح العقائد اور نور العرفان۔ اس crosswalk میں عالمیت Year 12 سے شروع ہوتی ہے۔",
       revisionUnitsUr: REVISION_UNITS("حدیثی و اصولی متون کا مراجعہ"),
-      examinationsUr: EXAM_INTERNAL("متون کی زبانی قرأت و ترجمہ") + " " + EXAM_ANNUAL("حدیث، اصولِ فقہ، عقائد و تفسیر کے چار کاغذات"),
-      completionCriteriaUr: COMPLETION("تمام مضامین میں کم از کم ۵۵٪۔"),
+      examinationsUr: "Academy-proposed assessment: سال میں دو داخلی جائزے (متون کی زبانی قرأت و ترجمہ سمیت) اور سالانہ چار papers — حدیث، اصولِ فقہ، عقائد اور تفسیر؛ یہ کسی ادارے کا published examination schedule نہیں.",
+      completionCriteriaUr: COMPLETION("تمام مضامین میں ۵۵٪ Academy-proposed provisional threshold؛ کسی ادارے کا سرکاری pass mark نہیں۔"),
       totalLearningHours: 450,
       subjects: [
-        { slug: "hadith", objectivesUr: "مشکوٰۃ المصابیح کے ابتدائی نصابی ابواب + مرقاۃ کے منتخب مباحث۔", hours: 140, assessmentUr: "ترجمہ و تشریح۔", prereqs: ["hadith"], books: [{ slug: "mishkat-al-masabih", scopeUr: "ابتدائی ابواب" }, { slug: "al-mirqat", scopeUr: "منتخب مباحث" }] },
+        { slug: "hadith", objectivesUr: "مشکوٰۃ المصابیح کے منظور شدہ ابتدائی منتخب ابواب + انہی متون سے متعلق مرقاۃ کے منتخب شرحی مباحث؛ Year 10 کے اربعین/ریاض مطالعے سے الگ اور Year 12 کے بقیہ مشکوٰۃ سے واضح crosswalk کے ساتھ۔", hours: 140, assessmentUr: "ترجمہ و تشریح۔", prereqs: ["hadith"], books: [{ slug: "mishkat-al-masabih", scopeUr: "ابتدائی ابواب" }, { slug: "al-mirqat", scopeUr: "منتخب مباحث" }] },
         { slug: "usul-ul-fiqh", objectivesUr: "المنار + نور الانوار کے منتخب مباحث — اصول کا متوسط مرحلہ۔", hours: 110, assessmentUr: "اصولی جانچ۔", prereqs: ["usul-ul-fiqh"], books: [{ slug: "al-manar", scopeUr: "منتخب مباحث" }, { slug: "noor-ul-anwar", scopeUr: "منتخب مباحث" }] },
         { slug: "aqeedah-kalam", objectivesUr: "شرح العقائد کے منتخب مباحث — عقائد کا متوسط مرحلہ۔", hours: 100, assessmentUr: "عقائد کی جانچ۔", prereqs: ["aqeedah-kalam"], books: [{ slug: "sharh-al-aqaid", scopeUr: "منتخب مباحث" }] },
         { slug: "tafsir", objectivesUr: "نور العرفان سے منتخب سورتوں کی تفصیلی وضاحت۔", hours: 100, assessmentUr: "تفسیری وضاحت۔", prereqs: ["tafsir"], books: [{ slug: "noor-ul-irfan", scopeUr: "منتخب سورتیں" }] },
