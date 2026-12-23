@@ -2,7 +2,7 @@
 
 **Matn Reading, Translation and Commentary**
 
-> D-15 · سال 10 · مرحلۂ عالمیت · حدیث — 50 تدریسی گھنٹے
+> D-15 · سال 10 · ثانوی چہارم / Secondary IV · حدیث — 50 تدریسی گھنٹے (provisional Academy estimate)
 
 ## تدریسی دائرہ
 

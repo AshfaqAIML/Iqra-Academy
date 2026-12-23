@@ -2,7 +2,7 @@
 
 **Fiqh al-Hadith, Evidence and Comparative Revision**
 
-> D-15 · سال 10 · مرحلۂ عالمیت · حدیث — 35 تدریسی گھنٹے
+> D-15 · سال 10 · ثانوی چہارم / Secondary IV · حدیث — 35 تدریسی گھنٹے (provisional Academy estimate)
 
 ## تدریسی دائرہ
 

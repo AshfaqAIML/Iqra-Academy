@@ -2,7 +2,7 @@
 
 **Textual Variation, Causes of Narration Differences and Introductory Takhrij**
 
-> D-15 · سال 10 · مرحلۂ عالمیت · اصولِ حدیث — 25 تدریسی گھنٹے
+> D-15 · سال 10 · ثانوی چہارم / Secondary IV · اصولِ حدیث — 25 تدریسی گھنٹے (provisional Academy estimate)
 
 ## تدریسی دائرہ
 

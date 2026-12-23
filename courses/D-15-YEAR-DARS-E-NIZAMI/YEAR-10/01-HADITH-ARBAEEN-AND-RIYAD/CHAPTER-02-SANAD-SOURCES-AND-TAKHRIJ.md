@@ -2,7 +2,7 @@
 
 **Riyad al-Salihin: Selected Chapters and Thematic Reading**
 
-> D-15 · سال 10 · مرحلۂ عالمیت · حدیث — 45 تدریسی گھنٹے
+> D-15 · سال 10 · ثانوی چہارم / Secondary IV · حدیث — 45 تدریسی گھنٹے (provisional Academy estimate)
 
 ## تدریسی دائرہ
 

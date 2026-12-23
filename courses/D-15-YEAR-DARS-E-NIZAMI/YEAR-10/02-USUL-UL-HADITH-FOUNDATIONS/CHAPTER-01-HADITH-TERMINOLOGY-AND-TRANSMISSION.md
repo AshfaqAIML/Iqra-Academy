@@ -2,7 +2,7 @@
 
 **Hadith Sciences, Core Terminology and Transmission**
 
-> D-15 · سال 10 · مرحلۂ عالمیت · اصولِ حدیث — 30 تدریسی گھنٹے
+> D-15 · سال 10 · ثانوی چہارم / Secondary IV · اصولِ حدیث — 30 تدریسی گھنٹے (provisional Academy estimate)
 
 ## تدریسی دائرہ
 

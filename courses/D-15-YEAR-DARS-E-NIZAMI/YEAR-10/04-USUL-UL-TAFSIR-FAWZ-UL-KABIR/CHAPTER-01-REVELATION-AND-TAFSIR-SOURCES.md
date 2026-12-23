@@ -2,7 +2,7 @@
 
 **Revelation, Core Qur'anic Sciences and Sources of Tafsir**
 
-> D-15 · سال 10 · مرحلۂ عالمیت · اصولِ تفسیر — 30 تدریسی گھنٹے
+> D-15 · سال 10 · ثانوی چہارم / Secondary IV · اصولِ تفسیر — 30 تدریسی گھنٹے (provisional Academy estimate)
 
 ## تدریسی دائرہ
 

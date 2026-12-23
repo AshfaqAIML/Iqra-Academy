@@ -2,7 +2,7 @@
 
 **Tafsir al-Jalalayn: Qur'anic Text, Vocabulary and Introductory Commentary**
 
-> D-15 · سال 10 · مرحلۂ عالمیت · تفسیرِ قرآن — 40 تدریسی گھنٹے
+> D-15 · سال 10 · ثانوی چہارم / Secondary IV · تفسیرِ قرآن — 40 تدریسی گھنٹے (provisional Academy estimate)
 
 ## تدریسی دائرہ
 

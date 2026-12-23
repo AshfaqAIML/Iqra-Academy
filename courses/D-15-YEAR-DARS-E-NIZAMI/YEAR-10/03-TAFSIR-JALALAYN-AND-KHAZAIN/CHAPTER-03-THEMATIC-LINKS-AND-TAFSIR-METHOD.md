@@ -2,7 +2,7 @@
 
 **Qur'anic Coherence, Tafsir Method and Integrated Reading**
 
-> D-15 · سال 10 · مرحلۂ عالمیت · تفسیرِ قرآن — 30 تدریسی گھنٹے
+> D-15 · سال 10 · ثانوی چہارم / Secondary IV · تفسیرِ قرآن — 30 تدریسی گھنٹے (provisional Academy estimate)
 
 ## تدریسی دائرہ
 

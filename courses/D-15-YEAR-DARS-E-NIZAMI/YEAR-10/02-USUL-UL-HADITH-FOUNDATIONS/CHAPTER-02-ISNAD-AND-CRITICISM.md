@@ -2,7 +2,7 @@
 
 **Isnad, Continuity and Introductory Narrator Assessment**
 
-> D-15 · سال 10 · مرحلۂ عالمیت · اصولِ حدیث — 35 تدریسی گھنٹے
+> D-15 · سال 10 · ثانوی چہارم / Secondary IV · اصولِ حدیث — 35 تدریسی گھنٹے (provisional Academy estimate)
 
 ## تدریسی دائرہ
 

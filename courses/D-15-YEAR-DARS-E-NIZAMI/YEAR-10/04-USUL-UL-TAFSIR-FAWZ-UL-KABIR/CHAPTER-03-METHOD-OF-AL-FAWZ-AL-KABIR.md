@@ -2,7 +2,7 @@
 
 **Method of al-Fawz al-Kabir, Subtleties of Coherence and Revision**
 
-> D-15 · سال 10 · مرحلۂ عالمیت · اصولِ تفسیر — 25 تدریسی گھنٹے
+> D-15 · سال 10 · ثانوی چہارم / Secondary IV · اصولِ تفسیر — 25 تدریسی گھنٹے (provisional Academy estimate)
 
 ## تدریسی دائرہ
 
