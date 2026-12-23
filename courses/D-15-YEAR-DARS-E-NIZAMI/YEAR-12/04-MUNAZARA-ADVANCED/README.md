@@ -1,49 +1,40 @@
-# سال 12 — Munazara and Adab al-Bahth — مناظرہ و آدابِ بحث
+# سال 12 — مناظرہ و آدابِ بحث
 
-> [سال کے مضامین ←](../../README.md) · [پندرہ سالہ پروگرام](../../../README.md)
+> [سال کے مضامین ←](../README.md) · [سابقہ بنیاد: سال 9](../../YEAR-09/05-MUNAZARA-AND-ADAB-AL-BAHTH/README.md)
 
 | تفصیل | دائرہ |
 |---|---|
-| پروگرام | D — پندرہ سالہ درسِ نظامی (مجوزہ اکیڈمی نصاب) |
 | سال / مرحلہ | 12 / مرحلۂ عالمیت |
-| اس مضمون کے ساعات | 80 گھنٹے |
-| سال کے مجموعی ساعات | 420 گھنٹے |
-| سالانہ مقصد | مناظرہ جاری — عقائد و اصول کے مکالمے۔ |
-| نصابی درجہ بندی | Academy-designed؛ کسی ادارے/بورڈ سے منسوب نہیں |
+| ساعات | 80 |
+| یونٹ تقسیم | 25 + 30 + 25 |
+| مقصد | دعویٰ کی تحدید، evidence audit، اعتراض و جواب اور moderated dialogue |
+| حیثیت | Academy-designed؛ مخصوص textbook نامزد نہیں |
 
-## مقررہ کتب اور مواد
+## تین یونٹ
+| یونٹ | موضوع | ساعات | خاکہ |
+|---|---|---:|---|
+| 1 | آدابِ بحث، محلِ نزاع اور دعویٰ کی تحدید | 25 | [باب 01](./CHAPTER-01-ADAB-OF-DISCUSSION-AND-CLAIM.md) |
+| 2 | دلیل کی جانچ، اعتراض کی اقسام اور جواب | 30 | [باب 02](./CHAPTER-02-EVIDENCE-OBJECTION-AND-RESPONSE.md) |
+| 3 | علمی مکالمہ، منظم مناظرہ اور عملی جانچ | 25 | [باب 03](./CHAPTER-03-DIALOGUE-AND-APPLIED-DEBATE.md) |
+| **کل** | | **80** | |
 
-- آدابِ بحث و مناظرہ — متوسط و تطبیقی تربیت؛ متعین متن درکار۔
+## progression اور canonical reference
+- [D-15 Year 9 — مناظرہ کی بنیاد](../../YEAR-09/05-MUNAZARA-AND-ADAB-AL-BAHTH/README.md): 60-hour foundation؛ Year 12 میں advanced claim delimitation، evidence audit اور moderated dialogue۔
+- [C-8 Year 6 — مناظرہ و آدابِ بحث](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-06/05-MUNAZARA-AND-ADAB-AL-BAHTH/README.md): پانچ skill-based units؛ معاون حوالہ، D-15 prescribed textbook نہیں۔
+- مخصوص classical text نامزد نہیں؛ Academy-designed practice کو کسی مصنف کی کتاب سے منسوب نہ کریں۔
 
-**حدودِ انتخاب:** سالانہ صفحے میں درج scope ہی اس سال کی حد ہے۔ جہاں منتخب ابواب، سورتیں، روایات یا مباحث مقرر ہیں وہاں exact chapter، جلد، آیت یا حدیث نمبر منظور شدہ edition crosswalk کے بغیر حتمی نہیں ہوگا۔
+## اخلاقی معیار
+- مقصد تحقیقِ حق ہے، محض debate جیتنا نہیں۔
+- دعویٰ محدود، دلیل قابلِ تصدیق، اعتراض متعلقہ اور جواب اسی نکتے پر۔
+- fabricated citation، شخصی حملہ، تحقیر اور کسی مذہبی/سماجی گروہ کو نشانہ بنانا ممنوع۔
+- حساس فقہی/عقائدی موضوعات صرف qualified moderator اور subject specialist کی منظوری سے۔
+- moderated dialogue، source-based brief، observer checklist اور reflection سے جانچ۔
 
-## باب وار تفصیلی تدریسی خاکے
-
-یہ تین فائلیں اس سال کے مضمون کو تین تدریسی حصوں میں تقسیم کرتی ہیں۔ ہر خاکے میں تمہید، متن/مواد، تشریح، متوقع نتائج، مشق اور ماخذی احتیاط شامل ہے۔ یہ مکمل سبق نہیں ہیں۔
-
-- [1. آدابِ بحث اور دعویٰ](./CHAPTER-01-ADAB-OF-DISCUSSION-AND-CLAIM.md)
-- [2. دلیل، اعتراض اور جواب](./CHAPTER-02-EVIDENCE-OBJECTION-AND-RESPONSE.md)
-- [3. مکالمہ اور عملی مناظرہ](./CHAPTER-03-DIALOGUE-AND-APPLIED-DEBATE.md)
-
-## مشترک canonical مواد اور عدمِ تکرار
-
-- [مشترک canonical مواد 1](../../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-06/05-MUNAZARA-AND-ADAB-AL-BAHTH/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
-
-پچھلا D-15 مرحلہ: سال 9 — [اس مضمون کا پچھلا اشاریہ](../../YEAR-09/05-MUNAZARA-AND-ADAB-AL-BAHTH/README.md)۔
-
-## تدریس، مراجعہ اور جانچ
-
-- ہر باب کے بعد formative سوالات، زبانی/تحریری مشق یا عملی سرگرمی؛ سالانہ امتحان کا طریقہ متعلقہ سال کے صفحے کے مطابق ہوگا۔
-- غیر مصدقہ نمبراتی تقسیم یا ایسا امتحانی تقاضا شامل نہیں کیا گیا جو سال کے موجودہ ریکارڈ میں موجود نہ ہو۔
-- اردو بنیادی زبان ہوگی؛ عربی اصل عبارت جہاں لازم ہو، اس کے فوراً بعد اردو ترجمہ دیا جائے گا۔
-
-## مکمل سبق لکھنے سے پہلے تصدیقات
-
-- کتاب کا ناشر، طباعت، سنِ اشاعت اور منظور شدہ edition register۔
-- منتخب ابواب/سورتوں/روایات کی قطعی فہرست اور پچھلے/اگلے سال سے عدمِ تکرار۔
-- قرآنی، حدیثی، فقہی اور تاریخی نسبتوں کی ماخذی جانچ۔
-- طالب علم کے لیے مکمل اردو سبق، الگ استاد answer key اور حوالہ جاتی فہرست۔
+## منظوری سے پہلے باقی امور
+- [ ] teacher/moderator qualifications۔
+- [ ] approved non-personal topic bank۔
+- [ ] dialogue protocol، classroom safety اور assessment rubric۔
+- [ ] reading text یا Academy-designed status کی حتمی منظوری۔
 
 ---
-
-**حیثیت:** مضمون کا subject index اور تین تفصیلی تدریسی خاکے تیار؛ مکمل اسباق ابھی نہیں لکھے گئے۔
+**حیثیت:** subject index اور تین تفصیلی خاکے تیار؛ moderator، topic bank اور rubric approval باقی ہے۔

@@ -1,50 +1,39 @@
-# سال 12 — Usul-ul-Hadith — اصولِ حدیث
+# سال 12 — اصولِ حدیث: اختلافِ روایت اور جمع و ترجیح
 
-> [سال کے مضامین ←](../../README.md) · [پندرہ سالہ پروگرام](../../../README.md)
+> [سال کے مضامین ←](../README.md) · [سابقہ بنیاد: سال 10](../../YEAR-10/02-USUL-UL-HADITH-FOUNDATIONS/README.md) · [اگلا اطلاقی مرحلہ: سال 13](../../YEAR-13/02-APPLIED-HADITH-SHARH-MAANI-AL-ATHAR/README.md)
 
 | تفصیل | دائرہ |
 |---|---|
-| پروگرام | D — پندرہ سالہ درسِ نظامی (مجوزہ اکیڈمی نصاب) |
 | سال / مرحلہ | 12 / مرحلۂ عالمیت |
-| اس مضمون کے ساعات | 100 گھنٹے |
-| سال کے مجموعی ساعات | 420 گھنٹے |
-| سالانہ مقصد | اصولِ حدیث جاری: اختلافِ روایت کے مباحث۔ |
-| نصابی درجہ بندی | Academy-designed؛ کسی ادارے/بورڈ سے منسوب نہیں |
+| ساعات | 100 |
+| یونٹ تقسیم | 30 + 40 + 30 |
+| مقصد | اختلافِ روایت، جمع و تطبیق، ترجیح اور applied source dossier |
+| حیثیت | Academy-designed advanced continuation؛ مخصوص متن نامزد نہیں |
 
-## مقررہ کتب اور مواد
+## تین یونٹ
+| یونٹ | موضوع | ساعات | خاکہ |
+|---|---|---:|---|
+| 1 | اختلافِ روایت کی صورتیں، اسباب اور تشخیص | 30 | [باب 01](./CHAPTER-01-HADITH-TERMINOLOGY-AND-TRANSMISSION.md) |
+| 2 | مختلف الحدیث، جمع و تطبیق اور ترجیح | 40 | [باب 02](./CHAPTER-02-ISNAD-AND-CRITICISM.md) |
+| 3 | تطبیقی مطالعۂ روایت، ماخذی ملف اور فضیلت کی تیاری | 30 | [باب 03](./CHAPTER-03-VARIATION-COMPARISON-AND-CAUSES.md) |
+| **کل** | | **100** | |
 
-- اختلافِ روایت، جمع و تطبیق اور ترجیح کے مباحث؛ مخصوص متن متعین نہیں۔
+## progression اور canonical reference
+- [D-15 Year 10 — اصولِ حدیث کی بنیاد](../../YEAR-10/02-USUL-UL-HADITH-FOUNDATIONS/README.md): اصطلاحات، سند/متن اور ابتدائی تخریج؛ Year 12 مختصر مراجعے کے بعد advanced اختلافِ روایت پڑھتا ہے۔
+- [C-8 Year 7 — بنیادی اصولِ حدیث](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-07/02-USUL-UL-HADITH-FOUNDATIONS/README.md): introductory canonical reference۔
+- [C-8 Year 8 — شرح معانی الآثار](../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-08/02-ADVANCED-USUL-UL-HADITH-SHARH-MAANI-AL-ATHAR/README.md): اختلافی آثار اور applied fiqh al-hadith کا advanced reference۔
+- [D-15 Year 13 — شرح معانی الآثار](../../YEAR-13/02-APPLIED-HADITH-SHARH-MAANI-AL-ATHAR/README.md): اگلا applied-text stage؛ اس کتاب کی نوعیت فقہ الحدیث/اختلافِ آثار ہے۔ Year 13 subject classification کا علمی جائزہ pending ہے۔
 
-**حدودِ انتخاب:** سالانہ صفحے میں درج scope ہی اس سال کی حد ہے۔ جہاں منتخب ابواب، سورتیں، روایات یا مباحث مقرر ہیں وہاں exact chapter، جلد، آیت یا حدیث نمبر منظور شدہ edition crosswalk کے بغیر حتمی نہیں ہوگا۔
+## تدریس اور جانچ
+- اختلافِ سند/متن کی شناخت، verified source comparison، جمع و ترجیح اور توقف۔
+- استاد کی نگرانی میں source dossier اور oral/written case analysis۔
+- علت، نسخ، صحت یا راوی کے فنی احکام specialist audit کے بغیر حتمی نہ ہوں۔
 
-## باب وار تفصیلی تدریسی خاکے
-
-یہ تین فائلیں اس سال کے مضمون کو تین تدریسی حصوں میں تقسیم کرتی ہیں۔ ہر خاکے میں تمہید، متن/مواد، تشریح، متوقع نتائج، مشق اور ماخذی احتیاط شامل ہے۔ یہ مکمل سبق نہیں ہیں۔
-
-- [1. اصطلاحاتِ حدیث اور روایت](./CHAPTER-01-HADITH-TERMINOLOGY-AND-TRANSMISSION.md)
-- [2. اسناد اور نقدِ حدیث](./CHAPTER-02-ISNAD-AND-CRITICISM.md)
-- [3. اختلافِ روایت اور اسباب](./CHAPTER-03-VARIATION-COMPARISON-AND-CAUSES.md)
-
-## مشترک canonical مواد اور عدمِ تکرار
-
-- [مشترک canonical مواد 1](../../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-07/02-USUL-UL-HADITH-FOUNDATIONS/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
-- [مشترک canonical مواد 2](../../../../../courses/C-8-YEAR-DARS-E-NIZAMI/YEAR-08/02-ADVANCED-USUL-UL-HADITH-SHARH-MAANI-AL-ATHAR/README.md) — مشترک متن/خاکے سے استفادہ؛ D-15 کے سالانہ انتخاب کی الگ منظوری لازم ہے۔
-
-پچھلا D-15 مرحلہ: سال 10 — [اس مضمون کا پچھلا اشاریہ](../../YEAR-10/02-USUL-UL-HADITH-FOUNDATIONS/README.md)۔
-
-## تدریس، مراجعہ اور جانچ
-
-- ہر باب کے بعد formative سوالات، زبانی/تحریری مشق یا عملی سرگرمی؛ سالانہ امتحان کا طریقہ متعلقہ سال کے صفحے کے مطابق ہوگا۔
-- غیر مصدقہ نمبراتی تقسیم یا ایسا امتحانی تقاضا شامل نہیں کیا گیا جو سال کے موجودہ ریکارڈ میں موجود نہ ہو۔
-- اردو بنیادی زبان ہوگی؛ عربی اصل عبارت جہاں لازم ہو، اس کے فوراً بعد اردو ترجمہ دیا جائے گا۔
-
-## مکمل سبق لکھنے سے پہلے تصدیقات
-
-- کتاب کا ناشر، طباعت، سنِ اشاعت اور منظور شدہ edition register۔
-- منتخب ابواب/سورتوں/روایات کی قطعی فہرست اور پچھلے/اگلے سال سے عدمِ تکرار۔
-- قرآنی، حدیثی، فقہی اور تاریخی نسبتوں کی ماخذی جانچ۔
-- طالب علم کے لیے مکمل اردو سبق، الگ استاد answer key اور حوالہ جاتی فہرست۔
+## تصدیقات
+- [ ] selected text/anthology اور edition register۔
+- [ ] جمع، ترجیح، مختلف الحدیث اور ناسخ/منسوخ کے لیے منظور شدہ منہج۔
+- [ ] Year 10/12/13 کے overlap اور level کا crosswalk۔
+- [ ] حدیثی مثالوں اور فقہی اثرات کی specialist review۔
 
 ---
-
-**حیثیت:** مضمون کا subject index اور تین تفصیلی تدریسی خاکے تیار؛ مکمل اسباق ابھی نہیں لکھے گئے۔
+**حیثیت:** subject index اور تین advanced خاکے تیار؛ متن، examples اور specialist review باقی ہیں۔
