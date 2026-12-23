@@ -19,8 +19,8 @@
 | یونٹ | موضوع | ساعات | خاکہ |
 |---|---|---:|---|
 | 1 | مشکوٰۃ المصابیح: افتتاحی نصوص، قرأت اور متن فہمی | 45* | [باب 01](./CHAPTER-01-MATN-READING-TRANSLATION-AND-COMMENTARY.md) |
-| 2 | مشکوٰۃ کے منتخب موضوعات: فقہ الحدیث اور روایتوں کا باہمی ربط | 60* | [باب 02](./CHAPTER-02-SANAD-SOURCES-AND-TAKHRIJ.md) |
-| 3 | مرقاۃ المفاتیح: شرح خوانی، اختلافِ فہم اور جامع مراجعہ | 35* | [باب 03](./CHAPTER-03-FIQH-AL-HADITH-AND-COMPARISON.md) |
+| 2 | مشکوٰۃ کے منتخب موضوعات: فقہ الحدیث اور روایتوں کا باہمی ربط | 60* | [باب 02](./CHAPTER-02-SELECTED-MISHKAT-THEMES-FIQH-AL-HADITH.md) |
+| 3 | مرقاۃ المفاتیح: شرح خوانی، اختلافِ فہم اور جامع مراجعہ | 35* | [باب 03](./CHAPTER-03-MIRQAT-COMMENTARY-AND-INTERPRETIVE-READING.md) |
 | **کل** | | 140* | |
 
 ## canonical مواد اور عدمِ تکرار
