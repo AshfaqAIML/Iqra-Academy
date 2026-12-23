@@ -12,6 +12,20 @@
 | امتحانات | ہر سبق کے بعد مشق، ہر باب پر داخلی جانچ، اور سال میں دو بار داخلی امتحانات (منطق و انشاء کی تحریری جانچ)۔ سالانہ امتحان: فقہ، منطق، نحو، سیرت، تاریخ و انشاء کے چھ کاغذات۔ نتیجے میں سال کی تکمیل کا فیصلہ ہوتا ہے۔ |
 | معیاراتِ تکمیل | سال کی تکمیل: تمام مضامین میں کم از کم ۵۰٪، منطق میں استدلال کی درست مشق۔ |
 
+
+## چھوں مضامین کے subject indexes اور chapter outlines
+
+| مضمون | Subject index | باب وار خاکوں کی حیثیت |
+|---|---|---|
+| فقہِ حنفی | [مراقی الفلاح + مختصر القدوری](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/README.md) | مراقی الفلاح کے 6 نئے outlines؛ قدوری کے موجودہ 10 A-3 outlines میں سے Chapters 01–05 کی provisional Year 03 mapping |
+| علمِ منطق | [إيساغوجي](./02-ILM-UL-MANTIQ-ISAGHUJI/README.md) | 6 نئے Academy teaching outlines؛ اصل edition/section collation pending |
+| علمِ نحو | [الکافیہ — تکمیل](./03-ILM-UN-NAHW-AL-KAFIYA-COMPLETION/README.md) | A-3 کے canonical 12 outlines/61 planned lessons سے mapped؛ Year 02/03 allocation pending |
+| سیرتِ طیبہ | [السيرة الحلبية](./04-SEERAH-SEERAT-AL-HALABIYYAH/README.md) | 6 نئے thematic outlines، اصل کتاب کی باب بندی الگ |
+| تاریخِ اسلام | [Islamic History](./05-ISLAMIC-HISTORY/README.md) | 5 Academy-designed outlines؛ prescribed book pending |
+| انشائے عربی | [Arabic Composition](./06-ARABIC-COMPOSITION/README.md) | 5 Academy-designed skill outlines؛ prescribed text pending |
+
+یہ تمام subject folders اور outlines ہیں؛ full lesson writing ابھی شروع نہیں ہوئی۔
+
 ## مضامین
 
 ### ۱. فقہِ حنفی (Hanafi Fiqh) — ۱۳۰ گھنٹے
