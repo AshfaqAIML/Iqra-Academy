@@ -62,3 +62,14 @@
 - [ماخذی رجسٹر اور تصدیقی فہرست](./CHAPTER-01-SOURCE-REGISTER.md)
 
 **تدریسی حیثیت:** learner lesson، instructor guide اور source register تیار ہیں۔ منتخب عقیدہ متن/ایڈیشن، اصل مراجع، اہلِ علم کی نظرثانی اور ادارہ جاتی منظوری ابھی مطلوب ہیں۔ یہ مواد Academy-designed ہے، سرکاری Ashrafia سالانہ تقسیم یا accreditation کا دعویٰ نہیں۔
+
+
+## مکمل تدریسی مواد — Chapter 02
+
+**عبادات کی عملی ترتیب اور روزمرہ دینی ذمہ داری**
+
+- [طالب علم کا تفصیلی سبق](./CHAPTER-02-PRACTICAL-WORSHIP-AND-DAILY-RELIGIOUS-RESPONSIBILITY-LESSONS.md)
+- [استاد کی رہنمائی اور جواب نامہ](./CHAPTER-02-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [ماخذی رجسٹر اور تصدیقی فہرست](./CHAPTER-02-SOURCE-REGISTER.md)
+
+**تدریسی حیثیت:** learner lesson، instructor guide اور source register تیار ہیں۔ منظور شدہ حنفی فقہی متن/ایڈیشن، وضو و نماز کی عملی و علمی تصدیق، اہل استاد کی نظرثانی اور ادارہ جاتی منظوری ابھی مطلوب ہیں۔ یہ مواد Academy-designed ہے، فتویٰ یا مکمل فقہی رہنما نہیں۔
