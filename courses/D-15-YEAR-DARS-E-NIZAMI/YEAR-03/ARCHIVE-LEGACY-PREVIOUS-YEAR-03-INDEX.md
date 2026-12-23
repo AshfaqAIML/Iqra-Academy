@@ -58,9 +58,9 @@
 
 | شمار | مضمون | ساعات | سالانہ مقصد |
 |---:|---|---:|---|
-| 1 | [Arabic Language — زبانِ عربی] (./ARCHIVE-LEGACY-01-ARABIC-LANGUAGE-FOUNDATIONS/README.md) | 80 | عربی جملے اور روزمرہ الفاظ — میزان کی تیاری۔ |
-| 2 | [Quran Reading and Tajweed — تجوید و قرأت] (./ARCHIVE-LEGACY-02-QURAN-TAJWEED-AND-QIRAAT/README.md) | 200 | قرأت مکمل روانی پر + تجوید کے ابتدائی احکام۔ |
-| 3 | [Prophetic Biography — سیرتِ طیبہ] (./ARCHIVE-LEGACY-03-SEERAH/README.md) | 60 | ماخذی منہج، نبوی تعلیم و تربیت اور شمائل و روزمرہ زندگی۔ |
-| 4 | [Ilm-us-Sarf — علمِ صرف] (./ARCHIVE-LEGACY-04-ILM-US-SARF-MIZAN-AS-SARF/README.md) | 60 | میزان الصرف کا آغاز: پہلے صرفی جداول۔ |
+| 1 | [Arabic Language — زبانِ عربی](./ARCHIVE-LEGACY-01-ARABIC-LANGUAGE-FOUNDATIONS/README.md) | 80 | عربی جملے اور روزمرہ الفاظ — میزان کی تیاری۔ |
+| 2 | [Quran Reading and Tajweed — تجوید و قرأت](./ARCHIVE-LEGACY-02-QURAN-TAJWEED-AND-QIRAAT/README.md) | 200 | قرأت مکمل روانی پر + تجوید کے ابتدائی احکام۔ |
+| 3 | [Prophetic Biography — سیرتِ طیبہ](./ARCHIVE-LEGACY-03-SEERAH/README.md) | 60 | ماخذی منہج، نبوی تعلیم و تربیت اور شمائل و روزمرہ زندگی۔ |
+| 4 | [Ilm-us-Sarf — علمِ صرف](./ARCHIVE-LEGACY-04-ILM-US-SARF-MIZAN-AS-SARF/README.md) | 60 | میزان الصرف کا آغاز: پہلے صرفی جداول۔ |
 
 ہر مضمون کے صفحے میں مقررہ کتب، تین تفصیلی تدریسی خاکے، مشترک canonical مواد کے روابط اور باقی ماخذی تصدیقات موجود ہیں۔ یہ خاکے مکمل درسی اسباق نہیں ہیں۔
