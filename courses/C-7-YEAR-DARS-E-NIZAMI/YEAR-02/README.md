@@ -53,6 +53,19 @@
 - **کتب:**
   —
 
+
+## پانچوں مضامین کے subject indexes اور باب وار خاکے
+
+| مضمون | C-7 subject index | باب وار نقشہ |
+|---|---|---|
+| علمِ صرف | [میزان الصرف — مراجعہ](./01-ILM-US-SARF-MIZAN-REVISION/README.md) | 3 C-7 revision units؛ اصل 5 کتابی ابواب A-3 میں |
+| علمِ نحو | [نحوِ میر — تکمیل](./02-ILM-UN-NAHW-NAHW-MIR-COMPLETION/README.md) | canonical Chapters 05–08 |
+| انشائے عربی | [Arabic Composition](./03-ARABIC-COMPOSITION/README.md) | 5 نئے Academy-designed outlines |
+| ادبِ عربی | [Arabic Literature](./04-ARABIC-LITERATURE/README.md) | 6 نئے thematic reading outlines |
+| تاریخِ اسلام | [Islamic History](./05-ISLAMIC-HISTORY/README.md) | 5 نئے historical survey outlines |
+
+تمام C-7-specific outline files اسی سال کے subject folders میں ہیں۔ مشترک نحو/صرف کے اصل متون canonical A-3 paths پر رہیں گے۔
+
 ## دستیاب باب فائلیں — اصل مطالعہ
 
 نیچے کی کتب کے اصل باب فائلیں تیار ہیں — ہر باب کی فائل میں مکمل مطبوعہ اسباق (عربی متن، اردو ترجمہ، تشریح، مشقیں و جوابات) درج ہیں:
