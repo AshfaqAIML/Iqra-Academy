@@ -8,7 +8,7 @@
 | سالانہ وقت | 80 گھنٹے |
 | مقررہ کتاب | سالانہ README میں کوئی مخصوص کتاب درج نہیں |
 | مواد کی نوعیت | Academy-designed proposed foundation course |
-| باب وار حالت | 6 chapter outlines تیار؛ Chapters 01، 02 اور 03 کے learner/instructor/source packages شائع؛ باقی chapters outlines stage پر |
+| باب وار حالت | 6 chapter outlines تیار؛ Chapters 01–04 کے learner/instructor/source packages شائع؛ Chapters 05–06 ابھی outlines stage پر |
 
 ## تعارف اور مقصد
 
@@ -44,7 +44,7 @@
 ## جانچ اور تدریسی طریقہ
 
 - حروف/املا/تلفظ کی زبانی جانچ۔
-- vocabulary quiz، جملہ سازی، صرفی شناخت اور اضافت/وصف کی ترکیب۔
+- vocabulary quiz، جملہ سازی، صرفی شناخت، اضافت/وصف کی ترکیب اور فعل کی گردان۔
 - مختصر فارسی عبارت کا اردو مفہوم؛ طالب علم کی اپنی 5–8 جملوں کی تحریر۔
 - سالانہ کاغذ میں reading, vocabulary, grammar اور guided writing۔
 
@@ -56,7 +56,7 @@
 - [ ] کلاسیکی/ادبی اقتباسات کے متن اور نسبت کی تصدیق۔
 - [ ] 80-hour pacing اور assessment plan کی منظوری۔
 
-> موجودہ file set chapter outlines تک محدود نہیں؛ Chapters 01–03 کے actual lesson packages بھی تیار ہیں، جبکہ Chapters 04–06 ابھی outline stage پر ہیں۔
+> Chapters 01–04 کے actual learner/instructor/source packages تیار ہیں؛ Chapters 05–06 ابھی outline stage پر ہیں۔
 
 ## مکمل تدریسی مواد — Chapter 01
 
@@ -89,3 +89,14 @@
 - [ماخذی رجسٹر اور تصدیقی فہرست](./CHAPTER-03-SOURCE-REGISTER.md)
 
 **تدریسی حیثیت:** learner lesson، instructor guide اور source register تیار ہیں۔ بنیادی صوتی/نحوی وضاحت UT Austin Persian Online اور Encyclopaedia Iranica جیسے حوالوں کے ساتھ تیار کی گئی ہے۔ Iranian Persian/Dari کی حتمی ترجیح، املا و transliteration house style، مقررہ grammar/reader، ماہرِ فارسی کی line-by-line جانچ اور نصابی منظوری باقی ہیں۔
+
+
+## مکمل تدریسی مواد — Chapter 04
+
+**فعل، زمانے اور بنیادی گردان**
+
+- [طالب علم کا تفصیلی سبق](./CHAPTER-04-VERBS-TENSES-AND-CONJUGATION-LESSONS.md)
+- [استاد کی رہنمائی اور جواب نامہ](./CHAPTER-04-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [ماخذی رجسٹر اور تصدیقی فہرست](./CHAPTER-04-SOURCE-REGISTER.md)
+
+**تدریسی حیثیت:** 18 گھنٹے کا learner lesson، instructor guide، answer key اور source register تیار ہیں۔ بنیادی گردان، stems، بودن/داشتن اور امر و نہی کی وضاحت UT Austin Persian Online کے متعلقہ grammar صفحات سے تقابل کے بعد تیار کی گئی ہے۔ Iranian Persian/Dari کی حتمی ترجیح، منتخب grammar/reader، ماہرِ فارسی کی line-by-line تصدیق اور نصابی منظوری باقی ہیں۔
