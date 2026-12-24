@@ -57,3 +57,14 @@
 - [ ] 80-hour pacing اور assessment plan کی منظوری۔
 
 > موجودہ file set chapter outlines تک محدود ہے؛ actual Persian lesson contents ابھی شروع نہیں ہوئے۔
+
+
+## مکمل تدریسی مواد — Chapter 01
+
+**فارسی زبان، رسمِ خط اور تلفظ کی بنیادیں**
+
+- [طالب علم کا تفصیلی سبق](./CHAPTER-01-PERSIAN-SCRIPT-AND-PRONUNCIATION-LESSONS.md)
+- [استاد کی رہنمائی اور جواب نامہ](./CHAPTER-01-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [ماخذی رجسٹر اور تصدیقی فہرست](./CHAPTER-01-SOURCE-REGISTER.md)
+
+**تدریسی حیثیت:** learner lesson، instructor guide اور source register تیار ہیں۔ منتخب textbook/لغت، Iranian/Dari/classical pronunciation policy، مصدقہ audio، زبان دان کی جانچ اور نصابی منظوری باقی ہیں۔ اس chapter کو Academy-designed beginner material سمجھا جائے، کسی کلاسیکی کتاب کی اصل chapter نقل نہیں۔
