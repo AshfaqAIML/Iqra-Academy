@@ -8,7 +8,7 @@
 | سالانہ وقت | 80 گھنٹے |
 | مقررہ کتاب | سالانہ README میں کوئی مخصوص کتاب درج نہیں |
 | مواد کی نوعیت | Academy-designed proposed foundation course |
-| باب وار حالت | 6 chapter outlines تیار؛ Chapter 01 اور 02 کے learner/instructor/source packages شائع؛ باقی chapters outlines stage پر |
+| باب وار حالت | 6 chapter outlines تیار؛ Chapters 01، 02 اور 03 کے learner/instructor/source packages شائع؛ باقی chapters outlines stage پر |
 
 ## تعارف اور مقصد
 
@@ -56,8 +56,7 @@
 - [ ] کلاسیکی/ادبی اقتباسات کے متن اور نسبت کی تصدیق۔
 - [ ] 80-hour pacing اور assessment plan کی منظوری۔
 
-> موجودہ file set chapter outlines تک محدود ہے؛ actual Persian lesson contents ابھی شروع نہیں ہوئے۔
-
+> موجودہ file set chapter outlines تک محدود نہیں؛ Chapters 01–03 کے actual lesson packages بھی تیار ہیں، جبکہ Chapters 04–06 ابھی outline stage پر ہیں۔
 
 ## مکمل تدریسی مواد — Chapter 01
 
@@ -78,4 +77,15 @@
 - [استاد کی رہنمائی اور جواب نامہ](./CHAPTER-02-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
 - [ماخذی رجسٹر اور تصدیقی فہرست](./CHAPTER-02-SOURCE-REGISTER.md)
 
-**تدریسی حیثیت:** learner lesson، instructor guide اور source register تیار ہیں۔ فارسی variety، pronunciation/transliteration standard، بنیادی textbook/لغت اور ماہرِ فارسی کی حتمی نظرثانی باقی ہے۔ اضافت کا مکمل قاعدہ Chapter 03 میں تفصیل سے پڑھایا جائے گا۔
+**تدریسی حیثیت:** learner lesson، instructor guide اور source register تیار ہیں۔ فارسی variety، pronunciation/transliteration standard، بنیادی textbook/لغت اور ماہرِ فارسی کی حتمی نظرثانی باقی ہے۔ اضافت کے تفصیلی قواعد Chapter 03 میں شامل ہیں۔
+
+
+## مکمل تدریسی مواد — Chapter 03
+
+**اضافت، ترکیبِ وصفی اور اسم کے مجموعے**
+
+- [طالب علم کا تفصیلی سبق](./CHAPTER-03-EZAFE-AND-NOUN-PHRASES-LESSONS.md)
+- [استاد کی رہنمائی اور جواب نامہ](./CHAPTER-03-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [ماخذی رجسٹر اور تصدیقی فہرست](./CHAPTER-03-SOURCE-REGISTER.md)
+
+**تدریسی حیثیت:** learner lesson، instructor guide اور source register تیار ہیں۔ بنیادی صوتی/نحوی وضاحت UT Austin Persian Online اور Encyclopaedia Iranica جیسے حوالوں کے ساتھ تیار کی گئی ہے۔ Iranian Persian/Dari کی حتمی ترجیح، املا و transliteration house style، مقررہ grammar/reader، ماہرِ فارسی کی line-by-line جانچ اور نصابی منظوری باقی ہیں۔
