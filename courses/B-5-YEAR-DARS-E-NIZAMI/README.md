@@ -14,13 +14,13 @@
 
 ## موجودہ curriculum اور lesson-production کی پیش رفت
 
-<small>Subjects، chapter titles اور 120 outline files کا مرحلہ برقرار ہے؛ full lesson production شروع ہو چکی ہے۔ پہلا مکمل teaching package B-5 Year 03 کے حنفی فقہ باب 01 کے لیے شائع ہوا ہے۔</small>
+<small>Subjects، chapter titles اور 120 outline files کا مرحلہ برقرار ہے؛ full lesson production شروع ہو چکی ہے۔ B-5 Year 03 کے حنفی فقہ کے پہلے دو ابواب کے مکمل teaching packages شائع ہو چکے ہیں۔</small>
 
 | سال | مضامین کے indexes | نئے B-5 outline files | موجودہ navigation |
 |---|---:|---:|---|
 | [سالِ ۱](./YEAR-01/README.md) | 5 | 12 | عربی، صرف اور نحو A-3 سے reuse؛ فارسی و تجوید کے 6+6 مجوزہ outlines |
 | [سالِ ۲](./YEAR-02/README.md) | 5 | 20 | مراجعۂ صرف، ادب، فقہ اور عقائد کے outlines؛ الکافیہ canonical source سے map |
-| [سالِ ۳](./YEAR-03/README.md) | 6 | 28 | مراقی، اساغوجی، سیرت، تاریخ اور انشاء؛ مراقی باب 01 کا teaching package شائع |
+| [سالِ ۳](./YEAR-03/README.md) | 6 | 28 | مراقی، اساغوجی، سیرت، تاریخ اور انشاء؛ مراقی ابواب 01–02 کے teaching packages شائع |
 | [سالِ ۴](./YEAR-04/README.md) | 5 | 25 | شرح الوقایہ، المنار، مختصر المعانی، جلالین coverage اور تصوف extension |
 | [سالِ ۵](./YEAR-05/README.md) | 6 | 35 | مشکوٰۃ، اصولِ حدیث، نور العرفان، الفوز الكبير، السراجیہ اور مناظرہ |
 | **کل** | **27** | **120** | canonical A-3 materials کے links الگ؛ duplicate lesson copies نہیں |
@@ -29,7 +29,7 @@
 
 - [تین سالہ پروگرام سے مشترک مواد، reuse decisions اور باقی coverage](./CONTENT-REUSE-AND-OUTLINE-PLAN.md)
 - ہر سال کے subjects، کتابوں اور outlines کے لیے متعلقہ Year README کو بنیادی index سمجھا جائے۔
-- اب ہر جاری subject میں source/edition verification کے بعد ایک مکمل chapter package بنایا جائے گا۔
+- ہر جاری subject میں source/edition verification کے بعد ایک مکمل chapter package بنایا جائے گا۔
 - A-3 میں موجود canonical lesson material کو copy کرکے duplicate نہیں بنایا جائے گا؛ B-5 subject README اس کی اصل جگہ سے link کرے گا اور B-5 کی مختلف سالانہ coverage الگ درج کرے گا۔
 - فارسی اور تجوید کے لیے چونکہ موجودہ سالانہ syllabus کسی مخصوص کتاب کا نام نہیں دیتا، اس لیے ان کے چھ چھ outlines Academy-designed proposed units ہیں؛ کتاب اور specialist approval pending ہیں۔
 
@@ -39,7 +39,7 @@
 |---|---:|---:|---:|---|---|
 | [سالِ ۱](./YEAR-01/README.md) | ۵۲۰ | ۴۲۰ | ۹۴۰ | ۵ روایتی + ۱۰ جدید | 5 subject indexes؛ فارسی و تجوید کے 12 نئے outlines؛ باقی A-3 canonical sources سے |
 | [سالِ ۲](./YEAR-02/README.md) | ۵۲۰ | ۴۲۰ | ۹۴۰ | ۵ روایتی + ۱۰ جدید | 5 subject indexes · 20 outlines |
-| [سالِ ۳](./YEAR-03/README.md) | ۵۴۰ | ۴۲۰ | ۹۶۰ | ۶ روایتی + ۱۰ جدید | 6 subject indexes · 28 outlines؛ 1 مکمل teaching package |
+| [سالِ ۳](./YEAR-03/README.md) | ۵۴۰ | ۴۲۰ | ۹۶۰ | ۶ روایتی + ۱۰ جدید | 6 subject indexes · 28 outlines؛ 2 مکمل teaching packages |
 | [سالِ ۴](./YEAR-04/README.md) | ۵۲۰ | ۴۲۰ | ۹۴۰ | ۵ روایتی + ۱۰ جدید | 5 subject indexes · 25 outlines |
 | [سالِ ۵](./YEAR-05/README.md) | ۵۴۰ | ۴۲۰ | ۹۶۰ | ۶ روایتی + ۱۰ جدید | 6 subject indexes · 35 outlines |
 

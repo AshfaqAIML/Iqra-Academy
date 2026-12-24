@@ -8,7 +8,7 @@
 | مقررہ متون | مراقي الفلاح (مکمل کتاب)؛ مختصر القدوری (ابتدائی ابواب) |
 | نوعیت | دو مشترک/مقررہ حنفی فقہی متون |
 | باب وار نقشہ | مراقی الفلاح کے 6 teaching units؛ قدوری کے A-3 canonical chapters کا staged reuse |
-| lesson production status | Chapter 01 کا learner، instructor/answer key اور source-register package شائع؛ مزید 5 Maraqi outlines باقی |
+| lesson production status | Chapters 01–02 کے learner، instructor/answer key اور source-register packages شائع؛ 4 Maraqi outlines اور Quduri mapped coverage باقی |
 
 ## تعارف اور مقصد
 
@@ -20,8 +20,8 @@
 
 | باب | عنوان | خاکہ اور مواد |
 |---|---|---|
-| 01 | طہارت: پانی، وضو، غسل، تیمم، مسح اور نجاست | [خاکہ](./CHAPTER-01-MARAQI-TAHARAH.md) · [طالب علم کے مکمل اسباق](./CHAPTER-01-MARAQI-TAHARAH-LESSONS.md) · [استاد کی رہنما کتاب و جوابی کلید](./CHAPTER-01-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md) · [ماخذی رجسٹر](./CHAPTER-01-SOURCE-REGISTER.md) |
-| 02 | نماز: اوقات، اذان، شرائط، فرائض اور واجبات | [خاکہ](./CHAPTER-02-MARAQI-SALAH-FOUNDATIONS.md) |
+| 01 | طہارت: پانی، وضو، غسل، تیمم، مسح اور نجاست | [خاکہ](./CHAPTER-01-MARAQI-TAHARAH.md) · [طالب علم کے اسباق](./CHAPTER-01-MARAQI-TAHARAH-LESSONS.md) · [استاد کی رہنما کتاب و جوابی کلید](./CHAPTER-01-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md) · [ماخذی رجسٹر](./CHAPTER-01-SOURCE-REGISTER.md) |
+| 02 | نماز: اوقات، اذان، شرائط، فرائض اور واجبات | [خاکہ](./CHAPTER-02-MARAQI-SALAH-FOUNDATIONS.md) · [طالب علم کے اسباق](./CHAPTER-02-MARAQI-SALAH-FOUNDATIONS-LESSONS.md) · [استاد کی رہنما کتاب و جوابی کلید](./CHAPTER-02-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md) · [ماخذی رجسٹر](./CHAPTER-02-SOURCE-REGISTER.md) |
 | 03 | نماز کے متعلقات: جماعت، جمعہ، عیدین، سفر، قضا اور جنازہ | [خاکہ](./CHAPTER-03-MARAQI-SALAH-ADJUNCTS.md) |
 | 04 | روزہ، قضا، کفارہ اور اعتکاف | [خاکہ](./CHAPTER-04-MARAQI-SAWM-AND-ITIKAF.md) |
 | 05 | زکوٰۃ، صدقۂ فطر اور مصارف | [خاکہ](./CHAPTER-05-MARAQI-ZAKAT-AND-FITRAH.md) |
@@ -31,9 +31,13 @@
 
 ### باب 01 کی اشاعتی کیفیت
 
-**طہارت، پانی، وضو، غسل اور نجاست** کا learner package، instructor guide/answer key اور source register شائع ہو چکے ہیں۔ باب کے لیے 30 گھنٹوں کی مجوزہ تقسیم رکھی گئی ہے؛ یہ subject-wide 130 hours کا حتمی منظور شدہ allocation نہیں۔
+**طہارت، پانی، وضو، غسل اور نجاست** کا learner package، instructor guide/answer key اور source register شائع ہو چکے ہیں۔ اس باب کے لیے 30 گھنٹے کی مجوزہ تقسیم ہے؛ یہ subject-wide 130 hours کا حتمی allocation نہیں۔
 
-**نسخہ جاتی بنیاد:** نور الإيضاح مع مراقي الفلاح، مدینہ لائبریری/المدينة العلمية، دعوت اسلامی، کراچی، پہلی اشاعت 1432ھ/2011ء، 392 صفحات — دستیاب ڈیجیٹل نسخے کی کتابی معلومات کے مطابق۔ اس میں امام احمد رضا خانؒ کے افادات سے منسوب حاشیہ التنْوير الضياء بھی شامل ہے۔ یہ ابھی provisional digital witness ہے؛ فزیکل نسخے کی collation، اجازت و ماہر فقہی review باقی ہے۔ مزید تفصیل [ماخذی رجسٹر](./CHAPTER-01-SOURCE-REGISTER.md) میں ہے۔
+### باب 02 کی اشاعتی کیفیت
+
+**نماز کے اوقات، اذان، شرائط، فرائض اور واجبات** کا learner package، instructor guide/answer key اور source register شائع ہو چکے ہیں۔ 30 گھنٹے کی باب وار تقسیم provisional ہے۔ متن اور حاشیہ میں عصر اور شفق سے متعلق اقوال الگ منسوب ہیں۔ مقامی نماز اوقات کی حتمی تطبیق، فزیکل edition collation اور specialist Hanafi review باقی ہیں۔
+
+**نسخہ جاتی بنیاد:** نور الإيضاح مع مراقي الفلاح، مدینہ لائبریری/المدينة العلمية، دعوت اسلامی، کراچی، پہلی اشاعت 1432ھ/2011ء، 392 صفحات — دستیاب ڈیجیٹل نسخے کی کتابی معلومات کے مطابق۔ اس میں امام احمد رضا خانؒ کے افادات سے منسوب حاشیہ التنوير الضياء بھی شامل ہے۔ اسے provisional digital witness سمجھا جائے؛ فزیکل نسخے کی collation اور permissions review باقی ہیں۔ مزید تفصیل ہر باب کے source register میں ہے۔
 
 ## حصہ دوم — مختصر القدوری
 
@@ -46,7 +50,7 @@ A-3 Year 03 میں مختصر القدوری کے 10 تدریسی outlines او�
 
 - عربی اصل متن، شرح، حاشیہ، Academy translation اور تدریسی توضیح الگ ہوں۔
 - حنفی اختلاف اور ترجیح کو اصل source کی طرف منسوب کیا جائے۔
-- عبادات کے practical rulings، حیض/نفاس/استحاضہ اور نجاست کے پیچیدہ مسائل اہلِ تخصص کے جائزے کے بعد ہی حتمی قرار دیے جائیں۔
+- عملی نماز اوقات، عصر و شفق کے اختلاف اور سجدۂ سہو کے پیچیدہ مسائل میں معتبر specialist review لازم ہے۔
 - دونوں کتابوں کے منتخب مطبوعہ نسخوں، exact page ranges اور copyright/permissions کی جانچ لازم ہے۔
 - یہ Academy-designed teaching support ہے؛ فتویٰ یا recognized institutional certification نہیں۔
 
@@ -55,5 +59,5 @@ A-3 Year 03 میں مختصر القدوری کے 10 تدریسی outlines او�
 - [ ] مراقی الفلاح کے 1432ھ/2011ء digital witness کی physical edition سے collation اور حتمی selection۔
 - [ ] قدوری کے B-5 Year 03/04 chapter allocation کی منظوری۔
 - [ ] 130 گھنٹوں کے teaching plan میں تمام چھ units کا hour balance۔
-- [ ] Chapter 01 پر ماہر حنفی فقیہ اور عالمہ/مفتیہ کی technical review۔
-- [ ] عربی/اردو proofreading اور حتمی source-page mapping۔
+- [ ] Chapters 01–02 پر ماہر حنفی فقیہ کی technical review۔
+- [ ] عربی/اردو proofreading، مقامی نماز اوقات کی verification اور حتمی source-page mapping۔
