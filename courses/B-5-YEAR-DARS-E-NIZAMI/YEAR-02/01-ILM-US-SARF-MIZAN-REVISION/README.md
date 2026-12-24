@@ -23,7 +23,7 @@ Year 01 میں پڑھے گئے صیغوں، اوزان اور قواعد کو ن
 
 | یونٹ | عنوان | خاکہ |
 |---|---|---|
-| 01 | بنیادی ابواب، صیغوں اور فعل کی شناخت کا اعادہ | [خاکہ](./CHAPTER-01-RETRIEVAL-OF-BASE-FORMS.md) |
+| 01 | بنیادی ابواب، صیغوں اور فعل کی شناخت کا اعادہ | [خاکہ](./CHAPTER-01-RETRIEVAL-OF-BASE-FORMS.md) | · [طالب علم کا سبق](./CHAPTER-01-RETRIEVAL-OF-BASE-FORMS-LESSONS.md) · [استاد کی رہنمائی و جواب نامہ](./CHAPTER-01-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md) · [ماخذی رجسٹر](./CHAPTER-01-SOURCE-REGISTER.md)
 | 02 | مزید اوزان اور مشتقات کی تطبیقی مشق | [خاکہ](./CHAPTER-02-EXTENDED-VERB-FORMS-AND-DERIVATION.md) |
 | 03 | صرفی تحلیل، عبارت شناسی اور جامع مراجعہ | [خاکہ](./CHAPTER-03-MORPHOLOGICAL-ANALYSIS-AND-REVISION.md) |
 
@@ -31,10 +31,21 @@ Year 01 میں پڑھے گئے صیغوں، اوزان اور قواعد کو ن
 
 80 گھنٹے: 20 + 30 + 30۔ یہ year-level pacing proposal ہے اور نصابی منظوری کے بعد حتمی ہوگا۔
 
+## دستیاب مکمل تدریسی مواد
+
+### Unit 01 — بنیادی ابواب، صیغوں اور فعل کی شناخت کا اعادہ
+
+- [طالب علم کا تفصیلی سبق](./CHAPTER-01-RETRIEVAL-OF-BASE-FORMS-LESSONS.md)
+- [استاد کی رہنمائی اور جواب نامہ](./CHAPTER-01-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [ماخذی رجسٹر اور تصدیقی فہرست](./CHAPTER-01-SOURCE-REGISTER.md)
+
+**تدریسی حیثیت:** Unit 01 کا 20 گھنٹے کا learner/instructor/source package شائع ہے۔ اس میں diagnostic review، مادہ/وزن، چھ ابواب، ماضی/مضارع/امر، بنیادی نہی و مجہول اور عبارت سے صرفی شناخت شامل ہیں۔ Units 02 اور 03 کے actual lesson packages ابھی تیار نہیں۔
+
 ## باقی امور
 
-- [ ] Mizan کے 21 منصوبہ اسباق کی تکمیل/اشاعت کی اصل حالت معلوم کرنا۔
+- [ ] Mizan کے 21 منصوبہ اسباق کے مقابلے میں 18 listed lesson sources کی مکمل availability audit۔
 - [ ] advanced sarf practice کے لیے اضافی reference text یا صرفی جدول منتخب کرنا۔
-- [ ] 80-hour revision assessment اور prerequisites کی منظوری۔
+- [ ] Unit 02 اور Unit 03 کے learner/instructor/source packages تیار کرنا۔
+- [ ] 80-hour revision assessment، prerequisites اور B-5 pacing کی منظوری۔
 
-> Actual lessons نہیں لکھے گئے؛ یہ revision framework ہے، canonical کتاب کا بدل نہیں۔
+> Unit 01 Academy-designed revision material ہے، canonical کتاب کا بدل نہیں؛ باقی 60 گھنٹے کے lesson packages ابھی باقی ہیں۔
