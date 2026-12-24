@@ -100,3 +100,28 @@ Repository میں تین سالہ پروگرام کا اصل فولڈر `courses
 6. اس کے بعد ہر subject میں chapter-outline-to-textbook coverage audit، پھر ہی actual Urdu-first lesson contents کی تیاری۔
 
 > **حتمی مرحلہ:** SUBJECT INDEXES AND OUTLINES CREATED. **FULL LESSON CONTENTS NOT STARTED.** Print-edition collation, exact selection approval, specialist review and lesson production remain pending.
+
+
+## B-5 Modern General Education strand — integrated addition
+
+**Entry profile:** Class 10 pass or higher; no prior Dars-e-Nizami knowledge. Traditional Islamic sciences begin from their foundations; modern education starts at the Class-X exit baseline, supported by diagnostics and targeted bridging.
+
+**New annual modern strand:** 10 subjects × 5 years = 50 annual modules, 420 provisional hours per year, 2,100 hours across five years. The modules are Academy-designed and are not direct copies of NIOS/NCERT/CBSE units.
+
+| Subject | Annual hours | Five-year progression |
+|---|---:|---|
+| Mathematics and Quantitative Reasoning | 50 | Year 1–5 annual outline files in MODERN-GENERAL-EDUCATION/01-MATHEMATICS-AND-QUANTITATIVE-REASONING/ |
+| Physics | 40 | Year 1–5 annual outline files in MODERN-GENERAL-EDUCATION/02-PHYSICS/ |
+| Chemistry | 40 | Year 1–5 annual outline files in MODERN-GENERAL-EDUCATION/03-CHEMISTRY/ |
+| Biology and Health Sciences | 40 | Year 1–5 annual outline files in MODERN-GENERAL-EDUCATION/04-BIOLOGY-AND-HEALTH-SCIENCES/ |
+| English and Academic Communication | 45 | Year 1–5 annual outline files in MODERN-GENERAL-EDUCATION/05-ENGLISH-AND-ACADEMIC-COMMUNICATION/ |
+| Computer Science, Data and AI Literacy | 55 | Year 1–5 annual outline files in MODERN-GENERAL-EDUCATION/06-COMPUTER-SCIENCE-DATA-AND-AI-LITERACY/ |
+| Social Sciences: History, Geography, Civics and Economics | 50 | Year 1–5 annual outline files in MODERN-GENERAL-EDUCATION/07-SOCIAL-SCIENCES-HISTORY-GEOGRAPHY-CIVICS-ECONOMICS/ |
+| Scientific Method, Research and Information Literacy | 35 | Year 1–5 annual outline files in MODERN-GENERAL-EDUCATION/08-SCIENTIFIC-METHOD-RESEARCH-AND-INFORMATION-LITERACY/ |
+| Urdu Academic Literacy and Composition | 25 | Year 1–5 annual outline files in MODERN-GENERAL-EDUCATION/09-URDU-ACADEMIC-LITERACY-AND-COMPOSITION/ |
+| Health, Environment and Vocational Skills | 40 | Year 1–5 annual outline files in MODERN-GENERAL-EDUCATION/10-HEALTH-ENVIRONMENT-AND-VOCATIONAL-SKILLS/ |
+| **Total** | **420** | **2,100** |
+
+The five-year Dars-only plan remains 2,640 hours; the integrated plan is 4,740 provisional hours. The 420 hours per year require a timetable separating teacher contact, practical work, guided study and assessment. The modern strand provides breadth and progressive literacy; it does not claim complete Class XII board subject equivalence. A formal board pathway needs a separate current syllabus, subject combination, practical and assessment mapping.
+
+Design references: NCERT NCF-SE 2023; NIOS Academic Prospectus 2026–27; references and limitations are recorded in MODERN-GENERAL-EDUCATION/SOURCE-REGISTER.md.

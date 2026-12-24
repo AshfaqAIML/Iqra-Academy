@@ -39,12 +39,25 @@
 
 ہر سال کا صفحہ اس سال کے مضامین، کتب، مقاصد، امتحانات اور دستیاب باب فائلوں کے روابط رکھتا ہے:
 
-| سال | ساعات | مضامین | دستیاب باب فائلیں |
+| سال | روایتی ساعات | جدید تعلیم | مجموعی ساعات | مضامین | دستیاب باب فائلیں |
 |---|---|---|---|
-| [سالِ ۱](./YEAR-01/README.md) | ۵۲۰ | ۵ | 5 subject indexes؛ فارسی و تجوید کے 12 نئے outlines؛ باقی A-3 canonical sources سے |
-| [سالِ ۲](./YEAR-02/README.md) | ۵۲۰ | ۵ | 5 subject indexes · 20 outlines |
-| [سالِ ۳](./YEAR-03/README.md) | ۵۴۰ | ۶ | 6 subject indexes · 28 outlines |
-| [سالِ ۴](./YEAR-04/README.md) | ۵۲۰ | ۵ | 5 subject indexes · 25 outlines |
-| [سالِ ۵](./YEAR-05/README.md) | ۵۴۰ | ۶ | 6 subject indexes · 35 outlines |
+| [سالِ ۱](./YEAR-01/README.md) | ۵۲۰ | ۴۲۰ | ۹۴۰ | ۵ روایتی + ۱۰ جدید | 5 subject indexes؛ فارسی و تجوید کے 12 نئے outlines؛ باقی A-3 canonical sources سے |
+| [سالِ ۲](./YEAR-02/README.md) | ۵۲۰ | ۴۲۰ | ۹۴۰ | ۵ روایتی + ۱۰ جدید | 5 subject indexes · 20 outlines |
+| [سالِ ۳](./YEAR-03/README.md) | ۵۴۰ | ۴۲۰ | ۹۶۰ | ۶ روایتی + ۱۰ جدید | 6 subject indexes · 28 outlines |
+| [سالِ ۴](./YEAR-04/README.md) | ۵۲۰ | ۴۲۰ | ۹۴۰ | ۵ روایتی + ۱۰ جدید | 5 subject indexes · 25 outlines |
+| [سالِ ۵](./YEAR-05/README.md) | ۵۴۰ | ۴۲۰ | ۹۶۰ | ۶ روایتی + ۱۰ جدید | 6 subject indexes · 35 outlines |
 
 اس راہِ تعلیم کے شامل کردہ بنیادی کتب (بنیادی تعلیمِ عربی، میزان الصرف، نحوِ میر، الکافیہ) کی اصل باب فائلیں مشترکہ واحدیں ہیں — انہیں [تین سالہ راہِ تعلیم](../A-3-YEAR-DARS-E-NIZAMI/README.md) کے سال اول و دوم کے فولڈرز میں ایک ہی جگہ رکھا گیا ہے تاکہ مواد کی ایک ہی مصدقہ نقل رہے۔ اوپر ہر سال کے صفحے سے ان فائلوں کے براہِ راست روابط موجود ہیں۔
+
+
+## جدید متوازی شعبہ — Modern General Education
+
+**داخلہ:** Class 10 یا اس سے اوپر؛ Dars-e-Nizami کا سابقہ علم لازم نہیں۔ روایتی علوم اپنی بنیادی سطح سے شروع ہوں گے، جبکہ جدید مضامین Class-X exit-level diagnostic کے بعد آگے بڑھیں گے۔
+
+- [مکمل جدید تعلیمی شعبہ، دس مضامین اور پانچ سالہ progression](./MODERN-GENERAL-EDUCATION/README.md)
+- [داخلہ، assessment اور learning-hour standards](./MODERN-GENERAL-EDUCATION/ENTRY-AND-ASSESSMENT-STANDARDS.md)
+- [Source register اور design basis](./MODERN-GENERAL-EDUCATION/SOURCE-REGISTER.md)
+
+**جدید مضامین:** ریاضی، فزکس، کیمسٹری، حیاتیات/صحت، انگریزی، کمپیوٹر سائنس/ڈیٹا/AI، سماجی علوم، سائنسی تحقیق، اردو علمی تحریر، صحت/ماحول/عملی و پیشہ ورانہ مہارتیں۔ ہر سال 420 provisional hours؛ پانچ سال میں 2,100 hours۔ روایتی اور جدید شعبے ملا کر پروگرام کا منصوبہ جاتی حجم 4,740 hours ہے۔
+
+> یہ Academy-designed broad modern-education strand ہے، NIOS/CBSE/state-board Class XII syllabus یا qualification نہیں۔ formal board pathway مطلوب ہو تو الگ subject-wise mapping اور registration ضروری ہیں۔
