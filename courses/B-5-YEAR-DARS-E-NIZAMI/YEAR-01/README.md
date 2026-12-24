@@ -56,9 +56,9 @@
 | علمِ صرف | [میزان الصرف](./02-ILM-US-SARF-MIZAN-AS-SARF/README.md) | A-3 کے canonical 5 chapter outlines reuse؛ 18/21 lesson sources درج |
 | علمِ نحو | [نحوِ میر](./03-ILM-UN-NAHW-NAHW-MIR/README.md) | A-3 کے canonical 8 chapter outlines اور 39 lesson sources reuse |
 | زبانِ فارسی | [فارسی](./04-PERSIAN-LANGUAGE/README.md) | 6 Academy-designed outlines؛ تمام 6 learner/instructor/source packages شائع |
-| تجوید و قرأت | [تجوید](./05-TAJWEED-AND-QIRAAT/README.md) | 6 outlines؛ Chapter 01 کا learner/instructor/source draft شائع، اہلِ معلم کی منظوری باقی |
+| تجوید و قرأت | [تجوید](./05-TAJWEED-AND-QIRAAT/README.md) | 6 outlines؛ Chapters 01–03 کے learner/instructor/source packages شائع، اہلِ معلم کی منظوری باقی |
 
-**موجودہ مواد کی حالت:** یہ Year 1 index مضامین اور ان کے outlines کی ترتیب دکھاتا ہے۔ عربی، صرف اور نحو کے canonical A-3 lesson sources متعلقہ subject indexes میں reuse ہوتے ہیں۔ فارسی کے چھوں learner/instructor/source packages شائع ہیں۔ تجوید کا Chapter 01 تعارفی package شائع ہے؛ باقی chapters کے عملی اسباق منتخب روایت، مصحف، prescribed text اور اہلِ قرأت کے معلم کی نظرثانی کے بعد تیار ہوں گے۔
+**موجودہ مواد کی حالت:** یہ Year 1 index مضامین اور ان کے outlines کی ترتیب دکھاتا ہے۔ عربی، صرف اور نحو کے canonical A-3 lesson sources متعلقہ subject indexes میں reuse ہوتے ہیں۔ فارسی کے چھوں learner/instructor/source packages شائع ہیں۔ تجوید کے Chapters 01–03 کے learner/instructor/source packages شائع ہیں؛ Chapters 04–06 کے عملی اسباق منتخب روایت، مصحف، prescribed text اور اہلِ قرأت کے معلم کی نظرثانی کے بعد تیار ہوں گے۔
 
 ## دستیاب باب فائلیں — اصل مطالعہ
 
