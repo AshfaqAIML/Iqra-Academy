@@ -73,3 +73,14 @@
 - [ماخذی رجسٹر اور تصدیقی فہرست](./CHAPTER-02-SOURCE-REGISTER.md)
 
 **تدریسی حیثیت:** learner lesson، instructor guide اور source register تیار ہیں۔ ادارہ جاتی safeguarding policy، reporting route، منتخب عمر کے مطابق مراجع، خدمت کی سرگرمیوں کی risk assessment اور academic approval ابھی مطلوب ہیں۔ یہ مواد Academy-designed ہے؛ counseling یا safeguarding policy کا متبادل نہیں۔
+
+
+## مکمل تدریسی مواد — Chapter 03
+
+**ڈیجیٹل گفتگو، رازداری اور جواب دہی**
+
+- [طالب علم کا تفصیلی سبق](./CHAPTER-03-DIGITAL-SPEECH-PRIVACY-AND-ACCOUNTABILITY-LESSONS.md)
+- [استاد کی رہنمائی اور جواب نامہ](./CHAPTER-03-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [ماخذی رجسٹر اور تصدیقی فہرست](./CHAPTER-03-SOURCE-REGISTER.md)
+
+**تدریسی حیثیت:** learner lesson، instructor guide اور source register تیار ہیں۔ ادارے کی موجودہ safeguarding، digital safety، privacy اور incident-reporting policies، مقامی قانونی مطابقت، منتخب عمر کے مطابق مراجع اور academic approval ابھی مطلوب ہیں۔ یہ مواد Academy-designed ہے؛ قانونی مشورہ یا ادارہ جاتی safeguarding policy کا متبادل نہیں۔
