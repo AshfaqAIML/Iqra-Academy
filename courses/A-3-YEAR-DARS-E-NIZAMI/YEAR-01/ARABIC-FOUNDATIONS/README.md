@@ -33,6 +33,23 @@
 | ماڈیول ۳: جملہ سازی اور قواعد | بنیادی جملے، اسمیہ و فعلیہ ساخت اور صرفی و نحوی تعارف — میزان الصرف کی تیاری (باب پنجم و ششم)۔ | ۵، ۶ |
 | ماڈیول ۴: ترجمہ اور جامع مشق | ابتدائی عربی سے اردو ترجمہ اور پورے کورس کی جامع مشق و مراجعہ (باب ہفتم و ہشتم)۔ | ۷، ۸ |
 
+## بصری نقشے اور SVG وسائل
+
+اس کتاب کے آٹھوں ابواب کے لیے باب وار تعلیمی خاکے الگ SVG فائلوں میں محفوظ ہیں۔ ہر خاکہ متعلقہ باب کے اندر بھی دکھایا گیا ہے؛ فائلیں دوبارہ استعمال، ترمیم اور پرنٹ کے لیے الگ رکھی گئی ہیں۔
+
+| باب | بصری موضوع | SVG فائل |
+|---|---|---|
+| ۱ | عربی زبان اور رسمِ خط | [arabic-script-learning-map](./assets/chapter-01/arabic-script-learning-map.svg) |
+| ۲ | حروف کی صورتیں اور حرکات | [letter-forms-and-vowels](./assets/chapter-02/letter-forms-and-vowels.svg) |
+| ۳ | مہارتِ قراءت کی تدریجی منزلیں | [reading-skills-ladder](./assets/chapter-03/reading-skills-ladder.svg) |
+| ۴ | بنیادی ذخیرۂ الفاظ | [basic-vocabulary-map](./assets/chapter-04/basic-vocabulary-map.svg) |
+| ۵ | جملہ اسمیہ اور جملہ فعلیہ | [nominal-and-verbal-sentences](./assets/chapter-05/nominal-and-verbal-sentences.svg) |
+| ۶ | بنیادی عربی قواعد | [arabic-grammar-overview](./assets/chapter-06/arabic-grammar-overview.svg) |
+| ۷ | عربی سے اردو ترجمے کا طریقہ | [arabic-to-urdu-translation-process](./assets/chapter-07/arabic-to-urdu-translation-process.svg) |
+| ۸ | جامع مشق اور مراجعہ | [comprehensive-revision-cycle](./assets/chapter-08/comprehensive-revision-cycle.svg) |
+
+> تمام مثالیں تعلیمی مثالیں ہیں؛ خاکے کسی قرآنی آیت، حدیث یا کلاسیکی متن کی نقل نہیں ہیں۔
+
 ## ابواب — فہرستِ مطالعہ
 
 | باب | عنوان | مطلوبہ موضوعات | اسباق | فائل |
