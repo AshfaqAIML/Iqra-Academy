@@ -8,7 +8,7 @@
 | مقررہ متون | مراقي الفلاح (مکمل کتاب)؛ مختصر القدوری (ابتدائی ابواب) |
 | نوعیت | دو مشترک/مقررہ حنفی فقہی متون |
 | باب وار نقشہ | مراقی الفلاح کے 6 teaching units؛ قدوری کے A-3 canonical chapters کا staged reuse |
-| lesson production status | Chapters 01–05 کے learner، instructor/answer key اور source-register packages شائع؛ 1 Maraqi outline اور Quduri mapped coverage باقی |
+| lesson production status | Maraqi Chapters 01–06 کے learner، instructor/answer key اور source-register packages شائع؛ Quduri mapped coverage باقی |
 
 ## تعارف اور مقصد
 
@@ -25,7 +25,7 @@
 | 03 | جماعت، جمعہ، عیدین، سفر، قضا اور جنازہ | [خاکہ](./CHAPTER-03-MARAQI-SALAH-ADJUNCTS.md) · [طالب علم کے اسباق](./CHAPTER-03-MARAQI-SALAH-ADJUNCTS-LESSONS.md) · [استاد کی رہنما کتاب و جوابی کلید](./CHAPTER-03-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md) · [ماخذی رجسٹر](./CHAPTER-03-SOURCE-REGISTER.md) |
 | 04 | روزہ، قضا، کفارہ اور اعتکاف | [خاکہ](./CHAPTER-04-MARAQI-SAWM-AND-ITIKAF.md) · [طالب علم کے اسباق](./CHAPTER-04-MARAQI-SAWM-AND-ITIKAF-LESSONS.md) · [استاد کی رہنما کتاب و جوابی کلید](./CHAPTER-04-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md) · [ماخذی رجسٹر](./CHAPTER-04-SOURCE-REGISTER.md) |
 | 05 | زکوٰۃ، صدقۂ فطر اور مصارف | [خاکہ](./CHAPTER-05-MARAQI-ZAKAT-AND-FITRAH.md) · [طالب علم کے اسباق](./CHAPTER-05-MARAQI-ZAKAT-AND-FITRAH-LESSONS.md) · [استاد کی رہنما کتاب و جوابی کلید](./CHAPTER-05-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md) · [ماخذی رجسٹر](./CHAPTER-05-SOURCE-REGISTER.md) |
-| 06 | حج، عمرہ، جنایات، ہدی اور جامع مراجعہ | [خاکہ](./CHAPTER-06-MARAQI-HAJJ-AND-REVISION.md) |
+| 06 | حج، عمرہ، جنایات، ہدی اور جامع مراجعہ | [خاکہ](./CHAPTER-06-MARAQI-HAJJ-AND-REVISION.md) · [طالب علم کی درسی کتاب](./CHAPTER-06-MARAQI-HAJJ-AND-REVISION-LESSONS.md) · [استاد کی رہنما کتاب و جوابی کلید](./CHAPTER-06-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md) · [ماخذی رجسٹر](./CHAPTER-06-SOURCE-REGISTER.md) |
 
 یہ چھ حصے Academy کی teaching grouping ہیں؛ مراقی الفلاح کی اصل کتاب/باب بندی ان کے اندر برقرار رہے گی۔
 
@@ -58,7 +58,13 @@ A-3 Year 03 میں مختصر القدوری کے 10 تدریسی outlines او�
 - **Chapters 01–05 (بیوع):** [A-3 canonical Quduri index](../../../A-3-YEAR-DARS-E-NIZAMI/YEAR-03/01-HANAFI-FIQH-MUKHTASAR-AL-QUDURI/README.md)؛ ان کے اصل outlines وہیں ہیں۔
 - **Year 04 میں مجوزہ continuation:** Chapters 06–10 (نکاح)؛ یہ split B-5 کی سالانہ pacing proposal ہے، final approval pending۔
 
-## علمی و فقہی احتیاط
+### باب 06 — حج، عمرہ، جنایات اور ہدی
+
+**کتاب الحج** کے مکمل ابتدائی teaching package — learner book، instructor guide/answer key اور source register — شائع ہو چکے ہیں۔ موضوعات میں حج کی استطاعت و شرائط، احرام و میقات، طواف و سعی، 8–13 ذوالحجہ کے مناسک، افراد/قران/تمتع، عمرہ، جنایات، ہدی اور زیارتِ مدینہ شامل ہیں۔ منتخب 1432ھ/2011ء ڈیجیٹل گواہ کے مطبوعہ صفحات 371–385 کی mapping درج ہے؛ فزیکل edition collation، specialist Hanafi review اور حدیثی تخریج باقی ہیں۔
+
+باب 06 کا 30 گھنٹے کا estimate provisional ہے۔ پہلے پانچ ابواب کے 150 provisional hours اور باب 06 کے 30 hours ملا کر 180 hours بنتے ہیں، جبکہ subject allocation 130 hours ہے؛ سالانہ timetable reconcile کرنا لازم ہے۔
+
+
 
 - عربی اصل متن، شرح، حاشیہ، Academy translation اور تدریسی توضیح الگ ہوں۔
 - حنفی اختلاف اور ترجیح کو اصل source کی طرف منسوب کیا جائے۔
@@ -70,6 +76,6 @@ A-3 Year 03 میں مختصر القدوری کے 10 تدریسی outlines او�
 
 - [ ] مراقی الفلاح کے 1432ھ/2011ء digital witness کی physical edition سے collation اور حتمی selection۔
 - [ ] قدوری کے B-5 Year 03/04 chapter allocation کی منظوری۔
-- [ ] 130 گھنٹوں کے teaching plan میں تمام چھ units کا hour balance؛ ابھی پانچ chapter estimates 150 provisional hours بنتے ہیں۔
-- [ ] Chapters 01–05 پر ماہر حنفی فقیہ کی technical review؛ باب 05 میں زکوٰۃ اور مالی حساب کے تجربہ کار مفتی کی review۔
+- [ ] 130 گھنٹوں کے teaching plan میں تمام چھ units کا hour balance؛ چھ chapter estimates 180 provisional hours بنتے ہیں، جبکہ subject allocation 130 hours ہے۔
+- [ ] Chapters 01–06 پر ماہر حنفی فقیہ کی technical review؛ باب 05 میں زکوٰۃ اور باب 06 میں حج/عمرہ و جنایات کے ماہر مفتی کی review۔
 - [ ] عربی/اردو proofreading، current nisab/fitrah practice کی مقامی تصدیق اور حتمی source-page mapping۔
