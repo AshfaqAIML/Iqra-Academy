@@ -6,9 +6,9 @@
 |---|---|
 | مضمون | تجوید و قرأت |
 | سالانہ وقت | 110 گھنٹے |
-| مقررہ کتاب | سالانہ README میں کوئی مخصوص کتاب درج نہیں |
+| مقررہ کتاب | سالانہ README میں کوئی مخصوص متن درج نہیں |
 | مواد کی نوعیت | Academy-designed proposed practical course |
-| باب وار حالت | 6 chapter outlines تیار؛ بنیادی متن/معلمی معیار کا انتخاب pending |
+| باب وار حالت | 6 chapter outlines تیار؛ Chapter 01 کا learner/instructor/source draft شائع؛ علمی منظوری، منتخب متن اور عملی معیار pending |
 
 ## تعارف اور مقصد
 
@@ -46,14 +46,27 @@
 - ہر طالب علم کی انفرادی قرأت اور تصحیحِ مخارج۔
 - ہر قاعدے پر شناختی اور عملی مشق۔
 - نصف سالہ oral recitation check۔
-- سالانہ practical recitation: selected passages, accuracy, fluency, waqf/ibtida and correction response.
+- سالانہ practical recitation: selected passages, accuracy, fluency, waqf/ibtida and correction response۔
 - تحریری امتحان صرف علمی اصطلاحات کی تکمیل ہے؛ عملی مہارت کا بدل نہیں۔
 
-## باقی فیصلے
+## تدریسی معیار اور منظوری
 
-- [ ] اہلِ قرأت/تجوید کے معلم سے prescribed qaida/text اور recitation route منظور کرانا۔
-- [ ] منتخب مصحف کی رسم، علاماتِ وقف اور تدریسی edition درج کرنا۔
-- [ ] practical rubric، oral examiner qualification اور passing criteria طے کرنا۔
-- [ ] تمام مثالوں کی قرآنی عبارت اور وقف کی جگہیں مستند مصحف سے verify کرنا۔
+- [ ] اہلِ تجوید/قرأت کا qualified teacher مقرر ہو۔
+- [ ] قرأت کی روایت اور طریق منتخب ہوں۔
+- [ ] منتخب مصحف، رسم، edition اور علامات درج ہوں۔
+- [ ] prescribed qaida/text، مصنف، ناشر اور edition درج ہوں۔
+- [ ] oral examiner qualification، correction rubric اور passing criteria منظور ہوں۔
+- [ ] ہر قرآنی مثال مصحف سے verify ہو۔
+- [ ] تمام chapters کی ماہرِ قرأت سے line-by-line علمی نظرثانی ہو۔
 
-> Actual recitation lessons کی تیاری چھ خاکوں کی علمی و تدریسی منظوری کے بعد ہوگی۔
+> Actual recitation lessons کو qualified teacher کی نگرانی میں عملی تدریس کے ساتھ استعمال کیا جائے۔ تحریری package خود recitation certification نہیں دیتا۔
+
+## مکمل تدریسی مواد — Chapter 01
+
+**تجوید کا تعارف، آدابِ تلاوت اور مخارج کا نقشہ**
+
+- [طالب علم کا تفصیلی سبق](./CHAPTER-01-INTRODUCTION-ADAB-AND-MAKHARIJ-LESSONS.md)
+- [استاد کی رہنمائی اور عملی جواب نامہ](./CHAPTER-01-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [ماخذی رجسٹر اور تصدیقی فہرست](./CHAPTER-01-SOURCE-REGISTER.md)
+
+**تدریسی حیثیت:** 15 گھنٹے کا introductory learner lesson، instructor guide اور source register تیار ہیں۔ عملی تلاوت کی تصحیح صرف اہل معلم کرے گا۔ منتخب روایت/طریق، مصحف/رسم، مقررہ تجوید متن، تفصیلی taxonomy، عملی assessment rubric اور نصابی منظوری باقی ہیں۔
