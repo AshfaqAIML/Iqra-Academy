@@ -8,7 +8,7 @@
 | مقررہ متون | مراقي الفلاح (مکمل کتاب)؛ مختصر القدوری (ابتدائی ابواب) |
 | نوعیت | دو مشترک/مقررہ حنفی فقہی متون |
 | باب وار نقشہ | مراقی الفلاح کے 6 teaching units؛ قدوری کے A-3 canonical chapters کا staged reuse |
-| lesson production status | Chapters 01–03 کے learner، instructor/answer key اور source-register packages شائع؛ 3 Maraqi outlines اور Quduri mapped coverage باقی |
+| lesson production status | Chapters 01–04 کے learner، instructor/answer key اور source-register packages شائع؛ 2 Maraqi outlines اور Quduri mapped coverage باقی |
 
 ## تعارف اور مقصد
 
@@ -16,30 +16,34 @@
 
 ## حصہ اوّل — مراقی الفلاح
 
-*مراقی الفلاح* کی دستیاب فہرست میں کتاب الطہارة، الصلاة، الصوم، الزكاة اور الحج کے بڑے حصے نمایاں ہیں؛ نماز کے اندر جمعہ، عیدین، جنازہ، سفر، مریض، سجدۂ سہو اور متعلقہ مسائل بھی شامل ہیں۔ [کتاب کا فہرستِ مضامین](https://alsunniah.com/book/24962)۔
+*مراقی الفلاح* کی دستیاب فہرست میں کتاب الطہارة، الصلاة، الصوم، الزكاة اور الحج کے بڑے حصے نمایاں ہیں؛ [کتاب کا فہرستِ مضامین](https://alsunniah.com/book/24962)۔
 
 | باب | عنوان | خاکہ اور مواد |
 |---|---|---|
 | 01 | طہارت: پانی، وضو، غسل، تیمم، مسح اور نجاست | [خاکہ](./CHAPTER-01-MARAQI-TAHARAH.md) · [طالب علم کے اسباق](./CHAPTER-01-MARAQI-TAHARAH-LESSONS.md) · [استاد کی رہنما کتاب و جوابی کلید](./CHAPTER-01-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md) · [ماخذی رجسٹر](./CHAPTER-01-SOURCE-REGISTER.md) |
 | 02 | نماز: اوقات، اذان، شرائط، فرائض اور واجبات | [خاکہ](./CHAPTER-02-MARAQI-SALAH-FOUNDATIONS.md) · [طالب علم کے اسباق](./CHAPTER-02-MARAQI-SALAH-FOUNDATIONS-LESSONS.md) · [استاد کی رہنما کتاب و جوابی کلید](./CHAPTER-02-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md) · [ماخذی رجسٹر](./CHAPTER-02-SOURCE-REGISTER.md) |
 | 03 | جماعت، جمعہ، عیدین، سفر، قضا اور جنازہ | [خاکہ](./CHAPTER-03-MARAQI-SALAH-ADJUNCTS.md) · [طالب علم کے اسباق](./CHAPTER-03-MARAQI-SALAH-ADJUNCTS-LESSONS.md) · [استاد کی رہنما کتاب و جوابی کلید](./CHAPTER-03-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md) · [ماخذی رجسٹر](./CHAPTER-03-SOURCE-REGISTER.md) |
-| 04 | روزہ، قضا، کفارہ اور اعتکاف | [خاکہ](./CHAPTER-04-MARAQI-SAWM-AND-ITIKAF.md) |
+| 04 | روزہ، قضا، کفارہ اور اعتکاف | [خاکہ](./CHAPTER-04-MARAQI-SAWM-AND-ITIKAF.md) · [طالب علم کے اسباق](./CHAPTER-04-MARAQI-SAWM-AND-ITIKAF-LESSONS.md) · [استاد کی رہنما کتاب و جوابی کلید](./CHAPTER-04-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md) · [ماخذی رجسٹر](./CHAPTER-04-SOURCE-REGISTER.md) |
 | 05 | زکوٰۃ، صدقۂ فطر اور مصارف | [خاکہ](./CHAPTER-05-MARAQI-ZAKAT-AND-FITRAH.md) |
 | 06 | حج، عمرہ، جنایات، ہدی اور جامع مراجعہ | [خاکہ](./CHAPTER-06-MARAQI-HAJJ-AND-REVISION.md) |
 
 یہ چھ حصے Academy کی teaching grouping ہیں؛ مراقی الفلاح کی اصل کتاب/باب بندی ان کے اندر برقرار رہے گی۔
 
-### باب 01 کی اشاعتی کیفیت
+### باب 01 — طہارت
 
 **طہارت، پانی، وضو، غسل اور نجاست** کا learner package، instructor guide/answer key اور source register شائع ہو چکے ہیں۔ 30 گھنٹے کی باب وار تقسیم provisional ہے۔
 
-### باب 02 کی اشاعتی کیفیت
+### باب 02 — نماز کی بنیادیں
 
-**نماز کے اوقات، اذان، شرائط، فرائض اور واجبات** کا learner package، instructor guide/answer key اور source register شائع ہو چکے ہیں۔ 30 گھنٹے کی باب وار تقسیم provisional ہے۔ عصر اور شفق کے اقوال متن اور حاشیہ کے مطابق الگ منسوب ہیں۔
+**نماز کے اوقات، اذان، شرائط، فرائض اور واجبات** کا learner package، instructor guide/answer key اور source register شائع ہو چکے ہیں۔ عصر اور شفق کے اقوال متن اور حاشیہ کے مطابق الگ منسوب ہیں؛ مقامی نماز اوقات اور specialist review باقی ہیں۔
 
-### باب 03 کی اشاعتی کیفیت
+### باب 03 — نماز کے متعلقات
 
-**جماعت، جمعہ، عیدین، سفر، قضا اور نمازِ جنازہ** کا learner package، instructor guide/answer key اور source register شائع ہو چکے ہیں۔ 30 گھنٹے کی تدریسی تقسیم provisional ہے۔ جمعہ، جدید مسافتِ سفر، قضا، سقط اور شہید کے احکام کے لیے specialist Hanafi review باقی ہے۔
+**جماعت، جمعہ، عیدین، سفر، قضا اور نمازِ جنازہ** کا learner package، instructor guide/answer key اور source register شائع ہو چکے ہیں۔ جمعہ، جدید مسافتِ سفر، قضا، سقط اور شہید کے احکام کے لیے specialist review باقی ہے۔
+
+### باب 04 — روزہ اور اعتکاف
+
+**روزہ، قضا، کفارہ اور اعتکاف** کا learner package، instructor guide/answer key اور source register شائع ہو چکے ہیں۔ 30 گھنٹے کی تقسیم provisional ہے۔ قضا، کفارہ اور فدیہ الگ رکھے گئے ہیں؛ روزے کے مفسدات، جدید طبی صورتوں، یومِ شک اور اعتکاف کے پیچیدہ مسائل کے لیے specialist Hanafi review باقی ہے۔
 
 **نسخہ جاتی بنیاد:** نور الإيضاح مع مراقي الفلاح، مدینہ لائبریری/المدينة العلمية، دعوت اسلامی، کراچی، پہلی اشاعت 1432ھ/2011ء، 392 صفحات — دستیاب ڈیجیٹل نسخے کی کتابی معلومات کے مطابق۔ یہ provisional digital witness ہے؛ فزیکل collation، permissions review اور ماہر فقہی جائزہ باقی ہے۔
 
@@ -54,7 +58,7 @@ A-3 Year 03 میں مختصر القدوری کے 10 تدریسی outlines او�
 
 - عربی اصل متن، شرح، حاشیہ، Academy translation اور تدریسی توضیح الگ ہوں۔
 - حنفی اختلاف اور ترجیح کو اصل source کی طرف منسوب کیا جائے۔
-- جمعہ، سفر، قضا، مریض، سقط، جنازہ اور شہید کے پیچیدہ مسائل specialist review کے بعد ہی حتمی سمجھے جائیں۔
+- قضا، کفارہ، فدیہ، نذر، اعتکاف اور جدید طبی مسائل specialist review کے بعد ہی حتمی سمجھے جائیں۔
 - دونوں کتابوں کے منتخب مطبوعہ نسخوں، exact page ranges اور copyright/permissions کی جانچ لازم ہے۔
 - یہ Academy-designed teaching support ہے؛ فتویٰ یا recognized institutional certification نہیں۔
 
@@ -63,5 +67,5 @@ A-3 Year 03 میں مختصر القدوری کے 10 تدریسی outlines او�
 - [ ] مراقی الفلاح کے 1432ھ/2011ء digital witness کی physical edition سے collation اور حتمی selection۔
 - [ ] قدوری کے B-5 Year 03/04 chapter allocation کی منظوری۔
 - [ ] 130 گھنٹوں کے teaching plan میں تمام چھ units کا hour balance۔
-- [ ] Chapters 01–03 پر ماہر حنفی فقیہ کی technical review؛ باب 03 کے لیے جنازہ و سقط پر ماہر مفتیہ/مفتی کی review۔
-- [ ] عربی/اردو proofreading، مقامی تطبیقات اور حتمی source-page mapping۔
+- [ ] Chapters 01–04 پر ماہر حنفی فقیہ کی technical review؛ روزہ/اعتکاف میں مفتیہ کی review۔
+- [ ] عربی/اردو proofreading، جدید طبی صورتوں کی mapping اور حتمی source-page mapping۔
