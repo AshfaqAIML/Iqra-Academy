@@ -8,7 +8,7 @@
 | سالانہ وقت | 80 گھنٹے |
 | مقررہ کتاب | سالانہ README میں کوئی مخصوص کتاب درج نہیں |
 | مواد کی نوعیت | Academy-designed proposed foundation course |
-| باب وار حالت | 6 chapter outlines تیار؛ textbook/anthology selection pending |
+| باب وار حالت | 6 chapter outlines تیار؛ Chapter 01 اور 02 کے learner/instructor/source packages شائع؛ باقی chapters outlines stage پر |
 
 ## تعارف اور مقصد
 
@@ -68,3 +68,14 @@
 - [ماخذی رجسٹر اور تصدیقی فہرست](./CHAPTER-01-SOURCE-REGISTER.md)
 
 **تدریسی حیثیت:** learner lesson، instructor guide اور source register تیار ہیں۔ منتخب textbook/لغت، Iranian/Dari/classical pronunciation policy، مصدقہ audio، زبان دان کی جانچ اور نصابی منظوری باقی ہیں۔ اس chapter کو Academy-designed beginner material سمجھا جائے، کسی کلاسیکی کتاب کی اصل chapter نقل نہیں۔
+
+
+## مکمل تدریسی مواد — Chapter 02
+
+**اسم، ضمیر، صفت اور بنیادی ذخیرۂ الفاظ**
+
+- [طالب علم کا تفصیلی سبق](./CHAPTER-02-NOUNS-PRONOUNS-ADJECTIVES-VOCABULARY-LESSONS.md)
+- [استاد کی رہنمائی اور جواب نامہ](./CHAPTER-02-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [ماخذی رجسٹر اور تصدیقی فہرست](./CHAPTER-02-SOURCE-REGISTER.md)
+
+**تدریسی حیثیت:** learner lesson، instructor guide اور source register تیار ہیں۔ فارسی variety، pronunciation/transliteration standard، بنیادی textbook/لغت اور ماہرِ فارسی کی حتمی نظرثانی باقی ہے۔ اضافت کا مکمل قاعدہ Chapter 03 میں تفصیل سے پڑھایا جائے گا۔
