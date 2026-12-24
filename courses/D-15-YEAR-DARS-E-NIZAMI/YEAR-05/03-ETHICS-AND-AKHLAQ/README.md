@@ -51,3 +51,14 @@
 ---
 
 **حیثیت:** Primary IV کا مضمون انڈیکس اور تین موضوعاتی outlines تیار؛ مکمل اردو learner lessons، الگ instructor answer key، exact editions، source register اور specialist sign-off آئندہ الگ مراحل ہیں۔
+
+
+## مکمل تدریسی مواد — Chapter 01
+
+**امانت، انصاف اور وعدے کی پابندی**
+
+- [طالب علم کا تفصیلی سبق](./CHAPTER-01-TRUSTWORTHINESS-FAIRNESS-AND-KEEPING-PROMISES-LESSONS.md)
+- [استاد کی رہنمائی اور جواب نامہ](./CHAPTER-01-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [ماخذی رجسٹر اور تصدیقی فہرست](./CHAPTER-01-SOURCE-REGISTER.md)
+
+**تدریسی حیثیت:** learner lesson، instructor guide اور source register تیار ہیں۔ منتخب عمر کے مطابق اخلاق و آداب کے مراجع، bibliographic details، ادارہ جاتی safeguarding review اور academic approval ابھی مطلوب ہیں۔ یہ مواد Academy-designed ہے اور سرکاری Ashrafia yearwise allocation یا accreditation کا دعویٰ نہیں۔
