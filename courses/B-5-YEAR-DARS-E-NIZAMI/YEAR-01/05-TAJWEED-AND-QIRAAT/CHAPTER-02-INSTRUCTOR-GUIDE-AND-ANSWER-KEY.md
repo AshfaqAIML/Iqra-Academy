@@ -45,8 +45,8 @@
 | 9 | 1 گھنٹہ | راء کی عام صورتیں | رَ، رُ، رِ؛ ساکن راء کی تفصیل نہ کھولیں | oral recognition |
 | 10 | 1 گھنٹہ | لفظِ جلالہ کا لام | زبر/پیش اور زیر کے بعد بنیادی فرق | recitation demonstration |
 | 11 | 1 گھنٹہ | قریب الصوت حروف | ص/س، ط/ت، ق/ك، ذ/ظ، ح/ه، ض/د | discrimination |
-| 12 | 1.5 گھنٹے | مجموعی عملی قرأت | استاد کے منتخب passages اور error correction | individual log |
-| 13 | 1 گھنٹہ | تحریری جانچ اور مراجعہ | definitions، letter groups، basic rule recognition | short test |
+| 12 | 3 گھنٹے | مجموعی عملی قرأت | استاد کے منتخب passages اور error correction؛ ہر طالب علم کی انفرادی سماعت اور correction cycle | individual log |
+| 13 | 1.5 گھنٹے | تحریری جانچ اور مراجعہ | definitions، letter groups، basic rule recognition اور غلطیوں کی نظرثانی | short test |
 | **کل** | **20 گھنٹے** |  |  |  |
 
 ## کلاس سے پہلے تیاری
