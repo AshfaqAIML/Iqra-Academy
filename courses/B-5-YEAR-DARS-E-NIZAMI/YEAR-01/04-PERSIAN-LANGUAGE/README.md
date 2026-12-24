@@ -8,11 +8,11 @@
 | سالانہ وقت | 80 گھنٹے |
 | مقررہ کتاب | سالانہ README میں کوئی مخصوص کتاب درج نہیں |
 | مواد کی نوعیت | Academy-designed proposed foundation course |
-| باب وار حالت | 6 chapter outlines تیار؛ Chapters 01–04 کے learner/instructor/source packages شائع؛ Chapters 05–06 ابھی outlines stage پر |
+| باب وار حالت | 6 chapter outlines تیار؛ Chapters 01–05 کے learner/instructor/source packages شائع؛ Chapter 06 ابھی outline stage پر |
 
 ## تعارف اور مقصد
 
-فارسی رسمِ خط، بنیادی الفاظ، اسم و ضمیر، اضافت، صفت، فعل، سادہ جملہ سازی اور مختصر نثری عبارت کے فہم کی تربیت۔ یہ کورس صرف ابتدائی لسانی تیاری ہے؛ اسے کسی مخصوص کلاسیکی فارسی متن کا مکمل مطالعہ نہ سمجھا جائے۔
+فارسی رسمِ خط، بنیادی الفاظ، اسم و ضمیر، اضافت، صفت، فعل، سادہ جملہ سازی، نفی، سوال، حروفِ ربط اور مختصر نثری عبارت کے فہم کی تربیت۔ یہ کورس ابتدائی لسانی تیاری ہے؛ اسے کسی مخصوص کلاسیکی فارسی متن کا مکمل مطالعہ نہ سمجھا جائے۔
 
 ## نصاب کی حد
 
@@ -44,7 +44,7 @@
 ## جانچ اور تدریسی طریقہ
 
 - حروف/املا/تلفظ کی زبانی جانچ۔
-- vocabulary quiz، جملہ سازی، صرفی شناخت، اضافت/وصف کی ترکیب اور فعل کی گردان۔
+- vocabulary quiz، جملہ سازی، صرفی شناخت، اضافت/وصف کی ترکیب، فعل کی گردان، نفی اور سوالیہ ساخت۔
 - مختصر فارسی عبارت کا اردو مفہوم؛ طالب علم کی اپنی 5–8 جملوں کی تحریر۔
 - سالانہ کاغذ میں reading, vocabulary, grammar اور guided writing۔
 
@@ -56,7 +56,7 @@
 - [ ] کلاسیکی/ادبی اقتباسات کے متن اور نسبت کی تصدیق۔
 - [ ] 80-hour pacing اور assessment plan کی منظوری۔
 
-> Chapters 01–04 کے actual learner/instructor/source packages تیار ہیں؛ Chapters 05–06 ابھی outline stage پر ہیں۔
+> Chapters 01–05 کے actual learner/instructor/source packages تیار ہیں؛ Chapter 06 ابھی outline stage پر ہے۔
 
 ## مکمل تدریسی مواد — Chapter 01
 
@@ -100,3 +100,14 @@
 - [ماخذی رجسٹر اور تصدیقی فہرست](./CHAPTER-04-SOURCE-REGISTER.md)
 
 **تدریسی حیثیت:** 18 گھنٹے کا learner lesson، instructor guide، answer key اور source register تیار ہیں۔ بنیادی گردان، stems، بودن/داشتن اور امر و نہی کی وضاحت UT Austin Persian Online کے متعلقہ grammar صفحات سے تقابل کے بعد تیار کی گئی ہے۔ Iranian Persian/Dari کی حتمی ترجیح، منتخب grammar/reader، ماہرِ فارسی کی line-by-line تصدیق اور نصابی منظوری باقی ہیں۔
+
+
+## مکمل تدریسی مواد — Chapter 05
+
+**جملہ سازی، نفی، سوال اور حروفِ ربط**
+
+- [طالب علم کا تفصیلی سبق](./CHAPTER-05-SENTENCE-NEGATION-QUESTIONS-CONNECTORS-LESSONS.md)
+- [استاد کی رہنمائی اور جواب نامہ](./CHAPTER-05-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [ماخذی رجسٹر اور تصدیقی فہرست](./CHAPTER-05-SOURCE-REGISTER.md)
+
+**تدریسی حیثیت:** 12 گھنٹے کا learner lesson، instructor guide، answer key اور source register تیار ہیں۔ بنیادی جملے کی ترتیب، «را»، نفی، سوالیہ ساخت اور بنیادی حروفِ ربط کی وضاحت UT Austin Persian Online اور دیگر درج شدہ Persian grammar references سے تقابل کے بعد تیار کی گئی ہے۔ Iranian Persian/Dari کی حتمی ترجیح، منتخب grammar/reader، ماہرِ فارسی کی line-by-line تصدیق اور نصابی منظوری باقی ہیں۔
