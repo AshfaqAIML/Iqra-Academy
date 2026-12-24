@@ -25,7 +25,7 @@ Year 01 میں پڑھے گئے صیغوں، اوزان اور قواعد کو ن
 |---|---|---|
 | 01 | بنیادی ابواب، صیغوں اور فعل کی شناخت کا اعادہ | [خاکہ](./CHAPTER-01-RETRIEVAL-OF-BASE-FORMS.md) · [طالب علم کا سبق](./CHAPTER-01-RETRIEVAL-OF-BASE-FORMS-LESSONS.md) · [استاد کی رہنمائی و جواب نامہ](./CHAPTER-01-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md) · [ماخذی رجسٹر](./CHAPTER-01-SOURCE-REGISTER.md) |
 | 02 | مزید اوزان اور مشتقات کی تطبیقی مشق | [خاکہ](./CHAPTER-02-EXTENDED-VERB-FORMS-AND-DERIVATION.md) · [طالب علم کا سبق](./CHAPTER-02-EXTENDED-VERB-FORMS-AND-DERIVATION-LESSONS.md) · [استاد کی رہنمائی و جواب نامہ](./CHAPTER-02-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md) · [ماخذی رجسٹر](./CHAPTER-02-SOURCE-REGISTER.md) |
-| 03 | صرفی تحلیل، عبارت شناسی اور جامع مراجعہ | [خاکہ](./CHAPTER-03-MORPHOLOGICAL-ANALYSIS-AND-REVISION.md) |
+| 03 | صرفی تحلیل، عبارت شناسی اور جامع مراجعہ | [خاکہ](./CHAPTER-03-MORPHOLOGICAL-ANALYSIS-AND-REVISION.md) · [طالب علم کا سبق](./CHAPTER-03-MORPHOLOGICAL-ANALYSIS-AND-REVISION-LESSONS.md) · [استاد کی رہنمائی و جواب نامہ](./CHAPTER-03-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md) · [ماخذی رجسٹر](./CHAPTER-03-SOURCE-REGISTER.md) |
 
 ## مجوزہ وقت
 
@@ -41,11 +41,21 @@ Year 01 میں پڑھے گئے صیغوں، اوزان اور قواعد کو ن
 
 **تدریسی حیثیت:** Units 01–02 کے learner lessons، instructor guides، answer keys اور source registers شائع ہیں۔ Unit 01 کا بنیادی مراجعہ 20 گھنٹے اور Unit 02 کا مزید فیہ اوزان/مشتقات package 30 گھنٹے کا ہے۔ Unit 02 میں Forms I–X کے معروف patterns، مصادر، اسمِ فاعل، اسمِ مفعول، جامد/مشتق اور لفظی خاندان شامل ہیں۔ جامع صرفی تحلیل اور portfolio کے لیے Unit 03 کا lesson package ابھی تیار ہونا باقی ہے۔
 
+
+### Unit 03 — صرفی تحلیل، عبارت شناسی اور جامع مراجعہ
+
+- [طالب علم کا تفصیلی سبق](./CHAPTER-03-MORPHOLOGICAL-ANALYSIS-AND-REVISION-LESSONS.md)
+- [استاد کی رہنمائی اور جامع جواب نامہ](./CHAPTER-03-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [ماخذی رجسٹر اور تصدیقی فہرست](./CHAPTER-03-SOURCE-REGISTER.md)
+
+**تدریسی حیثیت:** Unit 03 کا 30 گھنٹے کا learner/instructor/source package شائع ہے۔ اس میں عبارت segmentation، lemma/root/form analysis، صیغہ و voice، مشتقات، صرف و نحو کی حد بندی، word-family portfolio، unseen passage اور correction/viva شامل ہیں۔
+
+**B-5 Year 02 Sarf revision status:** تینوں units کے learner lessons، instructor guides، answer keys اور source registers شائع ہیں۔ مجموعی مجوزہ تدریسی وقت 80 گھنٹے (20 + 30 + 30) ہے۔ یہ Academy-designed revision package ہے؛ canonical Mizan edition collation، specialist review اور A-3 lesson-source availability audit ابھی باقی ہیں۔
 ## باقی امور
 
 - [ ] Mizan کے 21 منصوبہ اسباق کے مقابلے میں 18 listed lesson sources کی مکمل availability audit۔
 - [ ] advanced sarf practice کے لیے اضافی reference text یا صرفی جدول منتخب کرنا۔
-- [ ] Unit 03 کے learner/instructor/source package تیار کرنا۔
+- [ ] A-3 canonical Mizan کے 21 planned lessons بمقابلہ 18 listed sources کی مکمل availability audit۔
 - [ ] 80-hour revision assessment، prerequisites اور B-5 pacing کی منظوری۔
 
-> Units 01–02 کے مجموعی 50 گھنٹے کے packages شائع ہیں؛ باقی 30 گھنٹے کا Unit 03 lesson package ابھی باقی ہے۔ یہ revision material canonical کتاب کا بدل نہیں۔
+> تینوں units کے مجموعی 80 گھنٹے کے learner/instructor/source packages شائع ہیں۔ یہ Academy-designed revision material canonical میزان الصرف کا بدل یا formal institutional approval نہیں۔
