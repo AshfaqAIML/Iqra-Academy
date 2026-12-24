@@ -49,3 +49,10 @@ All other previously generated learner-facing chapter manuscripts across A-3, B-
 - All remaining A-3 years.
 - B-5, C-7, C-8, and D-15 learner chapters.
 - Any platform-specific rendering verification for SVGs inside the website reader; this batch verifies the Markdown references and GitHub-hosted SVG files, not the website renderer.
+
+### Batch 002 — A-3 / Year 01 / Mizan al-Sarf and Nahw Mir
+
+**Status: committed.**
+
+Thirteen existing chapter files were retrofitted: five Mizan al-Sarf chapters and eight Nahw Mir chapters. Each file now embeds a subject-specific SVG in its learner-facing text; both subject READMEs and asset manifests were updated. The Mizan al-Sarf Chapter 02 file is an outline whose lesson content is marked as under production; its diagram is therefore an outline map, not evidence that the unfinished lesson manuscript is complete.
+

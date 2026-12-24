@@ -74,3 +74,19 @@
 - اسباقِ مطبوعہ: [`website/prisma/content/release2-nahw-lessons-ch8.ts`](../../../../website/prisma/content/release2-nahw-lessons-ch8.ts)
 
 > اصل درسی مواد انہی ماخذ فائلوں سے پیدا ہوتا ہے — یہ فولڈر اس کا قابلِ مطالعہ عکس ہے۔ مواد میں کوئی تبدیلی ماخذ فائلوں میں ہوتی ہے، پھر یہاں تازہ کیا جاتا ہے۔
+
+## بصری نقشے اور SVG وسائل
+
+اس کتاب کے باب وار خاکے الگ SVG فائلوں میں رکھے گئے ہیں اور متعلقہ باب کے Markdown متن میں بھی شامل ہیں۔
+
+| باب | موضوع | بصری فائل |
+|---|---|---|
+| 1 | FOUNDATIONS OF NAHW WORD AND SENTENCE | [word-and-sentence-foundations.svg](./assets/chapter-01/word-and-sentence-foundations.svg) |
+| 2 | SIGNS OF WORDS MURAB AND MABNI | [murab-and-mabni-comparison.svg](./assets/chapter-02/murab-and-mabni-comparison.svg) |
+| 3 | INITIAL DIVISIONS OF ISM | [ism-classifications.svg](./assets/chapter-03/ism-classifications.svg) |
+| 4 | SIXTEEN MUTAMAKKIN ISM KINDS AND IRAAB OF MUDARI | [mutamakkin-and-mudari-overview.svg](./assets/chapter-04/mutamakkin-and-mudari-overview.svg) |
+| 5 | OPERATIVE PARTICLES FIRST BAAB OF THE BOOK | [operative-particles-map.svg](./assets/chapter-05/operative-particles-map.svg) |
+| 6 | FIIL AND ITS MAMULAT SECOND BAAB OF THE BOOK | [verb-and-complements.svg](./assets/chapter-06/verb-and-complements.svg) |
+| 7 | OPERATIVE NOUNS AND TAWABE THIRD BAAB OF THE BOOK | [operative-nouns-and-tawabe.svg](./assets/chapter-07/operative-nouns-and-tawabe.svg) |
+| 8 | CLOSING MUNSARIF GHAIR MUNSARIF AND NON OPERATIVE PARTICLES | [munsarif-and-particles.svg](./assets/chapter-08/munsarif-and-particles.svg) |
+

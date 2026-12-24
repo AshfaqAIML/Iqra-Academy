@@ -68,3 +68,16 @@
 - اسباقِ مطبوعہ: [`website/prisma/content/release1-mizan-lessons-ch5.ts`](../../../../website/prisma/content/release1-mizan-lessons-ch5.ts)
 
 > اصل درسی مواد انہی ماخذ فائلوں سے پیدا ہوتا ہے — یہ فولڈر اس کا قابلِ مطالعہ عکس ہے۔ مواد میں کوئی تبدیلی ماخذ فائلوں میں ہوتی ہے، پھر یہاں تازہ کیا جاتا ہے۔
+
+## بصری نقشے اور SVG وسائل
+
+اس کتاب کے باب وار خاکے الگ SVG فائلوں میں رکھے گئے ہیں اور متعلقہ باب کے Markdown متن میں بھی شامل ہیں۔
+
+| باب | موضوع | بصری فائل |
+|---|---|---|
+| 1 | INTRODUCTION TO THE SCIENCE OF SARF | [sarf-and-nahw-scope.svg](./assets/chapter-01/sarf-and-nahw-scope.svg) |
+| 2 | BEGINNING OF VERB CONJUGATION | [verb-conjugation-person-number-gender.svg](./assets/chapter-02/verb-conjugation-person-number-gender.svg) |
+| 3 | CONJUGATION RULES PASSIVE NEGATION EMPHASIS PROHIBITION | [passive-negation-emphasis-prohibition.svg](./assets/chapter-03/passive-negation-emphasis-prohibition.svg) |
+| 4 | DERIVED NOUNS ISM E FAIL TO ISM E TAFDIL | [derived-nouns-map.svg](./assets/chapter-04/derived-nouns-map.svg) |
+| 5 | TASHIB AND BRANCHING CONJUGATION TABLES | [tasheeb-conjugation-tables.svg](./assets/chapter-05/tasheeb-conjugation-tables.svg) |
+
