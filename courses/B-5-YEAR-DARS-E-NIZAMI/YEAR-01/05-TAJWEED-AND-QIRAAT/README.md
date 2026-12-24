@@ -8,7 +8,7 @@
 | سالانہ وقت | 110 گھنٹے |
 | مقررہ کتاب | سالانہ README میں کوئی مخصوص متن درج نہیں |
 | مواد کی نوعیت | Academy-designed proposed practical course |
-| باب وار حالت | 6 chapter outlines تیار؛ Chapter 01 کا learner/instructor/source draft شائع؛ علمی منظوری، منتخب متن اور عملی معیار pending |
+| باب وار حالت | 6 chapter outlines تیار؛ Chapters 01–02 کے learner/instructor/source packages شائع؛ اہلِ معلم کی علمی منظوری، منتخب متن اور عملی معیار pending |
 
 ## تعارف اور مقصد
 
@@ -61,7 +61,7 @@
 
 > Actual recitation lessons کو qualified teacher کی نگرانی میں عملی تدریس کے ساتھ استعمال کیا جائے۔ تحریری package خود recitation certification نہیں دیتا۔
 
-## مکمل تدریسی مواد — Chapter 01
+## مکمل تدریسی مواد — Chapters 01–02
 
 **تجوید کا تعارف، آدابِ تلاوت اور مخارج کا نقشہ**
 
@@ -69,4 +69,10 @@
 - [استاد کی رہنمائی اور عملی جواب نامہ](./CHAPTER-01-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
 - [ماخذی رجسٹر اور تصدیقی فہرست](./CHAPTER-01-SOURCE-REGISTER.md)
 
-**تدریسی حیثیت:** 15 گھنٹے کا introductory learner lesson، instructor guide اور source register تیار ہیں۔ عملی تلاوت کی تصحیح صرف اہل معلم کرے گا۔ منتخب روایت/طریق، مصحف/رسم، مقررہ تجوید متن، تفصیلی taxonomy، عملی assessment rubric اور نصابی منظوری باقی ہیں۔
+### Chapter 02 — صفاتِ حروف، تفخیم و ترقیق اور حروف کی ادائیگی
+
+- [طالب علم کا تفصیلی سبق](./CHAPTER-02-SIFAAT-TAFKHEEM-TARQEEQ-LESSONS.md)
+- [استاد کی رہنمائی اور عملی جواب نامہ](./CHAPTER-02-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [ماخذی رجسٹر اور تصدیقی فہرست](./CHAPTER-02-SOURCE-REGISTER.md)
+
+**تدریسی حیثیت:** Chapter 01 کا 15 گھنٹے کا introductory package اور Chapter 02 کا 20 گھنٹے کا صفات/تفخیم/ترقیق package تیار ہیں۔ دونوں chapters کے learner lessons، instructor guides اور source registers دستیاب ہیں۔ عملی تلاوت کی تصحیح صرف اہل معلم کرے گا۔ منتخب روایت/طریق، مصحف/رسم، مقررہ تجوید متن، تفصیلی taxonomy، عملی assessment rubric اور نصابی منظوری باقی ہیں۔
