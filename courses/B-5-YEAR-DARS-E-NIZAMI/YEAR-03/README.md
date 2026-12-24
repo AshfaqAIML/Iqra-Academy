@@ -9,7 +9,7 @@
 | مجموعی ساعاتِ تعلیم | ۹۶۰ (روایتی + جدید) |
 | سالانہ مقاصد | فقہ میں مراقی اور قدوری کا آغاز، منطق کا باقاعدہ آغاز (اساغوجی)، نحو میں کافیہ کی تکمیل اور تحریری عربی کی تربیت۔ |
 | مراجعہ | ہر مضمون کے اختتام پر ایک مراجعہ یونٹ، اور سال کے آخر میں مجموعی مراجعہ (منطقی اصطلاحات اور فقہی ابواب کا مراجعہ)۔ |
-| امتحانات | ہر سبق کے بعد مشق، ہر باب پر داخلی جانچ، اور سال میں دو بار داخلی امتحانات (منطق و انشاء کی تحریری جانچ)۔ سالانہ امتحان: فقہ، منطق، نحو، سیرت، تاریخ و انشاء کے چھ کاغذات۔ نتیجے میں سال کی تکمیل کا فیصلہ ہوتا ہے۔ |
+| امتحانات | ہر سبق کے بعد مشق، ہر باب پر داخلی جانچ، اور سال میں دو بار داخلی امتحانات (منطق و انشاء کی تحریری جانچ)۔ سالانہ امتحان: فقہ، منطق، سیرت، تاریخ و انشاء کے چھ کاغذات۔ نتیجے میں سال کی تکمیل کا فیصلہ ہوتا ہے۔ |
 | معیاراتِ تکمیل | سال کی تکمیل: تمام مضامین میں کم از کم ۵۰٪، منطق میں استدلال کی درست مشق۔ |
 
 
@@ -17,14 +17,14 @@
 
 | مضمون | Subject index | باب وار خاکوں اور مواد کی حیثیت |
 |---|---|---|
-| فقہِ حنفی | [مراقی الفلاح + مختصر القدوری](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/README.md) | مراقی کے 6 outlines؛ Chapters 01–04 کے مکمل ابتدائی teaching packages شائع؛ قدوری کے A-3 Chapters 01–05 کی provisional Year 03 mapping |
+| فقہِ حنفی | [مراقی الفلاح + مختصر القدوری](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/README.md) | مراقی کے 6 outlines؛ Chapters 01–05 کے مکمل ابتدائی teaching packages شائع؛ قدوری کے A-3 Chapters 01–05 کی provisional Year 03 mapping |
 | علمِ منطق | [إيساغوجي](./02-ILM-UL-MANTIQ-ISAGHUJI/README.md) | 6 نئے Academy teaching outlines؛ اصل edition/section collation pending |
 | علمِ نحو | [الکافیہ — تکمیل](./03-ILM-UN-NAHW-AL-KAFIYA-COMPLETION/README.md) | A-3 کے canonical 12 outlines/61 planned lessons سے mapped؛ Year 02/03 allocation pending |
 | سیرتِ طیبہ | [السيرة الحلبية](./04-SEERAH-SEERAT-AL-HALABIYYAH/README.md) | 6 نئے thematic outlines، اصل کتاب کی باب بندی الگ |
 | تاریخِ اسلام | [Islamic History](./05-ISLAMIC-HISTORY/README.md) | 5 Academy-designed outlines؛ prescribed book pending |
 | انشائے عربی | [Arabic Composition](./06-ARABIC-COMPOSITION/README.md) | 5 Academy-designed skill outlines؛ prescribed text pending |
 
-Year 03 کے تمام چھ مضامین کے subject indexes اور chapter outlines موجود ہیں۔ فقہِ حنفی کے پہلے چار ابواب کے learner، instructor/answer-key اور source-register packages شائع ہو چکے ہیں۔ باقی مضامین میں full lesson production ابھی جاری ہونا ہے۔
+Year 03 کے تمام چھ مضامین کے subject indexes اور chapter outlines موجود ہیں۔ فقہِ حنفی کے پہلے پانچ ابواب کے learner، instructor/answer-key اور source-register packages شائع ہو چکے ہیں۔ باقی مضامین میں full lesson production ابھی جاری ہونا ہے۔
 
 ## مضامین
 
@@ -81,6 +81,7 @@ Year 03 کے تمام چھ مضامین کے subject indexes اور chapter outl
 - [**مراقی الفلاح — باب 02: نماز کی بنیادیں**](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/CHAPTER-02-MARAQI-SALAH-FOUNDATIONS-LESSONS.md) — [استاد کی رہنما کتاب و جوابی کلید](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/CHAPTER-02-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)؛ [ماخذی رجسٹر](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/CHAPTER-02-SOURCE-REGISTER.md)۔
 - [**مراقی الفلاح — باب 03: جماعت، جمعہ، عیدین، سفر اور جنازہ**](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/CHAPTER-03-MARAQI-SALAH-ADJUNCTS-LESSONS.md) — [استاد کی رہنما کتاب و جوابی کلید](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/CHAPTER-03-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)؛ [ماخذی رجسٹر](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/CHAPTER-03-SOURCE-REGISTER.md)۔
 - [**مراقی الفلاح — باب 04: روزہ، قضا، کفارہ اور اعتکاف**](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/CHAPTER-04-MARAQI-SAWM-AND-ITIKAF-LESSONS.md) — [استاد کی رہنما کتاب و جوابی کلید](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/CHAPTER-04-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)؛ [ماخذی رجسٹر](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/CHAPTER-04-SOURCE-REGISTER.md)۔
+- [**مراقی الفلاح — باب 05: زکوٰۃ اور صدقۂ فطر**](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/CHAPTER-05-MARAQI-ZAKAT-AND-FITRAH-LESSONS.md) — [استاد کی رہنما کتاب و جوابی کلید](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/CHAPTER-05-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)؛ [ماخذی رجسٹر](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/CHAPTER-05-SOURCE-REGISTER.md)۔
 - [**الكافیہ فی النحو**](../../A-3-YEAR-DARS-E-NIZAMI/YEAR-02/AL-KAFIYA/README.md) — باب ۱ تا ۱۲؛ ۱۶ مطبوعہ اسباق اس سال کے احاطہ میں (کتاب میں کل ۱۶)۔
 
 > دیگر کتابوں کے مکمل درسی پیکجز سلسلہ وار تیار ہوں گے؛ صرف outline موجود ہونے کو مکمل درس قرار نہیں دیا جائے گا۔

@@ -8,7 +8,7 @@
 | مقررہ متون | مراقي الفلاح (مکمل کتاب)؛ مختصر القدوری (ابتدائی ابواب) |
 | نوعیت | دو مشترک/مقررہ حنفی فقہی متون |
 | باب وار نقشہ | مراقی الفلاح کے 6 teaching units؛ قدوری کے A-3 canonical chapters کا staged reuse |
-| lesson production status | Chapters 01–04 کے learner، instructor/answer key اور source-register packages شائع؛ 2 Maraqi outlines اور Quduri mapped coverage باقی |
+| lesson production status | Chapters 01–05 کے learner، instructor/answer key اور source-register packages شائع؛ 1 Maraqi outline اور Quduri mapped coverage باقی |
 
 ## تعارف اور مقصد
 
@@ -24,7 +24,7 @@
 | 02 | نماز: اوقات، اذان، شرائط، فرائض اور واجبات | [خاکہ](./CHAPTER-02-MARAQI-SALAH-FOUNDATIONS.md) · [طالب علم کے اسباق](./CHAPTER-02-MARAQI-SALAH-FOUNDATIONS-LESSONS.md) · [استاد کی رہنما کتاب و جوابی کلید](./CHAPTER-02-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md) · [ماخذی رجسٹر](./CHAPTER-02-SOURCE-REGISTER.md) |
 | 03 | جماعت، جمعہ، عیدین، سفر، قضا اور جنازہ | [خاکہ](./CHAPTER-03-MARAQI-SALAH-ADJUNCTS.md) · [طالب علم کے اسباق](./CHAPTER-03-MARAQI-SALAH-ADJUNCTS-LESSONS.md) · [استاد کی رہنما کتاب و جوابی کلید](./CHAPTER-03-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md) · [ماخذی رجسٹر](./CHAPTER-03-SOURCE-REGISTER.md) |
 | 04 | روزہ، قضا، کفارہ اور اعتکاف | [خاکہ](./CHAPTER-04-MARAQI-SAWM-AND-ITIKAF.md) · [طالب علم کے اسباق](./CHAPTER-04-MARAQI-SAWM-AND-ITIKAF-LESSONS.md) · [استاد کی رہنما کتاب و جوابی کلید](./CHAPTER-04-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md) · [ماخذی رجسٹر](./CHAPTER-04-SOURCE-REGISTER.md) |
-| 05 | زکوٰۃ، صدقۂ فطر اور مصارف | [خاکہ](./CHAPTER-05-MARAQI-ZAKAT-AND-FITRAH.md) |
+| 05 | زکوٰۃ، صدقۂ فطر اور مصارف | [خاکہ](./CHAPTER-05-MARAQI-ZAKAT-AND-FITRAH.md) · [طالب علم کے اسباق](./CHAPTER-05-MARAQI-ZAKAT-AND-FITRAH-LESSONS.md) · [استاد کی رہنما کتاب و جوابی کلید](./CHAPTER-05-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md) · [ماخذی رجسٹر](./CHAPTER-05-SOURCE-REGISTER.md) |
 | 06 | حج، عمرہ، جنایات، ہدی اور جامع مراجعہ | [خاکہ](./CHAPTER-06-MARAQI-HAJJ-AND-REVISION.md) |
 
 یہ چھ حصے Academy کی teaching grouping ہیں؛ مراقی الفلاح کی اصل کتاب/باب بندی ان کے اندر برقرار رہے گی۔
@@ -43,7 +43,11 @@
 
 ### باب 04 — روزہ اور اعتکاف
 
-**روزہ، قضا، کفارہ اور اعتکاف** کا learner package، instructor guide/answer key اور source register شائع ہو چکے ہیں۔ 30 گھنٹے کی تقسیم provisional ہے۔ قضا، کفارہ اور فدیہ الگ رکھے گئے ہیں؛ روزے کے مفسدات، جدید طبی صورتوں، یومِ شک اور اعتکاف کے پیچیدہ مسائل کے لیے specialist Hanafi review باقی ہے۔
+**روزہ، قضا، کفارہ اور اعتکاف** کا learner package، instructor guide/answer key اور source register شائع ہو چکے ہیں۔ قضا، کفارہ اور فدیہ الگ رکھے گئے ہیں؛ روزے کے مفسدات، جدید طبی صورتوں، یومِ شک اور اعتکاف کے پیچیدہ مسائل کے لیے specialist Hanafi review باقی ہے۔
+
+### باب 05 — زکوٰۃ اور صدقۂ فطر
+
+**زکوٰۃ، نصاب، اموال، مصارف، تملیک، عُشر اور صدقۂ فطر** کا learner package، instructor guide/answer key اور source register شائع ہو چکے ہیں۔ باب وار 30 گھنٹے provisional ہیں۔ موجودہ نصاب/فطرانہ کی رقم، مخلوط اثاثوں، قرض، تملیک اور زرعی پیداوار کے پیچیدہ اطلاقات کے لیے مقامی specialist Hanafi review باقی ہے۔
 
 **نسخہ جاتی بنیاد:** نور الإيضاح مع مراقي الفلاح، مدینہ لائبریری/المدينة العلمية، دعوت اسلامی، کراچی، پہلی اشاعت 1432ھ/2011ء، 392 صفحات — دستیاب ڈیجیٹل نسخے کی کتابی معلومات کے مطابق۔ یہ provisional digital witness ہے؛ فزیکل collation، permissions review اور ماہر فقہی جائزہ باقی ہے۔
 
@@ -58,14 +62,14 @@ A-3 Year 03 میں مختصر القدوری کے 10 تدریسی outlines او�
 
 - عربی اصل متن، شرح، حاشیہ، Academy translation اور تدریسی توضیح الگ ہوں۔
 - حنفی اختلاف اور ترجیح کو اصل source کی طرف منسوب کیا جائے۔
-- قضا، کفارہ، فدیہ، نذر، اعتکاف اور جدید طبی مسائل specialist review کے بعد ہی حتمی سمجھے جائیں۔
-- دونوں کتابوں کے منتخب مطبوعہ نسخوں، exact page ranges اور copyright/permissions کی جانچ لازم ہے۔
+- نصاب، مخلوط مال، قرض، مویشی، عُشر، مصارف اور فطرانہ کے پیچیدہ مسائل specialist review کے بعد ہی حتمی سمجھے جائیں۔
+- موجودہ روپے کی قیمت اور فطرانہ کے اعلان کو ہر سال معتبر مقامی حنفی ادارے سے تصدیق کیا جائے۔
 - یہ Academy-designed teaching support ہے؛ فتویٰ یا recognized institutional certification نہیں۔
 
 ## باقی امور
 
 - [ ] مراقی الفلاح کے 1432ھ/2011ء digital witness کی physical edition سے collation اور حتمی selection۔
 - [ ] قدوری کے B-5 Year 03/04 chapter allocation کی منظوری۔
-- [ ] 130 گھنٹوں کے teaching plan میں تمام چھ units کا hour balance۔
-- [ ] Chapters 01–04 پر ماہر حنفی فقیہ کی technical review؛ روزہ/اعتکاف میں مفتیہ کی review۔
-- [ ] عربی/اردو proofreading، جدید طبی صورتوں کی mapping اور حتمی source-page mapping۔
+- [ ] 130 گھنٹوں کے teaching plan میں تمام چھ units کا hour balance؛ ابھی پانچ chapter estimates 150 provisional hours بنتے ہیں۔
+- [ ] Chapters 01–05 پر ماہر حنفی فقیہ کی technical review؛ باب 05 میں زکوٰۃ اور مالی حساب کے تجربہ کار مفتی کی review۔
+- [ ] عربی/اردو proofreading، current nisab/fitrah practice کی مقامی تصدیق اور حتمی source-page mapping۔
