@@ -49,7 +49,7 @@
 | 11 | 1 گھنٹہ | راء کے منتخب استثنا | بعد کا حرفِ استعلاء، وقف پر راء | teacher demonstration |
 | 12 | 1 گھنٹہ | ہمزۂ وصل و قطع | ابتدا/وصل کے فرق اور شناخت | word classification |
 | 13 | 1 گھنٹہ | ہمزۂ وصل کی حرکت | article، verbs کے بنیادی start rules | short drill |
-| 14 | 2 گھنٹے | مجموعی تلاوت و correction | مد، قلقلہ، لام، راء، ہمزہ کی mixed practice | individual log |
+| 14 | 3 گھنٹے | مجموعی تلاوت و correction | مد، قلقلہ، لام، راء، ہمزہ کی mixed practice؛ ہر طالب علم کی انفرادی سماعت اور correction cycle | individual log |
 | 15 | 1 گھنٹہ | تحریری جائزہ و مراجعہ | rule table، examples، route consistency | short test |
 | **کل** | **20 گھنٹے** |  |  |  |
 
