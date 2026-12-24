@@ -324,7 +324,7 @@ Diruz Maryam bā dust-aš be ketābxāne raft. U yek ketāb-e fārsi entekhāb k
 
 **رومن اشارہ:**
 
-Dar kelās-e fārsi, ostād yek matn-e kutāh mi-dahad. Nakhost hame onvān rā mi-khā nand va darbāre-ye moz u' hads mi-zanand. Sepas matn rā yek bār sari' mi-khā nand tā moz u'-e kolli rā peydā konand. Bār-e dovvom, jomle-hā rā bā deqqat mi-khā nand. Vāže-hā-ye tāze rā alāmat mi-zanand, ammā barā-ye har vāže for an be farhang-e loghat negāh nemikonand. Ānhā az jomle va vāže-hā-ye atrāf, ma'ni rā hads mi-zanand. Dar pāyān, matn rā be zabān-e khod kholāse mikonand.
+Dar kelās-e fārsi, ostād yek matn-e kutāh mi-dahad. Nokhost hame onvān rā mi-khānand va darbāre-ye mozū' hads mi-zanand. Sepas matn rā yek bār sari' mi-khānand tā mozū'-e kolli rā peydā konand. Bār-e dovvom, jomle-hā rā bā deqqat mi-khānand. Vāže-hā-ye tāze rā alāmat mi-zanand, ammā barā-ye har vāže fowran be farhang-e loghat negāh nemikonand. Ānhā az jomle va vāže-hā-ye atrāf, ma'ni rā hads mi-zanand. Dar pāyān, matn rā be zabān-e khod kholāse mikonand.
 
 **منتخب الفاظ:**
 
