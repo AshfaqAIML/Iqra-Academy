@@ -62,3 +62,14 @@
 - [ماخذی رجسٹر اور تصدیقی فہرست](./CHAPTER-01-SOURCE-REGISTER.md)
 
 **تدریسی حیثیت:** learner lesson، instructor guide اور source register تیار ہیں۔ منتخب عمر کے مطابق اخلاق و آداب کے مراجع، bibliographic details، ادارہ جاتی safeguarding review اور academic approval ابھی مطلوب ہیں۔ یہ مواد Academy-designed ہے اور سرکاری Ashrafia yearwise allocation یا accreditation کا دعویٰ نہیں۔
+
+
+## مکمل تدریسی مواد — Chapter 02
+
+**اختلاف کا حل، ہمدردی اور خدمت**
+
+- [طالب علم کا تفصیلی سبق](./CHAPTER-02-CONFLICT-RESOLUTION-EMPATHY-AND-SERVICE-LESSONS.md)
+- [استاد کی رہنمائی اور جواب نامہ](./CHAPTER-02-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [ماخذی رجسٹر اور تصدیقی فہرست](./CHAPTER-02-SOURCE-REGISTER.md)
+
+**تدریسی حیثیت:** learner lesson، instructor guide اور source register تیار ہیں۔ ادارہ جاتی safeguarding policy، reporting route، منتخب عمر کے مطابق مراجع، خدمت کی سرگرمیوں کی risk assessment اور academic approval ابھی مطلوب ہیں۔ یہ مواد Academy-designed ہے؛ counseling یا safeguarding policy کا متبادل نہیں۔
