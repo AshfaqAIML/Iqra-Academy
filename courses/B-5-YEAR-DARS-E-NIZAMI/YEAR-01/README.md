@@ -56,9 +56,9 @@
 | علمِ صرف | [میزان الصرف](./02-ILM-US-SARF-MIZAN-AS-SARF/README.md) | A-3 کے canonical 5 chapter outlines reuse؛ 18/21 lesson sources درج |
 | علمِ نحو | [نحوِ میر](./03-ILM-UN-NAHW-NAHW-MIR/README.md) | A-3 کے canonical 8 chapter outlines اور 39 lesson sources reuse |
 | زبانِ فارسی | [فارسی](./04-PERSIAN-LANGUAGE/README.md) | 6 Academy-designed outlines؛ تمام 6 learner/instructor/source packages شائع |
-| تجوید و قرأت | [تجوید](./05-TAJWEED-AND-QIRAAT/README.md) | 6 outlines؛ Chapters 01–05 کے learner/instructor/source packages شائع، اہلِ معلم کی منظوری باقی |
+| تجوید و قرأت | [تجوید](./05-TAJWEED-AND-QIRAAT/README.md) | 6 outlines؛ Chapters 01–06 کے learner/instructor/source packages شائع، اہلِ معلم کی منظوری باقی |
 
-**موجودہ مواد کی حالت:** یہ Year 1 index مضامین اور ان کے outlines کی ترتیب دکھاتا ہے۔ عربی، صرف اور نحو کے canonical A-3 lesson sources متعلقہ subject indexes میں reuse ہوتے ہیں۔ فارسی کے چھوں learner/instructor/source packages شائع ہیں۔ تجوید کے Chapters 01–05 کے learner/instructor/source packages شائع ہیں؛ Chapter 06 کا جامع عملی assessment package منتخب روایت، مصحف، prescribed text اور اہلِ قرأت کے معلم کی نظرثانی کے بعد تیار ہوگا۔
+**موجودہ مواد کی حالت:** یہ Year 1 index مضامین اور ان کے outlines کی ترتیب دکھاتا ہے۔ عربی، صرف اور نحو کے canonical A-3 lesson sources متعلقہ subject indexes میں reuse ہوتے ہیں۔ فارسی کے چھوں learner/instructor/source packages شائع ہیں۔ تجوید کے Chapters 01–06 کے learner/instructor/source packages شائع ہیں؛ Chapter 06 میں 25 گھنٹے کا عملی مراجعہ، انفرادی correction cycle اور provisional oral-assessment framework شامل ہے۔ منتخب روایت، مصحف، prescribed text، examiner qualification اور passing criteria پر اہلِ قرأت کے معلم اور نصابی مجلس کی منظوری ابھی باقی ہے۔
 
 ## دستیاب باب فائلیں — اصل مطالعہ
 

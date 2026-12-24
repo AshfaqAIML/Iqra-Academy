@@ -8,7 +8,7 @@
 | سالانہ وقت | 110 گھنٹے |
 | مقررہ کتاب | سالانہ README میں کوئی مخصوص متن درج نہیں |
 | مواد کی نوعیت | Academy-designed proposed practical course |
-| باب وار حالت | 6 chapter outlines تیار؛ Chapters 01–05 کے learner/instructor/source packages شائع؛ اہلِ معلم کی علمی منظوری، منتخب متن اور عملی معیار pending |
+| باب وار حالت | 6 chapter outlines اور Chapters 01–06 کے learner/instructor/source packages شائع؛ اہلِ معلم کی علمی منظوری، منتخب متن اور عملی معیار pending |
 
 ## تعارف اور مقصد
 
@@ -93,4 +93,10 @@
 - [استاد کی رہنمائی اور عملی جواب نامہ](./CHAPTER-05-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
 - [ماخذی رجسٹر اور تصدیقی فہرست](./CHAPTER-05-SOURCE-REGISTER.md)
 
-**تدریسی حیثیت:** Chapter 01 کا 15 گھنٹے کا introductory package اور Chapter 02 کا 20 گھنٹے کا صفات/تفخیم/ترقیق package اور Chapter 03 کا 20 گھنٹے کا نون/میم/غنہ package اور Chapter 04 کا 20 گھنٹے کا مدود/قلقلہ/لام/راء/ہمزہ package اور Chapter 05 کا 10 گھنٹے کا وقف و ابتدا package تیار ہیں۔ دونوں chapters کے learner lessons، instructor guides اور source registers دستیاب ہیں۔ عملی تلاوت کی تصحیح صرف اہل معلم کرے گا۔ منتخب روایت/طریق، مصحف/رسم، مقررہ تجوید متن، تفصیلی taxonomy، عملی assessment rubric اور نصابی منظوری باقی ہیں۔
+### Chapter 06 — عملی قرأت، تصحیحِ تلاوت اور سالانہ مراجعہ
+
+- [طالب علم کا تفصیلی سبق](./CHAPTER-06-PRACTICAL-RECITATION-AND-REVISION-LESSONS.md)
+- [استاد کی رہنمائی اور عملی جواب نامہ](./CHAPTER-06-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [ماخذی رجسٹر اور تصدیقی فہرست](./CHAPTER-06-SOURCE-REGISTER.md)
+
+**تدریسی حیثیت:** Chapters 01–06 کے learner lessons، instructor guides اور source registers دستیاب ہیں؛ چھوں Academy-designed chapter packages کے مجموعی مجوزہ اوقات 110 گھنٹے ہیں۔ Chapter 06 کا 25 گھنٹے کا capstone انفرادی diagnostic recitation، correction cycles، cumulative revision اور provisional oral-assessment framework فراہم کرتا ہے۔ عملی تلاوت کی تصحیح صرف اہل معلم کرے گا۔ منتخب روایت/طریق، مصحف/رسم، مقررہ تجوید متن، امتحانی passages، examiner qualification، assessment weights/passing threshold اور نصابی منظوری باقی ہیں۔
