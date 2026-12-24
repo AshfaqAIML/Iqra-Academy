@@ -23,8 +23,8 @@ Year 01 میں پڑھے گئے صیغوں، اوزان اور قواعد کو ن
 
 | یونٹ | عنوان | خاکہ |
 |---|---|---|
-| 01 | بنیادی ابواب، صیغوں اور فعل کی شناخت کا اعادہ | [خاکہ](./CHAPTER-01-RETRIEVAL-OF-BASE-FORMS.md) | · [طالب علم کا سبق](./CHAPTER-01-RETRIEVAL-OF-BASE-FORMS-LESSONS.md) · [استاد کی رہنمائی و جواب نامہ](./CHAPTER-01-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md) · [ماخذی رجسٹر](./CHAPTER-01-SOURCE-REGISTER.md)
-| 02 | مزید اوزان اور مشتقات کی تطبیقی مشق | [خاکہ](./CHAPTER-02-EXTENDED-VERB-FORMS-AND-DERIVATION.md) | · [طالب علم کا سبق](./CHAPTER-02-EXTENDED-VERB-FORMS-AND-DERIVATION-LESSONS.md) · [استاد کی رہنمائی و جواب نامہ](./CHAPTER-02-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md) · [ماخذی رجسٹر](./CHAPTER-02-SOURCE-REGISTER.md)
+| 01 | بنیادی ابواب، صیغوں اور فعل کی شناخت کا اعادہ | [خاکہ](./CHAPTER-01-RETRIEVAL-OF-BASE-FORMS.md) · [طالب علم کا سبق](./CHAPTER-01-RETRIEVAL-OF-BASE-FORMS-LESSONS.md) · [استاد کی رہنمائی و جواب نامہ](./CHAPTER-01-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md) · [ماخذی رجسٹر](./CHAPTER-01-SOURCE-REGISTER.md) |
+| 02 | مزید اوزان اور مشتقات کی تطبیقی مشق | [خاکہ](./CHAPTER-02-EXTENDED-VERB-FORMS-AND-DERIVATION.md) · [طالب علم کا سبق](./CHAPTER-02-EXTENDED-VERB-FORMS-AND-DERIVATION-LESSONS.md) · [استاد کی رہنمائی و جواب نامہ](./CHAPTER-02-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md) · [ماخذی رجسٹر](./CHAPTER-02-SOURCE-REGISTER.md) |
 | 03 | صرفی تحلیل، عبارت شناسی اور جامع مراجعہ | [خاکہ](./CHAPTER-03-MORPHOLOGICAL-ANALYSIS-AND-REVISION.md) |
 
 ## مجوزہ وقت
