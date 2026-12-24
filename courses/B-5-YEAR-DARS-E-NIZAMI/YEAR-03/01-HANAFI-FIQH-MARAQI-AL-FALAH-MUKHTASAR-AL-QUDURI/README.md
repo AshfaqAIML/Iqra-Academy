@@ -8,7 +8,7 @@
 | مقررہ متون | مراقي الفلاح (مکمل کتاب)؛ مختصر القدوری (ابتدائی ابواب) |
 | نوعیت | دو مشترک/مقررہ حنفی فقہی متون |
 | باب وار نقشہ | مراقی الفلاح کے 6 teaching units؛ قدوری کے A-3 canonical chapters کا staged reuse |
-| lesson production status | Maraqi Chapters 01–06 کے learner، instructor/answer key اور source-register packages شائع؛ Quduri mapped coverage باقی |
+| lesson production status | Maraqi Chapters 01–06 کے packages شائع؛ Quduri Chapter 01 canonical A-3 link اور B-5 extension شائع؛ Chapters 02–05 mapping باقی |
 
 ## تعارف اور مقصد
 
@@ -55,7 +55,8 @@
 
 A-3 Year 03 میں مختصر القدوری کے 10 تدریسی outlines اور 47 lesson-source records موجود ہیں۔ B-5 کے Year 03 میں ابتدائی معاملات کے لیے مجوزہ coverage:
 
-- **Chapters 01–05 (بیوع):** [A-3 canonical Quduri index](../../../A-3-YEAR-DARS-E-NIZAMI/YEAR-03/01-HANAFI-FIQH-MUKHTASAR-AL-QUDURI/README.md)؛ ان کے اصل outlines وہیں ہیں۔
+- **Chapters 01–05 (بیوع):** [A-3 canonical Quduri index](../../../A-3-YEAR-DARS-E-NIZAMI/YEAR-03/01-HANAFI-FIQH-MUKHTASAR-AL-QUDURI/README.md)؛ اصل learner manuscripts وہیں رکھے جائیں گے، B-5 میں duplicate نہیں ہوں گے۔
+  - **B-5 Unit 01 — بیع، عقد، ایجاب و قبول:** [canonical mapping](./QUDURI-B5-CHAPTER-01-CANONICAL-MAPPING.md) · [B-5 extension book](./QUDURI-B5-CHAPTER-01-SALE-CONTRACT-ADVANCED-LESSONS.md) · [استاد کی رہنما کتاب](./QUDURI-B5-CHAPTER-01-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md) · [ماخذی رجسٹر](./QUDURI-B5-CHAPTER-01-SOURCE-REGISTER.md)۔
 - **Year 04 میں مجوزہ continuation:** Chapters 06–10 (نکاح)؛ یہ split B-5 کی سالانہ pacing proposal ہے، final approval pending۔
 
 ### باب 06 — حج، عمرہ، جنایات اور ہدی

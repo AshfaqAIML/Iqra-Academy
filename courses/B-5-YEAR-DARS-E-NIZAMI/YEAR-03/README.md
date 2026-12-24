@@ -17,7 +17,7 @@
 
 | مضمون | Subject index | باب وار خاکوں اور مواد کی حیثیت |
 |---|---|---|
-| فقہِ حنفی | [مراقی الفلاح + مختصر القدوری](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/README.md) | مراقی کے 6 outlines؛ Chapters 01–05 کے مکمل ابتدائی teaching packages شائع؛ قدوری کے A-3 Chapters 01–05 کی provisional Year 03 mapping |
+| فقہِ حنفی | [مراقی الفلاح + مختصر القدوری](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/README.md) | مراقی کے 6 مکمل teaching packages؛ قدوری B-5 Unit 01 extension اور A-3 mapping شائع؛ Units 02–05 کی mapping باقی |
 | علمِ منطق | [إيساغوجي](./02-ILM-UL-MANTIQ-ISAGHUJI/README.md) | 6 نئے Academy teaching outlines؛ اصل edition/section collation pending |
 | علمِ نحو | [الکافیہ — تکمیل](./03-ILM-UN-NAHW-AL-KAFIYA-COMPLETION/README.md) | A-3 کے canonical 12 outlines/61 planned lessons سے mapped؛ Year 02/03 allocation pending |
 | سیرتِ طیبہ | [السيرة الحلبية](./04-SEERAH-SEERAT-AL-HALABIYYAH/README.md) | 6 نئے thematic outlines، اصل کتاب کی باب بندی الگ |
@@ -83,6 +83,7 @@ Year 03 کے تمام چھ مضامین کے subject indexes اور chapter outl
 - [**مراقی الفلاح — باب 04: روزہ، قضا، کفارہ اور اعتکاف**](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/CHAPTER-04-MARAQI-SAWM-AND-ITIKAF-LESSONS.md) — [استاد کی رہنما کتاب و جوابی کلید](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/CHAPTER-04-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)؛ [ماخذی رجسٹر](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/CHAPTER-04-SOURCE-REGISTER.md)۔
 - [**مراقی الفلاح — باب 05: زکوٰۃ اور صدقۂ فطر**](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/CHAPTER-05-MARAQI-ZAKAT-AND-FITRAH-LESSONS.md) — [استاد کی رہنما کتاب و جوابی کلید](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/CHAPTER-05-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)؛ [ماخذی رجسٹر](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/CHAPTER-05-SOURCE-REGISTER.md)۔
 - [**مراقی الفلاح — باب 06: حج، عمرہ، جنایات اور ہدی**](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/CHAPTER-06-MARAQI-HAJJ-AND-REVISION-LESSONS.md) — [استاد کی رہنما کتاب و جوابی کلید](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/CHAPTER-06-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)؛ [ماخذی رجسٹر](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/CHAPTER-06-SOURCE-REGISTER.md)۔
+- [**مختصر القدوری — B-5 Unit 01: بیع، عقد، ایجاب و قبول (توسیعی مطالعہ)**](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/QUDURI-B5-CHAPTER-01-SALE-CONTRACT-ADVANCED-LESSONS.md) — [A-3 canonical lessons](../../A-3-YEAR-DARS-E-NIZAMI/YEAR-03/01-HANAFI-FIQH-MUKHTASAR-AL-QUDURI/CHAPTER-01-SALE-CONTRACT-IJAB-QABUL-LESSONS.md)؛ [B-5 mapping](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/QUDURI-B5-CHAPTER-01-CANONICAL-MAPPING.md)؛ [استاد کی رہنما کتاب](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/QUDURI-B5-CHAPTER-01-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)؛ [ماخذی رجسٹر](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/QUDURI-B5-CHAPTER-01-SOURCE-REGISTER.md)۔
 - [**الكافیہ فی النحو**](../../A-3-YEAR-DARS-E-NIZAMI/YEAR-02/AL-KAFIYA/README.md) — باب ۱ تا ۱۲؛ ۱۶ مطبوعہ اسباق اس سال کے احاطہ میں (کتاب میں کل ۱۶)۔
 
 > دیگر کتابوں کے مکمل درسی پیکجز سلسلہ وار تیار ہوں گے؛ صرف outline موجود ہونے کو مکمل درس قرار نہیں دیا جائے گا۔

@@ -14,7 +14,7 @@
 
 ## موجودہ curriculum اور lesson-production کی پیش رفت
 
-<small>Subjects، chapter titles اور 120 outline files کا مرحلہ برقرار ہے؛ full lesson production شروع ہو چکی ہے۔ B-5 Year 03 کے حنفی فقہ میں مراقی الفلاح کے تمام چھ teaching packages شائع ہو چکے ہیں؛ مختصر القدوری کی mapped coverage الگ مرحلہ ہے۔</small>
+<small>Subjects، chapter titles اور 120 outline files کا مرحلہ برقرار ہے؛ full lesson production شروع ہو چکی ہے۔ B-5 Year 03 کے حنفی فقہ میں مراقی الفلاح کے تمام چھ teaching packages شائع ہو چکے ہیں؛ مختصر القدوری B-5 Unit 01 extension شائع اور Units 02–05 mapping جاری ہے۔</small>
 
 | سال | مضامین کے indexes | نئے B-5 outline files | موجودہ navigation |
 |---|---:|---:|---|
@@ -39,7 +39,7 @@
 |---|---:|---:|---:|---|---|
 | [سالِ ۱](./YEAR-01/README.md) | ۵۲۰ | ۴۲۰ | ۹۴۰ | ۵ روایتی + ۱۰ جدید | 5 subject indexes؛ فارسی و تجوید کے 12 نئے outlines؛ باقی A-3 canonical sources سے |
 | [سالِ ۲](./YEAR-02/README.md) | ۵۲۰ | ۴۲۰ | ۹۴۰ | ۵ روایتی + ۱۰ جدید | 5 subject indexes · 20 outlines |
-| [سالِ ۳](./YEAR-03/README.md) | ۵۴۰ | ۴۲۰ | ۹۶۰ | ۶ روایتی + ۱۰ جدید | 6 subject indexes · 28 outlines؛ 6 مکمل teaching packages |
+| [سالِ ۳](./YEAR-03/README.md) | ۵۴۰ | ۴۲۰ | ۹۶۰ | ۶ روایتی + ۱۰ جدید | 6 subject indexes · 28 outlines؛ مراقی کے 6 packages + قدوری B-5 Unit 01 extension |
 | [سالِ ۴](./YEAR-04/README.md) | ۵۲۰ | ۴۲۰ | ۹۴۰ | ۵ روایتی + ۱۰ جدید | 5 subject indexes · 25 outlines |
 | [سالِ ۵](./YEAR-05/README.md) | ۵۴۰ | ۴۲۰ | ۹۶۰ | ۶ روایتی + ۱۰ جدید | 6 subject indexes · 35 outlines |
 
