@@ -15,16 +15,16 @@
 
 ## چھوں مضامین کے subject indexes اور chapter outlines
 
-| مضمون | Subject index | باب وار خاکوں کی حیثیت |
+| مضمون | Subject index | باب وار خاکوں اور مواد کی حیثیت |
 |---|---|---|
-| فقہِ حنفی | [مراقی الفلاح + مختصر القدوری](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/README.md) | مراقی الفلاح کے 6 نئے outlines؛ قدوری کے موجودہ 10 A-3 outlines میں سے Chapters 01–05 کی provisional Year 03 mapping |
+| فقہِ حنفی | [مراقی الفلاح + مختصر القدوری](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/README.md) | مراقی کے 6 outlines؛ Chapter 01 کا مکمل ابتدائی teaching package شائع؛ قدوری کے A-3 Chapters 01–05 کی provisional Year 03 mapping |
 | علمِ منطق | [إيساغوجي](./02-ILM-UL-MANTIQ-ISAGHUJI/README.md) | 6 نئے Academy teaching outlines؛ اصل edition/section collation pending |
 | علمِ نحو | [الکافیہ — تکمیل](./03-ILM-UN-NAHW-AL-KAFIYA-COMPLETION/README.md) | A-3 کے canonical 12 outlines/61 planned lessons سے mapped؛ Year 02/03 allocation pending |
 | سیرتِ طیبہ | [السيرة الحلبية](./04-SEERAH-SEERAT-AL-HALABIYYAH/README.md) | 6 نئے thematic outlines، اصل کتاب کی باب بندی الگ |
 | تاریخِ اسلام | [Islamic History](./05-ISLAMIC-HISTORY/README.md) | 5 Academy-designed outlines؛ prescribed book pending |
 | انشائے عربی | [Arabic Composition](./06-ARABIC-COMPOSITION/README.md) | 5 Academy-designed skill outlines؛ prescribed text pending |
 
-یہ تمام subject folders اور outlines ہیں؛ full lesson writing ابھی شروع نہیں ہوئی۔
+Year 03 کے تمام چھ مضامین کے subject indexes اور chapter outlines موجود ہیں۔ مکمل lesson production اب شروع ہو چکی ہے؛ پہلا package فقہِ حنفی کے باب 01 کے لیے شائع ہوا ہے۔ دیگر مضامین میں full lesson writing ابھی باقی ہے۔
 
 ## مضامین
 
@@ -77,13 +77,11 @@
 
 ## دستیاب باب فائلیں — اصل مطالعہ
 
-نیچے کی کتب کے اصل باب فائلیں تیار ہیں — ہر باب کی فائل میں مکمل مطبوعہ اسباق (عربی متن، اردو ترجمہ، تشریح، مشقیں و جوابات) درج ہیں:
-
-- [**الكافیہ فی النحو**](../../A-3-YEAR-DARS-E-NIZAMI/YEAR-02/AL-KAFIYA/README.md) — باب ۱، ۲، ۳، ۴، ۵، ۶، ۷، ۸، ۹، ۱۰، ۱۱، ۱۲ · ۱۶ مطبوعہ اسباق اس سال کے احاطہ میں (کتاب میں کل ۱۶)
+- [**مراقی الفلاح — باب 01: طہارت**](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/CHAPTER-01-MARAQI-TAHARAH-LESSONS.md) — طالب علم کے مکمل اسباق؛ ساتھ میں [استاد کی رہنما کتاب و جوابی کلید](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/CHAPTER-01-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md) اور [ماخذی رجسٹر](./01-HANAFI-FIQH-MARAQI-AL-FALAH-MUKHTASAR-AL-QUDURI/CHAPTER-01-SOURCE-REGISTER.md)۔
+- [**الكافیہ فی النحو**](../../A-3-YEAR-DARS-E-NIZAMI/YEAR-02/AL-KAFIYA/README.md) — باب ۱ تا ۱۲؛ ۱۶ مطبوعہ اسباق اس سال کے احاطہ میں (کتاب میں کل ۱۶)۔
   - پالیسی: تیسرے سال مکمل کتاب: تمام بارہ ابواب ۶۱ نصابی اسباق کے ساتھ؛ باب وار امتحان + سہ ماہی جامع جانچ۔
 
-> باقی کتب کے باب فائلیں جیسے جیسے ان کا درسی مواد سلسلۂ ریلیز میں تیار ہوگا شامل کیا جائے گا — نا مکمل مواد کبھی مکمل کہلا کر پیش نہیں کیا جاتا۔
-
+> دیگر کتابوں کے مکمل درسی پیکجز سلسلہ وار تیار ہوں گے؛ صرف outline موجود ہونے کو مکمل درس قرار نہیں دیا جائے گا۔
 
 ## جدید متوازی نصاب — Modern General Education
 
