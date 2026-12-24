@@ -48,3 +48,14 @@ undefined
 - مذہبی، سائنسی، جغرافیائی اور ادارہ جاتی حقائق اہل ماہر اور معتبر تازہ ماخذ سے verify ہوں۔
 
 **حیثیت:** Primary V مضمون انڈیکس اور تین موضوعاتی outlines تیار؛ مکمل learner lessons، instructor answer key، source register، editions اور specialist sign-off باقی ہیں۔
+
+
+## مکمل تدریسی مواد — Chapter 01
+
+**خودمختار تلاوت، درست ادائیگی اور روانی**
+
+- [طالب علم کا تفصیلی سبق](./CHAPTER-01-INDEPENDENT-RECITATION-ACCURACY-AND-FLUENCY-LESSONS.md)
+- [استاد کی رہنمائی اور عملی جانچ](./CHAPTER-01-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [ماخذی رجسٹر اور منظوری کی فہرست](./CHAPTER-01-SOURCE-REGISTER.md)
+
+**تدریسی حیثیت:** learner lesson، instructor guide اور source register تیار ہیں۔ منظور شدہ مصحف، قرأت/روایت، قاری/آڈیو، editions، reuse rights، سابقہ سالوں کے progression crosswalk اور ماہرِ قرأت/ادارہ جاتی منظوری ابھی مطلوب ہیں۔
