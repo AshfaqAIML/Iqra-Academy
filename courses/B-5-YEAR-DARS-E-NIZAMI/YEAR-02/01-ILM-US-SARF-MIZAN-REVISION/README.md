@@ -24,7 +24,7 @@ Year 01 میں پڑھے گئے صیغوں، اوزان اور قواعد کو ن
 | یونٹ | عنوان | خاکہ |
 |---|---|---|
 | 01 | بنیادی ابواب، صیغوں اور فعل کی شناخت کا اعادہ | [خاکہ](./CHAPTER-01-RETRIEVAL-OF-BASE-FORMS.md) | · [طالب علم کا سبق](./CHAPTER-01-RETRIEVAL-OF-BASE-FORMS-LESSONS.md) · [استاد کی رہنمائی و جواب نامہ](./CHAPTER-01-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md) · [ماخذی رجسٹر](./CHAPTER-01-SOURCE-REGISTER.md)
-| 02 | مزید اوزان اور مشتقات کی تطبیقی مشق | [خاکہ](./CHAPTER-02-EXTENDED-VERB-FORMS-AND-DERIVATION.md) |
+| 02 | مزید اوزان اور مشتقات کی تطبیقی مشق | [خاکہ](./CHAPTER-02-EXTENDED-VERB-FORMS-AND-DERIVATION.md) | · [طالب علم کا سبق](./CHAPTER-02-EXTENDED-VERB-FORMS-AND-DERIVATION-LESSONS.md) · [استاد کی رہنمائی و جواب نامہ](./CHAPTER-02-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md) · [ماخذی رجسٹر](./CHAPTER-02-SOURCE-REGISTER.md)
 | 03 | صرفی تحلیل، عبارت شناسی اور جامع مراجعہ | [خاکہ](./CHAPTER-03-MORPHOLOGICAL-ANALYSIS-AND-REVISION.md) |
 
 ## مجوزہ وقت
@@ -39,13 +39,13 @@ Year 01 میں پڑھے گئے صیغوں، اوزان اور قواعد کو ن
 - [استاد کی رہنمائی اور جواب نامہ](./CHAPTER-01-INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
 - [ماخذی رجسٹر اور تصدیقی فہرست](./CHAPTER-01-SOURCE-REGISTER.md)
 
-**تدریسی حیثیت:** Unit 01 کا 20 گھنٹے کا learner/instructor/source package شائع ہے۔ اس میں diagnostic review، مادہ/وزن، چھ ابواب، ماضی/مضارع/امر، بنیادی نہی و مجہول اور عبارت سے صرفی شناخت شامل ہیں۔ Units 02 اور 03 کے actual lesson packages ابھی تیار نہیں۔
+**تدریسی حیثیت:** Units 01–02 کے learner lessons، instructor guides، answer keys اور source registers شائع ہیں۔ Unit 01 کا بنیادی مراجعہ 20 گھنٹے اور Unit 02 کا مزید فیہ اوزان/مشتقات package 30 گھنٹے کا ہے۔ Unit 02 میں Forms I–X کے معروف patterns، مصادر، اسمِ فاعل، اسمِ مفعول، جامد/مشتق اور لفظی خاندان شامل ہیں۔ جامع صرفی تحلیل اور portfolio کے لیے Unit 03 کا lesson package ابھی تیار ہونا باقی ہے۔
 
 ## باقی امور
 
 - [ ] Mizan کے 21 منصوبہ اسباق کے مقابلے میں 18 listed lesson sources کی مکمل availability audit۔
 - [ ] advanced sarf practice کے لیے اضافی reference text یا صرفی جدول منتخب کرنا۔
-- [ ] Unit 02 اور Unit 03 کے learner/instructor/source packages تیار کرنا۔
+- [ ] Unit 03 کے learner/instructor/source package تیار کرنا۔
 - [ ] 80-hour revision assessment، prerequisites اور B-5 pacing کی منظوری۔
 
-> Unit 01 Academy-designed revision material ہے، canonical کتاب کا بدل نہیں؛ باقی 60 گھنٹے کے lesson packages ابھی باقی ہیں۔
+> Units 01–02 کے مجموعی 50 گھنٹے کے packages شائع ہیں؛ باقی 30 گھنٹے کا Unit 03 lesson package ابھی باقی ہے۔ یہ revision material canonical کتاب کا بدل نہیں۔

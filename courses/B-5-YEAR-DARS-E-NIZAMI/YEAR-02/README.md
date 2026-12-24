@@ -68,13 +68,13 @@
 
 | مضمون | Subject index | باب وار خاکوں کی حیثیت |
 |---|---|---|
-| علمِ صرف | [میزان الصرف — مراجعہ](./01-ILM-US-SARF-MIZAN-REVISION/README.md) | 3 B-5 revision units؛ Unit 01 کا learner/instructor/source package شائع؛ Units 02–03 کے lessons باقی |
+| علمِ صرف | [میزان الصرف — مراجعہ](./01-ILM-US-SARF-MIZAN-REVISION/README.md) | 3 B-5 revision units؛ Units 01–02 کے learner/instructor/source packages شائع؛ Unit 03 باقی |
 | علمِ نحو | [نحوِ میر + الکافیہ کا آغاز](./02-ILM-UN-NAHW-NAHW-MIR-AL-KAFIYA-BEGINNING/README.md) | نحوِ میر اور الکافیہ کے canonical outlines سے mapped؛ Year 02/03 split pending |
 | ادبِ عربی | [Arabic Literature](./03-ARABIC-LITERATURE/README.md) | 5 Academy-designed outlines؛ anthology selection pending |
 | فقہِ حنفی | [قانونِ شریعت + نور الایضاح](./04-HANAFI-FIQH-QANOON-SHARIAT-NOOR-UL-IDAH/README.md) | 6 topic outlines؛ exact edition and source collation pending |
 | عقائد و علمِ کلام | [طحاویہ + نسفیہ](./05-AQIDAH-TAHAWIYYAH-NASAFIYYAH/README.md) | 6 thematic outlines؛ editions and specialist review pending |
 
-یہ پانچوں مضامین کے subject indexes اور chapter outlines کا بنیادی مرحلہ ہے۔ علمِ صرف کے B-5 revision subject میں Unit 01 کا learner lesson، instructor guide، answer key اور source register شائع ہو چکے ہیں؛ Units 02–03 اور باقی subjects کے full lesson packages ابھی تیار ہونے ہیں۔ canonical A-3 material کو duplicate نہیں کیا جائے گا۔
+یہ پانچوں مضامین کے subject indexes اور chapter outlines کا بنیادی مرحلہ ہے۔ علمِ صرف کے B-5 revision subject میں Unit 01 اور Unit 02 کے learner lessons، instructor guides، answer keys اور source registers شائع ہو چکے ہیں؛ Unit 03 اور باقی subjects کے full lesson packages ابھی تیار ہونے ہیں۔ canonical A-3 material کو duplicate نہیں کیا جائے گا۔
 
 > باقی کتب کے باب فائلیں جیسے جیسے ان کا درسی مواد سلسلۂ ریلیز میں تیار ہوگا شامل کیا جائے گا — نا مکمل مواد کبھی مکمل کہلا کر پیش نہیں کیا جاتا۔
 
