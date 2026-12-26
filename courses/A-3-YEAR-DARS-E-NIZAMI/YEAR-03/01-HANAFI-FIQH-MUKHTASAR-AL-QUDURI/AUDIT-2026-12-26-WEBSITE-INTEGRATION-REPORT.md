@@ -162,7 +162,10 @@ The verifier imports all ten typed Quduri lesson modules and the actual CMS Zod 
 - every source SVG exists under the corresponding `assets/chapter-NN/` folder;
 - each website public SVG is byte-for-byte identical to its original Markdown source asset.
 
-A GitHub Actions workflow, `.github/workflows/quduri-image-integration.yml`, runs this database-independent check on relevant pushes and pull requests. The workflow was added in this integration pass. Its first hosted run has not yet been confirmed, and the local verifier has not been executed in this environment; do not treat the CI gate as passed until a successful run is visible.
+A GitHub Actions workflow, `.github/workflows/quduri-image-integration.yml`, runs this database-independent check on relevant pushes and pull requests and can also be started manually from the Actions page. The first hosted run completed successfully: [run #1](https://github.com/AshfaqAIML/Iqra-Academy/actions/runs/51951774938) installed dependencies with `npm ci` and reported **34 checks passed, 0 failed**. The run included all Markdown, source/public SVG parity, actual Zod schema, and reader/editor wiring checks.
+
+After run #1, the workflow actions were upgraded to `actions/checkout@v7.0.1` and `actions/setup-node@v7.2.0` to use Node 24 runtimes, and a manual-dispatch trigger was added. The verification run for that workflow revision is currently queued/running; its outcome must be checked separately. The successful first run validates the source and script state, but it is not a database staging, production build, or deployed browser test.
+
 
 ## Outstanding release gates
 
