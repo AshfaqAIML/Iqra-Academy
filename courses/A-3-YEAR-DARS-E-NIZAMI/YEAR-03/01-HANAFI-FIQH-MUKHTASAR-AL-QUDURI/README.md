@@ -8,7 +8,7 @@
 | مقررہ متن / بنیاد | مختصر القدوری — منتخب ابوابِ بیوع و نکاح |
 | سالانہ وقت | 110 گھنٹے |
 | نوعیت | مقررہ متن پر مبنی تدریسی مضمون |
-| حالت | ١٠ typed source modules اور ١٠ Urdu learner manuscripts؛ ٤٧/٤٧ lessons؛ ٤١٢ جواب شدہ مشقیں؛ ١٥١ عربی–اردو جوڑیاں؛ ١٤٥ reference blocks؛ ٤٧ embedded SVG diagrams؛ ساختی alignment audit مکمل، جبکہ scholarly review، TypeScript build، database publication اور Vercel runtime rendering باقی |
+| حالت | ١٠ typed source modules؛ ٤٧/٤٧ lessons اور IMAGE blocks؛ ٤٧ local website SVG copies؛ ٤١٢ جواب شدہ مشقیں؛ ١٥١ عربی–اردو جوڑیاں؛ draft-only Prisma staging configured؛ scholarly review، actual DB run، build اور Vercel runtime test باقی |
 
 ## تعارف اور مقصد
 
@@ -33,6 +33,12 @@
 دسوں typed sources اور دسوں Markdown manuscripts کا دوبارہ مقابلہ کیا گیا: ٤٧/٤٧ lesson codes، titles اور مسلسل order indexes؛ ٤١٢/٤١٢ سوالات اور جوابات؛ ١٥١/١٥١ متصل عربی–اردو جوڑیاں؛ ١٤٥ reference blocks؛ اور ٤٧/٤٧ embedded SVG assets۔ تمام SVG files میں root، title، description، viewBox اور diagram shapes موجود ہیں۔ یہ ساختی alignment audit ہے، علمی صحت، TypeScript build یا database publication کی منظوری نہیں۔
 
 ٢١ دسمبر کی [پہلی structural report](./AUDIT-2026-12-21-STRUCTURAL-REPORT.md) تاریخی snapshot ہے؛ موجودہ repository کے لیے تازہ شمار ٤١٢ مشقیں اور ١٤٥ reference blocks ہیں۔
+
+## Website integration audit — ٢٦ دسمبر ٢٠٢٦
+
+[Website اور Prisma integration report](./AUDIT-2026-12-26-WEBSITE-INTEGRATION-REPORT.md)
+
+تمام ٤٧ diagrams اب `website/public/courses/mukhtasar-al-quduri/` میں static copies کے طور پر موجود ہیں؛ ہر typed Quduri lesson میں ایک مقامی `IMAGE` block شامل ہے۔ Prisma lesson runner اب Year-03 کے Quduri اور Shashi مواد کو DRAFT میں stage کرتا ہے؛ scholarly approval کے بغیر خودکار publication نہیں ہوتی۔ Live database execution، TypeScript/Next.js build اور browser-level Vercel rendering ابھی باقی ہیں۔
 
 ## ابتدائی علمی و ماخذی audit — باب ۱ (۲۲ دسمبر ۲۰۲۶)
 
