@@ -59,7 +59,7 @@ async function main() {
   console.log("Year 03 — lesson production run (Mukhtasar al-Quduri 47 + Usul al-Shashi 10)");
 
   /* ---------- 1. Mukhtasar al-Quduri: chapters 1–10 ---------- */
-  console.log("1) Mukhtasar al-Quduri — 47 lessons through the shared publication engine");
+  console.log("1) Mukhtasar al-Quduri — stage 47 lessons as DRAFT (no auto-approval)");
   const moduleByChapterQd: Record<number, number> = {};
   for (const m of QUDURI_MODULES) for (const c of m.chapters) moduleByChapterQd[c] = m.order;
   await produceLessons(prisma, {
@@ -88,7 +88,7 @@ async function main() {
   });
 
   /* ---------- 2. Usul al-Shashi: chapters 1–2 ---------- */
-  console.log("2) Usul al-Shashi — 10 lessons through the shared publication engine");
+  console.log("2) Usul al-Shashi — stage 10 lessons as DRAFT (no auto-approval)");
   const moduleByChapterSh: Record<number, number> = {};
   for (const m of SHASHI_MODULES) for (const c of m.chapters) moduleByChapterSh[c] = m.order;
   await produceLessons(prisma, {
