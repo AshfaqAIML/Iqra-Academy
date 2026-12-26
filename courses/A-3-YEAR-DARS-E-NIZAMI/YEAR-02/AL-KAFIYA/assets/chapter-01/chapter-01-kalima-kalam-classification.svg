@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+<title id="title">کلمہ اور کلام کی تقسیم</title><desc id="desc">کلمہ کی اسم، فعل، حرف تقسیم اور کلامِ مفید کی بنیادی شرط کا خاکہ۔</desc>
+<defs><style>
+.t{font-family:'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#172033}
+.h{font-size:34px;font-weight:700}.b{font-size:27px}.s{font-size:22px}
+.card{fill:#f8fafc;stroke:#64748b;stroke-width:2;rx:18}.root{fill:#dbeafe;stroke:#2563eb;stroke-width:3}
+.line{stroke:#64748b;stroke-width:3;fill:none}
+</style></defs>
+<rect width="1200" height="700" fill="#fff"/>
+<text x="600" y="58" text-anchor="middle" class="t h">کلمہ اور کلام — بنیادی تقسیم</text>
+<rect x="430" y="95" width="340" height="80" class="root"/><text x="600" y="146" text-anchor="middle" class="t h">کلمہ</text>
+<path d="M600 175 V220 M200 220 H1000 M200 220 V260 M600 220 V260 M1000 220 V260" class="line"/>
+<rect x="85" y="260" width="230" height="105" class="card"/><text x="200" y="305" text-anchor="middle" class="t h">اسم</text><text x="200" y="342" text-anchor="middle" class="t s">زمانے سے مقترن نہیں</text>
+<rect x="485" y="260" width="230" height="105" class="card"/><text x="600" y="305" text-anchor="middle" class="t h">فعل</text><text x="600" y="342" text-anchor="middle" class="t s">زمانے سے مقترن</text>
+<rect x="885" y="260" width="230" height="105" class="card"/><text x="1000" y="305" text-anchor="middle" class="t h">حرف</text><text x="1000" y="342" text-anchor="middle" class="t s">اپنے آپ میں مستقل معنی نہیں</text>
+<path d="M200 365 V420 M600 365 V420 M1000 365 V420" class="line"/>
+<rect x="85" y="420" width="230" height="85" class="card"/><text x="200" y="472" text-anchor="middle" class="t b">مثال: زَيْدٌ</text>
+<rect x="485" y="420" width="230" height="85" class="card"/><text x="600" y="472" text-anchor="middle" class="t b">مثال: كَتَبَ</text>
+<rect x="885" y="420" width="230" height="85" class="card"/><text x="1000" y="472" text-anchor="middle" class="t b">مثال: مِنْ</text>
+<rect x="330" y="555" width="540" height="95" class="root"/><text x="600" y="594" text-anchor="middle" class="t h">کلام</text><text x="600" y="630" text-anchor="middle" class="t s">دو کلموں کا اسناد کے ساتھ ایسا مجموعہ جو مفید ہو</text>
+<text x="600" y="680" text-anchor="middle" class="t s">مثالی الفاظ صرف توضیح کے لیے ہیں؛ اعراب و ترکیب کا حکم سیاق سے متعین ہوتا ہے۔</text>
+</svg>
