@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 880" role="img" aria-labelledby="title desc">
+<title id="title">اسماء اشارہ کی صورتیں اور قرب و بعد</title>
+<desc id="desc">اسم اشارہ مشار الیہ کی جنس اور تعداد کے مطابق ہوتا ہے۔ متن میں مذکر، مؤنث، تثنیہ، جمع، حرف تنبیہ و خطاب اور قرب، وسط اور بعد کی صورتیں مذکور ہیں۔</desc>
+<defs><style>
+.t{font-family:'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#172033}
+.h{font-size:36px;font-weight:700}.b{font-size:27px;font-weight:700}.s{font-size:22px}
+.c{fill:#f8fafc;stroke:#64748b;stroke-width:2;rx:17}
+.a{fill:#e0e7ff;stroke:#4f46e5;stroke-width:3;rx:17}
+.g{fill:#ecfdf5;stroke:#059669;stroke-width:3;rx:17}
+.o{fill:#fff7ed;stroke:#c2410c;stroke-width:3;rx:17}
+</style></defs>
+<rect width="1200" height="880" fill="#fff"/>
+<text x="600" y="62" text-anchor="middle" class="t h">اسماءِ اشارہ — جنس، تعداد اور فاصلہ</text>
+<rect x="65" y="125" width="1070" height="95" class="a"/>
+<text x="600" y="165" text-anchor="middle" class="t b">اسمِ اشارہ: کسی متعین مشار الیہ کی طرف اشارہ</text>
+<text x="600" y="203" text-anchor="middle" class="t s">لفظ + مشار الیہ + سیاق / مقام</text>
+
+<rect x="65" y="260" width="510" height="250" class="g"/>
+<text x="320" y="310" text-anchor="middle" class="t b">جنس و تعداد — متن کے صیغے</text>
+<text x="320" y="365" text-anchor="middle" class="t s">مذکر تثنیہ: ذان، ذين</text>
+<text x="320" y="410" text-anchor="middle" class="t s">مؤنث: تا، تي، ذي، ته، ذه، تهي، ذهي</text>
+<text x="320" y="455" text-anchor="middle" class="t s">مؤنث تثنیہ: تان، تين</text>
+<text x="320" y="490" text-anchor="middle" class="t s">جمع: أولاء — مد اور قصر</text>
+
+<rect x="625" y="260" width="510" height="250" class="o"/>
+<text x="880" y="310" text-anchor="middle" class="t b">قرب و بعد — متن کی تقسیم</text>
+<text x="880" y="375" text-anchor="middle" class="t b">ذا — قریب</text>
+<text x="880" y="425" text-anchor="middle" class="t b">ذاك — متوسط</text>
+<text x="880" y="475" text-anchor="middle" class="t b">ذلك — بعید</text>
+
+<rect x="65" y="550" width="510" height="180" class="c"/>
+<text x="320" y="600" text-anchor="middle" class="t b">دو اضافی حروف</text>
+<text x="320" y="655" text-anchor="middle" class="t s">حرفِ تنبیہ: ها — متوجہ کرنا</text>
+<text x="320" y="700" text-anchor="middle" class="t s">حرفِ خطاب: مخاطب کے لحاظ سے لاحقہ</text>
+
+<rect x="625" y="550" width="510" height="180" class="c"/>
+<text x="880" y="600" text-anchor="middle" class="t b">مکانی الفاظ</text>
+<text x="880" y="655" text-anchor="middle" class="t b">ثَمَّ — هُنَا — هُنَّا</text>
+<text x="880" y="700" text-anchor="middle" class="t s">متن کے مطابق مکان کے لیے خاص</text>
+
+<rect x="85" y="770" width="1030" height="65" class="a"/>
+<text x="600" y="810" text-anchor="middle" class="t s">متن میں متعدد لغوی صورتیں جمع ہیں؛ ہر صیغے کو آج کے عام استعمال میں یکساں رائج نہ سمجھیں۔</text>
+</svg>
