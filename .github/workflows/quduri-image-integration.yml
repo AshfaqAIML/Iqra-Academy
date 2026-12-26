@@ -1,0 +1,61 @@
+name: Quduri image integration
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/quduri-image-integration.yml"
+      - "courses/A-3-YEAR-DARS-E-NIZAMI/YEAR-03/01-HANAFI-FIQH-MUKHTASAR-AL-QUDURI/**"
+      - "website/prisma/content/year03-mukhtasar-quduri-lessons-*.ts"
+      - "website/src/lib/validation/content.ts"
+      - "website/src/lib/lessonSections.ts"
+      - "website/src/lib/constants/content.ts"
+      - "website/src/components/admin/LessonEditor.tsx"
+      - "website/src/components/learn/DbLessonBlocks.tsx"
+      - "website/src/components/learn/LessonBlockRenderer.tsx"
+      - "website/public/courses/mukhtasar-al-quduri/**"
+      - "website/scripts/verify-quduri-image-integration.ts"
+      - "website/package.json"
+      - "website/package-lock.json"
+  pull_request:
+    branches: [main]
+    paths:
+      - ".github/workflows/quduri-image-integration.yml"
+      - "courses/A-3-YEAR-DARS-E-NIZAMI/YEAR-03/01-HANAFI-FIQH-MUKHTASAR-AL-QUDURI/**"
+      - "website/prisma/content/year03-mukhtasar-quduri-lessons-*.ts"
+      - "website/src/lib/validation/content.ts"
+      - "website/src/lib/lessonSections.ts"
+      - "website/src/lib/constants/content.ts"
+      - "website/src/components/admin/LessonEditor.tsx"
+      - "website/src/components/learn/DbLessonBlocks.tsx"
+      - "website/src/components/learn/LessonBlockRenderer.tsx"
+      - "website/public/courses/mukhtasar-al-quduri/**"
+      - "website/scripts/verify-quduri-image-integration.ts"
+      - "website/package.json"
+      - "website/package-lock.json"
+
+permissions:
+  contents: read
+
+jobs:
+  verify-quduri-images:
+    name: Verify Markdown, source SVGs, CMS schema and reader wiring
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: website
+    env:
+      DATABASE_URL: postgresql://ci:ci@127.0.0.1:5432/ci
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: website/package-lock.json
+      - name: Install dependencies
+        run: npm ci
+      - name: Verify Quduri source-to-website image integration
+        run: npm run verify:quduri-images
