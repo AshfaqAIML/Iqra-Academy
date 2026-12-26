@@ -1,6 +1,6 @@
 /**
- * Year 03 — lesson production run through the shared Prompt-12 publication
- * engine: two courses, 57 lessons total.
+ * Year 03 — lesson content staging through the shared Prompt-12 engine:
+ * two courses, 57 lessons total; saved as DRAFT pending qualified review.
  *
  *   1. Mukhtasar al-Quduri (فقہِ حنفی, selected Buyu' + Nikah kitab):
  *      chapters 1–10, 47 lessons.
@@ -9,14 +9,11 @@
  * Integrity: every Arabic passage in the typed sources carries its own
  * attribution header (digital pagination matched to print where verified,
  * commentary citations, honest pending-review labels). Those wording and
- * provenance choices are preserved verbatim — this runner only executes the
- * standard publication workflow (upsert → blocks → version snapshot →
- * review records → PUBLISHED) exactly like the Release 1/2/3 batches.
- *
- * The review workflow is recorded with the platform admin as actor (same as
- * all previous batches); SCHOLARLY REVIEW STAYS PENDING (permanent rules 13,
- * 19) — publication here follows the same engine discipline the platform has
- * always used, and the content itself states the review status.
+ * provenance choices are preserved verbatim. The runner stages metadata,
+ * blocks and LessonVersion snapshots only. It explicitly disables automatic
+ * review/publication so that no platform-admin or structural check is
+ * represented as qualified scholarly approval. Lessons remain DRAFT until
+ * the independent Hanafi scholarly and language review is completed.
  *
  * Idempotent: safe to re-run (upserts by code; re-runs only refresh content).
  *
@@ -87,6 +84,7 @@ async function main() {
       Object.entries(moduleByChapterQd).map(([k, v]) => [Number(k) + 100, v]),
     ),
     workflowLabel: "سالِ ۳ سبق سازی — مختصر القدوری منتخب ابواب",
+    publish: false,
   });
 
   /* ---------- 2. Usul al-Shashi: chapters 1–2 ---------- */
@@ -102,6 +100,7 @@ async function main() {
     ],
     moduleByChapter: moduleByChapterSh,
     workflowLabel: "سالِ ۳ سبق سازی — اصول الشاشی باب ۱–۲",
+    publish: false,
   });
 
   /* ---------- 3. honest batch summary ---------- */
@@ -123,12 +122,15 @@ async function main() {
   const expected: Record<string, number> = { "mukhtasar-al-quduri": 47, "usul-al-shashi": 10 };
   for (const [slug, want] of Object.entries(expected)) {
     const b = await prisma.book.findUnique({ where: { slug } });
-    const got = await prisma.lesson.count({
-      where: { bookId: b!.id, publicationStatus: "PUBLISHED" },
-    });
-    if (got !== want) throw new Error(`${slug}: expected ${want} published, got ${got}`);
+    const [draft, published] = await Promise.all([
+      prisma.lesson.count({ where: { bookId: b!.id, publicationStatus: "DRAFT" } }),
+      prisma.lesson.count({ where: { bookId: b!.id, publicationStatus: "PUBLISHED" } }),
+    ]);
+    if (draft !== want || published !== 0) {
+      throw new Error(`${slug}: expected ${want} DRAFT and 0 PUBLISHED, got draft=${draft}, published=${published}`);
+    }
   }
-  console.log("Year 03 lesson production complete.");
+  console.log("Year 03 lesson content staged successfully as DRAFT; qualified review and publication remain pending.");
 }
 
 main()
