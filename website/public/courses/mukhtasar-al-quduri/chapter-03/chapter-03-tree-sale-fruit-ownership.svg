@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">درخت کی فروخت اور موجود پھل کی ملکیت</title><desc id="desc">درخت مبیع ہو تو موجود پھل کا حکم الگ ہے؛ خریدار کی شرط استثنا بن سکتی ہے۔</desc>
+<defs><style>
+.bg{fill:#f5f2eb}.panel{fill:#fff;stroke:#d8d1c4;stroke-width:2}.soft{fill:#eee8dd;stroke:#d8d1c4;stroke-width:1.5}
+.good{fill:#e4efe7;stroke:#7ba58b;stroke-width:2}.warn{fill:#f5e9dc;stroke:#c58b56;stroke-width:2}.note{fill:#e9edf4;stroke:#8699b6;stroke-width:2}
+.h1{font:700 39px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#1f2b36;direction:rtl;unicode-bidi:plaintext}
+.h2{font:700 28px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#243746;direction:rtl;unicode-bidi:plaintext}
+.body{font:500 23px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#2c3945;direction:rtl;unicode-bidi:plaintext}
+.small{font:500 19px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#42505d;direction:rtl;unicode-bidi:plaintext}
+.tag{font:700 19px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#fff;direction:rtl;unicode-bidi:plaintext}
+.en{font:600 18px Arial,sans-serif;fill:#55616c}
+.line{stroke:#8b969d;stroke-width:3;fill:none}.dash{stroke:#ad9275;stroke-width:2.5;stroke-dasharray:8 8;fill:none}
+.dot{fill:#6d8190}
+</style></defs>
+<rect class="bg" width="1600" height="900"/>
+<text x="800" y="76" class="h1" text-anchor="middle">درخت کی فروخت اور موجود پھل کی ملکیت</text>
+<text x="800" y="119" class="small" text-anchor="middle">درخت مبیع ہو تو موجود پھل کا حکم الگ ہے؛ خریدار کی شرط استثنا بن سکتی ہے۔</text>
+<rect x="85" y="165" width="1430" height="120" rx="24" class="soft"/><text x="800" y="213" class="h2" text-anchor="middle">عقد: کھجور یا پھل دار درخت فروخت ہوا</text><text x="800" y="257" class="body" text-anchor="middle">اصل مبیع درخت ہے؛ موجود پھل کی ملکیت الگ دیکھی جائے گی۔</text><path d="M800 285 L800 340" class="line"/><path d="M400 340 L1200 340" class="line"/><path d="M400 340 L400 390" class="line"/><path d="M1200 340 L1200 390" class="line"/><rect x="100" y="390" width="600" height="230" rx="24" class="good"/><rect x="900" y="390" width="600" height="230" rx="24" class="note"/><rect x="140" y="418" width="520" height="62" rx="24" class="soft"/><text x="450" y="460" class="h2" text-anchor="middle">اصل حکم</text><text x="400" y="530" class="h2" text-anchor="middle">موجود پھل فروخت کنندہ کا</text><text x="400" y="575" class="body" text-anchor="middle">ثمرته للبائع</text><rect x="940" y="418" width="520" height="62" rx="24" class="soft"/><text x="1200" y="460" class="h2" text-anchor="middle">استثنا</text><text x="1200" y="530" class="h2" text-anchor="middle">خریدار پھل کو شرط کر لے</text><text x="1200" y="575" class="body" text-anchor="middle">إلا أن يشترطها المبتاع</text><path d="M400 620 L400 680" class="line"/><path d="M1200 620 L1200 680" class="line"/><rect x="100" y="680" width="600" height="125" rx="24" class="warn"/><text x="400" y="731" class="h2" text-anchor="middle">فروخت کنندہ پھل الگ کرے</text><text x="400" y="776" class="body" text-anchor="middle">اور درخت خریدار کے حوالے کرے</text><rect x="900" y="680" width="600" height="125" rx="24" class="good"/><text x="1200" y="731" class="h2" text-anchor="middle">شرط کے ساتھ پھل بھی شامل</text><text x="1200" y="776" class="body" text-anchor="middle">عقد کے الفاظ الگ سے دیکھیں</text><text x="800" y="850" class="h2" text-anchor="middle">درخت کی فروخت ≠ پھل کی مستقل فروخت</text>
+</svg>
