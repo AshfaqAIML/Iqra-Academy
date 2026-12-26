@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 860" role="img" aria-labelledby="title desc">
+<title id="title">لا نافیۂ جنس اور ما و لا مشبہتین بليس کا فرق</title>
+<desc id="desc">لا نافیۂ جنس میں پورے جنس کی نفی، اسم لا کی مخصوص صورتیں اور خبر کا سیاق ہے؛ جبکہ ما اور لا مشبہتین بليس میں اسم مرفوع اور خبر منصوب ہوتی ہے، بعض شرائط پر عمل باطل ہو جاتا ہے۔</desc>
+<defs><style>
+.t{font-family:'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#172033}
+.h{font-size:36px;font-weight:700}.b{font-size:28px;font-weight:700}.s{font-size:22px}
+.c{fill:#f8fafc;stroke:#64748b;stroke-width:2;rx:18}
+.a{fill:#e0e7ff;stroke:#4f46e5;stroke-width:3;rx:18}
+.g{fill:#ecfdf5;stroke:#059669;stroke-width:3;rx:18}
+.o{fill:#fff7ed;stroke:#c2410c;stroke-width:3;rx:18}
+.r{fill:#fef2f2;stroke:#dc2626;stroke-width:3;rx:18}
+</style></defs>
+<rect width="1200" height="860" fill="#fff"/>
+<text x="600" y="62" text-anchor="middle" class="t h">لا نافیۂ جنس بمقابلہ ما / لا مشبہتین بليس</text>
+<rect x="65" y="130" width="520" height="570" class="a"/>
+<text x="325" y="185" text-anchor="middle" class="t b">لا نافیۂ جنس</text>
+<text x="325" y="235" text-anchor="middle" class="t s">پوری جنس کی نفی</text>
+<rect x="110" y="275" width="430" height="95" class="c"/>
+<text x="325" y="315" text-anchor="middle" class="t b">مفرد اسمِ لا</text>
+<text x="325" y="350" text-anchor="middle" class="t s">نصب کی علامت پر مبنی</text>
+<rect x="110" y="390" width="430" height="95" class="c"/>
+<text x="325" y="430" text-anchor="middle" class="t b">مضاف / شبیہ بالمضاف</text>
+<text x="325" y="465" text-anchor="middle" class="t s">نکرہ اسم؛ منصوب</text>
+<text x="325" y="540" text-anchor="middle" class="t s">معرفہ اسم یا فاصل آنے پر</text>
+<text x="325" y="575" text-anchor="middle" class="t s">رفع اور لا کی تکرار واجب</text>
+<text x="325" y="640" text-anchor="middle" class="t b">لَا رَجُلَ فِي الدَّارِ</text>
+<text x="325" y="675" text-anchor="middle" class="t s">اسمِ لا: رجلَ؛ معنی: گھر میں کوئی مرد نہیں</text>
+
+<rect x="615" y="130" width="520" height="570" class="g"/>
+<text x="875" y="185" text-anchor="middle" class="t b">ما / لا مشبہتین بليس</text>
+<text x="875" y="235" text-anchor="middle" class="t s">عملِ لیس کے مشابہ؛ اہلِ حجاز کی لغت</text>
+<rect x="660" y="275" width="430" height="95" class="c"/>
+<text x="875" y="315" text-anchor="middle" class="t b">اسم مرفوع</text>
+<text x="875" y="350" text-anchor="middle" class="t s">مَا زَيْدٌ قَائِمًا</text>
+<rect x="660" y="390" width="430" height="95" class="c"/>
+<text x="875" y="430" text-anchor="middle" class="t b">خبر منصوب</text>
+<text x="875" y="465" text-anchor="middle" class="t s">قَائِمًا — خبرِ ما</text>
+<text x="875" y="540" text-anchor="middle" class="t s">عمل باطل ہوتا ہے جب:</text>
+<text x="875" y="580" text-anchor="middle" class="t s">ما کے ساتھ إن زائدہ؛ نفی کے بعد إلا؛</text>
+<text x="875" y="615" text-anchor="middle" class="t s">یا خبر کی تقدیم</text>
+<text x="875" y="665" text-anchor="middle" class="t s">خبر پر مثبت معطوف آئے تو رفع</text>
+
+<rect x="75" y="745" width="1050" height="75" class="o"/>
+<text x="600" y="775" text-anchor="middle" class="t s">«لا» کے دونوں عمل ایک جیسے نہیں: لا نافیۂ جنس کا اسم مخصوص احکام رکھتا ہے؛</text>
+<text x="600" y="808" text-anchor="middle" class="t s">لا مشبہۃ بليس میں خبر منصوب ہوتی ہے، جبکہ لا نافیۂ جنس میں خبر کا اعراب الگ سیاق سے طے ہوتا ہے۔</text>
+</svg>
