@@ -123,9 +123,67 @@ check("every Quduri lesson has exactly one local IMAGE block and existing SVG as
 check("every lesson ≥20 blocks, paired AP/UT, ≥5 exercises, ≥1 ref, non-empty payloads", blockIssues === 0, `issues=${blockIssues}`);
 
 console.log("\n=== 5. CurriculumVersions (honest DRAFT) ===");
-const vers = await q(`SELECT "versionLabel", status FROM "CurriculumVersion" WHERE "versionLabel" IN ('سالِ ۳: مختصر القدوری منتخب ابواب — تدریسی نصاب','سالِ ۳: اصول الشاشی — تدریسی نصاب')`);
-check("two Year-03 CurriculumVersions (one per programme × label)", vers.length >= 2, `found ${vers.length}`);
-check("versions DRAFT (honest readiness)", vers.every((v) => v.status === "DRAFT"));
+const expectedLabels = [
+  "سالِ ۳: مختصر القدوری منتخب ابواب — تدریسی نصاب",
+  "سالِ ۳: اصول الشاشی — تدریسی نصاب",
+];
+const programmeVersionRows = await q(
+  `SELECT p.id AS "programId", p."familyKey", p."variantKey",
+          v."versionLabel", v.status
+   FROM "CurriculumProgram" p
+   LEFT JOIN "CurriculumVersion" v
+     ON v."programId" = p.id
+    AND v."versionLabel" = ANY($1::text[])
+   WHERE p."deletedAt" IS NULL
+     AND (
+       (p."familyKey" = 'A' AND p."variantKey" = 'STANDARD') OR
+       (p."familyKey" = 'B' AND p."variantKey" = 'STANDARD') OR
+       (p."familyKey" = 'C' AND p."variantKey" = 'SEVEN_YEAR') OR
+       (p."familyKey" = 'C' AND p."variantKey" = 'EIGHT_YEAR') OR
+       (p."familyKey" = 'D' AND p."variantKey" = 'STANDARD')
+     )
+   ORDER BY p."familyKey", p."variantKey", v."versionLabel"`,
+  [expectedLabels],
+);
+const programmeVersionMap = new Map();
+for (const row of programmeVersionRows) {
+  if (!programmeVersionMap.has(row.programId)) {
+    programmeVersionMap.set(row.programId, {
+      familyKey: row.familyKey,
+      variantKey: row.variantKey,
+      versions: [],
+    });
+  }
+  if (row.versionLabel != null) {
+    programmeVersionMap.get(row.programId).versions.push({
+      versionLabel: row.versionLabel,
+      status: row.status,
+    });
+  }
+}
+const configuredProgrammes = [...programmeVersionMap.values()];
+const presentVersionCount = configuredProgrammes.reduce(
+  (count, programme) => count + programme.versions.length,
+  0,
+);
+const missingProgrammeLabels = configuredProgrammes.flatMap((programme) =>
+  expectedLabels
+    .filter((label) => !programme.versions.some((version) => version.versionLabel === label))
+    .map((label) => programme.familyKey + "/" + programme.variantKey + " missing " + label),
+);
+const expectedVersionCount = configuredProgrammes.length * expectedLabels.length;
+check("configured Year-03 programme families exist", configuredProgrammes.length > 0, `found ${configuredProgrammes.length}`);
+check(
+  "each configured programme has both Year-03 CurriculumVersions",
+  configuredProgrammes.length > 0 && missingProgrammeLabels.length === 0,
+  missingProgrammeLabels.length ? missingProgrammeLabels.join("; ") : `${configuredProgrammes.length} programmes × 2 labels`,
+);
+check(
+  "all expected Year-03 CurriculumVersions are DRAFT",
+  presentVersionCount === expectedVersionCount &&
+    configuredProgrammes.every((programme) => programme.versions.every((version) => version.status === "DRAFT")),
+  `${presentVersionCount}/${expectedVersionCount} expected versions are present and DRAFT`,
+);
 
 console.log("\n=== 6. Preservation (previous releases intact) ===");
 const totals = await q(`SELECT b.slug, count(*)::int AS n FROM "Lesson" l JOIN "Book" b ON b.id=l."bookId" WHERE l."publicationStatus"='PUBLISHED' GROUP BY b.slug`);
