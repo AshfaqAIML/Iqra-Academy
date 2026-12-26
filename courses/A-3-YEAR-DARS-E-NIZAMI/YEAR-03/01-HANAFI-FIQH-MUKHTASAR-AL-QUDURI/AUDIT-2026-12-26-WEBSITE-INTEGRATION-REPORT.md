@@ -162,9 +162,13 @@ The verifier imports all ten typed Quduri lesson modules and the actual CMS Zod 
 - every source SVG exists under the corresponding `assets/chapter-NN/` folder;
 - each website public SVG is byte-for-byte identical to its original Markdown source asset.
 
-A GitHub Actions workflow, `.github/workflows/quduri-image-integration.yml`, runs this database-independent check on relevant pushes and pull requests and can also be started manually from the Actions page. The first hosted run completed successfully: [run #1](https://github.com/AshfaqAIML/Iqra-Academy/actions/runs/51951774938) installed dependencies with `npm ci` and reported **34 checks passed, 0 failed**. The run included all Markdown, source/public SVG parity, actual Zod schema, and reader/editor wiring checks.
+A GitHub Actions workflow, `.github/workflows/quduri-image-integration.yml`, runs this database-independent check on relevant pushes and pull requests and can also be started manually from the Actions page. Hosted verification results:
 
-After run #1, the workflow actions were upgraded to `actions/checkout@v7.0.1` and `actions/setup-node@v7.2.0` to use Node 24 runtimes, and a manual-dispatch trigger was added. The verification run for that workflow revision is currently queued/running; its outcome must be checked separately. The successful first run validates the source and script state, but it is not a database staging, production build, or deployed browser test.
+- [Run #1](https://github.com/AshfaqAIML/Iqra-Academy/actions/runs/51951774938): **34 passed, 0 failed**.
+- [Run #4](https://github.com/AshfaqAIML/Iqra-Academy/actions/runs/51951936553): **34 passed, 0 failed** after upgrading to `actions/checkout@v7.0.1` and `actions/setup-node@v7.2.0`, both using Node 24 runtimes.
+- [Run #5](https://github.com/AshfaqAIML/Iqra-Academy/actions/runs/51951979582): **34 passed, 0 failed** on the documentation-updated repository state.
+
+Each run installed dependencies with `npm ci` and executed `npm run verify:quduri-images`. The hosted gate validates typed modules, all learner Markdown embeds, exact image-path correspondence, source/public SVG byte parity, the actual Zod schema, and reader/editor wiring. It does **not** run Prisma database staging, the Next.js production build, lint, or a deployed browser test; those release gates remain separate.
 
 
 ## Outstanding release gates
