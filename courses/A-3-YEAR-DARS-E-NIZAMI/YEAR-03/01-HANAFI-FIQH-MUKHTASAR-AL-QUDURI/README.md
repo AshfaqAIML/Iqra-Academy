@@ -8,7 +8,7 @@
 | مقررہ متن / بنیاد | مختصر القدوری — منتخب ابوابِ بیوع و نکاح |
 | سالانہ وقت | 110 گھنٹے |
 | نوعیت | مقررہ متن پر مبنی تدریسی مضمون |
-| حالت | ١٠ typed source modules؛ ٤٧/٤٧ lessons اور IMAGE blocks؛ ٤٧ local website SVG copies؛ ٤١٢ جواب شدہ مشقیں؛ ١٥١ عربی–اردو جوڑیاں؛ draft-only Prisma staging configured؛ scholarly review، actual DB run، build اور Vercel runtime test باقی |
+| حالت | ١٠ typed source modules؛ ٤٧/٤٧ lessons اور IMAGE blocks؛ ٤٧ local website SVG copies؛ ٤١٢ جواب شدہ مشقیں؛ ١٥١ عربی–اردو جوڑیاں؛ draft-only Prisma staging configured؛ database-independent image verifier added (run pending)؛ scholarly review، actual DB run، build اور Vercel runtime test باقی |
 
 ## تعارف اور مقصد
 
@@ -38,7 +38,7 @@
 
 [Website اور Prisma integration report](./AUDIT-2026-12-26-WEBSITE-INTEGRATION-REPORT.md)
 
-تمام ٤٧ diagrams اب `website/public/courses/mukhtasar-al-quduri/` میں static copies کے طور پر موجود ہیں؛ ہر typed Quduri lesson میں ایک مقامی `IMAGE` block شامل ہے۔ Prisma lesson runner اب Year-03 کے Quduri اور Shashi مواد کو DRAFT میں stage کرتا ہے؛ scholarly approval کے بغیر خودکار publication نہیں ہوتی۔ Live database execution، TypeScript/Next.js build اور browser-level Vercel rendering ابھی باقی ہیں۔
+تمام ٤٧ diagrams اب `website/public/courses/mukhtasar-al-quduri/` میں static copies کے طور پر موجود ہیں؛ ہر typed Quduri lesson میں ایک مقامی `IMAGE` block شامل ہے۔ Prisma lesson runner اب Year-03 کے Quduri اور Shashi مواد کو DRAFT میں stage کرتا ہے؛ scholarly approval کے بغیر خودکار publication نہیں ہوتی۔ Live database execution، TypeScript/Next.js build اور browser-level Vercel rendering ابھی باقی ہیں۔ اب `website/scripts/verify-quduri-image-integration.ts` اور `npm run verify:quduri-images` بھی شامل ہیں؛ یہ اصل typed modules، CMS Zod schema، ٤٧/٤٧ assets اور reader/editor wiring کی database-independent جانچ کرتے ہیں۔ اس verifier کا مقامی execution ابھی باقی ہے۔
 
 ## ابتدائی علمی و ماخذی audit — باب ۱ (۲۲ دسمبر ۲۰۲۶)
 
