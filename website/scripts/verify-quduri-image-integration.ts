@@ -344,21 +344,38 @@ check(
   /publish: false/.test(lessonRunner) && /opts\.publish === false/.test(productionEngine),
 );
 
+const draftModeStart = productionEngine.indexOf("opts.publish === false");
+const legacyUpsert = productionEngine.indexOf(": await prisma.lesson.upsert", draftModeStart);
+const draftMetadataBranch = productionEngine.slice(draftModeStart, legacyUpsert);
+const blockTransaction = productionEngine.indexOf("await prisma.$transaction");
+const transactionGuard = productionEngine.indexOf("tx.lesson.updateMany", blockTransaction);
+const transactionStateFilter = productionEngine.indexOf('publicationStatus: "DRAFT"', transactionGuard);
+const blockDelete = productionEngine.indexOf("tx.lessonBlock.deleteMany", blockTransaction);
+const lockFailureGuard = productionEngine.indexOf("draftLock.count !== 1", transactionGuard);
+const lockFailureMessage = productionEngine.indexOf("production aborted without replacing blocks", lockFailureGuard);
+
 check(
   "draft-only lesson metadata writes are conditional on DRAFT state",
-  /opts\.publish === false[\\s\\S]*?prisma\\.lesson\\.updateMany\\([\\s\\S]*?publicationStatus: "DRAFT"/.test(productionEngine),
+  draftModeStart >= 0 &&
+    draftMetadataBranch.includes("prisma.lesson.updateMany") &&
+    draftMetadataBranch.includes('publicationStatus: "DRAFT"'),
 );
 check(
-  "draft-only metadata update never falls back to an unconditional upsert",
-  /opts\.publish === false[\\s\\S]*?prisma\\.lesson\\.create/.test(productionEngine),
+  "draft-only metadata branch creates new rows but does not use unconditional upsert",
+  draftMetadataBranch.includes("prisma.lesson.create") &&
+    !draftMetadataBranch.includes("prisma.lesson.upsert"),
 );
 check(
   "draft-only content transaction locks and rechecks DRAFT before deleting blocks",
-  /tx\\.lesson\\.updateMany\\([\\s\\S]*?publicationStatus: "DRAFT"[\\s\\S]*?tx\\.lessonBlock\\.deleteMany/.test(productionEngine),
+  blockTransaction >= 0 &&
+    transactionGuard > blockTransaction &&
+    transactionStateFilter > transactionGuard &&
+    blockDelete > transactionStateFilter,
 );
 check(
   "draft-only engine aborts when the state-conditional content lock fails",
-  /draftLock\\.count !== 1[\\s\\S]*?production aborted without replacing blocks/.test(productionEngine),
+  lockFailureGuard > transactionGuard &&
+    lockFailureMessage > lockFailureGuard,
 );
 
 console.log(`\nResult: ${passed} passed, ${failures.length} failed.`);
