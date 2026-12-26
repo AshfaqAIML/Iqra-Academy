@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">مبتدأ و خبر کی صورتیں اور ترتیب</title><desc id="desc">عام جملہ اسمیہ، خبر مقدم و مبتدأ مؤخر، اور نفی یا استفہام کے بعد وصف کی صورتوں کی تعلیمی مثالیں۔</desc>
+<defs><style>.t{font-family:'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#172033}.h{font-size:34px;font-weight:700}.b{font-size:27px}.s{font-size:22px}.c{fill:#f8fafc;stroke:#64748b;stroke-width:2;rx:18}.r{fill:#e0e7ff;stroke:#4f46e5;stroke-width:3}.l{stroke:#64748b;stroke-width:3;fill:none}</style></defs>
+<rect width="1200" height="760" fill="#fff"/><text x="600" y="58" text-anchor="middle" class="t h">مبتدأ و خبر — چند اہم صورتیں</text>
+<rect x="65" y="110" width="330" height="175" class="c"/><text x="230" y="155" text-anchor="middle" class="t h">اصل ترتیب</text><text x="230" y="205" text-anchor="middle" class="t b">زَيْدٌ قَائِمٌ</text><text x="230" y="250" text-anchor="middle" class="t s">مبتدأ پہلے، خبر بعد</text>
+<rect x="435" y="110" width="330" height="175" class="c"/><text x="600" y="155" text-anchor="middle" class="t h">خبر مقدم</text><text x="600" y="205" text-anchor="middle" class="t b">فِي الدَّارِ رَجُلٌ</text><text x="600" y="250" text-anchor="middle" class="t s">ظرف بطور خبر پہلے</text>
+<rect x="805" y="110" width="330" height="175" class="c"/><text x="970" y="155" text-anchor="middle" class="t h">وصف بعد النفی</text><text x="970" y="205" text-anchor="middle" class="t b">مَا قَائِمٌ الزَّيْدَانِ</text><text x="970" y="250" text-anchor="middle" class="t s">وصف مبتدأ کا عمل کرتا ہے</text>
+<path d="M230 285 V345 M600 285 V345 M970 285 V345" class="l"/>
+<rect x="65" y="345" width="330" height="150" class="r"/><text x="230" y="390" text-anchor="middle" class="t b">تجزیہ</text><text x="230" y="435" text-anchor="middle" class="t s">زید: مبتدأ مرفوع</text><text x="230" y="470" text-anchor="middle" class="t s">قائم: خبر مرفوع</text>
+<rect x="435" y="345" width="330" height="150" class="r"/><text x="600" y="390" text-anchor="middle" class="t b">تجزیہ</text><text x="600" y="435" text-anchor="middle" class="t s">في الدار: خبر مقدم</text><text x="600" y="470" text-anchor="middle" class="t s">رجل: مبتدأ مؤخر</text>
+<rect x="805" y="345" width="330" height="150" class="r"/><text x="970" y="390" text-anchor="middle" class="t b">تجزیہ</text><text x="970" y="435" text-anchor="middle" class="t s">قائم: وصف / مبتدأ</text><text x="970" y="470" text-anchor="middle" class="t s">الزيدان: اس کا معمول مرفوع</text>
+<rect x="160" y="555" width="880" height="125" class="c"/><text x="600" y="600" text-anchor="middle" class="t b">تحلیل کا اصول</text><text x="600" y="642" text-anchor="middle" class="t s">اسناد، عامل، ترتیب اور ضمیر کے مرجع کو ساتھ دیکھیں؛ صرف لفظی ترتیب سے فیصلہ نہ کریں۔</text>
+<text x="600" y="720" text-anchor="middle" class="t s">مثالیں توضیحی ہیں؛ متنِ الکافیہ کی تمام قیود و تفصیلات کا بدل نہیں۔</text>
+</svg>
