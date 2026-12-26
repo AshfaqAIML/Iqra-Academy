@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="930" viewBox="0 0 1600 930" role="img" aria-labelledby="title desc">
+<title id="title">پھل کی فروخت: صلاح، فوری قطع اور شرط</title><desc id="desc">پھل کے ظاہر ہونے، صلاح کی علامت، فوری قطع اور درخت پر چھوڑنے کی شرط کے مراحل۔</desc>
+<defs><style>
+.bg{fill:#f5f2eb}.panel{fill:#fff;stroke:#d8d1c4;stroke-width:2}.soft{fill:#eee8dd;stroke:#d8d1c4;stroke-width:1.5}
+.good{fill:#e4efe7;stroke:#7ba58b;stroke-width:2}.warn{fill:#f5e9dc;stroke:#c58b56;stroke-width:2}.note{fill:#e9edf4;stroke:#8699b6;stroke-width:2}
+.h1{font:700 39px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#1f2b36;direction:rtl;unicode-bidi:plaintext}
+.h2{font:700 28px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#243746;direction:rtl;unicode-bidi:plaintext}
+.body{font:500 23px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#2c3945;direction:rtl;unicode-bidi:plaintext}
+.small{font:500 19px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#42505d;direction:rtl;unicode-bidi:plaintext}
+.tag{font:700 19px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#fff;direction:rtl;unicode-bidi:plaintext}
+.en{font:600 18px Arial,sans-serif;fill:#55616c}
+.line{stroke:#8b969d;stroke-width:3;fill:none}.dash{stroke:#ad9275;stroke-width:2.5;stroke-dasharray:8 8;fill:none}
+.dot{fill:#6d8190}
+</style></defs>
+<rect class="bg" width="1600" height="930"/>
+<text x="800" y="76" class="h1" text-anchor="middle">پھل کی فروخت: صلاح، فوری قطع اور شرط</text>
+<text x="800" y="119" class="small" text-anchor="middle">پھل کے ظاہر ہونے، صلاح کی علامت، فوری قطع اور درخت پر چھوڑنے کی شرط کے مراحل۔</text>
+<rect x="75" y="165" width="1450" height="105" rx="24" class="soft"/><text x="800" y="210" class="h2" text-anchor="middle">پہلا سوال: کیا پھل بالفعل ظاہر ہو چکا ہے؟</text><text x="800" y="248" class="small" text-anchor="middle">زیرِ بحث عبارت ظاہر شدہ پھل کے بارے میں ہے۔</text><path d="M800 270 L800 315" class="line"/><path d="M420 315 L1180 315" class="line"/><path d="M420 315 L420 365" class="line"/><path d="M1180 315 L1180 365" class="line"/><rect x="110" y="365" width="620" height="170" rx="24" class="good"/><rect x="880" y="365" width="610" height="170" rx="24" class="good"/><text x="420" y="415" class="h2" text-anchor="middle">صلاح ظاہر نہیں ہوا</text><text x="420" y="462" class="body" text-anchor="middle">پھل ظاہر ہے، مگر پختگی کی علامت نہیں</text><text x="1185" y="415" class="h2" text-anchor="middle">صلاح ظاہر ہو چکا</text><text x="1185" y="462" class="body" text-anchor="middle">پختگی / قابلِ استفادہ ہونے کی علامت</text><path d="M420 535 L420 590" class="line"/><path d="M1185 535 L1185 590" class="line"/><rect x="110" y="590" width="1380" height="95" rx="24" class="note"/><text x="800" y="632" class="h2" text-anchor="middle">متن کے مطابق دونوں صورتوں میں بیع کی گنجائش</text><text x="800" y="667" class="body" text-anchor="middle">لیکن خریدار پر فوری قطع لازم ہے۔</text><path d="M800 685 L800 730" class="line"/><rect x="110" y="730" width="660" height="115" rx="24" class="warn"/><text x="440" y="775" class="h2" text-anchor="middle">عقد میں درخت پر چھوڑنے کی شرط</text><text x="440" y="815" class="body" text-anchor="middle">بیع فاسد</text><rect x="830" y="730" width="660" height="115" rx="24" class="good"/><text x="1160" y="775" class="h2" text-anchor="middle">عقد مکمل ہونے کے بعد الگ اجازت</text><text x="1160" y="815" class="body" text-anchor="middle">اسے ابتدائی شرط کے ساتھ خلط نہ کریں</text><text x="800" y="885" class="small" text-anchor="middle">آخری فرق: عقد کی شرط اور بعد کی اجازت ایک چیز نہیں۔</text>
+</svg>
