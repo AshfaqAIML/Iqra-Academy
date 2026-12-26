@@ -61,14 +61,25 @@ import { MUKHTASAR_QUDURI_CH10_LESSONS } from "./content/year03-mukhtasar-quduri
 import { USUL_AL_SHASHI_CH01_LESSONS } from "./content/year03-usul-al-shashi-lessons-ch1";
 import { USUL_AL_SHASHI_CH02_LESSONS } from "./content/year03-usul-al-shashi-lessons-ch2";
 
+const databaseUrl = process.env.DATABASE_URL?.trim();
+if (!databaseUrl) {
+  throw new Error("DATABASE_URL is required. Set the intended development database explicitly before running Year-03 syllabus population.");
+}
+
 const prisma = new PrismaClient({
-  adapter: new PrismaPg({
-    connectionString: process.env.DATABASE_URL ?? "postgresql://z@127.0.0.1:5433/darsacademy",
-  }),
+  adapter: new PrismaPg({ connectionString: databaseUrl }),
 });
 
 /** Quduri teaching chapters live in a separate series: orderIndex 100 + teaching order. */
 const QUDURI_TEACHING_BASE = 100;
+
+const PROGRAM_FAMILIES: Record<string, { familyKey: string; variantKey: string }> = {
+  "three-year": { familyKey: "A", variantKey: "STANDARD" },
+  "five-year": { familyKey: "B", variantKey: "STANDARD" },
+  "seven-year": { familyKey: "C", variantKey: "SEVEN_YEAR" },
+  "eight-year": { familyKey: "C", variantKey: "EIGHT_YEAR" },
+  "fifteen-year": { familyKey: "D", variantKey: "STANDARD" },
+};
 
 /** chapter field in the typed lesson files (1–10) → teaching chapter DB row. */
 function quduriTeachingIndex(chapterNo: number): number {
@@ -150,6 +161,129 @@ async function populateCourse(opts: {
   const subject = await prisma.subject.findFirst({ where: { slug: opts.subjectSlug } });
   if (!subject) throw new Error(`subject ${opts.subjectSlug} missing`);
 
+  // Read-only preflight: do not rewrite chapters, lessons or curriculum
+  // mappings that already participate in review or an active publication.
+  const [existingPlanned, existingTeachingChapters] = await Promise.all([
+    prisma.lesson.findMany({
+      where: { uniqueLessonCode: { in: opts.planned.map((lesson) => lesson.code) } },
+      select: {
+        uniqueLessonCode: true,
+        publicationStatus: true,
+        bookId: true,
+        subjectId: true,
+      },
+    }),
+    prisma.bookChapter.findMany({
+      where: {
+        bookId: book.id,
+        orderIndex: { in: opts.chapters.map((chapter) => chapterBase + chapter.order) },
+        deletedAt: null,
+      },
+      select: { id: true },
+    }),
+  ]);
+
+  const protectedPlanned = existingPlanned.filter(
+    (lesson) => lesson.publicationStatus !== "DRAFT",
+  );
+  if (protectedPlanned.length > 0) {
+    throw new Error(
+      "Year-03 syllabus population refuses to update non-DRAFT lesson rows: " +
+        protectedPlanned.map((lesson) => lesson.uniqueLessonCode + " (" + lesson.publicationStatus + ")").join(", "),
+    );
+  }
+  const wrongBookLessons = existingPlanned.filter(
+    (lesson) => lesson.bookId !== book.id || lesson.subjectId !== subject.id,
+  );
+  if (wrongBookLessons.length > 0) {
+    throw new Error(
+      "Year-03 lesson-code collision: existing lesson rows belong to another book or subject: " +
+        wrongBookLessons.map((lesson) => lesson.uniqueLessonCode).join(", "),
+    );
+  }
+
+  const chapterIds = existingTeachingChapters.map((chapter) => chapter.id);
+  if (chapterIds.length > 0) {
+    const protectedChapterLessons = await prisma.lesson.findMany({
+      where: {
+        chapterId: { in: chapterIds },
+        publicationStatus: { not: "DRAFT" },
+      },
+      select: { uniqueLessonCode: true, publicationStatus: true },
+    });
+    if (protectedChapterLessons.length > 0) {
+      throw new Error(
+        "Year-03 syllabus population refuses to change a teaching chapter used by non-DRAFT lessons: " +
+          protectedChapterLessons.map((lesson) => lesson.uniqueLessonCode + " (" + lesson.publicationStatus + ")").join(", "),
+      );
+    }
+  }
+
+  const programmes = await prisma.curriculumProgram.findMany({
+    where: {
+      deletedAt: null,
+      OR: Object.values(PROGRAM_FAMILIES).map((family) => ({
+        familyKey: family.familyKey,
+        variantKey: family.variantKey,
+      })),
+    },
+    include: {
+      versions: { select: { versionLabel: true, status: true } },
+      years: {
+        include: {
+          mappings: {
+            include: {
+              subject: { select: { slug: true } },
+              bookMappings: { select: { bookId: true } },
+            },
+          },
+        },
+      },
+    },
+  });
+
+  for (const programme of programmes) {
+    const familyEntry = Object.entries(PROGRAM_FAMILIES).find(
+      ([, family]) =>
+        family.familyKey === programme.familyKey &&
+        family.variantKey === programme.variantKey,
+    );
+    if (!familyEntry) continue;
+    const programmeSlug = familyEntry[0];
+
+    const existingVersion = programme.versions.find(
+      (version) => version.versionLabel === opts.versionLabel,
+    );
+    if (existingVersion && existingVersion.status !== "DRAFT") {
+      throw new Error(
+        "Refusing to change curriculum version '" + opts.versionLabel +
+          "' from existing state " + existingVersion.status +
+          " for programme " + programmeSlug,
+      );
+    }
+
+    const mappingWouldChange = programme.years.some(
+      (year) =>
+        opts.mappingKeyFilter(programmeSlug, year.yearNumber) &&
+        year.mappings.some(
+          (mapping) =>
+            mapping.subject.slug === opts.coverageSubjectSlug &&
+            mapping.bookMappings.some((bookMapping) => bookMapping.bookId === book.id) &&
+            (!mapping.assessmentRequirementsUr ||
+              !mapping.assessmentRequirementsUr.includes(opts.appendAssessmentMarker)),
+        ),
+    );
+    if (
+      mappingWouldChange &&
+      programme.versions.some((version) => version.status === "ACTIVE")
+    ) {
+      throw new Error(
+        "Refusing to modify shared subject-mapping assessment requirements for active programme " +
+          programmeSlug + "; create a separately versioned curriculum change instead.",
+      );
+    }
+  }
+
   /* ---------- 1. Teaching chapter inventory (separate series) ---------- */
   console.log(`1) ${opts.label} — teaching chapter inventory`);
   for (const spec of opts.chapters) {
@@ -216,31 +350,52 @@ async function populateCourse(opts: {
   for (const l of opts.planned) {
     const ch = byOrder.get(chapterBase + l.chapter);
     if (!ch) throw new Error(`${opts.label}: lesson ${l.code} chapter row missing`);
-    await prisma.lesson.upsert({
-      where: { uniqueLessonCode: l.code },
-      update: {
-        titleUr: l.titleUr,
-        chapterId: ch.id,
-        moduleId: moduleByOrder.get(chapterModule(l.chapter)!) ?? null,
-        estimatedDurationMinutes: l.minutes,
-        learningObjectivesUr: l.objectivesUr as never,
-        prerequisitesUr: l.prerequisitesUr as never,
-        searchTextNormalized: buildSearchText(l.titleUr, l.code),
-      },
-      create: {
+    const moduleId = moduleByOrder.get(chapterModule(l.chapter)!) ?? null;
+    const updateResult = await prisma.lesson.updateMany({
+      where: {
         uniqueLessonCode: l.code,
         bookId: book.id,
-        chapterId: ch.id,
-        moduleId: moduleByOrder.get(chapterModule(l.chapter)!) ?? null,
         subjectId: subject.id,
-        orderIndex: l.orderIndex,
+        publicationStatus: "DRAFT",
+      },
+      data: {
         titleUr: l.titleUr,
+        chapterId: ch.id,
+        moduleId,
         estimatedDurationMinutes: l.minutes,
         learningObjectivesUr: l.objectivesUr as never,
         prerequisitesUr: l.prerequisitesUr as never,
         searchTextNormalized: buildSearchText(l.titleUr, l.code),
       },
     });
+
+    if (updateResult.count === 0) {
+      const collision = await prisma.lesson.findUnique({
+        where: { uniqueLessonCode: l.code },
+        select: { publicationStatus: true, bookId: true, subjectId: true },
+      });
+      if (collision) {
+        throw new Error(
+          "Refusing to overwrite lesson " + l.code +
+            " because its state or book/subject changed during syllabus population.",
+        );
+      }
+      await prisma.lesson.create({
+        data: {
+          uniqueLessonCode: l.code,
+          bookId: book.id,
+          chapterId: ch.id,
+          moduleId,
+          subjectId: subject.id,
+          orderIndex: l.orderIndex,
+          titleUr: l.titleUr,
+          estimatedDurationMinutes: l.minutes,
+          learningObjectivesUr: l.objectivesUr as never,
+          prerequisitesUr: l.prerequisitesUr as never,
+          searchTextNormalized: buildSearchText(l.titleUr, l.code),
+        },
+      });
+    }
   }
   const plannedCount = await prisma.lesson.count({
     where: { bookId: book.id, publicationStatus: "DRAFT" },
@@ -252,13 +407,7 @@ async function populateCourse(opts: {
 
   /* ---------- 3. Verify the M11 mapping resolves (read-only check) ---------- */
   console.log(`3) ${opts.label} — mapping resolution check (M11 rows untouched)`);
-  const FAMILY: Record<string, { familyKey: string; variantKey: string }> = {
-    "three-year": { familyKey: "A", variantKey: "STANDARD" },
-    "five-year": { familyKey: "B", variantKey: "STANDARD" },
-    "seven-year": { familyKey: "C", variantKey: "SEVEN_YEAR" },
-    "eight-year": { familyKey: "C", variantKey: "EIGHT_YEAR" },
-    "fifteen-year": { familyKey: "D", variantKey: "STANDARD" },
-  };
+  const FAMILY = PROGRAM_FAMILIES;
   let resolved = 0;
   for (const [slug, fam] of Object.entries(FAMILY)) {
     const program = await prisma.curriculumProgram.findFirst({
@@ -321,7 +470,9 @@ async function populateCourse(opts: {
           versionLabel: opts.versionLabel,
         },
       },
-      update: { status: "DRAFT", notesUr: opts.versionNotesUr },
+      // Preserve a DRAFT version's status; the preflight above refuses to
+      // demote ACTIVE or ARCHIVED curriculum versions.
+      update: { notesUr: opts.versionNotesUr },
       create: {
         programId: program.id,
         versionLabel: opts.versionLabel,
