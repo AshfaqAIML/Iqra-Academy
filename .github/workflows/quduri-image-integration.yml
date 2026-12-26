@@ -1,6 +1,7 @@
 name: Quduri image integration
 
 on:
+  workflow_dispatch:
   push:
     branches: [main]
     paths:
@@ -48,9 +49,9 @@ jobs:
       DATABASE_URL: postgresql://ci:ci@127.0.0.1:5432/ci
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7.0.1
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: 22
           cache: npm
