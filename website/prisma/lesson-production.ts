@@ -2,11 +2,11 @@
  * lesson-production.ts — shared lesson production engine (Prompt 12 standard).
  *
  * Extracted from produce-lessons-p12.ts so every production batch (Mizan
- * chapters, Arabic Foundations chapters, ...) runs through the SAME real
- * publication workflow:
- *   lesson upsert (by code) → blocks transaction (Arabic passages paired
- *   with Urdu translations) → LessonVersion snapshot → review records +
- *   ApprovalHistory chain → PUBLISHED → audit log.
+ * chapters, Arabic Foundations chapters, ...) uses the same content engine.
+ * Default mode: lesson upsert → blocks transaction → version snapshot →
+ * review records → publication audit log. Draft-only mode: upsert → blocks
+ * transaction → version snapshot, leaving publicationStatus=DRAFT with no
+ * synthetic review assignments, approvals or publish audit event.
  *
  * Integrity notes (unchanged from the original engine):
  *   - Arabic passages are stored with verificationStatus PENDING — pedagogical
@@ -175,7 +175,7 @@ export async function produceLessons(prisma: PrismaClient, opts: ProduceOptions)
           lessonId: lesson.id,
           versionNumber: 1,
           editorId: admin.id,
-          changeSummaryUr: `${opts.workflowLabel} — سبق سازی انجن سے ابتدائی اشاعت`,
+          changeSummaryUr: `${opts.workflowLabel} — سبق سازی انجن سے ابتدائی درسی نسخہ`,
           snapshot: { blocks: src.blocks } as never,
         },
       });
