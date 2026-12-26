@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 860" role="img" aria-labelledby="title desc">
+<title id="title">منادى کی بنیادی صورتیں اور اعراب</title>
+<desc id="desc">منادى کی چار بنیادی صورتیں: مفرد معرفہ مبنی علی ما يرفع به فی محل نصب، مضاف منصوب، شبیہ بالمضاف منصوب، اور غیر معین نکرہ منصوب؛ نیز لام استغاثہ کی الگ صورت مجرور ہے۔</desc>
+<defs><style>
+.t{font-family:'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#172033}
+.h{font-size:36px;font-weight:700}.b{font-size:27px;font-weight:700}.s{font-size:22px}
+.c{fill:#f8fafc;stroke:#64748b;stroke-width:2;rx:16}
+.a{fill:#e0e7ff;stroke:#4f46e5;stroke-width:3;rx:16}
+.g{fill:#ecfdf5;stroke:#059669;stroke-width:3;rx:16}
+.o{fill:#fff7ed;stroke:#c2410c;stroke-width:3;rx:16}
+</style></defs>
+<rect width="1200" height="860" fill="#fff"/>
+<text x="600" y="60" text-anchor="middle" class="t h">منادى — صورت کے مطابق اعراب</text>
+<text x="600" y="105" text-anchor="middle" class="t s">حرفِ ندا «أدعو» کے قائم مقام ہے؛ منادى کی ساخت دیکھ کر حکم متعین کریں</text>
+
+<rect x="65" y="145" width="510" height="245" class="a"/>
+<text x="320" y="192" text-anchor="middle" class="t b">مفرد معرفہ / معین</text>
+<text x="320" y="248" text-anchor="middle" class="t b">يَا زَيْدُ</text>
+<text x="320" y="300" text-anchor="middle" class="t s">علامتِ رفع پر مبنی</text>
+<text x="320" y="342" text-anchor="middle" class="t s">محلّاً منصوب</text>
+
+<rect x="625" y="145" width="510" height="245" class="g"/>
+<text x="880" y="192" text-anchor="middle" class="t b">مضاف</text>
+<text x="880" y="248" text-anchor="middle" class="t b">يَا عَبْدَ اللّٰهِ</text>
+<text x="880" y="310" text-anchor="middle" class="t s">منصوب</text>
+<text x="880" y="352" text-anchor="middle" class="t s">اضافت کی وجہ سے</text>
+
+<rect x="65" y="425" width="510" height="245" class="g"/>
+<text x="320" y="472" text-anchor="middle" class="t b">شبیہ بالمضاف</text>
+<text x="320" y="528" text-anchor="middle" class="t b">يَا طَالِبًا لِلْعِلْمِ</text>
+<text x="320" y="590" text-anchor="middle" class="t s">منصوب</text>
+<text x="320" y="632" text-anchor="middle" class="t s">ساتھ والا متعلق معنی مکمل کرے</text>
+
+<rect x="625" y="425" width="510" height="245" class="o"/>
+<text x="880" y="472" text-anchor="middle" class="t b">غیر معین نکرہ</text>
+<text x="880" y="528" text-anchor="middle" class="t b">يَا رَجُلًا أَعِنِّي</text>
+<text x="880" y="590" text-anchor="middle" class="t s">منصوب</text>
+<text x="880" y="632" text-anchor="middle" class="t s">کسی غیر متعین شخص کو پکارنا</text>
+
+<rect x="65" y="705" width="1070" height="105" class="c"/>
+<text x="600" y="750" text-anchor="middle" class="t b">الگ اسلوب: يَا لَزَيْدٍ — لامِ استغاثہ کے بعد زید مجرور</text>
+<text x="600" y="785" text-anchor="middle" class="t s">يَا زَيْدَاهُ میں الف کا اضافہ ایک دوسری مخصوص صورت ہے</text>
+</svg>
