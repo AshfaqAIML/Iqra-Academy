@@ -62,7 +62,7 @@ function safeCoursePath(value: string): boolean {
     !value.startsWith("/courses/mukhtasar-al-quduri/") ||
     value.startsWith("//") ||
     value.includes("\\") ||
-    /[?#\\s]/.test(value)
+    /[?#\s]/.test(value)
   ) return false;
 
   const segments = value.slice(1).split("/");
@@ -101,7 +101,7 @@ check(
   indexes.length === 47 && indexes.every((value, i) => value === i + 1),
 );
 
-console.log("\\n=== 2. IMAGE blocks and local SVG assets ===");
+console.log("\n=== 2. IMAGE blocks and local SVG assets ===");
 const referencedPaths: string[] = [];
 let imageBlockCount = 0;
 let missingAltCount = 0;
@@ -180,7 +180,7 @@ const unusedAssets = [...publicAssetSet].filter((path) => !referencedSet.has(pat
 check("47 public SVG assets", publicAssets.length === 47, `found ${publicAssets.length}`);
 check("no missing or unreferenced course SVG assets", missingReferences.length === 0 && unusedAssets.length === 0, `missing ${missingReferences.length}, unused ${unusedAssets.length}`);
 
-console.log("\\n=== 3. Actual CMS URL schema behavior ===");
+console.log("\n=== 3. Actual CMS URL schema behavior ===");
 check("CMS schema accepts root-relative SVG path", schemaAccepts("/courses/mukhtasar-al-quduri/chapter-01/example.svg"));
 check("CMS schema accepts HTTPS URL", schemaAccepts("https://cdn.example.org/example.svg"));
 check("CMS schema accepts HTTP URL", schemaAccepts("http://cdn.example.org/example.png"));
@@ -196,7 +196,7 @@ for (const value of [
   check(`CMS schema rejects unsafe image source: ${value}`, !schemaAccepts(value));
 }
 
-console.log("\\n=== 4. Reader and editor wiring ===");
+console.log("\n=== 4. Reader and editor wiring ===");
 const readSource = (path: string) => readFileSync(resolve(websiteRoot, path), "utf8");
 const sectionMapper = readSource("src/lib/lessonSections.ts");
 const secondaryMapper = readSource("src/components/learn/DbLessonBlocks.tsx");
@@ -205,14 +205,14 @@ const constants = readSource("src/lib/constants/content.ts");
 const editor = readSource("src/components/admin/LessonEditor.tsx");
 const validator = readSource("src/lib/validation/content.ts");
 
-check("main reader adapter maps IMAGE to image", /case "IMAGE"[\\s\\S]*?kind: "image"/.test(sectionMapper));
-check("secondary database adapter maps IMAGE to image", /case "IMAGE"[\\s\\S]*?kind: "image"/.test(secondaryMapper));
-check("renderer outputs image src, Urdu alt and caption", /case "image"[\\s\\S]*?src=\\{block\\.url\\}[\\s\\S]*?alt=\\{block\\.altUr\\}[\\s\\S]*?figcaption/.test(renderer));
-check("IMAGE is allowed in the ANALYSIS section", /ANALYSIS:\\s*\\[[^\\]]*"IMAGE"/.test(constants));
-check("admin lesson editor supports IMAGE blocks", /"IMAGE" \\| "ATTACHMENT"/.test(editor) && /case "IMAGE":/.test(editor));
+check("main reader adapter maps IMAGE to image", /case "IMAGE"[\s\S]*?kind: "image"/.test(sectionMapper));
+check("secondary database adapter maps IMAGE to image", /case "IMAGE"[\s\S]*?kind: "image"/.test(secondaryMapper));
+check("renderer outputs image src, Urdu alt and caption", /case "image"[\s\S]*?src=\{block\.url\}[\s\S]*?alt=\{block\.altUr\}[\s\S]*?figcaption/.test(renderer));
+check("IMAGE is allowed in the ANALYSIS section", /ANALYSIS:\s*\[[^\]]*"IMAGE"/.test(constants));
+check("admin lesson editor supports IMAGE blocks", /"IMAGE" \| "ATTACHMENT"/.test(editor) && /case "IMAGE":/.test(editor));
 check("image URL validator is used by IMAGE block schema", /url: lessonImageUrlSchema/.test(validator));
 
-console.log(`\\nResult: ${passed} passed, ${failures.length} failed.`);
+console.log(`\nResult: ${passed} passed, ${failures.length} failed.`);
 if (failures.length) {
   console.error("\\nFailures:");
   for (const failure of failures) console.error(`- ${failure}`);
