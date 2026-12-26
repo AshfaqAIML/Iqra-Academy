@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">باب اول کا جامع نقشہ</title><desc id="desc">کلمہ، کلام، اعراب، بناء اور ممنوع من الصرف کے باہمی تعلق کا تعلیمی خاکہ۔</desc>
+<defs><style>
+.t{font-family:'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#172033}
+.h{font-size:34px;font-weight:700}.b{font-size:26px}.s{font-size:21px}
+.card{fill:#f8fafc;stroke:#64748b;stroke-width:2;rx:18}.top{fill:#e0e7ff;stroke:#4f46e5;stroke-width:3}
+.line{stroke:#64748b;stroke-width:3;fill:none}
+</style></defs>
+<rect width="1200" height="760" fill="#fff"/>
+<text x="600" y="58" text-anchor="middle" class="t h">باب اول — مقدمۂ کافیہ</text>
+<rect x="390" y="90" width="420" height="78" class="top"/>
+<text x="600" y="140" text-anchor="middle" class="t h">بنیادی مباحثِ نحو</text>
+<path d="M600 168 V205 M180 205 H1020 M180 205 V238 M480 205 V238 M780 205 V238 M1020 205 V238" class="line"/>
+<rect x="65" y="238" width="230" height="115" class="card"/><text x="180" y="282" text-anchor="middle" class="t h">کلمہ</text><text x="180" y="322" text-anchor="middle" class="t s">لفظ اور مفرد معنی</text>
+<rect x="365" y="238" width="230" height="115" class="card"/><text x="480" y="282" text-anchor="middle" class="t h">کلام</text><text x="480" y="322" text-anchor="middle" class="t s">اسناد سے مرکب مفید قول</text>
+<rect x="665" y="238" width="230" height="115" class="card"/><text x="780" y="282" text-anchor="middle" class="t h">اعراب و بناء</text><text x="780" y="322" text-anchor="middle" class="t s">آخرِ کلمہ کا حال</text>
+<rect x="905" y="238" width="230" height="115" class="card"/><text x="1020" y="282" text-anchor="middle" class="t h">ممنوع من الصرف</text><text x="1020" y="322" text-anchor="middle" class="t s">خاص اسماء کے احکام</text>
+<path d="M180 353 V405 M480 353 V405 M780 353 V405 M1020 353 V405" class="line"/>
+<rect x="65" y="405" width="230" height="190" class="card"/>
+<text x="180" y="448" text-anchor="middle" class="t b">تین اقسام</text><text x="180" y="495" text-anchor="middle" class="t s">اسم</text><text x="180" y="535" text-anchor="middle" class="t s">فعل</text><text x="180" y="575" text-anchor="middle" class="t s">حرف</text>
+<rect x="365" y="405" width="230" height="190" class="card"/>
+<text x="480" y="448" text-anchor="middle" class="t b">فائدہ و اسناد</text><text x="480" y="500" text-anchor="middle" class="t s">مفید معنی</text><text x="480" y="542" text-anchor="middle" class="t s">دو طرفہ نسبت</text>
+<rect x="665" y="405" width="230" height="190" class="card"/>
+<text x="780" y="448" text-anchor="middle" class="t b">تبدیلی یا ثبات</text><text x="780" y="500" text-anchor="middle" class="t s">اعراب: عامل سے اثر</text><text x="780" y="542" text-anchor="middle" class="t s">بناء: لازم حالت</text>
+<rect x="905" y="405" width="230" height="190" class="card"/>
+<text x="1020" y="448" text-anchor="middle" class="t b">اہم اثرات</text><text x="1020" y="500" text-anchor="middle" class="t s">جر میں فتحہ</text><text x="1020" y="542" text-anchor="middle" class="t s">تنوین سے منع</text>
+<text x="600" y="680" text-anchor="middle" class="t s">یہ خاکہ باب کے موضوعات کا تعلیمی خلاصہ ہے؛ تفصیلی شرائط متن اور شرح میں دیکھی جائیں۔</text>
+</svg>
