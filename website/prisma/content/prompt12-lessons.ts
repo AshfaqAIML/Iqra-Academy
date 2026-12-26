@@ -23,6 +23,7 @@ export type P12Block =
   | { type: "TABLE"; sectionKey: string; data: { caption?: string; headers: string[]; rows: string[][]; arabicColumn?: number } }
   | { type: "GLOSSARY"; sectionKey: string; data: { items: { ar: string; ur: string; note?: string }[] } }
   | { type: "EXAMPLE"; sectionKey: string; data: { items: { ar: string; ur: string }[] } }
+  | { type: "IMAGE"; sectionKey: string; data: { url: string; altUr: string; captionUr?: string; licenseUr?: string } }
   | { type: "SUMMARY"; sectionKey: string; data: { points: string[] } }
   | {
       type: "EXERCISE";
