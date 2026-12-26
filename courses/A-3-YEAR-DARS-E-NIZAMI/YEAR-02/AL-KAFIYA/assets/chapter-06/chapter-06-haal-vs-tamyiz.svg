@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">حال اور تمییز میں فرق</title>
+<desc id="desc">حال صاحب حال کی کیفیت بیان کرتا ہے، جبکہ تمییز ذات یا نسبت کا ابہام دور کرتا ہے۔ تمییز کی دو قسمیں تمییز ذات اور تمییز نسبت ہیں۔</desc>
+<defs><style>
+.t{font-family:'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#172033}
+.h{font-size:36px;font-weight:700}.b{font-size:29px;font-weight:700}.s{font-size:23px}
+.c{fill:#f8fafc;stroke:#64748b;stroke-width:2;rx:18}
+.a{fill:#e0e7ff;stroke:#4f46e5;stroke-width:3;rx:18}
+.g{fill:#ecfdf5;stroke:#059669;stroke-width:3;rx:18}
+.o{fill:#fff7ed;stroke:#c2410c;stroke-width:3;rx:18}
+</style></defs>
+<rect width="1200" height="900" fill="#fff"/>
+<text x="600" y="62" text-anchor="middle" class="t h">حال اور تمییز — کیفیت بمقابلہ ابہام</text>
+<text x="600" y="108" text-anchor="middle" class="t s">دونوں منصوب آ سکتے ہیں، مگر سوال اور نحوی کام مختلف ہے</text>
+
+<rect x="65" y="155" width="510" height="265" class="a"/>
+<text x="320" y="205" text-anchor="middle" class="t b">حال</text>
+<text x="320" y="255" text-anchor="middle" class="t s">سوال: کس حالت میں؟</text>
+<text x="320" y="315" text-anchor="middle" class="t b">جَاءَ الطَّالِبُ مُسْرِعًا</text>
+<text x="320" y="365" text-anchor="middle" class="t s">طالب تیزی سے آیا</text>
+<text x="320" y="400" text-anchor="middle" class="t s">مسرعًا: طالب کی کیفیت</text>
+
+<rect x="625" y="155" width="510" height="265" class="g"/>
+<text x="880" y="205" text-anchor="middle" class="t b">تمییز</text>
+<text x="880" y="255" text-anchor="middle" class="t s">سوال: کس چیز / کس اعتبار سے؟</text>
+<text x="880" y="315" text-anchor="middle" class="t b">اشْتَرَيْتُ عِشْرِينَ كِتَابًا</text>
+<text x="880" y="365" text-anchor="middle" class="t s">میں نے بیس کتابیں خریدیں</text>
+<text x="880" y="400" text-anchor="middle" class="t s">كتابًا: عدد کی وضاحت</text>
+
+<rect x="65" y="465" width="510" height="300" class="c"/>
+<text x="320" y="515" text-anchor="middle" class="t b">حال کی عمومی شرطیں</text>
+<text x="320" y="570" text-anchor="middle" class="t s">حال عموماً نکرہ</text>
+<text x="320" y="615" text-anchor="middle" class="t s">صاحبِ حال عموماً معرفہ</text>
+<text x="320" y="660" text-anchor="middle" class="t s">نکرہ صاحب ہو تو حال مقدم</text>
+<text x="320" y="710" text-anchor="middle" class="t s">جملہ حالیہ کے لیے واو، ضمیر اور «قد» کے ضوابط بھی ہیں</text>
+
+<rect x="625" y="465" width="510" height="300" class="o"/>
+<text x="880" y="515" text-anchor="middle" class="t b">تمییز کی دو قسمیں</text>
+<text x="880" y="575" text-anchor="middle" class="t b">۱ — تمییزِ ذات</text>
+<text x="880" y="615" text-anchor="middle" class="t s">مقدار / جنس کا ابہام: عشرون كتابًا</text>
+<text x="880" y="670" text-anchor="middle" class="t b">۲ — تمییزِ نسبت</text>
+<text x="880" y="710" text-anchor="middle" class="t s">جملے کی نسبت کا ابہام: طَابَ زَيْدٌ نَفْسًا</text>
+
+<rect x="100" y="800" width="1000" height="60" class="c"/>
+<text x="600" y="838" text-anchor="middle" class="t s">حال کیفیت بتاتا ہے؛ تمییز مذکور یا مقدر ذات / نسبت کا ابہام دور کرتا ہے۔</text>
+</svg>
