@@ -18,6 +18,7 @@
  * Exits non-zero on any failure. Run:
  *   DATABASE_URL=postgresql://... node scripts/verify-year03-lessons.mjs
  */
+import "dotenv/config";
 import pg from "../node_modules/pg/lib/index.js";
 import { existsSync } from "node:fs";
 import { resolve, sep } from "node:path";
@@ -26,9 +27,10 @@ import { fileURLToPath } from "node:url";
 const websiteRoot = resolve(fileURLToPath(new URL("..", import.meta.url)));
 const publicRoot = resolve(websiteRoot, "public");
 
-const conn =
-  process.env.DATABASE_URL ??
-  "postgresql://z@127.0.0.1:5433/darsacademy";
+const conn = process.env.DATABASE_URL?.trim();
+if (!conn) {
+  throw new Error("DATABASE_URL is required. Set the intended development database explicitly before running Year-03 verification.");
+}
 const c = new pg.Client({ connectionString: conn });
 await c.connect();
 const q = async (sql, params) => (await c.query(sql, params)).rows;
