@@ -133,18 +133,33 @@ The Year-03 runner uses `publish: false` for both Quduri and Shashi. It also fai
 - the two CurriculumVersion rows remain DRAFT;
 - previous published releases remain preserved.
 
-Suggested local sequence (from `website/`):
+### Year-03 database staging safeguards
+
+The two Year-03 write scripts and the database verifier now require an explicit `DATABASE_URL`; they no longer fall back to a hard-coded localhost database. The scripts load the local `.env` file through `dotenv/config`, but abort before creating a Prisma/Postgres client if the variable is absent.
+
+Before any syllabus writes, the seeder checks that:
+- every existing planned lesson is still DRAFT and belongs to the expected book and subject;
+- no existing teaching chapter is referenced by a lesson already in review or publication;
+- a matching CurriculumVersion is either absent or DRAFT (ACTIVE/ARCHIVED versions are never reset to DRAFT);
+- assessment-requirement changes will not alter a programme that already has an ACTIVE curriculum version.
+
+Planned lesson updates use a conditional database update scoped to `publicationStatus = DRAFT`. If a lesson changes state or its book/subject identity between preflight and update, the seeder stops rather than overwriting it. Existing DRAFT CurriculumVersions have only their notes refreshed; their status is not overwritten. The lesson production runner also continues to use `publish: false`, and the shared production engine refuses lessons already in a non-DRAFT state.
+
+These protections are code-level safeguards. They have not been exercised against a live database in this audit.
+
+Suggested local sequence (from `website/`), after setting the intended development database:
 
 ```bash
+export DATABASE_URL="postgresql://USER:PASSWORD@HOST:5432/DATABASE"
 npm run verify:quduri-images
 npx tsx prisma/populate-year03-syllabus.ts
 npx tsx prisma/produce-year03-lessons.ts
-DATABASE_URL="$DATABASE_URL" node scripts/verify-year03-lessons.mjs
+node scripts/verify-year03-lessons.mjs
 npm run build
 npm run lint
 ```
 
-These commands are documented for the connected local/database environment; they were **not executed** by this GitHub read/write audit.
+Replace the example connection string with the intended development database. The staging scripts and database verifier abort when `DATABASE_URL` is missing. These database/build/lint commands were **not executed** by this GitHub read/write audit.
 
 ## Database-independent image preflight and CI
 
@@ -167,8 +182,10 @@ A GitHub Actions workflow, `.github/workflows/quduri-image-integration.yml`, run
 - [Run #1](https://github.com/AshfaqAIML/Iqra-Academy/actions/runs/51951774938): **34 passed, 0 failed**.
 - [Run #4](https://github.com/AshfaqAIML/Iqra-Academy/actions/runs/51951936553): **34 passed, 0 failed** after upgrading to `actions/checkout@v7.0.1` and `actions/setup-node@v7.2.0`, both using Node 24 runtimes.
 - [Run #5](https://github.com/AshfaqAIML/Iqra-Academy/actions/runs/51951979582): **34 passed, 0 failed** on the documentation-updated repository state.
+- [Run #9](https://github.com/AshfaqAIML/Iqra-Academy/actions/runs/51952714908): **41 passed, 0 failed**, including the new Year-03 staging-safety checks.
+- [Run #10](https://github.com/AshfaqAIML/Iqra-Academy/actions/runs/51952726905): **41 passed, 0 failed** after expanding push/pull-request path filters and removing the synthetic database environment variable from the database-independent job.
 
-Each run installed dependencies with `npm ci` and executed `npm run verify:quduri-images`. The hosted gate validates typed modules, all learner Markdown embeds, exact image-path correspondence, source/public SVG byte parity, the actual Zod schema, and reader/editor wiring. It does **not** run Prisma database staging, the Next.js production build, lint, or a deployed browser test; those release gates remain separate.
+Each run installed dependencies with `npm ci` and executed `npm run verify:quduri-images`. The latest 41-check gate validates typed modules, all learner Markdown embeds, exact image-path correspondence, source/public SVG byte parity, the actual Zod schema, reader/editor wiring, explicit database-target requirements, DRAFT-only lesson update guards, curriculum-version protections, and the draft-only production mode. It does **not** run Prisma database staging, the Next.js production build, lint, or a deployed browser test; those release gates remain separate.
 
 
 ## Outstanding release gates
