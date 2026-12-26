@@ -93,7 +93,7 @@ const lessonImageUrlSchema = z
   .min(1, "درست تصویری لنک")
   .refine((value) => {
     if (value.startsWith("/")) {
-      if (value.startsWith("//") || value.includes("\\\\") || /[?#\\s]/.test(value)) {
+      if (value.startsWith("//") || value.includes("\\") || /[?#\s]/.test(value)) {
         return false;
       }
       const segments = value.slice(1).split("/");
