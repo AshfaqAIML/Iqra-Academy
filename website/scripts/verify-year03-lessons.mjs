@@ -10,13 +10,21 @@
  *   3. lesson counts + publication statuses (47 + 10 PUBLISHED, 0 DRAFT);
  *   4. every lesson: ≥20 blocks, every URDU_TRANSLATION paired to an
  *      ARABIC_PASSAGE, ≥5 exercises, ≥1 reference, non-empty payloads;
- *   5. CurriculumVersions exist and are DRAFT (honest readiness);
- *   6. preservation: previous 163 published lessons intact (220 total).
- *
+ *   5. every Quduri lesson: exactly one local IMAGE block, and its public
+ *      SVG asset exists under website/public/courses/mukhtasar-al-quduri;
+ *   6. CurriculumVersions exist and are DRAFT (honest readiness);
+ *   7. preservation: previous 163 published lessons intact (220 total).
+
  * Exits non-zero on any failure. Run:
  *   DATABASE_URL=postgresql://... node scripts/verify-year03-lessons.mjs
  */
 import pg from "../node_modules/pg/lib/index.js";
+import { existsSync } from "node:fs";
+import { resolve, sep } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const websiteRoot = resolve(fileURLToPath(new URL("..", import.meta.url)));
+const publicRoot = resolve(websiteRoot, "public");
 
 const conn =
   process.env.DATABASE_URL ??
@@ -62,6 +70,7 @@ check("all carry moduleId + objectives", [...qdL, ...shL].every((l) => l.moduleI
 
 console.log("\n=== 4. Block integrity per lesson ===");
 let blockIssues = 0;
+let imageIssues = 0;
 const allIds = [...qdL, ...shL].map((l) => l.uniqueLessonCode);
 for (const code of allIds) {
   const blocks = await q(
@@ -72,6 +81,19 @@ for (const code of allIds) {
   const uts = blocks.filter((b) => b.type === "URDU_TRANSLATION");
   const exs = blocks.filter((b) => b.type === "EXERCISE");
   const refs = blocks.filter((b) => b.type === "REFERENCE");
+  const images = blocks.filter((b) => b.type === "IMAGE");
+  const isQuduri = code.startsWith("FIQH-QD-");
+  const imageUrl = images[0]?.data?.url;
+  const imagePath = typeof imageUrl === "string" && imageUrl.startsWith("/courses/mukhtasar-al-quduri/")
+    ? resolve(publicRoot, imageUrl.slice(1))
+    : null;
+  const publicPrefix = publicRoot.endsWith(sep) ? publicRoot : publicRoot + sep;
+  const imagePathIsSafe = !!imagePath && imagePath.startsWith(publicPrefix);
+  const imageAssetExists = imagePathIsSafe && existsSync(imagePath);
+  const lessonImageIssue = isQuduri && (
+    images.length !== 1 || !imageAssetExists || !String(images[0]?.data?.altUr ?? "").trim()
+  );
+  if (lessonImageIssue) imageIssues++;
   const orphans = uts.filter((b) => !b.arabicPassageId);
   const emptyText = blocks.filter((b) => {
     const d = b.data;
@@ -88,12 +110,13 @@ for (const code of allIds) {
     }
     return true;
   });
-  const bad = blocks.length < 20 || aps.length !== uts.length || orphans.length > 0 || exs.length < 5 || refs.length < 1 || emptyText.length > 0;
+  const bad = blocks.length < 20 || aps.length !== uts.length || orphans.length > 0 || exs.length < 5 || refs.length < 1 || emptyText.length > 0 || lessonImageIssue;
   if (bad) {
     blockIssues++;
-    console.log(`  ISSUE ${code}: blocks=${blocks.length} AP=${aps.length} UT=${uts.length} orphan=${orphans.length} ex=${exs.length} refs=${refs.length} empty=${emptyText.length}`);
+    console.log(`  ISSUE ${code}: blocks=${blocks.length} AP=${aps.length} UT=${uts.length} orphan=${orphans.length} ex=${exs.length} refs=${refs.length} images=${images.length} imageAssetExists=${imageAssetExists} empty=${emptyText.length}`);
   }
 }
+check("every Quduri lesson has exactly one local IMAGE block and existing SVG asset", imageIssues === 0, `issues=${imageIssues}`);
 check("every lesson ≥20 blocks, paired AP/UT, ≥5 exercises, ≥1 ref, non-empty payloads", blockIssues === 0, `issues=${blockIssues}`);
 
 console.log("\n=== 5. CurriculumVersions (honest DRAFT) ===");
