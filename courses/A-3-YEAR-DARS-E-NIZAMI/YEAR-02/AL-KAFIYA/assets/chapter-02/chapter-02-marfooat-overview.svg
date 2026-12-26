@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">باب دوم — مرفوعات کا نقشہ</title><desc id="desc">فاعل، تنازع اور مفعول ما لم یسم فاعلہ یعنی نائب فاعل کے تین مباحث کا تقابلی خاکہ۔</desc>
+<defs><style>.t{font-family:'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#172033}.h{font-size:34px;font-weight:700}.b{font-size:27px}.s{font-size:22px}.c{fill:#f8fafc;stroke:#64748b;stroke-width:2;rx:18}.r{fill:#dbeafe;stroke:#2563eb;stroke-width:3}.l{stroke:#64748b;stroke-width:3;fill:none}</style></defs>
+<rect width="1200" height="720" fill="#fff"/><text x="600" y="58" text-anchor="middle" class="t h">باب دوم — المرفوعات (۱)</text>
+<rect x="400" y="95" width="400" height="78" class="r"/><text x="600" y="145" text-anchor="middle" class="t h">مرفوعات</text>
+<path d="M600 173 V220 M200 220 H1000 M200 220 V260 M600 220 V260 M1000 220 V260" class="l"/>
+<rect x="70" y="260" width="260" height="120" class="c"/><text x="200" y="307" text-anchor="middle" class="t h">فاعل</text><text x="200" y="350" text-anchor="middle" class="t s">فعل یا شبیہِ فعل کی نسبت</text>
+<rect x="470" y="260" width="260" height="120" class="c"/><text x="600" y="307" text-anchor="middle" class="t h">تنازع</text><text x="600" y="350" text-anchor="middle" class="t s">دو عامل، ایک معمول</text>
+<rect x="870" y="260" width="260" height="120" class="c"/><text x="1000" y="307" text-anchor="middle" class="t h">نائبِ فاعل</text><text x="1000" y="350" text-anchor="middle" class="t s">مفعول ما لم يسم فاعله</text>
+<path d="M200 380 V435 M600 380 V435 M1000 380 V435" class="l"/>
+<rect x="70" y="435" width="260" height="150" class="c"/><text x="200" y="480" text-anchor="middle" class="t b">اصل</text><text x="200" y="525" text-anchor="middle" class="t s">فاعل مرفوع</text><text x="200" y="560" text-anchor="middle" class="t s">اصل میں فعل کے بعد</text>
+<rect x="470" y="435" width="260" height="150" class="c"/><text x="600" y="480" text-anchor="middle" class="t b">تحلیل</text><text x="600" y="525" text-anchor="middle" class="t s">عاملوں کا تعلق دیکھیں</text><text x="600" y="560" text-anchor="middle" class="t s">بصری و کوفی اصول</text>
+<rect x="870" y="435" width="260" height="150" class="c"/><text x="1000" y="480" text-anchor="middle" class="t b">تبدیلی</text><text x="1000" y="525" text-anchor="middle" class="t s">فعل مجہول کی ساخت</text><text x="1000" y="560" text-anchor="middle" class="t s">نائب مرفوع ہوتا ہے</text>
+<text x="600" y="650" text-anchor="middle" class="t s">یہ خلاصہ ہے؛ ہر باب کی شرائط، مستثنیات اور اعرابی مثالیں اصل متن میں ملاحظہ ہوں۔</text>
+</svg>
