@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">منادى کے ساتھ متعلقہ قواعد</title>
+<desc id="desc">منادى کے توابع لفظی رفع یا محلی نصب لے سکتے ہیں؛ ترخیم تخفیف کے لیے آخر سے حذف ہے اور اس کی شرائط ہیں؛ مندوب کے لیے وا خاص ہے؛ حرف ندا اور خود منادى کے حذف کے الگ احکام ہیں۔</desc>
+<defs><style>
+.t{font-family:'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#172033}
+.h{font-size:36px;font-weight:700}.b{font-size:28px;font-weight:700}.s{font-size:22px}
+.c{fill:#f8fafc;stroke:#64748b;stroke-width:2;rx:18}
+.a{fill:#e0e7ff;stroke:#4f46e5;stroke-width:3;rx:18}
+.g{fill:#ecfdf5;stroke:#059669;stroke-width:3;rx:18}
+.o{fill:#fff7ed;stroke:#c2410c;stroke-width:3;rx:18}
+</style></defs>
+<rect width="1200" height="900" fill="#fff"/>
+<text x="600" y="62" text-anchor="middle" class="t h">منادى کے ساتھ متعلقہ قواعد</text>
+<text x="600" y="108" text-anchor="middle" class="t s">توابع، ترخیم، مندوب، اور حذف — چار الگ مباحث</text>
+
+<rect x="55" y="155" width="530" height="280" class="a"/>
+<text x="320" y="205" text-anchor="middle" class="t b">توابعِ منادى</text>
+<text x="320" y="255" text-anchor="middle" class="t s">تاکید، صفت، عطفِ بیان اور مخصوص معطوف</text>
+<rect x="100" y="290" width="440" height="100" class="c"/>
+<text x="320" y="330" text-anchor="middle" class="t b">لفظ کے اعتبار سے رفع</text>
+<text x="320" y="370" text-anchor="middle" class="t b">محل کے اعتبار سے نصب</text>
+
+<rect x="615" y="155" width="530" height="280" class="g"/>
+<text x="880" y="205" text-anchor="middle" class="t b">ترخیمِ منادى</text>
+<text x="880" y="255" text-anchor="middle" class="t s">تخفیف کے لیے آخر سے حذف</text>
+<rect x="660" y="290" width="440" height="100" class="c"/>
+<text x="880" y="330" text-anchor="middle" class="t b">شرائط دیکھیے</text>
+<text x="880" y="370" text-anchor="middle" class="t s">مضاف، مستغاث اور جملہ مستثنیٰ ہیں</text>
+
+<rect x="55" y="475" width="530" height="280" class="o"/>
+<text x="320" y="525" text-anchor="middle" class="t b">مندوب</text>
+<text x="320" y="575" text-anchor="middle" class="t s">تفجع / افسوس کا اسلوب</text>
+<rect x="100" y="610" width="440" height="100" class="c"/>
+<text x="320" y="650" text-anchor="middle" class="t b">يا یا وا؛ وا اس کے ساتھ خاص</text>
+<text x="320" y="690" text-anchor="middle" class="t s">آخر میں الف؛ وقف میں ہاء کی گنجائش</text>
+
+<rect x="615" y="475" width="530" height="280" class="a"/>
+<text x="880" y="525" text-anchor="middle" class="t b">حذف کے دو الگ مسائل</text>
+<text x="880" y="575" text-anchor="middle" class="t s">حذفِ حرفِ ندا: اسم باقی رہتا ہے</text>
+<rect x="660" y="610" width="440" height="100" class="c"/>
+<text x="880" y="650" text-anchor="middle" class="t b">حذفِ منادى: اسم حذف، قرینہ باقی</text>
+<text x="880" y="690" text-anchor="middle" class="t s">حذفِ حرف کے مستثنیات متن میں درج ہیں</text>
+
+<rect x="80" y="790" width="1040" height="75" class="c"/>
+<text x="600" y="820" text-anchor="middle" class="t s">معطوف کے بارے میں خلیل، ابو عمرو اور ابو العباس کے اقوال کا اختلاف بھی متن میں محفوظ رکھیں۔</text>
+<text x="600" y="850" text-anchor="middle" class="t s">ہر قاعدے کی مکمل شرط اور استثناء متعلقہ سبق میں ملاحظہ کریں۔</text>
+</svg>
