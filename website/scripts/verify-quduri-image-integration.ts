@@ -343,6 +343,14 @@ check(
     databaseVerifier.includes("presentVersionCount === expectedVersionCount"),
 );
 check(
+  "Year-03 database verifier checks one-to-one Arabic/Urdu passage pairing",
+  databaseVerifier.includes('SELECT id, "type", "data", "arabicPassageId"') &&
+    databaseVerifier.includes("const passageIds = new Set(aps.map((block) => block.id))") &&
+    databaseVerifier.includes("translationsPerPassage.get(passage.id) !== 1") &&
+    databaseVerifier.includes("!passageIds.has(translation.arabicPassageId)") &&
+    databaseVerifier.includes("pairingIssues === 0"),
+);
+check(
   "active programme mappings are protected before assessment changes",
   /mappingWouldChange[\s\S]*?version\.status === "ACTIVE"/.test(syllabusSeeder),
 );
