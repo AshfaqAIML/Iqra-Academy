@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="910" viewBox="0 0 1600 910" role="img" aria-labelledby="title desc">
+<title id="title">فروخت کے اخراجات، ادائیگی اور حوالگی</title><desc id="desc">کیال، ناقد الثمن، وزّان الثمن اور تسلیم کی ترتیب؛ متن اور شرح کے فرق کے ساتھ۔</desc>
+<defs><style>
+.bg{fill:#f5f2eb}.panel{fill:#fff;stroke:#d8d1c4;stroke-width:2}.soft{fill:#eee8dd;stroke:#d8d1c4;stroke-width:1.5}
+.good{fill:#e4efe7;stroke:#7ba58b;stroke-width:2}.warn{fill:#f5e9dc;stroke:#c58b56;stroke-width:2}.note{fill:#e9edf4;stroke:#8699b6;stroke-width:2}
+.h1{font:700 39px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#1f2b36;direction:rtl;unicode-bidi:plaintext}
+.h2{font:700 28px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#243746;direction:rtl;unicode-bidi:plaintext}
+.body{font:500 23px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#2c3945;direction:rtl;unicode-bidi:plaintext}
+.small{font:500 19px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#42505d;direction:rtl;unicode-bidi:plaintext}
+.tag{font:700 19px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#fff;direction:rtl;unicode-bidi:plaintext}
+.en{font:600 18px Arial,sans-serif;fill:#55616c}
+.line{stroke:#8b969d;stroke-width:3;fill:none}.dash{stroke:#ad9275;stroke-width:2.5;stroke-dasharray:8 8;fill:none}
+.dot{fill:#6d8190}
+</style></defs>
+<rect class="bg" width="1600" height="910"/>
+<text x="800" y="76" class="h1" text-anchor="middle">فروخت کے اخراجات، ادائیگی اور حوالگی</text>
+<text x="800" y="119" class="small" text-anchor="middle">کیال، ناقد الثمن، وزّان الثمن اور تسلیم کی ترتیب؛ متن اور شرح کے فرق کے ساتھ۔</text>
+<rect x="65" y="150" width="720" height="600" rx="24" class="panel"/><rect x="815" y="150" width="720" height="600" rx="24" class="panel"/><rect x="95" y="180" width="660" height="80" rx="24" class="soft"/><text x="425" y="232" class="h2" text-anchor="middle">پیمائش اور اخراجات</text><rect x="105" y="290" width="640" height="105" rx="24" class="good"/><text x="425" y="333" class="h2" text-anchor="middle">کیال — مبیع کو ناپنے والا</text><text x="425" y="372" class="body" text-anchor="middle">اجرت: فروخت کنندہ</text><rect x="105" y="410" width="640" height="125" rx="24" class="note"/><text x="425" y="454" class="h2" text-anchor="middle">ناقد الثمن — نقد کی جانچ</text><text x="425" y="495" class="small" text-anchor="middle">متن: فروخت کنندہ؛ شرح میں روایت کا اختلاف</text><rect x="105" y="550" width="640" height="130" rx="24" class="good"/><text x="425" y="594" class="h2" text-anchor="middle">وزّان الثمن — قیمت تولنے والا</text><text x="425" y="635" class="body" text-anchor="middle">اجرت: خریدار</text><rect x="845" y="180" width="660" height="80" rx="24" class="soft"/><text x="1175" y="232" class="h2" text-anchor="middle">ادائیگی اور حوالگی</text><rect x="855" y="290" width="640" height="175" rx="24" class="good"/><text x="1175" y="332" class="h2" text-anchor="middle">سامان کے بدلے قیمت</text><text x="1175" y="380" class="body" text-anchor="middle">۱ — خریدار پہلے ثمن ادا کرے</text><text x="1175" y="425" class="body" text-anchor="middle">۲ — پھر بائع مبیع حوالے کرے</text><rect x="855" y="485" width="640" height="195" rx="24" class="note"/><text x="1175" y="528" class="h2" text-anchor="middle">سامان کے بدلے سامان</text><text x="1175" y="573" class="body" text-anchor="middle">یا ثمن کے بدلے ثمن</text><text x="1175" y="620" class="body" text-anchor="middle">دونوں فریق بیک وقت تسلیم کریں</text><text x="1175" y="657" class="small" text-anchor="middle">سلّما معاً</text><rect x="100" y="790" width="1400" height="85" rx="24" class="warn"/><text x="800" y="825" class="body" text-anchor="middle">ناقد الثمن کی اجرت: قدوری کے ظاہر متن اور شرح میں منقول اقوال کو الگ رکھیں۔</text>
+</svg>
