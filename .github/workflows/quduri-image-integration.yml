@@ -28,6 +28,10 @@ on:
       - ".github/workflows/quduri-image-integration.yml"
       - "courses/A-3-YEAR-DARS-E-NIZAMI/YEAR-03/01-HANAFI-FIQH-MUKHTASAR-AL-QUDURI/**"
       - "website/prisma/content/year03-mukhtasar-quduri-lessons-*.ts"
+      - "website/prisma/populate-year03-syllabus.ts"
+      - "website/prisma/produce-year03-lessons.ts"
+      - "website/prisma/lesson-production.ts"
+      - "website/scripts/verify-year03-lessons.mjs"
       - "website/src/lib/validation/content.ts"
       - "website/src/lib/lessonSections.ts"
       - "website/src/lib/constants/content.ts"
@@ -49,8 +53,6 @@ jobs:
     defaults:
       run:
         working-directory: website
-    env:
-      DATABASE_URL: postgresql://ci:ci@127.0.0.1:5432/ci
     steps:
       - name: Check out repository
         uses: actions/checkout@v7.0.1
