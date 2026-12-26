@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="960" viewBox="0 0 1600 960" role="img" aria-labelledby="title desc">
+<title id="title">حرمتِ مصاہرت: نکاح سے پیدا ہونے والے رشتے</title><desc id="desc">بیوی کی ماں، بیوی کی بیٹی اور باپ / بیٹے کی بیویوں کے الگ احکام۔</desc>
+<defs><style>
+.bg{fill:#f4f1e9}.panel{fill:#fff;stroke:#d7d0c4;stroke-width:2}.soft{fill:#eee8dc;stroke:#d8cfbf;stroke-width:1.5}
+.good{fill:#e4efe7;stroke:#79a18a;stroke-width:2}.warn{fill:#f5eadb;stroke:#c49a62;stroke-width:2}.note{fill:#e9edf4;stroke:#8798b2;stroke-width:2}.alert{fill:#f6e5e1;stroke:#bf7d71;stroke-width:2}.deep{fill:#334553;stroke:#334553;stroke-width:2}
+.h1{font:700 39px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#1f2b36;direction:rtl;unicode-bidi:plaintext}
+.h2{font:700 27px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#243746;direction:rtl;unicode-bidi:plaintext}
+.body{font:500 22px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#2c3945;direction:rtl;unicode-bidi:plaintext}
+.small{font:500 19px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#42505d;direction:rtl;unicode-bidi:plaintext}
+.white{font:700 22px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#fff;direction:rtl;unicode-bidi:plaintext}
+.line{stroke:#8b969d;stroke-width:3;fill:none}.dash{stroke:#ad9275;stroke-width:2.5;stroke-dasharray:8 8;fill:none}
+</style></defs>
+<rect class="bg" width="1600" height="960"/>
+<text x="800" y="76" class="h1" text-anchor="middle">حرمتِ مصاہرت: نکاح سے پیدا ہونے والے رشتے</text>
+<text x="800" y="119" class="small" text-anchor="middle">بیوی کی ماں، بیوی کی بیٹی اور باپ / بیٹے کی بیویوں کے الگ احکام۔</text>
+<rect x="60" y="155" width="710" height="295" rx="22" class="good"/><rect x="830" y="155" width="710" height="295" rx="22" class="note"/><text x="415" y="205" class="h2" text-anchor="middle">بیوی کی ماں — أم الزوجة</text><text x="415" y="270" class="h2" text-anchor="middle">بیوی کی ماں</text><text x="415" y="325" class="body" text-anchor="middle">دخول سے پہلے بھی حرمت</text><text x="415" y="385" class="small" text-anchor="middle">قدوری: دخل بها أو لم يدخل</text><text x="1185" y="205" class="h2" text-anchor="middle">بیوی کی بیٹی — بنت الزوجة</text><text x="1185" y="270" class="h2" text-anchor="middle">بیوی کی بیٹی / ربیبہ</text><text x="1185" y="325" class="body" text-anchor="middle">ماں سے دخول کے بعد حرمت</text><text x="1185" y="385" class="small" text-anchor="middle">گھر میں ہو یا دوسرے گھر میں</text><rect x="100" y="505" width="650" height="210" rx="22" class="panel"/><rect x="850" y="505" width="650" height="210" rx="22" class="panel"/><text x="425" y="555" class="h2" text-anchor="middle">اوپر کے رشتے</text><text x="425" y="620" class="body" text-anchor="middle">باپ یا اجداد کی بیویاں</text><text x="425" y="665" class="small" text-anchor="middle">امرأة الأب والأجداد</text><text x="1175" y="555" class="h2" text-anchor="middle">نیچے کے رشتے</text><text x="1175" y="620" class="body" text-anchor="middle">بیٹے اور اولاد کی بیویاں</text><text x="1175" y="665" class="small" text-anchor="middle">امرأة الابن وبني الأولاد</text><rect x="160" y="770" width="1280" height="145" rx="22" class="warn"/><text x="800" y="818" class="h2" text-anchor="middle">مصاہرت کا سبب</text><text x="800" y="865" class="body" text-anchor="middle">نکاح سے پیدا ہونے والی قرابت — اسے نسبی یا رضاعی رشتے کے ساتھ خلط نہ کریں۔</text><text x="800" y="898" class="small" text-anchor="middle">سورۃ النساء: ٢٣ میں بنیادی قرآنی الفاظ بھی درج ہیں۔</text>
+</svg>
