@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+<title id="title">تحذیر کے اسالیب اور ممنوع ترکیب</title>
+<desc id="desc">تحذیر میں اتق مقدر ہوتا ہے۔ مثالیں: إياك والأسد، إياك وأن تحذف، الطريق الطريق، إياك من الأسد، اور إياك أن تحذف جہاں من مقدر ہے۔ متن إياك الأسد کو ممنوع بتاتا ہے۔</desc>
+<defs><style>
+.t{font-family:'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#172033}
+.h{font-size:36px;font-weight:700}.b{font-size:28px;font-weight:700}.s{font-size:22px}
+.c{fill:#f8fafc;stroke:#64748b;stroke-width:2;rx:18}
+.g{fill:#ecfdf5;stroke:#059669;stroke-width:3;rx:18}
+.o{fill:#fff7ed;stroke:#c2410c;stroke-width:3;rx:18}
+.r{fill:#fef2f2;stroke:#dc2626;stroke-width:3;rx:18}
+</style></defs>
+<rect width="1200" height="850" fill="#fff"/>
+<text x="600" y="62" text-anchor="middle" class="t h">تحذیر — تنبیہ اور محذوف فعل</text>
+<text x="600" y="108" text-anchor="middle" class="t s">مرکزی تقدیر: اِتَّقِ — بچو / پرہیز کرو</text>
+
+<rect x="70" y="150" width="500" height="135" class="g"/>
+<text x="320" y="200" text-anchor="middle" class="t b">إِيَّاكَ وَالْأَسَدَ</text>
+<text x="320" y="245" text-anchor="middle" class="t s">اپنے آپ کو شیر سے بچاؤ</text>
+
+<rect x="630" y="150" width="500" height="135" class="g"/>
+<text x="880" y="200" text-anchor="middle" class="t b">إِيَّاكَ وَأَنْ تُهْمِلَ</text>
+<text x="880" y="245" text-anchor="middle" class="t s">کوتاہی سے بچو</text>
+
+<rect x="70" y="315" width="500" height="135" class="g"/>
+<text x="320" y="365" text-anchor="middle" class="t b">الطَّرِيقَ الطَّرِيقَ</text>
+<text x="320" y="410" text-anchor="middle" class="t s">تکرار کے ذریعے فوری تنبیہ</text>
+
+<rect x="630" y="315" width="500" height="135" class="g"/>
+<text x="880" y="365" text-anchor="middle" class="t b">إِيَّاكَ مِنَ الْأَسَدِ</text>
+<text x="880" y="410" text-anchor="middle" class="t s">«مِن» ظاہر ہے</text>
+
+<rect x="70" y="480" width="500" height="135" class="o"/>
+<text x="320" y="530" text-anchor="middle" class="t b">إِيَّاكَ أَنْ تُهْمِلَ</text>
+<text x="320" y="575" text-anchor="middle" class="t s">متن کے مطابق «مِن» مقدر ہے</text>
+
+<rect x="630" y="480" width="500" height="135" class="r"/>
+<text x="880" y="530" text-anchor="middle" class="t b">إِيَّاكَ الْأَسَدَ</text>
+<text x="880" y="575" text-anchor="middle" class="t s">متن کے مطابق ممنوع؛ «مِن» کی تقدیر ممکن نہیں</text>
+
+<rect x="75" y="665" width="1050" height="115" class="c"/>
+<text x="600" y="710" text-anchor="middle" class="t b">تحذیر کی پہچان</text>
+<text x="600" y="752" text-anchor="middle" class="t s">محذّر منہ سے بچنے کی تنبیہ؛ اتق مقدر ہوتا ہے۔ تکرار، إياك اور من کے سانچے الگ پہچانیے۔</text>
+</svg>
