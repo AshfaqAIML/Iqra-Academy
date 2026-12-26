@@ -50,6 +50,15 @@ export function dbBlocksToRenderBlocks(
       case "EXAMPLE":
         out.push({ kind: "examples", items: d.items as unknown as { ar: string; ur: string }[] });
         break;
+      case "IMAGE":
+        out.push({
+          kind: "image",
+          url: d.url as unknown as string,
+          altUr: d.altUr as unknown as string,
+          captionUr: d.captionUr as unknown as string | undefined,
+          licenseUr: d.licenseUr as unknown as string | undefined,
+        });
+        break;
       case "TABLE":
         out.push({
           kind: "table",
