@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">مبتدأ پر داخل ہونے والے حروف — اعرابی اثرات</title>
+<desc id="desc">إنّ و اخواتها اسم کو منصوب اور خبر کو مرفوع کرتی ہیں؛ لا نافیۂ جنس اسم کو مبنی علی الفتح یا محل نصب اور خبر کو مرفوع کرتی ہے؛ ما و لا مشبہتین بلیس اسم کو مرفوع اور خبر کو منصوب کرتی ہیں۔</desc>
+<defs><style>
+.t{font-family:'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#172033}
+.h{font-size:34px;font-weight:700}.b{font-size:27px;font-weight:700}.s{font-size:22px}
+.c{fill:#f8fafc;stroke:#64748b;stroke-width:2;rx:18}
+.a{fill:#e0e7ff;stroke:#4f46e5;stroke-width:3;rx:18}
+.m{fill:#ecfdf5;stroke:#059669;stroke-width:3;rx:18}
+.n{fill:#fff7ed;stroke:#c2410c;stroke-width:3;rx:18}
+</style></defs>
+<rect width="1200" height="820" fill="#ffffff"/>
+<text x="600" y="58" text-anchor="middle" class="t h">مبتدأ پر داخل ہونے والے حروف — اعرابی اثرات</text>
+<text x="600" y="100" text-anchor="middle" class="t s">تین الگ نحوی عمل؛ اسم اور خبر کے اعراب میں فرق ملحوظ رکھیں</text>
+
+<rect x="55" y="145" width="345" height="520" class="a"/>
+<text x="227" y="192" text-anchor="middle" class="t b">إنّ و اخواتها</text>
+<text x="227" y="232" text-anchor="middle" class="t s">إنّ، أنّ، كأنّ، لكنّ، ليت، لعلّ</text>
+<rect x="85" y="275" width="285" height="105" class="c"/>
+<text x="227" y="316" text-anchor="middle" class="t b">اسمِ إنّ</text>
+<text x="227" y="355" text-anchor="middle" class="t b">منصوب</text>
+<rect x="85" y="415" width="285" height="105" class="c"/>
+<text x="227" y="456" text-anchor="middle" class="t b">خبرِ إنّ</text>
+<text x="227" y="495" text-anchor="middle" class="t b">مرفوع</text>
+<text x="227" y="575" text-anchor="middle" class="t s">إِنَّ زَيْدًا قَائِمٌ</text>
+<text x="227" y="615" text-anchor="middle" class="t s">زیدًا: اسم · قائمٌ: خبر</text>
+
+<rect x="427" y="145" width="345" height="520" class="m"/>
+<text x="599" y="192" text-anchor="middle" class="t b">لا نافیۂ جنس</text>
+<text x="599" y="232" text-anchor="middle" class="t s">پوری جنس کی نفی</text>
+<rect x="457" y="275" width="285" height="105" class="c"/>
+<text x="599" y="316" text-anchor="middle" class="t b">اسمِ لا</text>
+<text x="599" y="355" text-anchor="middle" class="t b">مبنی علی الفتح / محل نصب</text>
+<rect x="457" y="415" width="285" height="105" class="c"/>
+<text x="599" y="456" text-anchor="middle" class="t b">خبرِ لا</text>
+<text x="599" y="495" text-anchor="middle" class="t b">مرفوع؛ حذف بھی ہو سکتی ہے</text>
+<text x="599" y="575" text-anchor="middle" class="t s">لَا شَكَّ</text>
+<text x="599" y="615" text-anchor="middle" class="t s">اسم ظاہر · خبر محذوف</text>
+
+<rect x="799" y="145" width="345" height="520" class="n"/>
+<text x="971" y="192" text-anchor="middle" class="t b">ما / لا مشبہتین بلیس</text>
+<text x="971" y="232" text-anchor="middle" class="t s">عملِ لیس کے مشابہ</text>
+<rect x="829" y="275" width="285" height="105" class="c"/>
+<text x="971" y="316" text-anchor="middle" class="t b">اسمِ ما / لا</text>
+<text x="971" y="355" text-anchor="middle" class="t b">مرفوع</text>
+<rect x="829" y="415" width="285" height="105" class="c"/>
+<text x="971" y="456" text-anchor="middle" class="t b">خبرِ ما / لا</text>
+<text x="971" y="495" text-anchor="middle" class="t b">منصوب</text>
+<text x="971" y="575" text-anchor="middle" class="t s">مَا زَيْدٌ قَائِمًا</text>
+<text x="971" y="615" text-anchor="middle" class="t s">زیدٌ: اسم · قائمًا: خبر</text>
+
+<rect x="115" y="700" width="970" height="75" class="c"/>
+<text x="600" y="730" text-anchor="middle" class="t s">یاد رکھیں: لا نافیۂ جنس اور لا مشبہۂ بلیس ایک ہی عمل نہیں کرتیں؛</text>
+<text x="600" y="760" text-anchor="middle" class="t s">ما و لا مشبہتین بلیس کا استعمال اور شرائط اپنے باب میں الگ پڑھیے۔</text>
+</svg>
