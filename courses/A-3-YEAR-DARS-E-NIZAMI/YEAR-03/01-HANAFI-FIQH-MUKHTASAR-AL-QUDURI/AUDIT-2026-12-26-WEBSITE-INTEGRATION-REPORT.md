@@ -69,6 +69,8 @@ It fetches a published lesson and passes ordered database rows to `LessonReader`
 
 The parallel `DbLessonBlocks.tsx` adapter has also been updated to map IMAGE blocks, so it will not silently discard diagrams if that adapter is used elsewhere.
 
+**CMS validation:** The shared lesson-block Zod schema accepts IMAGE sources as either HTTP(S) URLs or safe root-relative public paths. The relative-path rule rejects protocol-relative URLs, backslashes, query/fragment suffixes, empty segments and `.`/`..` traversal segments. This lets an editor retain a path such as `/courses/mukhtasar-al-quduri/chapter-01/diagram.svg` when saving a lesson, rather than rejecting it as a non-absolute URL. The admin image field now shows both supported forms in its placeholder.
+
 **Runtime limitation:** The code path is wired by inspection, but no Next.js runtime or browser test was executed in this audit. Actual SVG rendering, sizing and mobile layout must still be checked on the deployed Vercel site.
 
 ## Prisma staging and publication integrity
