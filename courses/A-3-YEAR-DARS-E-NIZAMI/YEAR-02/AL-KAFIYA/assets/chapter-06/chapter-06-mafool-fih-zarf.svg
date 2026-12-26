@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+<title id="title">مفعول فیہ: ظرف زمان اور ظرف مکان</title>
+<desc id="desc">مفعول فیہ میں فعل کسی زمان یا مکان میں واقع ہوتا ہے، نصب کی شرط تقدیر فی ہے۔ تمام ظروف زمان اس معنی کو قبول کرتے ہیں، جبکہ مکانی ظرف کے لیے ابہام شرط ہے، جیسے چھ جہات، عند اور لدى۔</desc>
+<defs><style>
+.t{font-family:'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#172033}
+.h{font-size:36px;font-weight:700}.b{font-size:28px;font-weight:700}.s{font-size:22px}
+.c{fill:#f8fafc;stroke:#64748b;stroke-width:2;rx:18}
+.a{fill:#e0e7ff;stroke:#4f46e5;stroke-width:3;rx:18}
+.g{fill:#ecfdf5;stroke:#059669;stroke-width:3;rx:18}
+.o{fill:#fff7ed;stroke:#c2410c;stroke-width:3;rx:18}
+.r{fill:#fef2f2;stroke:#dc2626;stroke-width:3;rx:18}
+</style></defs>
+<rect width="1200" height="850" fill="#fff"/>
+<text x="600" y="62" text-anchor="middle" class="t h">مفعول فیہ — ظرفِ زمان اور ظرفِ مکان</text>
+<text x="600" y="108" text-anchor="middle" class="t s">کسی زمان یا مکان میں فعل کے واقع ہونے کو ظاہر کرتا ہے</text>
+
+<rect x="75" y="150" width="1050" height="105" class="c"/>
+<text x="600" y="195" text-anchor="middle" class="t b">شرطِ نصب: تَقْدِيرُ «فِي»</text>
+<text x="600" y="233" text-anchor="middle" class="t s">فعل کا وقوع اس وقت یا اس جگہ کے اندر سمجھا جائے</text>
+
+<rect x="75" y="295" width="500" height="300" class="a"/>
+<text x="325" y="345" text-anchor="middle" class="t b">ظرفِ زمان</text>
+<text x="325" y="395" text-anchor="middle" class="t s">متن کے مطابق تمام ظروفِ زمان</text>
+<text x="325" y="435" text-anchor="middle" class="t s">«في» کا معنی قبول کرتے ہیں</text>
+<rect x="125" y="475" width="400" height="85" class="c"/>
+<text x="325" y="510" text-anchor="middle" class="t b">سَافَرْتُ لَيْلًا</text>
+<text x="325" y="545" text-anchor="middle" class="t s">رات کے اندر سفر کیا</text>
+
+<rect x="625" y="295" width="500" height="300" class="g"/>
+<text x="875" y="345" text-anchor="middle" class="t b">ظرفِ مکان</text>
+<text x="875" y="395" text-anchor="middle" class="t s">ابہام شرط ہے — چھ جہات</text>
+<text x="875" y="435" text-anchor="middle" class="t s">فوق، تحت، أمام، خلف، يمين، شمال</text>
+<rect x="675" y="475" width="400" height="85" class="c"/>
+<text x="875" y="510" text-anchor="middle" class="t b">جَلَسْتُ أَمَامَ الْبَيْتِ</text>
+<text x="875" y="545" text-anchor="middle" class="t s">گھر کے سامنے بیٹھا</text>
+
+<rect x="75" y="630" width="500" height="95" class="o"/>
+<text x="325" y="670" text-anchor="middle" class="t b">عِنْدَ / لَدَى</text>
+<text x="325" y="706" text-anchor="middle" class="t s">ابہام کی وجہ سے ملحق</text>
+
+<rect x="625" y="630" width="500" height="95" class="r"/>
+<text x="875" y="670" text-anchor="middle" class="t b">دَخَلْتُ الدَّارَ</text>
+<text x="875" y="706" text-anchor="middle" class="t s">اصح قول کے مطابق «الدار» ظرف نہیں</text>
+
+<text x="600" y="790" text-anchor="middle" class="t s">ہر مکانی اسم کو ظرف نہ کہیں؛ نص میں مذکور ابہام اور استثناء کا لحاظ رکھیں۔</text>
+</svg>
