@@ -349,6 +349,15 @@ export const MUKHTASAR_QUDURI_CH10_LESSONS: P12LessonDef[] = [
         }
       },
       {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-10/chapter-10-polygyny-and-fair-allocation.svg",
+          "altUr": "تعددِ ازواج اور حقِ قسم",
+          "captionUr": "تعددِ ازواج اور حقِ قسم"
+        }
+      },
+      {
         "type": "SUMMARY",
         "sectionKey": "SUMMARY",
         "data": {
@@ -781,6 +790,15 @@ export const MUKHTASAR_QUDURI_CH10_LESSONS: P12LessonDef[] = [
               "ur": "اصل متن کے قول اور البناية کی شرح میں فرق رکھنا ضروری ہے۔ (اکیڈمی کی مثال)"
             }
           ]
+        }
+      },
+      {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-10/chapter-10-marital-defects-and-remedy.svg",
+          "altUr": "عیوبِ زوجین اور قضائی تفریق",
+          "captionUr": "عیوبِ زوجین اور قضائی تفریق"
         }
       },
       {
@@ -1261,6 +1279,15 @@ export const MUKHTASAR_QUDURI_CH10_LESSONS: P12LessonDef[] = [
               "ur": "نکاحِ فاسد کا حکم دخول ہونے اور نہ ہونے کی صورت میں مختلف ہوتا ہے۔ (اکیڈمی کی مثال)"
             }
           ]
+        }
+      },
+      {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-10/chapter-10-contract-status-and-effects.svg",
+          "altUr": "عقد کی حالت اور قضائی نتائج",
+          "captionUr": "عقد کی حالت اور قضائی نتائج"
         }
       },
       {
@@ -1768,6 +1795,15 @@ export const MUKHTASAR_QUDURI_CH10_LESSONS: P12LessonDef[] = [
         }
       },
       {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-10/chapter-10-historical-context-map.svg",
+          "altUr": "تاریخی فقہی سیاق",
+          "captionUr": "تاریخی فقہی سیاق"
+        }
+      },
+      {
         "type": "SUMMARY",
         "sectionKey": "SUMMARY",
         "data": {
@@ -2249,6 +2285,15 @@ export const MUKHTASAR_QUDURI_CH10_LESSONS: P12LessonDef[] = [
               "ur": "ہم پہلے عبارت پڑھتے ہیں، پھر اس کی قید اور استثنا سمجھتے ہیں۔ (اکیڈمی کی مثال)"
             }
           ]
+        }
+      },
+      {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-10/chapter-10-integrated-revision-method.svg",
+          "altUr": "کتاب النکاح کا جامع مراجعہ",
+          "captionUr": "کتاب النکاح کا جامع مراجعہ"
         }
       },
       {
