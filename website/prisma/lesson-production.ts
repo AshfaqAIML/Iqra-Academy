@@ -29,6 +29,12 @@ export interface ProduceOptions {
   moduleByChapter?: Record<number, number>;
   /** audit-log marker + workflow note (which production run) */
   workflowLabel: string;
+  /**
+   * When false, persist lesson metadata, blocks and the first version snapshot
+   * but leave the lesson DRAFT. No review assignments, approvals or publish
+   * audit events are fabricated. Defaults to true for legacy release runners.
+   */
+  publish?: boolean;
 }
 
 export async function produceLessons(prisma: PrismaClient, opts: ProduceOptions) {
@@ -68,6 +74,14 @@ export async function produceLessons(prisma: PrismaClient, opts: ProduceOptions)
     const wasPublishedBefore = (
       await prisma.lesson.findUnique({ where: { uniqueLessonCode: src.code } })
     )?.publicationStatus;
+
+    // Draft-only batches must never silently downgrade or rewrite a lesson
+    // that has already entered review or publication.
+    if (opts.publish === false && wasPublishedBefore && wasPublishedBefore !== "DRAFT") {
+      throw new Error(
+        `${src.code} is already ${wasPublishedBefore}; draft-only production refuses to overwrite review/publication state`,
+      );
+    }
 
     const lesson = await prisma.lesson.upsert({
       where: { uniqueLessonCode: src.code },
@@ -165,6 +179,18 @@ export async function produceLessons(prisma: PrismaClient, opts: ProduceOptions)
           snapshot: { blocks: src.blocks } as never,
         },
       });
+    }
+
+    // Draft-only course staging ends here. The learner route serves only
+    // PUBLISHED lessons; qualified reviewers must use the CMS workflow to
+    // complete academic/language review and publish later.
+    if (opts.publish === false) {
+      if (lesson.publicationStatus !== "DRAFT") {
+        throw new Error(`${src.code}: expected DRAFT after draft-only production, got ${lesson.publicationStatus}`);
+      }
+      const blocks = await prisma.lessonBlock.count({ where: { lessonId: lesson.id } });
+      console.log(`   ${src.code}: ${src.titleUr} — ${blocks} blocks, saved as DRAFT (review pending)`);
+      continue;
     }
 
     // review records + workflow history (idempotent: only while unpublished)
