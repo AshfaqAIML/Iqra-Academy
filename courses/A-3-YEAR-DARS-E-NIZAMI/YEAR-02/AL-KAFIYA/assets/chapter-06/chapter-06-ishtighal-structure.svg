@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">اشتغال کی ساخت اور عاملِ مضمر</title>
+<desc id="desc">اشتغال میں اسم مقدم آتا ہے، بعد والا فعل اس اسم کی طرف لوٹنے والے ضمیر یا متعلق میں مشغول ہوتا ہے، اور مقدر عامل کو وہی فعل واضح کرتا ہے۔</desc>
+<defs><style>
+.t{font-family:'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#172033}
+.h{font-size:36px;font-weight:700}.b{font-size:29px;font-weight:700}.s{font-size:23px}
+.c{fill:#f8fafc;stroke:#64748b;stroke-width:2;rx:18}
+.a{fill:#e0e7ff;stroke:#4f46e5;stroke-width:3;rx:18}
+.g{fill:#ecfdf5;stroke:#059669;stroke-width:3;rx:18}
+.o{fill:#fff7ed;stroke:#c2410c;stroke-width:3;rx:18}
+.arr{stroke:#475569;stroke-width:3;fill:none;marker-end:url(#arrow)}
+.dash{stroke:#c2410c;stroke-width:3;stroke-dasharray:10 8;fill:none}
+</style><marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0 0 L0 6 L8 3 z" fill="#475569"/></marker></defs>
+<rect width="1200" height="820" fill="#fff"/>
+<text x="600" y="62" text-anchor="middle" class="t h">اشتغال — اسم مقدم اور عاملِ مضمر</text>
+<text x="600" y="108" text-anchor="middle" class="t s">مثال: زَيْدًا ضَرَبْتُهُ</text>
+
+<rect x="70" y="155" width="300" height="130" class="a"/>
+<text x="220" y="205" text-anchor="middle" class="t b">زَيْدًا</text>
+<text x="220" y="250" text-anchor="middle" class="t s">اسمِ مقدم — منصوب</text>
+
+<path d="M370 220 H445" class="arr"/>
+<rect x="455" y="155" width="300" height="130" class="g"/>
+<text x="605" y="205" text-anchor="middle" class="t b">ضَرَبْتُهُ</text>
+<text x="605" y="250" text-anchor="middle" class="t s">فعلِ ظاہر + ضمیرِ ه</text>
+
+<path d="M755 220 H830" class="arr"/>
+<rect x="840" y="155" width="290" height="130" class="o"/>
+<text x="985" y="205" text-anchor="middle" class="t b">هُ ← زَيْدًا</text>
+<text x="985" y="250" text-anchor="middle" class="t s">ضمیر کا مرجع</text>
+
+<rect x="75" y="340" width="1050" height="165" class="c"/>
+<text x="600" y="385" text-anchor="middle" class="t b">یہاں اشتغال کیوں ہے؟</text>
+<text x="600" y="430" text-anchor="middle" class="t s">بعد والا فعل «ضربتُ» پہلے اسم پر براہِ راست عمل نہیں کرتا؛ وہ ضمیر «ه» میں مشغول ہے۔</text>
+<text x="600" y="475" text-anchor="middle" class="t s">اسی لیے پہلے اسم کے لیے ایک مقدر عامل مانا جاتا ہے، جس کی تفسیر بعد والا فعل کرتا ہے۔</text>
+
+<rect x="75" y="545" width="500" height="180" class="a"/>
+<text x="325" y="590" text-anchor="middle" class="t b">عاملِ مضمر</text>
+<text x="325" y="638" text-anchor="middle" class="t b">[ضَرَبْتُ] زَيْدًا</text>
+<text x="325" y="682" text-anchor="middle" class="t s">پہلے اسم کے نصب کا مقدر عامل</text>
+
+<rect x="625" y="545" width="500" height="180" class="g"/>
+<text x="875" y="590" text-anchor="middle" class="t b">عامل کی تفسیر</text>
+<text x="875" y="638" text-anchor="middle" class="t b">ضَرَبْتُهُ</text>
+<text x="875" y="682" text-anchor="middle" class="t s">ظاہر فعل مقدر عامل کی نوعیت بتاتا ہے</text>
+
+<path d="M575 635 H615" class="dash"/>
+<text x="600" y="775" text-anchor="middle" class="t s">متعلق کی صورت بھی آتی ہے: زَيْدًا مَرَرْتُ بِهِ — «به» پہلے اسم سے متعلق ہے۔</text>
+</svg>
