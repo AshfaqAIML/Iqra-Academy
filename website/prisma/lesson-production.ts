@@ -14,8 +14,10 @@
  *   - The review workflow is recorded with the platform admin as actor
  *     (same as the original Prompt-12 run); scholarly re-review remains
  *     possible through the CMS.
- *   - Idempotent: safe to re-run (upserts by code; review/publish only
- *     while unpublished; version snapshot only if none exists).
+ *   - Draft-only lesson metadata writes are conditional on publicationStatus=DRAFT;
+ *     the content transaction locks/rechecks the same state before deleting blocks.
+ *   - Idempotent: safe to re-run (upserts by code in legacy publication mode;
+ *     draft-only updates are state-conditional; version snapshot only if none exists).
  */
 import type { PrismaClient } from "../src/generated/prisma/client";
 import { buildSearchText } from "../src/lib/arabic";
@@ -71,48 +73,92 @@ export async function produceLessons(prisma: PrismaClient, opts: ProduceOptions)
       }),
     );
 
-    const wasPublishedBefore = (
-      await prisma.lesson.findUnique({ where: { uniqueLessonCode: src.code } })
-    )?.publicationStatus;
+    const lessonUpdateData = {
+      titleUr: src.titleUr,
+      chapterId: ch.id,
+      moduleId,
+      estimatedDurationMinutes: src.estimatedDurationMinutes,
+      learningObjectivesUr: src.learningObjectivesUr as never,
+      prerequisitesUr: src.prerequisitesUr as never,
+      coveredTopicsUr: src.coveredTopicsUr as never,
+      searchTextNormalized: search,
+    };
+    const lessonCreateData = {
+      uniqueLessonCode: src.code,
+      bookId: book.id,
+      chapterId: ch.id,
+      moduleId,
+      subjectId: subject.id,
+      orderIndex: src.orderIndex,
+      ...lessonUpdateData,
+    };
 
-    // Draft-only batches must never silently downgrade or rewrite a lesson
-    // that has already entered review or publication.
-    if (opts.publish === false && wasPublishedBefore && wasPublishedBefore !== "DRAFT") {
-      throw new Error(
-        `${src.code} is already ${wasPublishedBefore}; draft-only production refuses to overwrite review/publication state`,
-      );
-    }
+    const lesson =
+      opts.publish === false
+        ? await (async () => {
+            // Atomic DRAFT-only update: the publication-state predicate is part
+            // of the write itself, not only an earlier read that can go stale.
+            const updated = await prisma.lesson.updateMany({
+              where: {
+                uniqueLessonCode: src.code,
+                bookId: book.id,
+                subjectId: subject.id,
+                publicationStatus: "DRAFT",
+              },
+              data: lessonUpdateData,
+            });
+            if (updated.count === 1) {
+              const refreshed = await prisma.lesson.findUnique({
+                where: { uniqueLessonCode: src.code },
+              });
+              if (!refreshed) {
+                throw new Error(`${src.code}: DRAFT lesson disappeared after its conditional update`);
+              }
+              return refreshed;
+            }
 
-    const lesson = await prisma.lesson.upsert({
-      where: { uniqueLessonCode: src.code },
-      update: {
-        titleUr: src.titleUr,
-        chapterId: ch.id,
-        moduleId,
-        estimatedDurationMinutes: src.estimatedDurationMinutes,
-        learningObjectivesUr: src.learningObjectivesUr as never,
-        prerequisitesUr: src.prerequisitesUr as never,
-        coveredTopicsUr: src.coveredTopicsUr as never,
-        searchTextNormalized: search,
-      },
-      create: {
-        uniqueLessonCode: src.code,
-        bookId: book.id,
-        chapterId: ch.id,
-        moduleId,
-        subjectId: subject.id,
-        orderIndex: src.orderIndex,
-        titleUr: src.titleUr,
-        estimatedDurationMinutes: src.estimatedDurationMinutes,
-        learningObjectivesUr: src.learningObjectivesUr as never,
-        prerequisitesUr: src.prerequisitesUr as never,
-        coveredTopicsUr: src.coveredTopicsUr as never,
-        searchTextNormalized: search,
-      },
-    });
+            // Do not upsert over a lesson whose state/identity changed after
+            // the conditional update. A concurrent create will instead fail
+            // safely on the unique lesson-code constraint.
+            const collision = await prisma.lesson.findUnique({
+              where: { uniqueLessonCode: src.code },
+              select: { publicationStatus: true, bookId: true, subjectId: true },
+            });
+            if (collision) {
+              throw new Error(
+                `${src.code} is already ${collision.publicationStatus} or belongs to another book/subject; draft-only production refuses to overwrite it`,
+              );
+            }
+            return prisma.lesson.create({ data: lessonCreateData });
+          })()
+        : await prisma.lesson.upsert({
+            where: { uniqueLessonCode: src.code },
+            update: lessonUpdateData,
+            create: lessonCreateData,
+          });
 
     // blocks (paired Arabic → Urdu translation), replaced atomically
     await prisma.$transaction(async (tx) => {
+      if (opts.publish === false) {
+        // Acquire a row lock while the lesson is still DRAFT. A concurrent
+        // review transition must wait until this atomic block replacement
+        // commits; if the state already changed, abort before deleting blocks.
+        const draftLock = await tx.lesson.updateMany({
+          where: {
+            id: lesson.id,
+            bookId: book.id,
+            subjectId: subject.id,
+            publicationStatus: "DRAFT",
+          },
+          data: { updatedAt: new Date() },
+        });
+        if (draftLock.count !== 1) {
+          throw new Error(
+            `${src.code} changed state before content replacement; draft-only production aborted without replacing blocks`,
+          );
+        }
+      }
+
       await tx.lessonBlock.deleteMany({ where: { lessonId: lesson.id } });
       // refresh-safety: without this, every re-production run leaks a fresh
       // set of ArabicPassage rows for the lesson (UrduTranslation cascades
