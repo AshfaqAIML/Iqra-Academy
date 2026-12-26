@@ -603,7 +603,7 @@ function BlockFields({
     case "IMAGE":
       return (
         <div>
-          {inp(t("imageUrl"), d.url, (v) => setField("url", v), "ltr", undefined, "", "https://…")}
+          {inp(t("imageUrl"), d.url, (v) => setField("url", v), "ltr", undefined, "", "/courses/…svg or https://…")}
           {inp(t("altUr"), d.altUr, (v) => setField("altUr", v), "rtl", "ur", "font-urdu")}
           {inp(t("captionOptional"), d.captionUr, (v) => setField("captionUr", v), "rtl", "ur", "font-urdu")}
           {inp(t("licenseOptional"), d.licenseUr, (v) => setField("licenseUr", v), "rtl", "ur", "font-urdu")}
