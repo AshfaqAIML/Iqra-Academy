@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 860" role="img" aria-labelledby="title desc">
+<title id="title">مبنی اور معرب کا فرق اور مبنیات کی اقسام</title>
+<desc id="desc">معرب کا آخری حصہ عامل بدلنے سے بدلتا ہے، جبکہ مبنی کا آخری حصہ برقرار رہتا ہے، اگرچہ اس کا نحوی محل رفع، نصب یا جر ہو سکتا ہے۔ متن مبنیات کی آٹھ اقسام گنواتا ہے۔</desc>
+<defs><style>
+.t{font-family:'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#172033}
+.h{font-size:36px;font-weight:700}.b{font-size:28px;font-weight:700}.s{font-size:22px}
+.c{fill:#f8fafc;stroke:#64748b;stroke-width:2;rx:18}
+.a{fill:#e0e7ff;stroke:#4f46e5;stroke-width:3;rx:18}
+.g{fill:#ecfdf5;stroke:#059669;stroke-width:3;rx:18}
+.o{fill:#fff7ed;stroke:#c2410c;stroke-width:3;rx:18}
+</style></defs>
+<rect width="1200" height="860" fill="#fff"/>
+<text x="600" y="62" text-anchor="middle" class="t h">مبنی اور معرب — بنیادی فرق</text>
+<rect x="65" y="125" width="510" height="255" class="a"/>
+<text x="320" y="180" text-anchor="middle" class="t b">مبنی</text>
+<text x="320" y="240" text-anchor="middle" class="t b">هٰذَا طَالِبٌ / رَأَيْتُ هٰذَا</text>
+<text x="320" y="300" text-anchor="middle" class="t s">لفظ کی آخری صورت برقرار رہتی ہے</text>
+<text x="320" y="345" text-anchor="middle" class="t s">محلِ رفع یا محلِ نصب ہو سکتا ہے</text>
+<rect x="625" y="125" width="510" height="255" class="g"/>
+<text x="880" y="180" text-anchor="middle" class="t b">معرب</text>
+<text x="880" y="240" text-anchor="middle" class="t b">زَيْدٌ / زَيْدًا / زَيْدٍ</text>
+<text x="880" y="300" text-anchor="middle" class="t s">عامل کے اختلاف سے آخر بدلتا ہے</text>
+<text x="880" y="345" text-anchor="middle" class="t s">رفع، نصب اور جر کی صورت ظاہر ہوتی ہے</text>
+<rect x="65" y="425" width="1070" height="295" class="c"/>
+<text x="600" y="475" text-anchor="middle" class="t b">متن میں مذکور مبنیات کی اقسام</text>
+<text x="320" y="545" text-anchor="middle" class="t b">ضمائر — اسماءِ اشارہ</text>
+<text x="320" y="595" text-anchor="middle" class="t b">اسماءِ موصولہ — اسماءِ افعال</text>
+<text x="880" y="545" text-anchor="middle" class="t b">اسماءِ اصوات — مرکبات</text>
+<text x="880" y="595" text-anchor="middle" class="t b">کنایات — بعض ظروف</text>
+<text x="600" y="675" text-anchor="middle" class="t s">مبنی کے چار القاب: ضم، فتح، کسر اور وقف</text>
+<rect x="85" y="755" width="1030" height="65" class="o"/>
+<text x="600" y="797" text-anchor="middle" class="t s">یاد رکھیں: ہر مبنی لفظ کا نحوی محل ختم نہیں ہوتا، اور ہر ظرف مبنی نہیں ہوتا۔</text>
+</svg>
