@@ -280,6 +280,15 @@ export const MUKHTASAR_QUDURI_CH06_LESSONS: P12LessonDef[] = [
         }
       },
       {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-06/chapter-06-ijab-qabul-structure.svg",
+          "altUr": "نکاح کے عقد میں ایجاب اور قبول کا تعلق",
+          "captionUr": "نکاح کے عقد میں ایجاب اور قبول کا تعلق"
+        }
+      },
+      {
         "type": "SUMMARY",
         "sectionKey": "SUMMARY",
         "data": {
@@ -600,6 +609,15 @@ export const MUKHTASAR_QUDURI_CH06_LESSONS: P12LessonDef[] = [
           "question": "مطبوعہ نسخے کی مثال میں «قد» موجود ہے؟",
           "answer": "زیرِ مطالعہ مطبوعہ متن میں «زوجتك» ہے؛ «قد زوجتك» شرح کی تعبیر میں ملتا ہے، اس لیے دونوں کو الگ رکھا گیا ہے۔",
           "exerciseType": "DETAILED_QUESTION"
+        }
+      },
+      {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-06/chapter-06-nikah-wording-patterns.svg",
+          "altUr": "صیغۂ نکاح کی دو صورتیں",
+          "captionUr": "صیغۂ نکاح کی دو صورتیں"
         }
       },
       {
@@ -957,6 +975,15 @@ export const MUKHTASAR_QUDURI_CH06_LESSONS: P12LessonDef[] = [
         }
       },
       {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-06/chapter-06-witnesses-number-qualities.svg",
+          "altUr": "نکاح میں گواہوں کی تعداد اور صفات",
+          "captionUr": "نکاح میں گواہوں کی تعداد اور صفات"
+        }
+      },
+      {
         "type": "SUMMARY",
         "sectionKey": "SUMMARY",
         "data": {
@@ -1280,6 +1307,15 @@ export const MUKHTASAR_QUDURI_CH06_LESSONS: P12LessonDef[] = [
           "question": "اس افتتاحی باب میں کون سے بڑے مسائل ابھی شامل نہیں کیے گئے؟",
           "answer": "محرماتِ نکاح، ولایت، عورت کی رضامندی، مہر اور نکاح کے دیگر مسائل۔",
           "exerciseType": "DETAILED_QUESTION"
+        }
+      },
+      {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-06/chapter-06-dhimmi-witnesses-disagreement.svg",
+          "altUr": "ذمی گواہوں کے مسئلے میں اختلافِ ائمہ",
+          "captionUr": "ذمی گواہوں کے مسئلے میں اختلافِ ائمہ"
         }
       },
       {
