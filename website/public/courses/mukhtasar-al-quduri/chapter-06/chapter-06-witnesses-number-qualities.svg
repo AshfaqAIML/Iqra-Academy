@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="930" viewBox="0 0 1600 930" role="img" aria-labelledby="title desc">
+<title id="title">گواہوں کی شرط: تعداد اور بیان کردہ صفات</title><desc id="desc">دو گواہوں یا ایک مرد اور دو عورتوں کی مذکور صورت، صفات اور عدالت کی عبارت۔</desc>
+<defs><style>
+.bg{fill:#f4f1e9}.panel{fill:#fff;stroke:#d7d0c4;stroke-width:2}.soft{fill:#eee8dc;stroke:#d8cfbf;stroke-width:1.5}
+.good{fill:#e4efe7;stroke:#79a18a;stroke-width:2}.warn{fill:#f5eadb;stroke:#c49a62;stroke-width:2}.note{fill:#e9edf4;stroke:#8798b2;stroke-width:2}.alert{fill:#f6e5e1;stroke:#bf7d71;stroke-width:2}
+.h1{font:700 39px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#1f2b36;direction:rtl;unicode-bidi:plaintext}
+.h2{font:700 27px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#243746;direction:rtl;unicode-bidi:plaintext}
+.body{font:500 22px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#2c3945;direction:rtl;unicode-bidi:plaintext}
+.small{font:500 19px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#42505d;direction:rtl;unicode-bidi:plaintext}
+.line{stroke:#8b969d;stroke-width:3;fill:none}.dash{stroke:#ad9275;stroke-width:2.5;stroke-dasharray:8 8;fill:none}
+</style></defs>
+<rect class="bg" width="1600" height="930"/>
+<text x="800" y="76" class="h1" text-anchor="middle">گواہوں کی شرط: تعداد اور بیان کردہ صفات</text>
+<text x="800" y="119" class="small" text-anchor="middle">دو گواہوں یا ایک مرد اور دو عورتوں کی مذکور صورت، صفات اور عدالت کی عبارت۔</text>
+<rect x="65" y="155" width="1470" height="115" rx="22" class="soft"/><text x="800" y="202" class="h2" text-anchor="middle">ولا يعقد نكاح المسلمين إلا بحضور شاهدين...</text><text x="800" y="244" class="body" text-anchor="middle">قدوری گواہوں کی موجودگی اور ان کی صفات کا ذکر کرتے ہیں۔</text><rect x="70" y="325" width="710" height="255" rx="22" class="good"/><rect x="820" y="325" width="710" height="255" rx="22" class="note"/><rect x="100" y="350" width="650" height="62" rx="22" class="soft"/><text x="425" y="393" class="h2" text-anchor="middle">پہلی صورت: دو گواہ</text><text x="425" y="465" class="h2" text-anchor="middle">شاهدين</text><text x="425" y="515" class="body" text-anchor="middle">آزاد • بالغ • عاقل • مسلمان</text><text x="425" y="555" class="small" text-anchor="middle">حرين • بالغين • عاقلين • مسلمين</text><rect x="850" y="350" width="650" height="62" rx="22" class="soft"/><text x="1175" y="393" class="h2" text-anchor="middle">دوسری صورت: تین افراد</text><text x="1175" y="465" class="h2" text-anchor="middle">ایک مرد + دو عورتیں</text><text x="1175" y="515" class="body" text-anchor="middle">رجل وامرأتين</text><text x="1175" y="555" class="small" text-anchor="middle">متن کے اگلے الفاظ میں عدالت کا بیان</text><rect x="120" y="635" width="1360" height="135" rx="22" class="warn"/><text x="800" y="681" class="h2" text-anchor="middle">عدالت اور قذف کی حد کا ذکر</text><text x="800" y="726" class="body" text-anchor="middle">عادل، غیر عادل اور قذف میں حد پانے والوں کی عبارت بھی موجود ہے۔</text><text x="800" y="759" class="small" text-anchor="middle">اس جملے کی تفصیلی تطبیق اہلِ علم کی شرح کے ساتھ دیکھی جائے۔</text><rect x="180" y="825" width="1240" height="78" rx="22" class="alert"/><text x="800" y="873" class="body" text-anchor="middle">یہ کلاسیکی متن کی تعلیم ہے، معاصر عائلی قانون یا رجسٹریشن کا متبادل نہیں۔</text>
+</svg>
