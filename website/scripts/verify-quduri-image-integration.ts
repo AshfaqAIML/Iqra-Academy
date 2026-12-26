@@ -214,7 +214,7 @@ check("image URL validator is used by IMAGE block schema", /url: lessonImageUrlS
 
 console.log(`\nResult: ${passed} passed, ${failures.length} failed.`);
 if (failures.length) {
-  console.error("\\nFailures:");
+  console.error("\nFailures:");
   for (const failure of failures) console.error(`- ${failure}`);
   process.exitCode = 1;
 } else {
