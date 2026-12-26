@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">بدل کی چار اقسام اور عطف بیان</title>
+<desc id="desc">بدل کل من کل، بعض من کل، اشتمال اور غلط کی مثالیں، نیز عطف بیان کی وضاحت۔ بدل میں تابع اصل مقصود ہوتا ہے؛ عطف بیان غیر صفت تابع ہے جو متبوع کو واضح کرتا ہے۔</desc>
+<defs><style>
+.t{font-family:'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#172033}
+.h{font-size:36px;font-weight:700}.b{font-size:27px;font-weight:700}.s{font-size:21px}
+.c{fill:#f8fafc;stroke:#64748b;stroke-width:2;rx:17}
+.a{fill:#e0e7ff;stroke:#4f46e5;stroke-width:3;rx:17}
+.g{fill:#ecfdf5;stroke:#059669;stroke-width:3;rx:17}
+.o{fill:#fff7ed;stroke:#c2410c;stroke-width:3;rx:17}
+</style></defs>
+<rect width="1200" height="900" fill="#fff"/>
+<text x="600" y="62" text-anchor="middle" class="t h">بدل کی چار اقسام اور عطفِ بیان</text>
+<rect x="65" y="120" width="1070" height="90" class="a"/>
+<text x="600" y="175" text-anchor="middle" class="t b">بدل: حکم کی نسبت میں اصل مقصود تابع ہوتا ہے</text>
+
+<rect x="65" y="250" width="505" height="200" class="g"/>
+<text x="317" y="300" text-anchor="middle" class="t b">بدلِ کل من کل</text>
+<text x="317" y="355" text-anchor="middle" class="t b">جَاءَ أَخُوكَ زَيْدٌ</text>
+<text x="317" y="410" text-anchor="middle" class="t s">دونوں ایک ہی ذات</text>
+
+<rect x="630" y="250" width="505" height="200" class="a"/>
+<text x="882" y="300" text-anchor="middle" class="t b">بدلِ بعض من کل</text>
+<text x="882" y="355" text-anchor="middle" class="t b">قَرَأْتُ الْكِتَابَ نِصْفَهُ</text>
+<text x="882" y="410" text-anchor="middle" class="t s">تابع، متبوع کا حصہ</text>
+
+<rect x="65" y="485" width="505" height="200" class="o"/>
+<text x="317" y="535" text-anchor="middle" class="t b">بدلِ اشتمال</text>
+<text x="317" y="590" text-anchor="middle" class="t b">أَعْجَبَنِي الطَّالِبُ خُلُقُهُ</text>
+<text x="317" y="645" text-anchor="middle" class="t s">معنوی تعلق، جزئیت نہیں</text>
+
+<rect x="630" y="485" width="505" height="200" class="c"/>
+<text x="882" y="535" text-anchor="middle" class="t b">بدلِ غلط</text>
+<text x="882" y="590" text-anchor="middle" class="t b">رَأَيْتُ زَيْدًا — بَلْ عَمْرًا</text>
+<text x="882" y="645" text-anchor="middle" class="t s">پہلی تعبیر کی اصلاح</text>
+
+<rect x="65" y="725" width="1070" height="110" class="a"/>
+<text x="600" y="770" text-anchor="middle" class="t b">عطفِ بیان — غیر صفت تابع جو متبوع کو واضح کرے</text>
+<text x="600" y="812" text-anchor="middle" class="t b">جَاءَ أَبُو حَفْصٍ عُمَرُ — عمر، کنیت کی تعیین کرتا ہے</text>
+
+<text x="600" y="875" text-anchor="middle" class="t s">بدل میں اصل قصد تابع کا؛ عطفِ بیان میں تابع وضاحت و تعیین کا ذریعہ ہے۔</text>
+</svg>
