@@ -83,6 +83,38 @@ export const bookReferenceCreateSchema = z.object({
 /** ---------- lessons & typed blocks ---------- */
 
 /**
+ * Image sources may be remote HTTP(S) URLs or safe root-relative public assets.
+ * The latter keeps locally hosted course diagrams portable across GitHub imports
+ * and the Academy website without allowing protocol-relative or traversal paths.
+ */
+const lessonImageUrlSchema = z
+  .string()
+  .trim()
+  .min(1, "درست تصویری لنک")
+  .refine((value) => {
+    if (value.startsWith("/")) {
+      if (value.startsWith("//") || value.includes("\\\\") || /[?#\\s]/.test(value)) {
+        return false;
+      }
+      const segments = value.slice(1).split("/");
+      return segments.length > 0 && segments.every(
+        (segment) =>
+          segment.length > 0 &&
+          segment !== "." &&
+          segment !== ".." &&
+          /^[A-Za-z0-9._-]+$/.test(segment),
+      );
+    }
+
+    try {
+      const parsed = new URL(value);
+      return parsed.protocol === "https:" || parsed.protocol === "http:";
+    } catch {
+      return false;
+    }
+  }, "درست تصویری لنک");
+
+/**
  * Typed block payloads — a discriminated union by block type. The Arabic
  * block and its Urdu translation are SEPARATE block types and are paired in
  * sequence (translation immediately follows its Arabic block).
@@ -180,7 +212,7 @@ export const lessonBlockSchema = z.discriminatedUnion("type", [
   z.object({
     type: z.literal("IMAGE"),
     data: z.object({
-      url: z.url("درست تصویری لنک"),
+      url: lessonImageUrlSchema,
       altUr: z.string().trim().min(3, "متبادل متن کم از کم ۳ حروف"),
       captionUr: z.string().optional(),
       licenseUr: z.string().optional(),
