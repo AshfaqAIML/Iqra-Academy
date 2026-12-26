@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 920" role="img" aria-labelledby="title desc">
+<title id="title">دیگر مبنیات کی پانچ قسمیں اور مثالیں</title>
+<desc id="desc">اسماء افعال فعل کا معنی دیتے ہیں، اصوات آواز کی حکایت کرتی ہیں، مرکبات دو کلمات سے بنتے ہیں، کنایات عدد یا حدیث کے لیے ہیں، اور بعض ظروف مخصوص استعمال میں مبنی ہوتے ہیں۔</desc>
+<defs><style>
+.t{font-family:'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#172033}
+.h{font-size:36px;font-weight:700}.b{font-size:28px;font-weight:700}.s{font-size:22px}
+.c{fill:#f8fafc;stroke:#64748b;stroke-width:2;rx:17}
+.a{fill:#e0e7ff;stroke:#4f46e5;stroke-width:3;rx:17}
+.g{fill:#ecfdf5;stroke:#059669;stroke-width:3;rx:17}
+.o{fill:#fff7ed;stroke:#c2410c;stroke-width:3;rx:17}
+</style></defs>
+<rect width="1200" height="920" fill="#fff"/>
+<text x="600" y="62" text-anchor="middle" class="t h">دیگر مبنیات — پانچ ذیلی اقسام</text>
+
+<rect x="65" y="125" width="510" height="185" class="a"/>
+<text x="320" y="175" text-anchor="middle" class="t b">اسماءِ افعال</text>
+<text x="320" y="230" text-anchor="middle" class="t b">رُوَيْدَ زَيْدًا — هَيْهَاتَ ذَاكَ</text>
+<text x="320" y="275" text-anchor="middle" class="t s">امر یا ماضی کا معنی، صورت اسم کی</text>
+
+<rect x="625" y="125" width="510" height="185" class="g"/>
+<text x="880" y="175" text-anchor="middle" class="t b">اسماءِ اصوات</text>
+<text x="880" y="230" text-anchor="middle" class="t b">غَاق — نَخ</text>
+<text x="880" y="275" text-anchor="middle" class="t s">آواز کی حکایت یا جانور کو آواز</text>
+
+<rect x="65" y="345" width="510" height="185" class="o"/>
+<text x="320" y="395" text-anchor="middle" class="t b">مرکبات</text>
+<text x="320" y="450" text-anchor="middle" class="t b">خَمْسَةَ عَشَرَ — بَعْلَبَكّ</text>
+<text x="320" y="495" text-anchor="middle" class="t s">دو کلمات؛ اجزاء کا اعراب متن کے ضابطے سے</text>
+
+<rect x="625" y="345" width="510" height="185" class="a"/>
+<text x="880" y="395" text-anchor="middle" class="t b">کنایات</text>
+<text x="880" y="450" text-anchor="middle" class="t b">كَمْ — كَذَا — كَيْت — ذَيْت</text>
+<text x="880" y="495" text-anchor="middle" class="t s">عدد یا گفتگو/حدیث کے لیے</text>
+
+<rect x="65" y="565" width="1070" height="250" class="c"/>
+<text x="600" y="615" text-anchor="middle" class="t b">بعض ظروف اور ان کے استعمال</text>
+<text x="330" y="675" text-anchor="middle" class="t b">قَبْل / بَعْد / حَيْث</text>
+<text x="330" y="720" text-anchor="middle" class="t s">اضافت سے منقطع صورتیں، یا جملے کی طرف اضافت</text>
+<text x="870" y="675" text-anchor="middle" class="t b">إِذَا / إِذ / أَيْن / مَتَى / كَيْف</text>
+<text x="870" y="720" text-anchor="middle" class="t s">شرط، زمان، مکان اور حال کے مفاہیم</text>
+<text x="600" y="780" text-anchor="middle" class="t s">مذ، منذ، لدى، لدن، قط اور عوض کے مخصوص احکام بھی متن میں مذکور ہیں۔</text>
+
+<rect x="85" y="850" width="1030" height="50" class="o"/>
+<text x="600" y="884" text-anchor="middle" class="t s">تمام ظروف مبنی نہیں؛ صرف متن میں مذکور مخصوص صورتیں اس باب میں شامل ہیں۔</text>
+</svg>
