@@ -325,6 +325,15 @@ export const MUKHTASAR_QUDURI_CH05_LESSONS: P12LessonDef[] = [
         }
       },
       {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-05/chapter-05-sale-valid-invalid-void.svg",
+          "altUr": "بیعِ صحیح، فاسد اور باطل کی اصطلاحی تمیز",
+          "captionUr": "بیعِ صحیح، فاسد اور باطل کی اصطلاحی تمیز"
+        }
+      },
+      {
         "type": "SUMMARY",
         "sectionKey": "SUMMARY",
         "data": {
@@ -747,6 +756,15 @@ export const MUKHTASAR_QUDURI_CH05_LESSONS: P12LessonDef[] = [
         }
       },
       {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-05/chapter-05-gharar-unknown-subjects.svg",
+          "altUr": "غرر اور نامعلوم مبیع کی مثالیں",
+          "captionUr": "غرر اور نامعلوم مبیع کی مثالیں"
+        }
+      },
+      {
         "type": "SUMMARY",
         "sectionKey": "SUMMARY",
         "data": {
@@ -1134,6 +1152,15 @@ export const MUKHTASAR_QUDURI_CH05_LESSONS: P12LessonDef[] = [
         }
       },
       {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-05/chapter-05-invalid-conditions.svg",
+          "altUr": "شرطِ فاسد کی مختلف صورتیں",
+          "captionUr": "شرطِ فاسد کی مختلف صورتیں"
+        }
+      },
+      {
         "type": "SUMMARY",
         "sectionKey": "SUMMARY",
         "data": {
@@ -1506,6 +1533,15 @@ export const MUKHTASAR_QUDURI_CH05_LESSONS: P12LessonDef[] = [
           "question": "کیا اس قبض والے حکم کو ہر فاسد یا باطل معاملے پر لاگو کیا جا سکتا ہے؟",
           "answer": "نہیں؛ متن نے بائع کے حکم سے قبض اور دونوں عوضوں کے مال ہونے کی قید لگائی ہے۔",
           "exerciseType": "DETAILED_QUESTION"
+        }
+      },
+      {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-05/chapter-05-seasonal-deadlines-and-possession.svg",
+          "altUr": "موسمی مدت اور فاسد بیع میں قبض کے اثرات",
+          "captionUr": "موسمی مدت اور فاسد بیع میں قبض کے اثرات"
         }
       },
       {
@@ -1935,6 +1971,15 @@ export const MUKHTASAR_QUDURI_CH05_LESSONS: P12LessonDef[] = [
           "question": "آخر کے سبق میں غلامی سے متعلق رشتے داروں کو جدا کرنے کے مسئلے کو کس طرح پڑھنا چاہیے؟",
           "answer": "صرف تاریخی قانونی سیاق میں؛ اسے موجودہ انسانوں کی خرید و فروخت یا حقوق پر لاگو نہیں کیا جا سکتا۔",
           "exerciseType": "DETAILED_QUESTION"
+        }
+      },
+      {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-05/chapter-05-mixed-sales-and-prohibited-practices.svg",
+          "altUr": "باطل و جزوی بیع اور مکروہ تجارتی معاملات",
+          "captionUr": "باطل و جزوی بیع اور مکروہ تجارتی معاملات"
         }
       },
       {
