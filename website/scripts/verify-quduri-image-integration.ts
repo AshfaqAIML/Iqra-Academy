@@ -298,6 +298,10 @@ const renderer = readSource("src/components/learn/LessonBlockRenderer.tsx");
 const constants = readSource("src/lib/constants/content.ts");
 const editor = readSource("src/components/admin/LessonEditor.tsx");
 const validator = readSource("src/lib/validation/content.ts");
+const syllabusSeeder = readSource("prisma/populate-year03-syllabus.ts");
+const lessonRunner = readSource("prisma/produce-year03-lessons.ts");
+const productionEngine = readSource("prisma/lesson-production.ts");
+const databaseVerifier = readSource("scripts/verify-year03-lessons.mjs");
 
 check("main reader adapter maps IMAGE to image", /case "IMAGE"[\s\S]*?kind: "image"/.test(sectionMapper));
 check("secondary database adapter maps IMAGE to image", /case "IMAGE"[\s\S]*?kind: "image"/.test(secondaryMapper));
@@ -305,6 +309,40 @@ check("renderer outputs image src, Urdu alt and caption", /case "image"[\s\S]*?s
 check("IMAGE is allowed in the ANALYSIS section", /ANALYSIS:\s*\[[^\]]*"IMAGE"/.test(constants));
 check("admin lesson editor supports IMAGE blocks", /"IMAGE" \| "ATTACHMENT"/.test(editor) && /case "IMAGE":/.test(editor));
 check("image URL validator is used by IMAGE block schema", /url: lessonImageUrlSchema/.test(validator));
+
+check(
+  "Year-03 database scripts require an explicit DATABASE_URL",
+  [syllabusSeeder, lessonRunner, databaseVerifier].every(
+    (source) =>
+      source.includes("DATABASE_URL is required") &&
+      !source.includes("127.0.0.1:5433/darsacademy"),
+  ),
+);
+check(
+  "syllabus preflight refuses existing non-DRAFT lesson rows",
+  /protectedPlanned[\s\S]*?publicationStatus !== "DRAFT"/.test(syllabusSeeder),
+);
+check(
+  "syllabus preflight refuses to change chapters used by non-DRAFT lessons",
+  /protectedChapterLessons[\s\S]*?publicationStatus: \{ not: "DRAFT" \}/.test(syllabusSeeder),
+);
+check(
+  "planned lesson updates are atomically restricted to DRAFT rows",
+  /lesson\.updateMany\([\s\S]*?publicationStatus: "DRAFT"/.test(syllabusSeeder),
+);
+check(
+  "non-DRAFT curriculum versions are protected from status demotion",
+  /existingVersion && existingVersion\.status !== "DRAFT"/.test(syllabusSeeder) &&
+    /update: \{ notesUr: opts\.versionNotesUr \}/.test(syllabusSeeder),
+);
+check(
+  "active programme mappings are protected before assessment changes",
+  /mappingWouldChange[\s\S]*?version\.status === "ACTIVE"/.test(syllabusSeeder),
+);
+check(
+  "Year-03 lesson production explicitly stays in draft-only mode",
+  /publish: false/.test(lessonRunner) && /opts\.publish === false/.test(productionEngine),
+);
 
 console.log(`\nResult: ${passed} passed, ${failures.length} failed.`);
 if (failures.length) {
