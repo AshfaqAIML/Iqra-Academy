@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 860" role="img" aria-labelledby="title desc">
+<title id="title">عطف کے بنیادی احکام</title>
+<desc id="desc">عطف میں معطوف، معطوف علیہ کے حکم اور اعراب میں شریک ہوتا ہے۔ متصل ضمیر مرفوع پر عطف میں منفصل ضمیر کی تاکید، اور ضمیر مجرور پر عطف میں حرف جر کے اعادہ کا ضابطہ۔</desc>
+<defs><style>
+.t{font-family:'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#172033}
+.h{font-size:36px;font-weight:700}.b{font-size:28px;font-weight:700}.s{font-size:22px}
+.c{fill:#f8fafc;stroke:#64748b;stroke-width:2;rx:18}
+.a{fill:#e0e7ff;stroke:#4f46e5;stroke-width:3;rx:18}
+.g{fill:#ecfdf5;stroke:#059669;stroke-width:3;rx:18}
+.o{fill:#fff7ed;stroke:#c2410c;stroke-width:3;rx:18}
+</style></defs>
+<rect width="1200" height="860" fill="#fff"/>
+<text x="600" y="62" text-anchor="middle" class="t h">عطف — شرکت اور اعراب کی پیروی</text>
+<rect x="65" y="125" width="1070" height="100" class="a"/>
+<text x="600" y="165" text-anchor="middle" class="t b">معطوف، معطوف علیہ کے ساتھ اسی نسبت میں شریک</text>
+<text x="600" y="205" text-anchor="middle" class="t s">معطوف اپنے معطوف علیہ کے اعراب کی پیروی کرتا ہے</text>
+
+<rect x="65" y="275" width="335" height="210" class="g"/>
+<text x="232" y="320" text-anchor="middle" class="t b">رفع</text>
+<text x="232" y="380" text-anchor="middle" class="t b">قَامَ زَيْدٌ وَعَمْرٌو</text>
+<text x="232" y="440" text-anchor="middle" class="t s">دونوں مرفوع</text>
+
+<rect x="432" y="275" width="335" height="210" class="o"/>
+<text x="600" y="320" text-anchor="middle" class="t b">نصب</text>
+<text x="600" y="380" text-anchor="middle" class="t b">رَأَيْتُ زَيْدًا وَعَمْرًا</text>
+<text x="600" y="440" text-anchor="middle" class="t s">دونوں منصوب</text>
+
+<rect x="800" y="275" width="335" height="210" class="a"/>
+<text x="967" y="320" text-anchor="middle" class="t b">جر</text>
+<text x="967" y="380" text-anchor="middle" class="t b">مَرَرْتُ بِزَيْدٍ وَعَمْرٍو</text>
+<text x="967" y="440" text-anchor="middle" class="t s">دونوں مجرور</text>
+
+<rect x="65" y="535" width="515" height="230" class="c"/>
+<text x="322" y="580" text-anchor="middle" class="t b">ضمیرِ مرفوع متصل پر عطف</text>
+<text x="322" y="640" text-anchor="middle" class="t b">ضَرَبْتُ أَنَا وَزَيْدٌ</text>
+<text x="322" y="690" text-anchor="middle" class="t s">منفصل «أنا» تاکید/وضاحت کرتا ہے</text>
+<text x="322" y="730" text-anchor="middle" class="t s">فاصل آ جائے تو چھوڑنا بھی جائز</text>
+
+<rect x="620" y="535" width="515" height="230" class="c"/>
+<text x="877" y="580" text-anchor="middle" class="t b">ضمیرِ مجرور پر عطف</text>
+<text x="877" y="640" text-anchor="middle" class="t b">مَرَرْتُ بِكَ وَبِزَيْدٍ</text>
+<text x="877" y="690" text-anchor="middle" class="t s">حرفِ جر دوبارہ لایا جاتا ہے</text>
+<text x="877" y="730" text-anchor="middle" class="t s">باء معطوف سے پہلے بھی موجود ہے</text>
+
+<text x="600" y="820" text-anchor="middle" class="t s">دو مختلف عاملوں پر عطف کے باب میں متن کے بیان کردہ اختلافات بھی ملحوظ رہیں۔</text>
+</svg>
