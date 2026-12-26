@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">مبتدأ اور خبر کا ساختی خاکہ</title><desc id="desc">جملہ اسمیہ کے دو بنیادی ستون، مبتدأ اور خبر، اور ان کے درمیان اسناد کا تعلق۔</desc>
+<defs><style>.t{font-family:'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#172033}.h{font-size:36px;font-weight:700}.b{font-size:29px}.s{font-size:23px}.c{fill:#f8fafc;stroke:#64748b;stroke-width:2;rx:18}.r{fill:#dbeafe;stroke:#2563eb;stroke-width:3}.l{stroke:#64748b;stroke-width:3;fill:none}</style></defs>
+<rect width="1200" height="720" fill="#fff"/>
+<text x="600" y="58" text-anchor="middle" class="t h">جملۂ اسمیہ — دو بنیادی ستون</text>
+<rect x="390" y="100" width="420" height="85" class="r"/><text x="600" y="155" text-anchor="middle" class="t h">جملۂ اسمیہ</text>
+<path d="M600 185 V235 M300 235 H900 M300 235 V280 M900 235 V280" class="l"/>
+<rect x="100" y="280" width="400" height="135" class="c"/><text x="300" y="330" text-anchor="middle" class="t h">مبتدأ</text><text x="300" y="375" text-anchor="middle" class="t s">جس کے بارے میں بات کی جائے</text>
+<rect x="700" y="280" width="400" height="135" class="c"/><text x="900" y="330" text-anchor="middle" class="t h">خبر</text><text x="900" y="375" text-anchor="middle" class="t s">جو بات مبتدأ کے بارے میں کہی جائے</text>
+<path d="M500 345 H700" class="l"/><text x="600" y="320" text-anchor="middle" class="t s">اسناد</text>
+<rect x="100" y="470" width="400" height="120" class="r"/><text x="300" y="515" text-anchor="middle" class="t b">زَيْدٌ</text><text x="300" y="558" text-anchor="middle" class="t s">مبتدأ — مرفوع</text>
+<rect x="700" y="470" width="400" height="120" class="r"/><text x="900" y="515" text-anchor="middle" class="t b">قَائِمٌ</text><text x="900" y="558" text-anchor="middle" class="t s">خبر — مرفوع</text>
+<path d="M500 530 H700" class="l"/><text x="600" y="510" text-anchor="middle" class="t s">مفید نسبت</text>
+<text x="600" y="655" text-anchor="middle" class="t s">مثال: زَيْدٌ قَائِمٌ — زید کھڑا ہے۔ دونوں کی ترکیب اور محل سیاق کے مطابق سمجھیں۔</text>
+</svg>
