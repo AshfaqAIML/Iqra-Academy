@@ -341,6 +341,15 @@ export const MUKHTASAR_QUDURI_CH02_LESSONS: P12LessonDef[] = [
         }
       },
       {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-02/chapter-02-mabi-thaman-identification.svg",
+          "altUr": "مبیع اور ثمن کی تعیین کا فرق",
+          "captionUr": "مبیع اور ثمن کی تعیین کا فرق"
+        }
+      },
+      {
         "type": "SUMMARY",
         "sectionKey": "SUMMARY",
         "data": {
@@ -737,6 +746,15 @@ export const MUKHTASAR_QUDURI_CH02_LESSONS: P12LessonDef[] = [
         }
       },
       {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-02/chapter-02-thaman-time-currency.svg",
+          "altUr": "قیمت کی ادائیگی اور نقد کی تعیین",
+          "captionUr": "قیمت کی ادائیگی اور نقد کی تعیین"
+        }
+      },
+      {
         "type": "SUMMARY",
         "sectionKey": "SUMMARY",
         "data": {
@@ -1115,6 +1133,15 @@ export const MUKHTASAR_QUDURI_CH02_LESSONS: P12LessonDef[] = [
           "question": "متعین پتھر وزن کا معیار ہو اور حوالگی سے پہلے ضائع ہو جائے تو شرح کے مطابق کیا مسئلہ پیدا ہوتا ہے؟",
           "answer": "مقدار کا معیار ختم ہو جاتا ہے اور فروخت شدہ چیز کی اصل مقدار معلوم نہیں رہتی؛ الجوهرة اس صورت میں بیع کے فاسد ہونے کا ذکر کرتی ہے۔",
           "exerciseType": "APPLICATION"
+        }
+      },
+      {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-02/chapter-02-makayala-mujazafa-vessels.svg",
+          "altUr": "مکایلہ مجازفہ اور متعین ظرف",
+          "captionUr": "مکایلہ مجازفہ اور متعین ظرف"
         }
       },
       {
@@ -1519,6 +1546,15 @@ export const MUKHTASAR_QUDURI_CH02_LESSONS: P12LessonDef[] = [
           "question": "ریوڑ اور صبرۂ غلہ میں فی اکائی فروخت کے باوجود ایک جیسا حکم کیوں نہیں؟",
           "answer": "بکریاں قدر و قیمت میں مختلف ہوتی ہیں، اس لیے کسی ایک بکری کو الگ متعین کرنا نزاع پیدا کر سکتا ہے؛ صبرہ کے قفیز نسبتاً یکساں پیمائشی حصے ہیں۔ اس فرق کو الجوهرة نے واضح کیا ہے۔",
           "exerciseType": "DETAILED_QUESTION"
+        }
+      },
+      {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-02/chapter-02-per-unit-sale-ikhtilaf.svg",
+          "altUr": "فی قفیز فی بکری اور فی ذراع فروخت",
+          "captionUr": "فی قفیز فی بکری اور فی ذراع فروخت"
         }
       },
       {
@@ -1935,6 +1971,15 @@ export const MUKHTASAR_QUDURI_CH02_LESSONS: P12LessonDef[] = [
           "question": "فی ذراع قیمت والی صورت میں مقدار زیادہ نکلے تو خریدار کو کون سا اختیار حاصل ہے؟",
           "answer": "وہ پوری مقدار کو طے شدہ فی ذراع قیمت پر قبول کر سکتا ہے یا سودا فسخ کر سکتا ہے؛ زائد مقدار کی قیمت بھی فی اکائی کے حساب سے معلوم ہے، مگر خریدار کو توقع سے زیادہ مقدار لینے پر مجبور نہیں کیا جاتا۔",
           "exerciseType": "APPLICATION"
+        }
+      },
+      {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-02/chapter-02-quantity-variance.svg",
+          "altUr": "مقدار میں کمی اور زیادتی کے احکام",
+          "captionUr": "مقدار میں کمی اور زیادتی کے احکام"
         }
       },
       {
