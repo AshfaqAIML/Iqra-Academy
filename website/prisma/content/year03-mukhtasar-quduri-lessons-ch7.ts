@@ -352,6 +352,15 @@ export const MUKHTASAR_QUDURI_CH07_LESSONS: P12LessonDef[] = [
         }
       },
       {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-07/chapter-07-prohibited-degrees-lineage.svg",
+          "altUr": "حرمتِ نسب: خاندانی رشتوں کا نقشہ",
+          "captionUr": "حرمتِ نسب: خاندانی رشتوں کا نقشہ"
+        }
+      },
+      {
         "type": "SUMMARY",
         "sectionKey": "SUMMARY",
         "data": {
@@ -705,6 +714,15 @@ export const MUKHTASAR_QUDURI_CH07_LESSONS: P12LessonDef[] = [
         }
       },
       {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-07/chapter-07-prohibited-degrees-affinity.svg",
+          "altUr": "حرمتِ مصاہرت: نکاح سے پیدا ہونے والے رشتے",
+          "captionUr": "حرمتِ مصاہرت: نکاح سے پیدا ہونے والے رشتے"
+        }
+      },
+      {
         "type": "SUMMARY",
         "sectionKey": "SUMMARY",
         "data": {
@@ -1016,6 +1034,15 @@ export const MUKHTASAR_QUDURI_CH07_LESSONS: P12LessonDef[] = [
           "question": "حقیقی خاندان میں رضاعت کا تنازع ہو تو کیا کرنا چاہیے؟",
           "answer": "تمام حالات اور قابلِ اعتماد معلومات کے ساتھ اہلِ تخصص حنفی مفتی سے رجوع کرنا چاہیے۔",
           "exerciseType": "DETAILED_QUESTION"
+        }
+      },
+      {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-07/chapter-07-prohibited-degrees-breastfeeding.svg",
+          "altUr": "رضاعت کی حرمت: رضاعی ماں اور رضاعی بہن",
+          "captionUr": "رضاعت کی حرمت: رضاعی ماں اور رضاعی بہن"
         }
       },
       {
@@ -1400,6 +1427,15 @@ export const MUKHTASAR_QUDURI_CH07_LESSONS: P12LessonDef[] = [
         }
       },
       {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-07/chapter-07-combining-women-kinship-test.svg",
+          "altUr": "جمع بین النساء: ممنوع قرابت اور عمومی کسوٹی",
+          "captionUr": "جمع بین النساء: ممنوع قرابت اور عمومی کسوٹی"
+        }
+      },
+      {
         "type": "SUMMARY",
         "sectionKey": "SUMMARY",
         "data": {
@@ -1745,6 +1781,15 @@ export const MUKHTASAR_QUDURI_CH07_LESSONS: P12LessonDef[] = [
           "question": "اس باب میں دائمی اور عارضی ممانعت کی ایک مثال دیں۔",
           "answer": "ماں/بیٹی سے نسبی حرمت دائمی ہے؛ طلاقِ بائن کے بعد بیوی کی بہن سے نکاح کی ممانعت عدت تک ہے۔",
           "exerciseType": "DETAILED_QUESTION"
+        }
+      },
+      {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-07/chapter-07-zina-and-iddah-restrictions.svg",
+          "altUr": "زنا، حرمتِ مصاہرت اور عدت کی ممانعت",
+          "captionUr": "زنا، حرمتِ مصاہرت اور عدت کی ممانعت"
         }
       },
       {
