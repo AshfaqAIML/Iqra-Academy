@@ -183,7 +183,9 @@ A GitHub Actions workflow, `.github/workflows/quduri-image-integration.yml`, run
 - [Run #4](https://github.com/AshfaqAIML/Iqra-Academy/actions/runs/51951936553): **34 passed, 0 failed** after upgrading to `actions/checkout@v7.0.1` and `actions/setup-node@v7.2.0`, both using Node 24 runtimes.
 - [Run #5](https://github.com/AshfaqAIML/Iqra-Academy/actions/runs/51951979582): **34 passed, 0 failed** on the documentation-updated repository state.
 - [Run #9](https://github.com/AshfaqAIML/Iqra-Academy/actions/runs/51952714908): **41 passed, 0 failed**, including the new Year-03 staging-safety checks.
-- [Run #10](https://github.com/AshfaqAIML/Iqra-Academy/actions/runs/51952726905): **41 passed, 0 failed** after expanding push/pull-request path filters and removing the synthetic database environment variable from the database-independent job.
+- [Run #10](https://github.com/AshfaqAIML/Iqra-Academy/actions/runs/51952726905): **41 passed, 0 failed** with the staging-script path checks included in the push workflow filter.
+- [Run #11](https://github.com/AshfaqAIML/Iqra-Academy/actions/runs/51952762629): **41 passed, 0 failed** using the final workflow configuration: complete push and pull-request path filters, no placeholder `DATABASE_URL`, and a database-independent job.
+- [Run #13](https://github.com/AshfaqAIML/Iqra-Academy/actions/runs/51952895676): **41 passed, 0 failed** on the latest documentation-updated repository state.
 
 Each run installed dependencies with `npm ci` and executed `npm run verify:quduri-images`. The latest 41-check gate validates typed modules, all learner Markdown embeds, exact image-path correspondence, source/public SVG byte parity, the actual Zod schema, reader/editor wiring, explicit database-target requirements, DRAFT-only lesson update guards, curriculum-version protections, and the draft-only production mode. It does **not** run Prisma database staging, the Next.js production build, lint, or a deployed browser test; those release gates remain separate.
 
