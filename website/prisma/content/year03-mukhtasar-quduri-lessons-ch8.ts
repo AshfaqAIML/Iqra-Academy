@@ -313,6 +313,15 @@ export const MUKHTASAR_QUDURI_CH08_LESSONS: P12LessonDef[] = [
         }
       },
       {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-08/chapter-08-adult-consent-and-wali.svg",
+          "altUr": "بالغہ عاقلہ کی رضامندی اور ولی کی حیثیت",
+          "captionUr": "بالغہ عاقلہ کی رضامندی اور ولی کی حیثیت"
+        }
+      },
+      {
         "type": "SUMMARY",
         "sectionKey": "SUMMARY",
         "data": {
@@ -782,6 +791,15 @@ export const MUKHTASAR_QUDURI_CH08_LESSONS: P12LessonDef[] = [
         }
       },
       {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-08/chapter-08-permission-bakr-thayyibah.svg",
+          "altUr": "بکر اور ثیبہ کی اجازت، سکوت اور متنی اختلاف",
+          "captionUr": "بکر اور ثیبہ کی اجازت، سکوت اور متنی اختلاف"
+        }
+      },
+      {
         "type": "SUMMARY",
         "sectionKey": "SUMMARY",
         "data": {
@@ -1195,6 +1213,15 @@ export const MUKHTASAR_QUDURI_CH08_LESSONS: P12LessonDef[] = [
               "ur": "جسے خیار حاصل ہو وہ عقد برقرار رکھنے یا فسخ کرنے کے مسئلے کو دیکھتا ہے۔ (تعلیمی توضیح، فتویٰ نہیں)"
             }
           ]
+        }
+      },
+      {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-08/chapter-08-khiyar-al-bulugh.svg",
+          "altUr": "نابالغ کے عقد اور خیارِ بلوغ کی تاریخی صورت",
+          "captionUr": "نابالغ کے عقد اور خیارِ بلوغ کی تاریخی صورت"
         }
       },
       {
@@ -1651,6 +1678,15 @@ export const MUKHTASAR_QUDURI_CH08_LESSONS: P12LessonDef[] = [
               "ur": "ولی کا مقرر کردہ نمائندہ اس کی اجازت کا سوال پہنچاتا ہے۔ (اکیڈمی کی تعلیمی مثال)"
             }
           ]
+        }
+      },
+      {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-08/chapter-08-guardian-order-eligibility-absence.svg",
+          "altUr": "ولایت کی ترتیب، اہلیت اور منقطع غیر حاضری",
+          "captionUr": "ولایت کی ترتیب، اہلیت اور منقطع غیر حاضری"
         }
       },
       {
@@ -2115,6 +2151,15 @@ export const MUKHTASAR_QUDURI_CH08_LESSONS: P12LessonDef[] = [
               "ur": "ہم کفائت کو انسان کے وقار کا پیمانہ نہیں بناتے۔ (اکیڈمی کی اخلاقی وضاحت)"
             }
           ]
+        }
+      },
+      {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-08/chapter-08-kafaaah-criteria.svg",
+          "altUr": "کفائتِ نکاح کے متنی معیار",
+          "captionUr": "کفائتِ نکاح کے متنی معیار"
         }
       },
       {
