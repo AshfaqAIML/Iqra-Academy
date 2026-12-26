@@ -8,7 +8,7 @@
 | مقررہ متن / بنیاد | مختصر القدوری — منتخب ابوابِ بیوع و نکاح |
 | سالانہ وقت | 110 گھنٹے |
 | نوعیت | مقررہ متن پر مبنی تدریسی مضمون |
-| حالت | ۴۷ typed اسباق کی ساختی بنیاد؛ باب ۱–۳ کے ماخذی audits درج؛ باب ۱–۴ کے اردو درسی مواد کو تدریسی توسیع دی گئی؛ باب ۳ اور باب ۴ میں ٥٠، ٥٠ جواب شدہ مشقیں اور انگریزی جامع خلاصے شامل؛ باب ۴ کے مطبوعہ صفحات ٨٠–٨٢ کے scans دیکھے گئے اور ص ٨٢ کا اختلافِ قرأت درج؛ اختلافِ نسخ کی حتمی ترجیح، تخصصی نظرِ ثانی اور database publication باقی |
+| حالت | ١٠ typed source modules اور ١٠ Urdu learner manuscripts؛ ٤٧/٤٧ lessons؛ ٤١٢ جواب شدہ مشقیں؛ ١٥١ عربی–اردو جوڑیاں؛ ١٤٥ reference blocks؛ ٤٧ embedded SVG diagrams؛ ساختی alignment audit مکمل، جبکہ scholarly review، TypeScript build، database publication اور Vercel runtime rendering باقی |
 
 ## تعارف اور مقصد
 
@@ -26,11 +26,13 @@
 - قدیم فقہی متن میں مذکور تاریخی سماجی احکام کو ان کے زمانے اور فقہی سیاق میں پڑھایا جائے گا؛ انہیں خودکار طور پر عصرِ حاضر کے قانونی یا عملی مشورے کے طور پر پیش نہیں کیا جائے گا۔
 - مذہبی و فقہی مواد کی اشاعت سے پہلے اہلِ تخصص حنفی عالم کا علمی جائزہ ضروری ہے۔
 
-## ساختی audit — ۲۱ دسمبر ۲۰۲۶
+## تازہ جامع ساختی audit — ۲۶ دسمبر ۲۰۲۶
 
-[مکمل audit report](./AUDIT-2026-12-21-STRUCTURAL-REPORT.md)
+[مکمل audit report](./AUDIT-2026-12-26-COMPLETE-COURSE-STRUCTURAL-AUDIT.md)
 
-دسوں typed lesson modules اور ان کے دس اردو manuscripts کا خودکار ساختی مقابلہ کیا گیا: ۴۷/۴۷ اسباق، ترتیب ۱ تا ۴۷، manuscript headings کے عنوانات، ۳۷۶ مشقیں، ۱۵۱ متصل عربی/اردو جوڑیاں، اور ۱۳۰ reference blocks شمار و جانچے گئے۔ باب ۹ کے تین غیر منظور شدہ exercise types کو مشترک schema کے مطابق درست کیا گیا۔ یہ ساختی جانچ ہے، فقہی صحت یا اہلِ تخصص کے علمی جائزے کا بدل نہیں۔
+دسوں typed sources اور دسوں Markdown manuscripts کا دوبارہ مقابلہ کیا گیا: ٤٧/٤٧ lesson codes، titles اور مسلسل order indexes؛ ٤١٢/٤١٢ سوالات اور جوابات؛ ١٥١/١٥١ متصل عربی–اردو جوڑیاں؛ ١٤٥ reference blocks؛ اور ٤٧/٤٧ embedded SVG assets۔ تمام SVG files میں root، title، description، viewBox اور diagram shapes موجود ہیں۔ یہ ساختی alignment audit ہے، علمی صحت، TypeScript build یا database publication کی منظوری نہیں۔
+
+٢١ دسمبر کی [پہلی structural report](./AUDIT-2026-12-21-STRUCTURAL-REPORT.md) تاریخی snapshot ہے؛ موجودہ repository کے لیے تازہ شمار ٤١٢ مشقیں اور ١٤٥ reference blocks ہیں۔
 
 ## ابتدائی علمی و ماخذی audit — باب ۱ (۲۲ دسمبر ۲۰۲۶)
 
@@ -102,10 +104,11 @@
 
 ## اشاعت سے پہلے لازم امور
 
-- [ ] مطبوعہ نسخہ، ناشر، ایڈیشن اور سنِ اشاعت درج کرنا (جہاں مقررہ کتاب ہو)۔
-- [ ] اصل متن، ترجمہ اور Academy کی وضاحت کو الگ شناخت دینا۔
-- [ ] تمام قرآنی، حدیثی، فقہی اور ادبی حوالے کی جانچ۔
-- [ ] متعلقہ مضمون کے اہلِ تخصص سے علمی نظرِ ثانی۔
-- [ ] باب وار مکمل اسباق، مشقیں اور جوابات کی تیاری۔
+- [ ] منتخب مطبوعہ ایڈیشن کے ساتھ تمام متعلقہ عربی passages کی آخری حرف بہ حرف collation۔
+- [ ] تمام قرآنی، حدیثی، فقہی اور شرحی حوالوں کی آزادانہ جانچ اور اختلافی نسبتوں کی توثیق۔
+- [ ] متعلقہ مضمون کے اہلِ تخصص حنفی عالم سے علمی نظرِ ثانی۔
+- [ ] TypeScript/ESLint اور production build کی کامیاب verification۔
+- [ ] Prisma seed/import اور database publication کی تصدیق۔
+- [ ] Vercel lesson renderer میں SVG relative paths اور تمام diagram embeds کا browser-level test۔
 
-> یہ فولڈر نصابی ساخت اور باب وار خاکے رکھتا ہے؛ اسے مکمل درسی مواد یا شائع شدہ اسباق نہ سمجھا جائے۔
+> ساختی audit مکمل ہے؛ اسے فقہی توثیق، database publication یا live production deployment نہ سمجھا جائے۔
