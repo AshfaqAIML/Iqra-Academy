@@ -7,13 +7,13 @@
  *   1. chapter inventories (Quduri: 60 kitab rows preserved + 10 teaching
  *      rows at 101–110; Shashi: 10 chapters);
  *   2. modules (4 + 4);
- *   3. lesson counts + publication statuses (47 + 10 PUBLISHED, 0 DRAFT);
+ *   3. lesson counts + publication statuses (47 + 10 DRAFT, 0 PUBLISHED);
  *   4. every lesson: ≥20 blocks, every URDU_TRANSLATION paired to an
  *      ARABIC_PASSAGE, ≥5 exercises, ≥1 reference, non-empty payloads;
  *   5. every Quduri lesson: exactly one local IMAGE block, and its public
  *      SVG asset exists under website/public/courses/mukhtasar-al-quduri;
  *   6. CurriculumVersions exist and are DRAFT (honest readiness);
- *   7. preservation: previous 163 published lessons intact (220 total).
+ *   7. preservation: previous 163 published lessons intact (163 total).
 
  * Exits non-zero on any failure. Run:
  *   DATABASE_URL=postgresql://... node scripts/verify-year03-lessons.mjs
@@ -65,7 +65,8 @@ const qdL = await q(`SELECT "uniqueLessonCode", "publicationStatus", "moduleId",
 const shL = await q(`SELECT "uniqueLessonCode", "publicationStatus", "moduleId", "learningObjectivesUr" FROM "Lesson" WHERE "bookId"=$1`, [sh.id]);
 check("Quduri lessons = 47", qdL.length === 47, `found ${qdL.length}`);
 check("Shashi lessons = 10", shL.length === 10, `found ${shL.length}`);
-check("all PUBLISHED", [...qdL, ...shL].every((l) => l.publicationStatus === "PUBLISHED"));
+check("all Year-03 lessons remain DRAFT pending qualified review", [...qdL, ...shL].every((l) => l.publicationStatus === "DRAFT"));
+check("no Year-03 lesson is prematurely PUBLISHED", [...qdL, ...shL].every((l) => l.publicationStatus !== "PUBLISHED"));
 check("all carry moduleId + objectives", [...qdL, ...shL].every((l) => l.moduleId != null && Array.isArray(l.learningObjectivesUr) && l.learningObjectivesUr.length > 0));
 
 console.log("\n=== 4. Block integrity per lesson ===");
@@ -132,7 +133,7 @@ check("mizan-as-sarf 21", byslug["mizan-as-sarf"] === 21, `${byslug["mizan-as-sa
 check("nahw-mir 39", byslug["nahw-mir"] === 39, `${byslug["nahw-mir"]}`);
 check("al-kafiya 61", byslug["al-kafiya"] === 61, `${byslug["al-kafiya"]}`);
 const total = totals.reduce((s, r) => s + r.n, 0);
-check("platform total 220 (163 + 57)", total === 220, `total=${total}`);
+check("platform total 163 (previous published releases only)", total === 163, `total=${total}`);
 
 console.log(`\n${pass} passed, ${failures.length} failed`);
 await c.end();
