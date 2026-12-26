@@ -336,6 +336,13 @@ check(
     /update: \{ notesUr: opts\.versionNotesUr \}/.test(syllabusSeeder),
 );
 check(
+  "Year-03 database verifier requires both version labels for every configured programme",
+  databaseVerifier.includes('LEFT JOIN "CurriculumVersion" v') &&
+    databaseVerifier.includes("const expectedLabels = [") &&
+    databaseVerifier.includes("missingProgrammeLabels.length === 0") &&
+    databaseVerifier.includes("presentVersionCount === expectedVersionCount"),
+);
+check(
   "active programme mappings are protected before assessment changes",
   /mappingWouldChange[\s\S]*?version\.status === "ACTIVE"/.test(syllabusSeeder),
 );
