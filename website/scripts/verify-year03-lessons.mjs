@@ -8,7 +8,7 @@
  *      rows at 101–110; Shashi: 10 chapters);
  *   2. modules (4 + 4);
  *   3. lesson counts + publication statuses (47 + 10 DRAFT, 0 PUBLISHED);
- *   4. every lesson: ≥20 blocks, every URDU_TRANSLATION paired to an
+ *   4. every lesson: ≥20 blocks, every URDU_TRANSLATION paired one-to-one to an
  *      ARABIC_PASSAGE, ≥5 exercises, ≥1 reference, non-empty payloads;
  *   5. every Quduri lesson: exactly one local IMAGE block, and its public
  *      SVG asset exists under website/public/courses/mukhtasar-al-quduri;
@@ -74,10 +74,11 @@ check("all carry moduleId + objectives", [...qdL, ...shL].every((l) => l.moduleI
 console.log("\n=== 4. Block integrity per lesson ===");
 let blockIssues = 0;
 let imageIssues = 0;
+let pairingIssues = 0;
 const allIds = [...qdL, ...shL].map((l) => l.uniqueLessonCode);
 for (const code of allIds) {
   const blocks = await q(
-    `SELECT "type", "data", "arabicPassageId" FROM "LessonBlock" lb
+    `SELECT id, "type", "data", "arabicPassageId" FROM "LessonBlock" lb
      JOIN "Lesson" l ON l.id = lb."lessonId"
      WHERE l."uniqueLessonCode" = $1 ORDER BY lb."orderIndex"`, [code]);
   const aps = blocks.filter((b) => b.type === "ARABIC_PASSAGE");
@@ -97,7 +98,23 @@ for (const code of allIds) {
     images.length !== 1 || !imageAssetExists || !String(images[0]?.data?.altUr ?? "").trim()
   );
   if (lessonImageIssue) imageIssues++;
-  const orphans = uts.filter((b) => !b.arabicPassageId);
+  const passageIds = new Set(aps.map((block) => block.id));
+  const translationsPerPassage = new Map();
+  for (const translation of uts) {
+    if (!translation.arabicPassageId || !passageIds.has(translation.arabicPassageId)) continue;
+    translationsPerPassage.set(
+      translation.arabicPassageId,
+      (translationsPerPassage.get(translation.arabicPassageId) ?? 0) + 1,
+    );
+  }
+  const unpairedPassages = aps.filter(
+    (passage) => translationsPerPassage.get(passage.id) !== 1,
+  );
+  const invalidTranslationTargets = uts.filter(
+    (translation) => !passageIds.has(translation.arabicPassageId),
+  );
+  const pairingIssue = unpairedPassages.length > 0 || invalidTranslationTargets.length > 0;
+  if (pairingIssue) pairingIssues++;
   const emptyText = blocks.filter((b) => {
     const d = b.data;
     if (typeof d !== "object" || d === null) return true;
@@ -113,13 +130,14 @@ for (const code of allIds) {
     }
     return true;
   });
-  const bad = blocks.length < 20 || aps.length !== uts.length || orphans.length > 0 || exs.length < 5 || refs.length < 1 || emptyText.length > 0 || lessonImageIssue;
+  const bad = blocks.length < 20 || aps.length !== uts.length || pairingIssue || exs.length < 5 || refs.length < 1 || emptyText.length > 0 || lessonImageIssue;
   if (bad) {
     blockIssues++;
-    console.log(`  ISSUE ${code}: blocks=${blocks.length} AP=${aps.length} UT=${uts.length} orphan=${orphans.length} ex=${exs.length} refs=${refs.length} images=${images.length} imageAssetExists=${imageAssetExists} empty=${emptyText.length}`);
+    console.log(`  ISSUE ${code}: blocks=${blocks.length} AP=${aps.length} UT=${uts.length} pairErrors=${unpairedPassages.length + invalidTranslationTargets.length} ex=${exs.length} refs=${refs.length} images=${images.length} imageAssetExists=${imageAssetExists} empty=${emptyText.length}`);
   }
 }
 check("every Quduri lesson has exactly one local IMAGE block and existing SVG asset", imageIssues === 0, `issues=${imageIssues}`);
+check("every lesson has one-to-one Arabic/Urdu passage pairing", pairingIssues === 0, `lessons with pair errors=${pairingIssues}`);
 check("every lesson ≥20 blocks, paired AP/UT, ≥5 exercises, ≥1 ref, non-empty payloads", blockIssues === 0, `issues=${blockIssues}`);
 
 console.log("\n=== 5. CurriculumVersions (honest DRAFT) ===");
