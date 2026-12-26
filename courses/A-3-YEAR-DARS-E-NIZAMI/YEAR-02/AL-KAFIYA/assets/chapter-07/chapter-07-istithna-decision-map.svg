@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">استثناء کی اقسام اور اعراب کا فیصلہ</title>
+<desc id="desc">استثناء پہلے متصل یا منقطع پہچانا جاتا ہے۔ پھر کلام موجب یا غیر موجب، مستثنیٰ منہ مذکور یا محذوف، اور مستثنیٰ کے مقدم یا مؤخر ہونے کے لحاظ سے اعراب طے ہوتا ہے۔</desc>
+<defs><style>
+.t{font-family:'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#172033}
+.h{font-size:36px;font-weight:700}.b{font-size:27px;font-weight:700}.s{font-size:21px}
+.c{fill:#f8fafc;stroke:#64748b;stroke-width:2;rx:16}
+.a{fill:#e0e7ff;stroke:#4f46e5;stroke-width:3;rx:16}
+.g{fill:#ecfdf5;stroke:#059669;stroke-width:3;rx:16}
+.o{fill:#fff7ed;stroke:#c2410c;stroke-width:3;rx:16}
+.r{fill:#fef2f2;stroke:#dc2626;stroke-width:3;rx:16}
+.arr{stroke:#64748b;stroke-width:3;fill:none;marker-end:url(#arrow)}
+</style><marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0 0 L0 6 L8 3 z" fill="#64748b"/></marker></defs>
+<rect width="1200" height="900" fill="#fff"/>
+<text x="600" y="60" text-anchor="middle" class="t h">استثناء — اقسام اور اعراب</text>
+<rect x="380" y="100" width="440" height="95" class="a"/>
+<text x="600" y="158" text-anchor="middle" class="t b">مستثنیٰ اور مستثنیٰ منہ کی شناخت</text>
+<path d="M600 195 V235 H300 V265 M600 235 H900 V265" class="arr"/>
+<rect x="70" y="265" width="460" height="130" class="g"/>
+<text x="300" y="312" text-anchor="middle" class="t b">متصل</text>
+<text x="300" y="355" text-anchor="middle" class="t s">مستثنیٰ اسی مجموعے کا فرد</text>
+<text x="300" y="382" text-anchor="middle" class="t s">جاء القومُ إلا زيدًا</text>
+<rect x="670" y="265" width="460" height="130" class="o"/>
+<text x="900" y="312" text-anchor="middle" class="t b">منقطع</text>
+<text x="900" y="355" text-anchor="middle" class="t s">مستثنیٰ اس مجموعے کا فرد نہیں</text>
+<text x="900" y="382" text-anchor="middle" class="t s">جاء القومُ إلا حمارًا</text>
+<path d="M300 395 V430 M900 395 V430" class="arr"/>
+<rect x="70" y="445" width="460" height="170" class="c"/>
+<text x="300" y="490" text-anchor="middle" class="t b">إلا کے بعد موجب کلام</text>
+<text x="300" y="535" text-anchor="middle" class="t s">غیر صفت مستثنیٰ: عموماً منصوب</text>
+<text x="300" y="580" text-anchor="middle" class="t s">مستثنیٰ مقدم یا منقطع: اکثر نصب</text>
+<rect x="670" y="445" width="460" height="170" class="c"/>
+<text x="900" y="490" text-anchor="middle" class="t b">إلا کے بعد غیر موجب کلام</text>
+<text x="900" y="535" text-anchor="middle" class="t s">مستثنیٰ منہ مذکور: بدل مختار</text>
+<text x="900" y="580" text-anchor="middle" class="t s">نصب بھی جائز؛ منہ محذوف ہو تو عامل کے مطابق</text>
+<rect x="70" y="665" width="1060" height="145" class="a"/>
+<text x="600" y="710" text-anchor="middle" class="t b">دیگر ادواتِ استثناء</text>
+<text x="600" y="752" text-anchor="middle" class="t s">خلا، عدا، ما خلا، ما عدا، ليس، لا يكون — اپنے مخصوص احکام</text>
+<text x="600" y="785" text-anchor="middle" class="t s">غير، سوى، سواء، حاشا — اسم کے جر اور عامل کے اثر کو الگ پہچانیں</text>
+<text x="600" y="860" text-anchor="middle" class="t s">یہ فیصلہ جاتی خاکہ بنیادی اصول دکھاتا ہے؛ تمام استثناء اور قراءتی صورتیں اصل سبق میں ہیں۔</text>
+</svg>
