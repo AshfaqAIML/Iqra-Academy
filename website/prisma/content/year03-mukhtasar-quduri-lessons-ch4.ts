@@ -397,6 +397,15 @@ export const MUKHTASAR_QUDURI_CH04_LESSONS: P12LessonDef[] = [
         }
       },
       {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-04/chapter-04-khiyar-al-shart.svg",
+          "altUr": "خیارِ شرط: مدت، ملکیت اور اختیار",
+          "captionUr": "خیارِ شرط: مدت، ملکیت اور اختیار"
+        }
+      },
+      {
         "type": "SUMMARY",
         "sectionKey": "SUMMARY",
         "data": {
@@ -825,6 +834,15 @@ export const MUKHTASAR_QUDURI_CH04_LESSONS: P12LessonDef[] = [
         }
       },
       {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-04/chapter-04-khiyar-al-ruyah.svg",
+          "altUr": "خیارِ رؤیت: مشاہدہ، شناخت اور قبول یا رد",
+          "captionUr": "خیارِ رؤیت: مشاہدہ، شناخت اور قبول یا رد"
+        }
+      },
+      {
         "type": "SUMMARY",
         "sectionKey": "SUMMARY",
         "data": {
@@ -1225,6 +1243,15 @@ export const MUKHTASAR_QUDURI_CH04_LESSONS: P12LessonDef[] = [
         }
       },
       {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-04/chapter-04-khiyar-al-ayb-core.svg",
+          "altUr": "خیارِ عیب: تجارتی معیار اور بنیادی اختیار",
+          "captionUr": "خیارِ عیب: تجارتی معیار اور بنیادی اختیار"
+        }
+      },
+      {
         "type": "SUMMARY",
         "sectionKey": "SUMMARY",
         "data": {
@@ -1600,6 +1627,15 @@ export const MUKHTASAR_QUDURI_CH04_LESSONS: P12LessonDef[] = [
         }
       },
       {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-04/chapter-04-new-defect-and-compensation.svg",
+          "altUr": "نیا عیب، مبیع میں تبدیلی اور نقصان کی تلافی",
+          "captionUr": "نیا عیب، مبیع میں تبدیلی اور نقصان کی تلافی"
+        }
+      },
+      {
         "type": "SUMMARY",
         "sectionKey": "SUMMARY",
         "data": {
@@ -1944,6 +1980,15 @@ export const MUKHTASAR_QUDURI_CH04_LESSONS: P12LessonDef[] = [
           "question": "اس باب کے تین بڑے اختیارات کون سے ہیں؟",
           "answer": "خیارِ شرط، خیارِ رؤیت اور خیارِ عیب۔",
           "exerciseType": "DETAILED_QUESTION"
+        }
+      },
+      {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-04/chapter-04-resale-disclaimer-variant.svg",
+          "altUr": "دوبارہ فروخت، شرطِ براءت اور اختلافِ قرأت",
+          "captionUr": "دوبارہ فروخت، شرطِ براءت اور اختلافِ قرأت"
         }
       },
       {
