@@ -143,9 +143,14 @@ Before any syllabus writes, the seeder checks that:
 - a matching CurriculumVersion is either absent or DRAFT (ACTIVE/ARCHIVED versions are never reset to DRAFT);
 - assessment-requirement changes will not alter a programme that already has an ACTIVE curriculum version.
 
-Planned lesson updates use a conditional database update scoped to `publicationStatus = DRAFT`. If a lesson changes state or its book/subject identity between preflight and update, the seeder stops rather than overwriting it. Existing DRAFT CurriculumVersions have only their notes refreshed; their status is not overwritten. The lesson production runner also continues to use `publish: false`, and the shared production engine refuses lessons already in a non-DRAFT state.
+Planned lesson updates use a conditional database update scoped to `publicationStatus = DRAFT`. If a lesson changes state or its book/subject identity between preflight and update, the seeder stops rather than overwriting it. Existing DRAFT CurriculumVersions have only their notes refreshed; their status is not overwritten.
 
-These protections are code-level safeguards. They have not been exercised against a live database in this audit.
+The shared `lesson-production.ts` engine now applies the same protection to draft-only production:
+- metadata writes use `updateMany` with `publicationStatus = DRAFT` in the write predicate; the draft branch does not fall back to an unconditional upsert;
+- the content-replacement transaction conditionally updates/locks the lesson row while it is still DRAFT, and checks the affected-row count before deleting any existing lesson blocks;
+- if a review/publication transition wins the race before the transaction obtains the lock, the engine aborts before replacing blocks; if the content transaction obtains the lock first, the state transition waits until the replacement commits.
+
+These protections are code-level safeguards. The latest database-independent hosted CI run confirms their source structure, but they have not been exercised against a live database in this audit.
 
 Suggested local sequence (from `website/`), after setting the intended development database:
 
@@ -186,6 +191,7 @@ A GitHub Actions workflow, `.github/workflows/quduri-image-integration.yml`, run
 - [Run #10](https://github.com/AshfaqAIML/Iqra-Academy/actions/runs/51952726905): **41 passed, 0 failed** with the staging-script path checks included in the push workflow filter.
 - [Run #11](https://github.com/AshfaqAIML/Iqra-Academy/actions/runs/51952762629): **41 passed, 0 failed** using the final workflow configuration: complete push and pull-request path filters, no placeholder `DATABASE_URL`, and a database-independent job.
 - [Run #13](https://github.com/AshfaqAIML/Iqra-Academy/actions/runs/51952895676): **41 passed, 0 failed** on the latest documentation-updated repository state.
+- [Run #17](https://github.com/AshfaqAIML/Iqra-Academy/actions/runs/51953431722): **45 passed, 0 failed**, adding the four race-safe DRAFT production-engine checks.
 
 Each run installed dependencies with `npm ci` and executed `npm run verify:quduri-images`. The latest 41-check gate validates typed modules, all learner Markdown embeds, exact image-path correspondence, source/public SVG byte parity, the actual Zod schema, reader/editor wiring, explicit database-target requirements, DRAFT-only lesson update guards, curriculum-version protections, and the draft-only production mode. It does **not** run Prisma database staging, the Next.js production build, lint, or a deployed browser test; those release gates remain separate.
 
