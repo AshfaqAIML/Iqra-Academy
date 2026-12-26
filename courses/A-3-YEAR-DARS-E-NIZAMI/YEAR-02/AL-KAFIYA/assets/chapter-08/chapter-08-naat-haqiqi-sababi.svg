@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">نعت حقیقی اور نعت سببی کا فرق</title>
+<desc id="desc">نعت حقیقی متبوع ہی کی صفت ہے، جبکہ نعت سببی متبوع سے متعلق کسی دوسرے اسم کی صفت بتاتی ہے۔ جملے جاء رجل كريم اور مررت برجل حسن غلامه کی مثالیں۔</desc>
+<defs><style>
+.t{font-family:'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#172033}
+.h{font-size:36px;font-weight:700}.b{font-size:29px;font-weight:700}.s{font-size:22px}
+.c{fill:#f8fafc;stroke:#64748b;stroke-width:2;rx:18}
+.a{fill:#e0e7ff;stroke:#4f46e5;stroke-width:3;rx:18}
+.g{fill:#ecfdf5;stroke:#059669;stroke-width:3;rx:18}
+.o{fill:#fff7ed;stroke:#c2410c;stroke-width:3;rx:18}
+.arr{stroke:#64748b;stroke-width:3;fill:none;marker-end:url(#arrow)}
+</style><marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0 0 L0 6 L8 3 z" fill="#64748b"/></marker></defs>
+<rect width="1200" height="820" fill="#fff"/>
+<text x="600" y="62" text-anchor="middle" class="t h">نعتِ حقیقی اور نعتِ سببی</text>
+<text x="600" y="108" text-anchor="middle" class="t s">نعت تابع ہے؛ اپنے متبوع میں معنی ظاہر کرتی ہے</text>
+
+<rect x="65" y="150" width="510" height="500" class="a"/>
+<text x="320" y="205" text-anchor="middle" class="t b">نعتِ حقیقی</text>
+<text x="320" y="265" text-anchor="middle" class="t b">جَاءَ رَجُلٌ كَرِيمٌ</text>
+<rect x="115" y="315" width="410" height="105" class="c"/>
+<text x="320" y="355" text-anchor="middle" class="t b">رَجُلٌ — متبوع</text>
+<text x="320" y="395" text-anchor="middle" class="t s">شخص خود موصوف ہے</text>
+<path d="M320 420 V465" class="arr"/>
+<rect x="115" y="475" width="410" height="105" class="g"/>
+<text x="320" y="515" text-anchor="middle" class="t b">كَرِيمٌ — نعت</text>
+<text x="320" y="555" text-anchor="middle" class="t s">کریم ہونا اسی شخص کی صفت</text>
+<text x="320" y="620" text-anchor="middle" class="t s">مطابقت: متبوع کی ذات کے مطابق</text>
+
+<rect x="625" y="150" width="510" height="500" class="o"/>
+<text x="880" y="205" text-anchor="middle" class="t b">نعتِ سببی</text>
+<text x="880" y="265" text-anchor="middle" class="t b">مَرَرْتُ بِرَجُلٍ حَسَنٍ غُلَامُهُ</text>
+<rect x="675" y="315" width="410" height="105" class="c"/>
+<text x="880" y="355" text-anchor="middle" class="t b">رَجُلٍ — متبوع</text>
+<text x="880" y="395" text-anchor="middle" class="t s">جس شخص کا ذکر ہو رہا ہے</text>
+<path d="M880 420 V465" class="arr"/>
+<rect x="675" y="475" width="410" height="105" class="g"/>
+<text x="880" y="515" text-anchor="middle" class="t b">حَسَنٍ — نعت</text>
+<text x="880" y="555" text-anchor="middle" class="t s">حسن ہونا غلام کی صفت ہے</text>
+<text x="880" y="620" text-anchor="middle" class="t s">متعلق اسم: غُلَامُهُ</text>
+
+<rect x="80" y="700" width="1040" height="80" class="c"/>
+<text x="600" y="735" text-anchor="middle" class="t s">نعت حقیقی متبوع ہی کی صفت؛ نعت سببی متبوع سے متعلق دوسرے اسم کی صفت۔</text>
+<text x="600" y="768" text-anchor="middle" class="t s">مطابقت کے ضوابط دونوں میں یکساں نہیں؛ تفصیل سبق کے متن میں محفوظ ہے۔</text>
+</svg>
