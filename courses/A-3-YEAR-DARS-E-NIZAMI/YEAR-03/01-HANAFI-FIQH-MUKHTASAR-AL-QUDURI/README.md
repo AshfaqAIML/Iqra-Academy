@@ -8,7 +8,7 @@
 | مقررہ متن / بنیاد | مختصر القدوری — منتخب ابوابِ بیوع و نکاح |
 | سالانہ وقت | 110 گھنٹے |
 | نوعیت | مقررہ متن پر مبنی تدریسی مضمون |
-| حالت | ١٠ typed source modules؛ ٤٧/٤٧ lessons اور IMAGE blocks؛ ٤٧ local website SVG copies؛ ٤١٢ جواب شدہ مشقیں؛ ١٥١ عربی–اردو جوڑیاں؛ draft-only Prisma staging configured؛ GitHub Actions image gate: 34 checks passed / 0 failed in hosted runs #1, #4 and #5 (Node 24 workflow)؛ scholarly review، actual DB run، build اور Vercel runtime test باقی |
+| حالت | ١٠ typed source modules؛ ٤٧/٤٧ lessons اور IMAGE blocks؛ ٤٧ local website SVG copies؛ ٤١٢ جواب شدہ مشقیں؛ ١٥١ عربی–اردو جوڑیاں؛ draft-only Prisma staging configured؛ GitHub Actions image/staging-safety gate: 41 checks passed / 0 failed in hosted runs #9 and #10; explicit DATABASE_URL and DRAFT-only safeguards verified؛ scholarly review، actual DB run، build اور Vercel runtime test باقی |
 
 ## تعارف اور مقصد
 
