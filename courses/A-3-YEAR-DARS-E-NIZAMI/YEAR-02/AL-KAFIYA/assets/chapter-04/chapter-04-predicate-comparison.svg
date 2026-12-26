@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">خبرِ إنّ، خبرِ لا اور خبرِ ما کا تقابلی مطالعہ</title>
+<desc id="desc">تین حروف کے بعد اسم و خبر کے اعراب، بنیادی مثال اور خاص نوٹ کا تقابل۔</desc>
+<defs><style>
+.t{font-family:'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#172033}
+.h{font-size:34px;font-weight:700}.b{font-size:27px;font-weight:700}.s{font-size:21px}
+.c{fill:#f8fafc;stroke:#64748b;stroke-width:2;rx:15}
+.head{fill:#e2e8f0;stroke:#64748b;stroke-width:2;rx:12}
+.l{stroke:#94a3b8;stroke-width:2}
+</style></defs>
+<rect width="1200" height="760" fill="#ffffff"/>
+<text x="600" y="58" text-anchor="middle" class="t h">تین نحوی اعمال — ایک تقابلی نظر</text>
+<rect x="60" y="115" width="1080" height="80" class="head"/>
+<text x="1020" y="164" text-anchor="middle" class="t b">عامل</text>
+<text x="760" y="164" text-anchor="middle" class="t b">اسم کا حکم</text>
+<text x="475" y="164" text-anchor="middle" class="t b">خبر کا حکم</text>
+<text x="180" y="164" text-anchor="middle" class="t b">مثال / یاد دہانی</text>
+
+<rect x="60" y="215" width="1080" height="135" class="c"/>
+<path d="M890 215 V350 M620 215 V350 M330 215 V350" class="l"/>
+<text x="1020" y="270" text-anchor="middle" class="t b">إنّ و اخواتها</text>
+<text x="1020" y="310" text-anchor="middle" class="t s">حرفِ تاکید وغیرہ</text>
+<text x="755" y="278" text-anchor="middle" class="t b">منصوب</text>
+<text x="475" y="278" text-anchor="middle" class="t b">مرفوع</text>
+<text x="180" y="265" text-anchor="middle" class="t b">إِنَّ زَيْدًا قَائِمٌ</text>
+<text x="180" y="310" text-anchor="middle" class="t s">خبر کی تقدیم پر قید؛</text>
+<text x="180" y="337" text-anchor="middle" class="t s">ظرف والی صورت مستثنیٰ</text>
+
+<rect x="60" y="370" width="1080" height="135" class="c"/>
+<path d="M890 370 V505 M620 370 V505 M330 370 V505" class="l"/>
+<text x="1020" y="425" text-anchor="middle" class="t b">لا نافیۂ جنس</text>
+<text x="1020" y="465" text-anchor="middle" class="t s">جنس کی کلی نفی</text>
+<text x="755" y="425" text-anchor="middle" class="t b">مبنی؛ محل نصب</text>
+<text x="475" y="425" text-anchor="middle" class="t b">مرفوع</text>
+<text x="180" y="420" text-anchor="middle" class="t b">لَا شَكَّ</text>
+<text x="180" y="465" text-anchor="middle" class="t s">خبر اکثر محذوف؛</text>
+<text x="180" y="492" text-anchor="middle" class="t s">جنس کی نفی مراد</text>
+
+<rect x="60" y="525" width="1080" height="135" class="c"/>
+<path d="M890 525 V660 M620 525 V660 M330 525 V660" class="l"/>
+<text x="1020" y="580" text-anchor="middle" class="t b">ما / لا مشبہتین بلیس</text>
+<text x="1020" y="620" text-anchor="middle" class="t s">عملِ لیس کے مشابہ</text>
+<text x="755" y="580" text-anchor="middle" class="t b">مرفوع</text>
+<text x="475" y="580" text-anchor="middle" class="t b">منصوب</text>
+<text x="180" y="575" text-anchor="middle" class="t b">مَا زَيْدٌ قَائِمًا</text>
+<text x="180" y="620" text-anchor="middle" class="t s">لا کا یہ استعمال</text>
+<text x="180" y="647" text-anchor="middle" class="t s">متن کے مطابق شاذ</text>
+
+<text x="600" y="710" text-anchor="middle" class="t s">یہ جدول باب کے بنیادی عمل کا خلاصہ ہے؛ عامل کی شرائط اور شواہد مکمل سبق میں ملاحظہ ہوں۔</text>
+</svg>
