@@ -56,7 +56,7 @@ function withDbChapter<T extends { chapter: number }>(lessons: T[], offset: numb
 }
 
 async function main() {
-  console.log("Year 03 — lesson production run (Mukhtasar al-Quduri 47 + Usul al-Shashi 10)");
+  console.log("Year 03 — draft staging run (Mukhtasar al-Quduri 47 + Usul al-Shashi 10)");
 
   /* ---------- 1. Mukhtasar al-Quduri: chapters 1–10 ---------- */
   console.log("1) Mukhtasar al-Quduri — stage 47 lessons as DRAFT (no auto-approval)");
