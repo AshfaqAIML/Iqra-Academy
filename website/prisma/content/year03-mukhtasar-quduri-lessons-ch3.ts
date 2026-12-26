@@ -351,6 +351,15 @@ export const MUKHTASAR_QUDURI_CH03_LESSONS: P12LessonDef[] = [
         }
       },
       {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-03/chapter-03-property-appurtenances.svg",
+          "altUr": "تابع اشیاء کا نقشہ",
+          "captionUr": "تابع اشیاء کا نقشہ"
+        }
+      },
+      {
         "type": "SUMMARY",
         "sectionKey": "SUMMARY",
         "data": {
@@ -682,6 +691,15 @@ export const MUKHTASAR_QUDURI_CH03_LESSONS: P12LessonDef[] = [
           "question": "اس سبق میں کس بات کو اگلے سبق سے الگ رکھنا ضروری ہے؟",
           "answer": "درخت فروخت کرنے اور خود پھل فروخت کرنے کی صورتوں کو۔",
           "exerciseType": "DETAILED_QUESTION"
+        }
+      },
+      {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-03/chapter-03-tree-sale-fruit-ownership.svg",
+          "altUr": "درخت کی فروخت میں موجود پھل کی ملکیت",
+          "captionUr": "درخت کی فروخت میں موجود پھل کی ملکیت"
         }
       },
       {
@@ -1024,6 +1042,15 @@ export const MUKHTASAR_QUDURI_CH03_LESSONS: P12LessonDef[] = [
           "question": "کیا اس عبارت کو ہر جدید پھل کے معاملے پر تفصیلی فتویٰ سمجھا جا سکتا ہے؟",
           "answer": "نہیں؛ یہ کلاسیکی متن کا تعارف ہے، مخصوص پھل، عرف، زرعی حالات اور معاصر معاملے پر اطلاق کے لیے اہلِ علم سے رجوع ضروری ہے۔",
           "exerciseType": "DETAILED_QUESTION"
+        }
+      },
+      {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-03/chapter-03-fruit-sale-ripeness-cutting.svg",
+          "altUr": "پھل کی فروخت، صلاح اور فوری قطع",
+          "captionUr": "پھل کی فروخت، صلاح اور فوری قطع"
         }
       },
       {
@@ -1402,6 +1429,15 @@ export const MUKHTASAR_QUDURI_CH03_LESSONS: P12LessonDef[] = [
           "question": "کیا رَطل کو براہِ راست کلوگرام کے برابر لکھ سکتے ہیں؟",
           "answer": "نہیں؛ کلاسیکی اکائی کی متعین جدید مقدار کے لیے معتبر تاریخی/فقہی معیار درکار ہے۔",
           "exerciseType": "DETAILED_QUESTION"
+        }
+      },
+      {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-03/chapter-03-fruit-exclusion-and-natural-coverings.svg",
+          "altUr": "پھل کے استثناء اور قدرتی غلاف کی مثالیں",
+          "captionUr": "پھل کے استثناء اور قدرتی غلاف کی مثالیں"
         }
       },
       {
@@ -1787,6 +1823,15 @@ export const MUKHTASAR_QUDURI_CH03_LESSONS: P12LessonDef[] = [
           "question": "چیز کے بدلے چیز یا ثمن کے بدلے ثمن ہو تو کیا ترتیب ہے؟",
           "answer": "دونوں فریق اپنی اپنی چیز بیک وقت حوالے کریں۔",
           "exerciseType": "DETAILED_QUESTION"
+        }
+      },
+      {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-03/chapter-03-measurement-fees-payment-delivery.svg",
+          "altUr": "فروخت کے اخراجات، ادائیگی اور حوالگی",
+          "captionUr": "فروخت کے اخراجات، ادائیگی اور حوالگی"
         }
       },
       {
