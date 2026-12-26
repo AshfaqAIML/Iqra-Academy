@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 890" role="img" aria-labelledby="title desc">
+<title id="title">تاکید لفظی اور معنوی کے الفاظ</title>
+<desc id="desc">تاکید لفظی میں لفظ یا ترکیب دہرائی جاتی ہے۔ تاکید معنوی مقررہ الفاظ سے ہوتی ہے: نفس، عین، كلاهما، كله، أجمع، أكتع، أبتع، أبصع؛ اور ان کی ضمیری و عددی مطابقت دیکھی جاتی ہے۔</desc>
+<defs><style>
+.t{font-family:'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#172033}
+.h{font-size:36px;font-weight:700}.b{font-size:28px;font-weight:700}.s{font-size:22px}
+.c{fill:#f8fafc;stroke:#64748b;stroke-width:2;rx:18}
+.a{fill:#e0e7ff;stroke:#4f46e5;stroke-width:3;rx:18}
+.g{fill:#ecfdf5;stroke:#059669;stroke-width:3;rx:18}
+.o{fill:#fff7ed;stroke:#c2410c;stroke-width:3;rx:18}
+</style></defs>
+<rect width="1200" height="890" fill="#fff"/>
+<text x="600" y="62" text-anchor="middle" class="t h">تاکید — لفظی اور معنوی</text>
+<rect x="65" y="125" width="1070" height="120" class="a"/>
+<text x="600" y="170" text-anchor="middle" class="t b">تاکید: متبوع کے معنی کو نسبت یا شمول میں مضبوط کرنا</text>
+<text x="600" y="215" text-anchor="middle" class="t s">دو قسمیں — لفظ کی تکرار، یا مقررہ الفاظ کے ذریعے معنی کی تقویت</text>
+
+<rect x="65" y="285" width="505" height="190" class="g"/>
+<text x="317" y="335" text-anchor="middle" class="t b">تاکیدِ لفظی</text>
+<text x="317" y="390" text-anchor="middle" class="t b">جَاءَنِي زَيْدٌ زَيْدٌ</text>
+<text x="317" y="440" text-anchor="middle" class="t s">پہلے لفظ کی تکرار</text>
+
+<rect x="630" y="285" width="505" height="190" class="o"/>
+<text x="882" y="335" text-anchor="middle" class="t b">تاکیدِ معنوی</text>
+<text x="882" y="390" text-anchor="middle" class="t b">حَضَرَ الطَّالِبُ نَفْسُهُ</text>
+<text x="882" y="440" text-anchor="middle" class="t s">مقررہ الفاظ کے ذریعے تاکید</text>
+
+<rect x="65" y="525" width="505" height="280" class="c"/>
+<text x="317" y="575" text-anchor="middle" class="t b">تاکیدِ معنوی کے الفاظ</text>
+<text x="317" y="630" text-anchor="middle" class="t b">نَفْسُهُ — عَيْنُهُ</text>
+<text x="317" y="675" text-anchor="middle" class="t b">كِلَاهُمَا — كُلُّهُ</text>
+<text x="317" y="720" text-anchor="middle" class="t b">أَجْمَعُ — أَكْتَعُ — أَبْتَعُ — أَبْصَعُ</text>
+<text x="317" y="770" text-anchor="middle" class="t s">ضمیر اور صیغے کی مطابقت ضروری</text>
+
+<rect x="630" y="525" width="505" height="280" class="c"/>
+<text x="882" y="575" text-anchor="middle" class="t b">اہم شرائط</text>
+<text x="882" y="630" text-anchor="middle" class="t s">كلاهما / كلتاهما — تثنیہ کے لیے</text>
+<text x="882" y="675" text-anchor="middle" class="t s">كلّ اور أجمع — اجزاء رکھنے والے متبوع</text>
+<text x="882" y="720" text-anchor="middle" class="t s">نفس / عين سے متصل ضمیرِ مرفوع کی تاکید میں</text>
+<text x="882" y="760" text-anchor="middle" class="t s">منفصل ضمیر بھی لایا جاتا ہے</text>
+
+<text x="600" y="855" text-anchor="middle" class="t s">أكتع، أبتع اور أبصع، أجمع کے تابع ہیں؛ متن انہیں اس سے پہلے لانے کو درست نہیں کہتا۔</text>
+</svg>
