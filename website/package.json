@@ -7,7 +7,8 @@
     "build": "prisma generate && next build",
     "postinstall": "prisma generate",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "verify:quduri-images": "tsx scripts/verify-quduri-image-integration.ts"
   },
   "dependencies": {
     "@node-rs/argon2": "^2.2.2",
