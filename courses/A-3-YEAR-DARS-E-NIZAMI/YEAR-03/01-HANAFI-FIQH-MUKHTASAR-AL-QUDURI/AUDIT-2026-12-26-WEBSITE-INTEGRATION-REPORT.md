@@ -73,6 +73,29 @@ The parallel `DbLessonBlocks.tsx` adapter has also been updated to map IMAGE blo
 
 **Runtime limitation:** The code path is wired by inspection, but no Next.js runtime or browser test was executed in this audit. Actual SVG rendering, sizing and mobile layout must still be checked on the deployed Vercel site.
 
+## Database-independent source verifier
+
+A repeatable source-and-asset verifier has been added:
+
+`website/scripts/verify-quduri-image-integration.ts`
+
+Run from `website/`:
+
+```bash
+npm run verify:quduri-images
+```
+
+The script imports all ten actual Quduri typed lesson modules and the actual CMS `lessonBlockSchema`. It checks:
+
+- 47 lesson codes and a continuous global `orderIndex` sequence;
+- exactly one IMAGE block per lesson, with Urdu alt text and caption;
+- safe local paths, SVG extensions, real file existence and realpath containment under the course public-assets directory;
+- an exact one-to-one match between the 47 typed image paths and the 47 website SVG files;
+- actual CMS schema acceptance of every local image payload and valid HTTP(S) URLs, plus rejection of protocol-relative, traversal, backslash, query/fragment, JavaScript and data URL inputs;
+- IMAGE handling in both database-to-reader adapters, the shared renderer, section configuration, admin editor and CMS validator.
+
+This verifier is independent of PostgreSQL and can run before database staging. It is committed but has **not yet been executed** in this GitHub-only audit because a local checkout with installed Node dependencies is not available here.
+
 ## Prisma staging and publication integrity
 
 ### Existing pipeline
@@ -113,6 +136,7 @@ The Year-03 runner uses `publish: false` for both Quduri and Shashi. It also fai
 Suggested local sequence (from `website/`):
 
 ```bash
+npm run verify:quduri-images
 npx tsx prisma/populate-year03-syllabus.ts
 npx tsx prisma/produce-year03-lessons.ts
 DATABASE_URL="$DATABASE_URL" node scripts/verify-year03-lessons.mjs
@@ -124,7 +148,7 @@ These commands are documented for the connected local/database environment; they
 
 ## Outstanding release gates
 
-1. Run syllabus population and draft-only lesson production against the intended development database.
+1. Run `npm run verify:quduri-images` from `website/`; then run syllabus population and draft-only lesson production against the intended development database.
 2. Run `verify-year03-lessons.mjs` against that same database and retain its output.
 3. Run TypeScript/Next.js build and lint.
 4. Test all 47 SVGs on the actual lesson reader, including narrow/mobile layouts and light/dark themes.
