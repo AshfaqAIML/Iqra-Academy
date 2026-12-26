@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+<title id="title">اسم موصول، صلہ اور عائد کا باہمی تعلق</title>
+<desc id="desc">اسم موصول کے بعد صلہ جملہ خبریہ آتی ہے اور اس میں عائد ضمیر موصول کی طرف لوٹتی ہے۔ مثال الذي ضربته زيد سے تین اجزاء کا تجزیہ۔</desc>
+<defs><style>
+.t{font-family:'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#172033}
+.h{font-size:36px;font-weight:700}.b{font-size:28px;font-weight:700}.s{font-size:22px}
+.c{fill:#f8fafc;stroke:#64748b;stroke-width:2;rx:17}
+.a{fill:#e0e7ff;stroke:#4f46e5;stroke-width:3;rx:17}
+.g{fill:#ecfdf5;stroke:#059669;stroke-width:3;rx:17}
+.o{fill:#fff7ed;stroke:#c2410c;stroke-width:3;rx:17}
+.arr{stroke:#64748b;stroke-width:3;fill:none;marker-end:url(#arrow)}
+</style><marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0 0 L0 6 L8 3 z" fill="#64748b"/></marker></defs>
+<rect width="1200" height="850" fill="#fff"/>
+<text x="600" y="62" text-anchor="middle" class="t h">اسمِ موصول — صلہ — عائد</text>
+<rect x="70" y="125" width="1060" height="100" class="a"/>
+<text x="600" y="165" text-anchor="middle" class="t b">اسمِ موصول کا مفہوم صلہ اور عائد سے مکمل ہوتا ہے</text>
+<text x="600" y="205" text-anchor="middle" class="t s">الذي / التي / اللذان / اللتان / الذين / ما / من / أي</text>
+
+<rect x="65" y="290" width="320" height="190" class="g"/>
+<text x="225" y="340" text-anchor="middle" class="t b">موصول</text>
+<text x="225" y="400" text-anchor="middle" class="t b">الَّذِي</text>
+<text x="225" y="445" text-anchor="middle" class="t s">جس کا ذکر مقصود ہو</text>
+
+<rect x="440" y="290" width="320" height="190" class="o"/>
+<text x="600" y="340" text-anchor="middle" class="t b">صلہ</text>
+<text x="600" y="400" text-anchor="middle" class="t b">ضَرَبْتُهُ</text>
+<text x="600" y="445" text-anchor="middle" class="t s">جملۂ خبریہ</text>
+
+<rect x="815" y="290" width="320" height="190" class="a"/>
+<text x="975" y="340" text-anchor="middle" class="t b">عائد</text>
+<text x="975" y="400" text-anchor="middle" class="t b">هُ</text>
+<text x="975" y="445" text-anchor="middle" class="t s">موصول کی طرف لوٹنے والی ضمیر</text>
+
+<path d="M385 385 H430 M760 385 H805" class="arr"/>
+<rect x="75" y="540" width="1050" height="190" class="c"/>
+<text x="600" y="585" text-anchor="middle" class="t b">خبر بنانے کی مثال</text>
+<text x="600" y="640" text-anchor="middle" class="t b">الَّذِي ضَرَبْتُهُ زَيْدٌ</text>
+<text x="600" y="685" text-anchor="middle" class="t s">الذي = موصول | ضربته = صلہ | ه = عائد | زيد = خبر</text>
+
+<text x="600" y="790" text-anchor="middle" class="t s">الف لام کی صلہ اسمِ فاعل یا اسمِ مفعول ہوتی ہے؛ ما، من اور أي سیاق کے مطابق مختلف معنی لیتے ہیں۔</text>
+</svg>
