@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">ضمیر فصل اور ضمیر شأن و قصہ</title>
+<desc id="desc">ضمیر فصل مبتدا اور خبر کے درمیان آتی ہے اور خبر و نعت کے احتمال کو الگ کرتی ہے۔ ضمیر شأن و قصہ ایک مکمل جملے سے پہلے آتی ہے اور بعد والا جملہ اس کی وضاحت کرتا ہے۔</desc>
+<defs><style>
+.t{font-family:'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#172033}
+.h{font-size:36px;font-weight:700}.b{font-size:29px;font-weight:700}.s{font-size:22px}
+.c{fill:#f8fafc;stroke:#64748b;stroke-width:2;rx:18}
+.a{fill:#e0e7ff;stroke:#4f46e5;stroke-width:3;rx:18}
+.g{fill:#ecfdf5;stroke:#059669;stroke-width:3;rx:18}
+.o{fill:#fff7ed;stroke:#c2410c;stroke-width:3;rx:18}
+</style></defs>
+<rect width="1200" height="820" fill="#fff"/>
+<text x="600" y="62" text-anchor="middle" class="t h">دو خاص ضمیریں — مقام سے پہچانیے</text>
+
+<rect x="65" y="125" width="510" height="515" class="a"/>
+<text x="320" y="180" text-anchor="middle" class="t b">ضمیرِ فصل</text>
+<text x="320" y="235" text-anchor="middle" class="t s">مبتدا اور خبر کے درمیان</text>
+<rect x="105" y="285" width="430" height="100" class="c"/>
+<text x="320" y="345" text-anchor="middle" class="t b">كَانَ زَيْدٌ هُوَ أَفْضَلَ</text>
+<text x="320" y="445" text-anchor="middle" class="t s">«هو» — مبتدا اور خبر کے بیچ</text>
+<text x="320" y="495" text-anchor="middle" class="t s">نعت اور خبر کے احتمال میں فصل</text>
+<text x="320" y="555" text-anchor="middle" class="t s">شرط: خبر معرفہ یا أفعل من كذا</text>
+<text x="320" y="600" text-anchor="middle" class="t s">خلیل کے نزدیک بے محل؛ دوسرا قول بھی منقول</text>
+
+<rect x="625" y="125" width="510" height="515" class="g"/>
+<text x="880" y="180" text-anchor="middle" class="t b">ضمیرِ شأن و قصہ</text>
+<text x="880" y="235" text-anchor="middle" class="t s">پورے جملے سے پہلے</text>
+<rect x="665" y="285" width="430" height="100" class="c"/>
+<text x="880" y="345" text-anchor="middle" class="t b">هُوَ زَيْدٌ قَائِمٌ</text>
+<text x="880" y="445" text-anchor="middle" class="t s">«هو» — ضمیرِ شأن</text>
+<text x="880" y="495" text-anchor="middle" class="t s">بعد کا جملہ ضمیر کا مضمون کھولتا ہے</text>
+<text x="880" y="555" text-anchor="middle" class="t s">منفصل یا متصل، مستتر یا ظاہر</text>
+<text x="880" y="600" text-anchor="middle" class="t s">عامل کے مطابق صورت بدل سکتی ہے</text>
+
+<rect x="80" y="685" width="1040" height="80" class="o"/>
+<text x="600" y="720" text-anchor="middle" class="t s">ضمیرِ فصل: دو اجزاء کے بیچ؛ ضمیرِ شأن: مکمل جملے سے پہلے — بعد کا جملہ مفسر ہے۔</text>
+<text x="600" y="752" text-anchor="middle" class="t s">ان کے اعرابی محل اور حذف کے احکام میں متن کی تفصیل ملحوظ رہتی ہے۔</text>
+</svg>
