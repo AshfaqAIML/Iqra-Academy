@@ -292,6 +292,15 @@ export const MUKHTASAR_QUDURI_CH09_LESSONS: P12LessonDef[] = [
         }
       },
       {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-09/chapter-09-mahr-right-and-minimum.svg",
+          "altUr": "مہر: عورت کا حق، تسمیہ اور کم از کم مقدار",
+          "captionUr": "مہر: عورت کا حق، تسمیہ اور کم از کم مقدار"
+        }
+      },
+      {
         "type": "SUMMARY",
         "sectionKey": "SUMMARY",
         "data": {
@@ -677,6 +686,15 @@ export const MUKHTASAR_QUDURI_CH09_LESSONS: P12LessonDef[] = [
               "ur": "دخول سے نامزد مہر مکمل طور پر لازم ہو جاتا ہے۔ (اکیڈمی کی مثال)"
             }
           ]
+        }
+      },
+      {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-09/chapter-09-specified-mahr-financial-outcomes.svg",
+          "altUr": "مہرِ مسمیٰ: دخول، وفات اور طلاق کے نتائج",
+          "captionUr": "مہرِ مسمیٰ: دخول، وفات اور طلاق کے نتائج"
         }
       },
       {
@@ -1108,6 +1126,15 @@ export const MUKHTASAR_QUDURI_CH09_LESSONS: P12LessonDef[] = [
               "ur": "متعہ مہرِ مثل سے الگ ہے۔ (اکیڈمی کی مثال)"
             }
           ]
+        }
+      },
+      {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-09/chapter-09-no-naming-mahr-mithl-mutah.svg",
+          "altUr": "عدمِ تسمیہ: مہرِ مثل اور متعہ",
+          "captionUr": "عدمِ تسمیہ: مہرِ مثل اور متعہ"
         }
       },
       {
@@ -1550,6 +1577,15 @@ export const MUKHTASAR_QUDURI_CH09_LESSONS: P12LessonDef[] = [
               "ur": "شرعی یا طبعی مانع کے ساتھ خلوت صحیحہ نہیں۔ (اکیڈمی کی مثال)"
             }
           ]
+        }
+      },
+      {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-09/chapter-09-increase-forgiveness-khalwa.svg",
+          "altUr": "اضافہ، معافی اور خلوۂ صحیحہ",
+          "captionUr": "اضافہ، معافی اور خلوۂ صحیحہ"
         }
       },
       {
@@ -2074,6 +2110,15 @@ export const MUKHTASAR_QUDURI_CH09_LESSONS: P12LessonDef[] = [
               "ur": "حیوان کی جنس متعین کرنا اس کی تمام صفات متعین کرنے سے الگ ہے۔ (اکیڈمی کی مثال)"
             }
           ]
+        }
+      },
+      {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-09/chapter-09-conditions-shighar-and-mahr-mithl.svg",
+          "altUr": "شرائط، شغار، خدمت اور مہرِ مثل",
+          "captionUr": "شرائط، شغار، خدمت اور مہرِ مثل"
         }
       },
       {
