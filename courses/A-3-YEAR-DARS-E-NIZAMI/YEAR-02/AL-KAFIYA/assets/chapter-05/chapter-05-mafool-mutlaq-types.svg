@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">مفعول مطلق کے تین مقاصد</title>
+<desc id="desc">مفعول مطلق تاکید، نوع اور عدد کے لیے آتا ہے۔ ہر قسم کے ساتھ سوال، عربی مثال اور اس کا مقصد دکھایا گیا ہے۔</desc>
+<defs><style>
+.t{font-family:'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#172033}
+.h{font-size:36px;font-weight:700}.b{font-size:29px;font-weight:700}.s{font-size:23px}
+.c{fill:#f8fafc;stroke:#64748b;stroke-width:2;rx:20}
+.a{fill:#e0e7ff;stroke:#4f46e5;stroke-width:3;rx:20}
+.g{fill:#ecfdf5;stroke:#059669;stroke-width:3;rx:20}
+.o{fill:#fff7ed;stroke:#c2410c;stroke-width:3;rx:20}
+</style></defs>
+<rect width="1200" height="760" fill="#fff"/>
+<text x="600" y="62" text-anchor="middle" class="t h">مفعول مطلق — تین مقاصد</text>
+<text x="600" y="105" text-anchor="middle" class="t s">فعل کے معنی سے مناسبت رکھنے والا مصدر یا مصدر کے معنی میں اسم</text>
+
+<rect x="55" y="155" width="345" height="440" class="a"/>
+<text x="227" y="208" text-anchor="middle" class="t b">۱ — تاکید</text>
+<text x="227" y="258" text-anchor="middle" class="t s">کیا فعل واقع ہوا؟</text>
+<rect x="85" y="300" width="285" height="115" class="c"/>
+<text x="227" y="350" text-anchor="middle" class="t b">سَجَدْتُ سُجُودًا</text>
+<text x="227" y="390" text-anchor="middle" class="t s">سجدہ کرنے کی تاکید</text>
+<text x="227" y="478" text-anchor="middle" class="t s">وقوعِ فعل کو مضبوط کرتا ہے</text>
+<text x="227" y="530" text-anchor="middle" class="t s">تاکید میں گنتی مقصود نہیں</text>
+
+<rect x="427" y="155" width="345" height="440" class="g"/>
+<text x="599" y="208" text-anchor="middle" class="t b">۲ — نوع</text>
+<text x="599" y="258" text-anchor="middle" class="t s">کس انداز یا کیفیت سے؟</text>
+<rect x="457" y="300" width="285" height="115" class="c"/>
+<text x="599" y="350" text-anchor="middle" class="t b">سِرْتُ سَيْرًا هَادِئًا</text>
+<text x="599" y="390" text-anchor="middle" class="t s">پرسکون انداز سے چلا</text>
+<text x="599" y="478" text-anchor="middle" class="t s">فعل کی کیفیت واضح کرتا ہے</text>
+<text x="599" y="530" text-anchor="middle" class="t s">نوع اور وصف نمایاں ہوتے ہیں</text>
+
+<rect x="799" y="155" width="345" height="440" class="o"/>
+<text x="971" y="208" text-anchor="middle" class="t b">۳ — عدد</text>
+<text x="971" y="258" text-anchor="middle" class="t s">کتنی مرتبہ؟</text>
+<rect x="829" y="300" width="285" height="115" class="c"/>
+<text x="971" y="350" text-anchor="middle" class="t b">طَرَقْتُ الْبَابَ طَرْقَتَيْنِ</text>
+<text x="971" y="390" text-anchor="middle" class="t s">دو مرتبہ دروازہ کھٹکھٹایا</text>
+<text x="971" y="478" text-anchor="middle" class="t s">فعل کی تعداد بتاتا ہے</text>
+<text x="971" y="530" text-anchor="middle" class="t s">تثنیہ / جمع کی گنجائش</text>
+
+<rect x="75" y="635" width="1050" height="80" class="c"/>
+<text x="600" y="670" text-anchor="middle" class="t s">لفظی صورت بدل سکتی ہے، مگر معنی کی مناسبت باقی رہتی ہے:</text>
+<text x="600" y="704" text-anchor="middle" class="t b">قَعَدْتُ جُلُوسًا — قعود اور جلوس معنی میں مناسبت رکھتے ہیں</text>
+</svg>
