@@ -106,7 +106,7 @@ const lessonImageUrlSchema = z
       );
     }
 
-    return /^https?:\\/\\//i.test(value) && z.url().safeParse(value).success;
+    return /^https?:\/\//i.test(value) && z.url().safeParse(value).success;
   }, "درست تصویری لنک");
 
 /**
