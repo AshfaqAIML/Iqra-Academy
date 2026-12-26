@@ -146,6 +146,24 @@ npm run lint
 
 These commands are documented for the connected local/database environment; they were **not executed** by this GitHub read/write audit.
 
+## Database-independent image preflight and CI
+
+The reusable preflight command is:
+
+```bash
+cd website
+npm run verify:quduri-images
+```
+
+The verifier imports all ten typed Quduri lesson modules and the actual CMS Zod schema. It checks the 47 lesson IMAGE blocks, Urdu alt text/captions, safe local paths, one-to-one correspondence with the 47 public SVG assets, and the reader/editor mapping chain. It now also reads all ten learner-facing `*-LESSONS.md` files and verifies that:
+
+- all 47 diagrams are embedded as Markdown images with descriptive alt text;
+- every chapter Markdown image path exactly matches the typed lesson IMAGE paths for that chapter;
+- every source SVG exists under the corresponding `assets/chapter-NN/` folder;
+- each website public SVG is byte-for-byte identical to its original Markdown source asset.
+
+A GitHub Actions workflow, `.github/workflows/quduri-image-integration.yml`, runs this database-independent check on relevant pushes and pull requests. The workflow was added in this integration pass. Its first hosted run has not yet been confirmed, and the local verifier has not been executed in this environment; do not treat the CI gate as passed until a successful run is visible.
+
 ## Outstanding release gates
 
 1. Run `npm run verify:quduri-images` from `website/`; then run syllabus population and draft-only lesson production against the intended development database.
