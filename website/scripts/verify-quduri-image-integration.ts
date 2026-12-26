@@ -25,7 +25,12 @@ import { MUKHTASAR_QUDURI_CH09_LESSONS } from "../prisma/content/year03-mukhtasa
 import { MUKHTASAR_QUDURI_CH10_LESSONS } from "../prisma/content/year03-mukhtasar-quduri-lessons-ch10";
 
 const websiteRoot = resolve(fileURLToPath(new URL("..", import.meta.url)));
+const repoRoot = resolve(websiteRoot, "..");
 const publicRoot = resolve(websiteRoot, "public");
+const courseSourceRoot = resolve(
+  repoRoot,
+  "courses/A-3-YEAR-DARS-E-NIZAMI/YEAR-03/01-HANAFI-FIQH-MUKHTASAR-AL-QUDURI",
+);
 const coursePublicRoot = resolve(publicRoot, "courses", "mukhtasar-al-quduri");
 const coursePublicPrefix = coursePublicRoot.endsWith(sep)
   ? coursePublicRoot
@@ -180,7 +185,96 @@ const unusedAssets = [...publicAssetSet].filter((path) => !referencedSet.has(pat
 check("47 public SVG assets", publicAssets.length === 47, `found ${publicAssets.length}`);
 check("no missing or unreferenced course SVG assets", missingReferences.length === 0 && unusedAssets.length === 0, `missing ${missingReferences.length}, unused ${unusedAssets.length}`);
 
-console.log("\n=== 3. Actual CMS URL schema behavior ===");
+console.log("\n=== 3. Learner Markdown embeds and source SVG parity ===");
+const chapterMarkdownFiles = readdirSync(courseSourceRoot)
+  .filter((name) => /^CHAPTER-\d{2}-.+-LESSONS\.md$/.test(name))
+  .sort();
+check("10 chapter learner Markdown files", chapterMarkdownFiles.length === 10, "found " + chapterMarkdownFiles.length);
+
+let markdownImageCount = 0;
+let missingMarkdownImageCount = 0;
+let markdownAltIssueCount = 0;
+let sourceSvgMismatchCount = 0;
+let markdownSetMismatchCount = 0;
+
+for (const fileName of chapterMarkdownFiles) {
+  const chapterMatch = fileName.match(/^CHAPTER-(\d{2})-/);
+  if (!chapterMatch) continue;
+  const chapterNumber = Number(chapterMatch[1]);
+  const chapterFolder = "chapter-" + String(chapterNumber).padStart(2, "0");
+  const markdown = readFileSync(resolve(courseSourceRoot, fileName), "utf8");
+  const embeds = [...markdown.matchAll(/!\[([^\]]*)\]\(([^)]+)\)/g)].map((match) => ({
+    alt: match[1],
+    path: match[2],
+  }));
+  markdownImageCount += embeds.length;
+
+  const lessonImages = lessons.flatMap((lesson) =>
+    lesson.chapter === chapterNumber
+      ? lesson.blocks
+          .filter((block) => block.type === "IMAGE")
+          .map((block) => block.data.url)
+      : [],
+  );
+  const expectedPaths = lessonImages.map((url) =>
+    url.startsWith("/courses/mukhtasar-al-quduri/")
+      ? "./assets/" + url.slice("/courses/mukhtasar-al-quduri/".length)
+      : "",
+  );
+  const expectedSet = new Set(expectedPaths);
+  const embeddedSet = new Set(embeds.map((embed) => embed.path));
+
+  if (
+    embeds.length !== expectedPaths.length ||
+    embeddedSet.size !== embeds.length ||
+    expectedSet.size !== expectedPaths.length ||
+    [...expectedSet].some((path) => !embeddedSet.has(path)) ||
+    [...embeddedSet].some((path) => !expectedSet.has(path))
+  ) {
+    markdownSetMismatchCount++;
+    console.error("FAIL " + fileName + ": Markdown image embeds do not exactly match chapter typed IMAGE blocks");
+  }
+
+  for (const embed of embeds) {
+    if (embed.alt.trim().length < 3) {
+      markdownAltIssueCount++;
+      console.error("FAIL " + fileName + ": image embed has missing/insufficient alt text: " + embed.path);
+    }
+    const safeMarkdownPath = new RegExp("^\\./assets/" + chapterFolder + "/[A-Za-z0-9._-]+\\.svg$");
+    if (!safeMarkdownPath.test(embed.path)) {
+      missingMarkdownImageCount++;
+      console.error("FAIL " + fileName + ": image embed is not a safe chapter-relative SVG: " + embed.path);
+      continue;
+    }
+
+    const sourceAsset = resolve(courseSourceRoot, embed.path.slice(2));
+    const expectedSourceRoot = resolve(courseSourceRoot, "assets", chapterFolder);
+    if (!sourceAsset.startsWith(expectedSourceRoot + sep) || !existsSync(sourceAsset) || !statSync(sourceAsset).isFile()) {
+      missingMarkdownImageCount++;
+      console.error("FAIL " + fileName + ": Markdown source SVG is missing or outside chapter assets: " + embed.path);
+      continue;
+    }
+
+    const publicUrl = "/courses/mukhtasar-al-quduri/" + chapterFolder + "/" + embed.path.split("/").at(-1);
+    const publicAsset = resolve(publicRoot, publicUrl.slice(1));
+    if (!existsSync(publicAsset) || !statSync(publicAsset).isFile()) {
+      missingMarkdownImageCount++;
+      console.error("FAIL " + fileName + ": matching public SVG is missing: " + publicUrl);
+      continue;
+    }
+    if (!readFileSync(sourceAsset).equals(readFileSync(publicAsset))) {
+      sourceSvgMismatchCount++;
+      console.error("FAIL " + fileName + ": public SVG bytes differ from Markdown source: " + embed.path);
+    }
+  }
+}
+
+check("all 47 chapter diagrams are embedded in learner Markdown", markdownImageCount === 47, "found " + markdownImageCount);
+check("each chapter Markdown embeds exactly its typed lesson IMAGE paths", markdownSetMismatchCount === 0, "mismatched chapters " + markdownSetMismatchCount);
+check("all Markdown embeds have descriptive alt text", markdownAltIssueCount === 0, "issues " + markdownAltIssueCount);
+check("all Markdown source SVG assets and matching public files exist", missingMarkdownImageCount === 0, "missing/unsafe " + missingMarkdownImageCount);
+check("public SVG bytes match original Markdown source assets", sourceSvgMismatchCount === 0, "mismatches " + sourceSvgMismatchCount);
+console.log("\n=== 4. Actual CMS URL schema behavior ===");
 check("CMS schema accepts root-relative SVG path", schemaAccepts("/courses/mukhtasar-al-quduri/chapter-01/example.svg"));
 check("CMS schema accepts HTTPS URL", schemaAccepts("https://cdn.example.org/example.svg"));
 check("CMS schema accepts HTTP URL", schemaAccepts("http://cdn.example.org/example.png"));
@@ -196,7 +290,7 @@ for (const value of [
   check(`CMS schema rejects unsafe image source: ${value}`, !schemaAccepts(value));
 }
 
-console.log("\n=== 4. Reader and editor wiring ===");
+console.log("\n=== 5. Reader and editor wiring ===");
 const readSource = (path: string) => readFileSync(resolve(websiteRoot, path), "utf8");
 const sectionMapper = readSource("src/lib/lessonSections.ts");
 const secondaryMapper = readSource("src/components/learn/DbLessonBlocks.tsx");
