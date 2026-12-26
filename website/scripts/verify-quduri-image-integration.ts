@@ -344,6 +344,23 @@ check(
   /publish: false/.test(lessonRunner) && /opts\.publish === false/.test(productionEngine),
 );
 
+check(
+  "draft-only lesson metadata writes are conditional on DRAFT state",
+  /opts\.publish === false[\\s\\S]*?prisma\\.lesson\\.updateMany\\([\\s\\S]*?publicationStatus: "DRAFT"/.test(productionEngine),
+);
+check(
+  "draft-only metadata update never falls back to an unconditional upsert",
+  /opts\.publish === false[\\s\\S]*?prisma\\.lesson\\.create/.test(productionEngine),
+);
+check(
+  "draft-only content transaction locks and rechecks DRAFT before deleting blocks",
+  /tx\\.lesson\\.updateMany\\([\\s\\S]*?publicationStatus: "DRAFT"[\\s\\S]*?tx\\.lessonBlock\\.deleteMany/.test(productionEngine),
+);
+check(
+  "draft-only engine aborts when the state-conditional content lock fails",
+  /draftLock\\.count !== 1[\\s\\S]*?production aborted without replacing blocks/.test(productionEngine),
+);
+
 console.log(`\nResult: ${passed} passed, ${failures.length} failed.`);
 if (failures.length) {
   console.error("\nFailures:");
