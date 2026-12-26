@@ -343,6 +343,15 @@ export const MUKHTASAR_QUDURI_CH01_LESSONS: P12LessonDef[] = [
         }
       },
       {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-01/chapter-01-ijab-qabul.svg",
+          "altUr": "ایجاب و قبول سے عقد بیع",
+          "captionUr": "ایجاب و قبول سے عقد بیع"
+        }
+      },
+      {
         "type": "SUMMARY",
         "sectionKey": "SUMMARY",
         "data": {
@@ -706,6 +715,15 @@ export const MUKHTASAR_QUDURI_CH01_LESSONS: P12LessonDef[] = [
           "question": "«خيار القبول» کس وقت ہوتا ہے: قبول سے پہلے یا بعد میں؟",
           "answer": "قبول سے پہلے؛ یہ مخاطب فریق کا اسی مجلس میں قبول یا رد کا اختیار ہے، بعد از عقد فسخ کا اختیار نہیں۔",
           "exerciseType": "DETAILED_QUESTION"
+        }
+      },
+      {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-01/chapter-01-majlis-al-aqd.svg",
+          "altUr": "مجلس عقد اور ایجاب کا باقی رہنا",
+          "captionUr": "مجلس عقد اور ایجاب کا باقی رہنا"
         }
       },
       {
@@ -1087,6 +1105,15 @@ export const MUKHTASAR_QUDURI_CH01_LESSONS: P12LessonDef[] = [
           "question": "کیا ایجاب و قبول کے بعد قبضہ نہ ہونے کا مطلب ہے کہ عقد ابھی منعقد نہیں ہوا؟",
           "answer": "اس ابتدائی مسئلے میں نہیں؛ حنفی شرح کے مطابق ایجاب و قبول سے عقد مکمل ہوتا ہے، اگرچہ حوالگی/قبضہ کے الگ احکام بعض معاملات میں اپنی جگہ موجود رہتے ہیں۔",
           "exerciseType": "APPLICATION"
+        }
+      },
+      {
+        "type": "IMAGE",
+        "sectionKey": "ANALYSIS",
+        "data": {
+          "url": "/courses/mukhtasar-al-quduri/chapter-01/chapter-01-luzum-and-khiyar.svg",
+          "altUr": "لزوم بیع اور عیب و عدم رؤیت",
+          "captionUr": "لزوم بیع اور عیب و عدم رؤیت"
         }
       },
       {
