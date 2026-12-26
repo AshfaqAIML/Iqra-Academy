@@ -40,10 +40,13 @@ import { USUL_AL_SHASHI_CH01_LESSONS } from "./content/year03-usul-al-shashi-les
 import { USUL_AL_SHASHI_CH02_LESSONS } from "./content/year03-usul-al-shashi-lessons-ch2";
 import { QUDURI_MODULES, SHASHI_MODULES } from "./content/year03-syllabus";
 
+const databaseUrl = process.env.DATABASE_URL?.trim();
+if (!databaseUrl) {
+  throw new Error("DATABASE_URL is required. Set the intended development database explicitly before running Year-03 lesson production.");
+}
+
 const prisma = new PrismaClient({
-  adapter: new PrismaPg({
-    connectionString: process.env.DATABASE_URL ?? "postgresql://z@127.0.0.1:5433/darsacademy",
-  }),
+  adapter: new PrismaPg({ connectionString: databaseUrl }),
 });
 
 /** The typed lesson files use teaching-chapter numbers 1–10; the Quduri
